@@ -91,7 +91,7 @@ void Save() {
     std::ofstream out(path, std::ios::out | std::ios::trunc);
     if (!out) return;
     out << "# ObjectLabel\n";
-    out << "# F7 toggle   F8 filter   F9 model id   F10 unknown   -/= distance   [/] count   E/Back word   F6 save\n";
+    out << "# F7 toggle   F8 filter   F9 model id   F10 unknown   -/= distance   [/] count   E word   F5 close   F6 save\n";
     out << "# filter: 0 props, 1 props+vehicles, 2 everything, 3 vehicles\n";
     out << "enabled=" << (g_settings.enabled ? 1 : 0) << "\n";
     out << "distance=" << g_settings.distance << "\n";

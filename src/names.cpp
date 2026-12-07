@@ -1,5 +1,6 @@
 #include "names.hpp"
 
+#include "dict.hpp"
 #include "log.hpp"
 
 #include <algorithm>
@@ -53,9 +54,7 @@ std::string Lower(std::string text) {
     return text;
 }
 
-std::string TitleWord(const std::string& word) {
-    auto mapped = g_words.find(word);
-    if (mapped != g_words.end()) return mapped->second;
+std::string Capital(const std::string& word) {
     if (word.empty()) return {};
     std::string out = word;
     if (out[0] >= 'a' && out[0] <= 'z') out[0] = static_cast<char>(out[0] - 32);
@@ -116,18 +115,61 @@ bool AllDigitsFrom(const std::string& token, size_t from) {
     return true;
 }
 
-bool DropToken(const std::string& token) {
+bool NoiseToken(const std::string& token) {
     if (token.empty() || IsVariantToken(token)) return true;
     if (token == "lod" || token == "slod" || token == "proxy" || token == "dummy") return true;
     if (token == "mesh" || token == "deta" || token == "proc" || token == "additions" || token == "tool") {
+        return true;
+    }
+    if (token == "int" || token == "ext" || token == "col" || token == "fx" || token == "dlc" || token == "anim") {
         return true;
     }
     if (token.compare(0, 4, "slod") == 0) return true;
     if (token[0] == 'm' && AllDigitsFrom(token, 1)) return true;
     if (token.compare(0, 3, "int") == 0 && AllDigitsFrom(token, 3)) return true;
     if (token.compare(0, 2, "mp") == 0 && token.find_first_of("0123456789") != std::string::npos) return true;
-    if (g_words.find(token) != g_words.end()) return false;
-    return token.size() <= 3;
+    return false;
+}
+
+std::string KnownPiece(const std::string& token) {
+    const auto mapped = g_words.find(token);
+    if (mapped != g_words.end()) return mapped->second;
+    if (dict::Lookup(token).found) return Capital(token);
+    return {};
+}
+
+std::string SplitPiece(const std::string& token) {
+    std::string split;
+    size_t i = 0;
+    while (i < token.size()) {
+        size_t best = 0;
+        std::string bestText;
+        const size_t remain = token.size() - i;
+        for (size_t len = remain; len >= 3; --len) {
+            const std::string part = KnownPiece(token.substr(i, len));
+            if (!part.empty()) {
+                best = len;
+                bestText = part;
+                break;
+            }
+            if (len == 3) break;
+        }
+        if (best == 0) return {};
+        if (!split.empty()) split += ' ';
+        split += bestText;
+        i += best;
+    }
+    return split;
+}
+
+std::string EnglishPiece(const std::string& token) {
+    if (NoiseToken(token)) return {};
+    const std::string known = KnownPiece(token);
+    if (!known.empty()) return known;
+    const std::string split = SplitPiece(token);
+    if (!split.empty()) return split;
+    if (token.size() <= 3) return {};
+    return Capital(token);
 }
 
 std::string Humanize(const std::string& spawn) {
@@ -137,9 +179,10 @@ std::string Humanize(const std::string& spawn) {
     auto flush = [&]() {
         if (word.empty()) return;
         word = CutTrailingVariant(word);
-        if (!DropToken(word)) {
+        const std::string piece = EnglishPiece(word);
+        if (!piece.empty()) {
             if (!result.empty()) result += ' ';
-            result += TitleWord(word);
+            result += piece;
         }
         word.clear();
     };
@@ -243,6 +286,16 @@ void BuildWords() {
         {"trophy", "Trophy"}, {"vault", "Vault"}, {"mansion", "Mansion"},
         {"meth", "Meth"}, {"coke", "Coke"},
         {"hotdogstand", "Hot Dog Stand"}, {"burgerstand", "Burger Stand"},
+        {"trashcan", "Trash Can"}, {"trashbin", "Trash Bin"},
+        {"cardbord", "Cardboard"}, {"cardboard", "Cardboard"}, {"roadcone", "Traffic Cone"},
+        {"streetlamp", "Street Light"}, {"streetlight", "Street Light"},
+        {"car", "Car"}, {"red", "Red"}, {"air", "Air"}, {"bike", "Bike"}, {"boat", "Boat"},
+        {"bomb", "Bomb"}, {"book", "Book"}, {"flag", "Flag"}, {"fuel", "Fuel"}, {"hat", "Hat"},
+        {"hook", "Hook"}, {"hose", "Hose"}, {"jet", "Jet"}, {"lock", "Lock"}, {"map", "Map"},
+        {"mask", "Mask"}, {"pipe", "Pipe"}, {"pole", "Pole"}, {"pool", "Pool"}, {"rack", "Rack"},
+        {"rail", "Rail"}, {"ramp", "Ramp"}, {"roof", "Roof"}, {"rope", "Rope"}, {"sand", "Sand"},
+        {"ship", "Ship"}, {"shop", "Shop"}, {"sign", "Sign"}, {"tank", "Tank"}, {"tent", "Tent"},
+        {"wall", "Wall"}, {"wheel", "Wheel"}, {"wire", "Wire"},
     };
     for (const auto& word : words) AddWord(word.first, word.second);
 }

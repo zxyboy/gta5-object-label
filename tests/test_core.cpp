@@ -38,9 +38,14 @@ std::wstring Wide(const std::filesystem::path& path) {
 }
 
 void TestNames(const std::filesystem::path& dir) {
+    WriteFile(dir / "ObjectLabel.dict.txt",
+              "fire\tn\t/faɪə/\t火\n"
+              "escape\tn\t/ɪˈskeɪp/\t逃跑\n");
+    dict::Load(Wide(dir));
     WriteFile(dir / "ObjectLabel.models.txt",
               "prop_bench_01a = Park Bench\n"
               "prop_custom_lamp_01a\n"
+              "prop_fireescape\n"
               "prop_skip_lod = Hidden\n"
               "# comment\n"
               "\n");
@@ -91,6 +96,9 @@ void TestNames(const std::filesystem::path& dir) {
 
     const ObjectName custom = names::Resolve(names::Hash("prop_custom_lamp_01a"));
     Expect(custom.known && custom.title == "Custom Lamp", "custom title, got " + custom.title);
+
+    const ObjectName escape = names::Resolve(names::Hash("prop_fireescape"));
+    Expect(escape.known && escape.title == "Fire Escape", "split model id, got " + escape.title);
 
     const ObjectName lod = names::Resolve(names::Hash("prop_skip_lod"));
     Expect(lod.skip && !lod.known, "lod models are skipped");

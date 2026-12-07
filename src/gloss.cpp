@@ -99,7 +99,7 @@ std::string Card(const std::string& title) {
         out += std::to_string(fav::Count());
         out += " 个词\n已写入 ObjectLabel.favorites.csv\n";
     } else {
-        out += "\nF6 或方向键右收藏\n";
+        out += "\nF6 或方向键右收藏\nF5 或方向键左关闭\n";
     }
     return out;
 }
@@ -199,6 +199,19 @@ LRESULT CALLBACK Proc(HWND hwnd, UINT msg, WPARAM wparam, LPARAM lparam) {
         ShowWindow(hwnd, SW_HIDE);
         return 0;
     }
+    if (msg == WM_TIMER) {
+        HWND game = FindWindowW(L"grcWindow", nullptr);
+        if (game) SetWindowLongPtrW(hwnd, GWLP_HWNDPARENT, reinterpret_cast<LONG_PTR>(game));
+        bool visible = false;
+        {
+            std::lock_guard<std::mutex> lock(g_mu);
+            visible = g_visible;
+        }
+        if (visible) {
+            SetWindowPos(hwnd, HWND_TOPMOST, 0, 0, 0, 0, SWP_NOMOVE | SWP_NOSIZE | SWP_NOACTIVATE | SWP_SHOWWINDOW);
+        }
+        return 0;
+    }
     if (msg == WM_DESTROY) {
         PostQuitMessage(0);
         return 0;
@@ -218,10 +231,12 @@ void UiMain() {
     wc.hbrBackground = CreateSolidBrush(RGB(18, 22, 28));
     wc.lpszClassName = L"ObjectLabelGloss";
     RegisterClassW(&wc);
+    HWND game = FindWindowW(L"grcWindow", nullptr);
     g_hwnd = CreateWindowExW(
         WS_EX_TOPMOST | WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE | WS_EX_TRANSPARENT, wc.lpszClassName,
-                              L"ObjectLabel", WS_POPUP, 0, 0, 460, 180, nullptr, nullptr, wc.hInstance,
+                              L"ObjectLabel", WS_POPUP, 0, 0, 460, 180, game, nullptr, wc.hInstance,
                               nullptr);
+    if (g_hwnd) SetTimer(g_hwnd, 1, 300, nullptr);
     SetEvent(g_ready);
     MSG message;
     while (GetMessageW(&message, nullptr, 0, 0) > 0) {

@@ -58,6 +58,7 @@ HoldKey g_keyCountUp{VK_OEM_6};
 HoldKey g_keyLookup{'E'};
 HoldKey g_keyLookupMouse{VK_XBUTTON1};
 HoldKey g_keyFavorite{VK_F6};
+HoldKey g_keyClose{VK_F5};
 
 std::string g_focusTitle;
 
@@ -216,10 +217,13 @@ void ApplyInput() {
     // Control 20 is INPUT_MULTIPLAYER_INFO: Xbox View/Back, PlayStation Share or the touchpad.
     // The same control is Z on a keyboard, so only honor it while a pad is the active input.
     const bool padLookup = !nat::UsingKeyboard(0) && nat::ControlJustPressed(0, 20);
-    if (Pressed(g_keyLookup) || Pressed(g_keyLookupMouse) || padLookup) {
-        if (g_focusTitle.empty() || (gloss::Visible() && gloss::Title() == g_focusTitle)) gloss::Hide();
-        else gloss::Show(g_focusTitle);
+    if ((Pressed(g_keyLookup) || Pressed(g_keyLookupMouse) || padLookup) && !g_focusTitle.empty() &&
+        (!gloss::Visible() || gloss::Title() != g_focusTitle)) {
+        gloss::Show(g_focusTitle);
     }
+    const bool padClose = gloss::Visible() && !nat::UsingKeyboard(0) &&
+                          (nat::ControlJustPressed(0, 189) || nat::DisabledControlJustPressed(0, 189));
+    if (Pressed(g_keyClose) || padClose) gloss::Hide();
     // D-pad right is control 190. It is usually disabled during play, so read both states.
     const bool padFavorite = gloss::Visible() && !nat::UsingKeyboard(0) &&
                              (nat::ControlJustPressed(0, 190) || nat::DisabledControlJustPressed(0, 190));
@@ -355,7 +359,7 @@ void DrawStatus(bool enabled) {
     primary += "   show ";
     primary += std::to_string(cfg.maxLabels);
     if (!cfg.showUnknown) primary += "   named only";
-    const char* keys = "F7 hide  F8 filter  F9 model  F10 unknown  -/= range  [/] count  E/Back  F6 save";
+    const char* keys = "F7 hide  F8 filter  F9 model  F10 unk  -/= range  [/] count  E word  F5 close  F6 save";
     draw::Status(primary, showKeys ? keys : "");
 }
 
