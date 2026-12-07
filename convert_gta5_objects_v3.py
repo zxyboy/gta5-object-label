@@ -583,11 +583,17 @@ NOISE_WORDS = {
     "tunswap", "gcshape", "scriptrt", "rootb", "lp2a", "as", "csx", "cs",
     "mp", "ld", "col", "det", "gen", "lod", "slod", "frag", "frg", "proxy",
     "dummy", "root", "dt", "ela", "wdn", "pq", "mn", "ao", "gua", "id1",
+    "des", "nxg", "atr", "exc", "lnb", "knt", "jh", "dyn", "fb", "ca",
 }
 
 # Glued or abbreviated tokens that the catalog left as one word.
 EXTRA_WORDS = {
     "fakeid": "Fake ID", "boxdl": "Box", "fncres": "Residential Fence",
+    "sns": "SNS", "emis": "Light", "refl": "Reflection", "scr": "Screen",
+    "num": "Number", "bd": "Board", "dia": "Diamond", "hrt": "Heart", "spd": "Spade",
+    "forsale": "For Sale", "offchair": "Office Chair", "facgate": "Facility Gate",
+    "cloudhat": "Cloud", "weeddead": "Dead Weed", "srifle": "Sniper Rifle",
+    "rollerp": "Roller", "mang": "Mangrove", "atm": "ATM", "printmachine": "Printer",
     "fncsec": "Security Fence", "fnccorgm": "Corrugated Fence", "fnclog": "Log Fence",
     "fnclink": "Chainlink Fence", "arenalights": "Arena Lights", "arenastruc": "Arena Structure",
     "lampa": "Lamp", "lampb": "Lamp", "lampc": "Lamp", "trpy": "Trophy",
@@ -716,34 +722,53 @@ def dictionary_words() -> set:
 DICT_WORDS = None
 
 
-def polish_token(token: str) -> str:
+KEEP_SHORT = {"tv", "mg", "id", "pc", "dj", "av", "mk"}
+ROMAN = {"ii": "II", "iii": "III", "iv": "IV"}
+
+
+def show_token(token: str) -> str:
+    if any(c.isupper() for c in token):
+        return token
+    return token.capitalize()
+
+
+def translate_token(token: str) -> str:
+    """Turn one model-name piece into English, or return nothing for a code fragment."""
     global DICT_WORDS
     if DICT_WORDS is None:
         DICT_WORDS = dictionary_words()
     low = token.lower()
-    if low in NOISE_WORDS:
+    if not low:
         return ""
-    if re.fullmatch(r"(?:big|med|sml)[a-e]", low):
-        return ""
-    if re.fullmatch(r"(?:\d+[a-z]{0,2}|[a-z]\d+[a-z]?)", low) and not re.fullmatch(r"\d+x", low):
-        return ""
+    if low in ROMAN:
+        return ROMAN[low]
+    if re.fullmatch(r"\d+x", low):
+        return low
     if low in EXTRA_WORDS:
         return EXTRA_WORDS[low]
-    if low in DICT_WORDS:
-        return token
     if low in ABBR_MAP:
         expanded = ABBR_MAP[low]
-        if expanded.lower() in NOISE_WORDS:
-            return ""
-        return expanded
+        return "" if expanded.lower() in NOISE_WORDS else expanded
     if low in COMPOUND_WORDS:
         return COMPOUND_WORDS[low]
+    if low in NOISE_WORDS or re.fullmatch(r"(?:big|med|sml)[a-e]", low):
+        return ""
+    if len(low) <= 2 and low not in KEEP_SHORT:
+        return ""
+    if re.fullmatch(r"(?:\d+[a-z]{0,2}|[a-z]\d+[a-z]?)", low):
+        return ""
     if low.endswith("mk") and low[:-2] in WEAPON_STEMS:
-        stem = EXTRA_WORDS.get(low[:-2], low[:-2].capitalize())
+        stem = EXTRA_WORDS.get(low[:-2]) or split_compound_word(low[:-2])
         return f"{stem} Mk II"
+    if low in DICT_WORDS:
+        return show_token(token)
     if len(low) > 4 and low[-1] in "abclm" and low[:-1] in DICT_WORDS:
         return low[:-1].capitalize()
-    return token
+    return split_compound_word(low)
+
+
+def polish_token(token: str) -> str:
+    return translate_token(token)
 
 
 def polish_english(text: str) -> str:
@@ -875,38 +900,26 @@ def clean_and_translate(raw_line: str) -> str:
         if tok_clean.isdigit():
             continue
 
-        if tok_clean in SKIP_WORDS or re.fullmatch(r'(?:big|med|sml)[a-e]', tok_clean):
+        if tok_clean == 'off' and idx > 0:
+            words.append('Off')
             continue
-        if tok_clean in ABBR_MAP:
-            words.append(ABBR_MAP[tok_clean])
-        elif tok_clean in {'s', 'm', 'l'}:
-            if tok_clean == 'l' and idx > 0 and any(k in tokens[idx - 1] for k in ['door', 'gate', 'elev', 'lift']):
-                words.append('Left')
-            elif tok_clean == 'l':
-                words.append('Large')
-            elif tok_clean == 'm' and idx > 0:
-                words.append('Medium')
-        elif tok_clean == 'r':
-            if idx > 0 and any(k in tokens[idx - 1] for k in ['door', 'gate', 'elev', 'lift', 'side', 'wing', 'wall', 'sign', 'tyre']):
-                words.append('Right')
-        elif tok_clean == 'off':
-            words.append('Off' if idx > 0 else 'Office')
-        else:
-            base = re.sub(r'^\d+', '', tok_clean)
-            base = re.sub(r'\d+$', '', base)
-            size = ""
-            sized = re.fullmatch(r'(.+?)(\d+x)', base)
-            if sized and sized.group(1):
-                base = sized.group(1)
-                size = sized.group(2)
-            if not base or base in SKIP_WORDS:
-                continue
-            if base in ABBR_MAP:
-                words.append(ABBR_MAP[base])
-            else:
-                words.append(split_compound_word(base))
-            if size:
-                words.append(size)
+        if tok_clean in {'l', 'r'} and idx > 0 and any(
+            k in tokens[idx - 1] for k in ['door', 'gate', 'elev', 'lift', 'side', 'wing', 'wall', 'sign', 'tyre']
+        ):
+            words.append('Left' if tok_clean == 'l' else 'Right')
+            continue
+        base = re.sub(r'^\d+', '', tok_clean)
+        base = re.sub(r'\d+$', '', base)
+        size = ""
+        sized = re.fullmatch(r'(.+?)(\d+x)', base)
+        if sized and sized.group(1):
+            base = sized.group(1)
+            size = sized.group(2)
+        piece = translate_token(base)
+        if piece:
+            words.append(piece)
+        if size:
+            words.append(size)
 
     dedup_words = []
     for w in words:
