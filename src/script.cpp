@@ -217,9 +217,9 @@ void ApplyInput() {
     // Control 20 is INPUT_MULTIPLAYER_INFO: Xbox View/Back, PlayStation Share or the touchpad.
     // The same control is Z on a keyboard, so only honor it while a pad is the active input.
     const bool padLookup = !nat::UsingKeyboard(0) && nat::ControlJustPressed(0, 20);
-    if ((Pressed(g_keyLookup) || Pressed(g_keyLookupMouse) || padLookup) && !g_focusTitle.empty() &&
-        (!gloss::Visible() || gloss::Title() != g_focusTitle)) {
-        gloss::Show(g_focusTitle);
+    if ((Pressed(g_keyLookup) || Pressed(g_keyLookupMouse) || padLookup) && !g_focusTitle.empty()) {
+        if (!gloss::Visible() || gloss::Title() != g_focusTitle) gloss::Show(g_focusTitle);
+        else gloss::ResetTimer();
     }
     const bool padClose = gloss::Visible() && !nat::UsingKeyboard(0) &&
                           (nat::ControlJustPressed(0, 189) || nat::DisabledControlJustPressed(0, 189));

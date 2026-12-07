@@ -26,6 +26,7 @@ std::wstring g_speak;
 std::string g_title;
 std::vector<Gloss> g_shown;
 bool g_visible = false;
+ULONGLONG g_hideAt = 0;
 HWND g_hwnd = nullptr;
 HANDLE g_ready = nullptr;
 ISpVoice* g_voice = nullptr;
@@ -112,6 +113,7 @@ void Publish(const std::string& title, bool speak) {
         g_text = card;
         g_speak = speak ? Widen(title) : std::wstring();
         g_visible = true;
+        if (speak) g_hideAt = GetTickCount64() + 30000;
     }
     if (g_hwnd) PostMessageW(g_hwnd, kShow, 0, 0);
 }
@@ -203,9 +205,20 @@ LRESULT CALLBACK Proc(HWND hwnd, UINT msg, WPARAM wparam, LPARAM lparam) {
         HWND game = FindWindowW(L"grcWindow", nullptr);
         if (game) SetWindowLongPtrW(hwnd, GWLP_HWNDPARENT, reinterpret_cast<LONG_PTR>(game));
         bool visible = false;
+        bool expired = false;
         {
             std::lock_guard<std::mutex> lock(g_mu);
+            if (g_visible && g_hideAt != 0 && GetTickCount64() >= g_hideAt) {
+                g_visible = false;
+                g_speak.clear();
+                g_hideAt = 0;
+                expired = true;
+            }
             visible = g_visible;
+        }
+        if (expired) {
+            ShowWindow(hwnd, SW_HIDE);
+            return 0;
         }
         if (visible) {
             SetWindowPos(hwnd, HWND_TOPMOST, 0, 0, 0, 0, SWP_NOMOVE | SWP_NOSIZE | SWP_NOACTIVATE | SWP_SHOWWINDOW);
@@ -259,6 +272,11 @@ void Show(const std::string& title) {
     Publish(title, true);
 }
 
+void ResetTimer() {
+    std::lock_guard<std::mutex> lock(g_mu);
+    if (g_visible) g_hideAt = GetTickCount64() + 30000;
+}
+
 int Favorite() {
     if (!g_visible || g_shown.empty()) return -1;
     const std::vector<Gloss> shown = g_shown;
@@ -287,6 +305,7 @@ void Hide() {
         std::lock_guard<std::mutex> lock(g_mu);
         g_visible = false;
         g_speak.clear();
+        g_hideAt = 0;
     }
     if (g_hwnd) PostMessageW(g_hwnd, kHide, 0, 0);
 }
