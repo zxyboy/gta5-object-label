@@ -86,8 +86,14 @@ const char* kStrip[] = {
     "hei_prop_heist_", "hei_prop_", "bkr_prop_", "ch_prop_", "xs_prop_", "ba_prop_",
     "apa_mp_h_", "apa_prop_", "gr_prop_", "imp_prop_", "ex_prop_", "sm_prop_",
     "stt_prop_", "vw_prop_", "h4_prop_", "tr_prop_", "xm3_prop_", "xm_prop_",
-    "sf_prop_", "v_ilev_", "v_res_", "v_club_", "v_med_", "v_ret_", "v_corp_",
+    "sf_prop_",     "v_ilev_", "v_res_", "v_club_", "v_med_", "v_ret_", "v_corp_",
     "v_ind_", "v_serv_", "prop_", "p_",
+    "mp_m_freemode_", "mp_f_freemode_", "a_c_",
+    "s_m_y_", "s_f_y_", "s_m_m_", "s_f_m_",
+    "a_m_y_", "a_f_y_", "a_m_m_", "a_f_m_", "a_m_o_", "a_f_o_",
+    "g_m_y_", "g_m_m_", "g_f_y_", "g_f_m_",
+    "u_m_y_", "u_m_m_", "u_f_y_", "u_f_m_",
+    "csb_", "cs_", "ig_", "hc_", "mp_m_", "mp_f_",
 };
 
 std::string StripCodePrefix(std::string spawn) {
