@@ -42,7 +42,7 @@
 
 ## 补充名字
 
-不认识的物体显示 `Unknown object` 和哈希。把模型名写进 `ObjectLabel.models.txt`，一行一个，重启游戏后就会认：
+内置名单来自 `gta-v-data`：载具和武器用资料里的英文名，`ObjectList.ini` 里的物体只有模型名，模组按单词生成英文。不认识的物体显示 `Unknown object` 和哈希。把模型名写进 `ObjectLabel.models.txt`，一行一个，重启游戏后就会认，并且盖过内置名字：
 
 ```
 prop_bench_01a = Park Bench

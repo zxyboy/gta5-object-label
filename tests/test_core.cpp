@@ -61,6 +61,18 @@ void TestNames(const std::filesystem::path& dir) {
     const ObjectName adder = names::Resolve(names::Hash("adder"));
     Expect(adder.known && adder.title == "Adder", "adder title, got " + adder.title);
 
+    const ObjectName aleutian = names::Resolve(names::Hash("aleutian"));
+    Expect(aleutian.known && aleutian.title == "Aleutian", "aleutian title, got " + aleutian.title);
+
+    const ObjectName pistol = names::Resolve(names::Hash("W_PI_PISTOL"));
+    Expect(pistol.known && pistol.title == "Pistol", "pistol title, got " + pistol.title);
+
+    const ObjectName stand = names::Resolve(names::Hash("prop_hotdogstand_01"));
+    Expect(stand.known && stand.title == "Hot Dog Stand", "hot dog stand, got " + stand.title);
+
+    const ObjectName broom = names::Resolve(names::Hash("prop_tool_broom"));
+    Expect(broom.known && broom.title == "Broom", "broom title, got " + broom.title);
+
     const ObjectName custom = names::Resolve(names::Hash("prop_custom_lamp_01a"));
     Expect(custom.known && custom.title == "Custom Lamp", "custom title, got " + custom.title);
 

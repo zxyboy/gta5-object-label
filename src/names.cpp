@@ -101,9 +101,24 @@ std::string StripCodePrefix(std::string spawn) {
     return lower;
 }
 
+bool AllDigitsFrom(const std::string& token, size_t from) {
+    if (from >= token.size()) return false;
+    for (size_t i = from; i < token.size(); ++i) {
+        if (!std::isdigit(static_cast<unsigned char>(token[i]))) return false;
+    }
+    return true;
+}
+
 bool DropToken(const std::string& token) {
     if (token.empty() || IsVariantToken(token)) return true;
     if (token == "lod" || token == "slod" || token == "proxy" || token == "dummy") return true;
+    if (token == "mesh" || token == "deta" || token == "proc" || token == "additions" || token == "tool") {
+        return true;
+    }
+    if (token.compare(0, 4, "slod") == 0) return true;
+    if (token[0] == 'm' && AllDigitsFrom(token, 1)) return true;
+    if (token.compare(0, 3, "int") == 0 && AllDigitsFrom(token, 3)) return true;
+    if (token.compare(0, 2, "mp") == 0 && token.find_first_of("0123456789") != std::string::npos) return true;
     if (g_words.find(token) != g_words.end()) return false;
     return token.size() <= 3;
 }
@@ -217,6 +232,10 @@ void BuildWords() {
         {"concrete", "Concrete"}, {"plastic", "Plastic"},
         {"pistol", "Pistol"}, {"shotgun", "Shotgun"}, {"rifle", "Rifle"}, {"knife", "Knife"},
         {"bat", "Bat"}, {"grenade", "Grenade"}, {"molotov", "Molotov"},
+        {"cctv", "CCTV"}, {"tyre", "Tire"}, {"broom", "Broom"}, {"yacht", "Yacht"},
+        {"trophy", "Trophy"}, {"vault", "Vault"}, {"mansion", "Mansion"},
+        {"meth", "Meth"}, {"coke", "Coke"},
+        {"hotdogstand", "Hot Dog Stand"}, {"burgerstand", "Burger Stand"},
     };
     for (const auto& word : words) AddWord(word.first, word.second);
 }
@@ -418,6 +437,7 @@ int LoadExtraFile(const std::wstring& directory) {
 #include "catalog_props.inl"
 #include "catalog_vehicles.inl"
 #include "catalog_peds.inl"
+#include "catalog_data.inl"
 
 }  // namespace
 
@@ -434,6 +454,8 @@ int Load(const std::wstring& directory) {
     AddPairs(kPropEnglish, sizeof(kPropEnglish) / sizeof(kPropEnglish[0]));
     AddPairs(kVehicles, sizeof(kVehicles) / sizeof(kVehicles[0]));
     AddPairs(kPeds, sizeof(kPeds) / sizeof(kPeds[0]));
+    AddPairs(kDataNamed, sizeof(kDataNamed) / sizeof(kDataNamed[0]));
+    AddList(kDataObjects, sizeof(kDataObjects) / sizeof(kDataObjects[0]));
     const int extra = LoadExtraFile(directory);
     modlog::Write("loaded " + std::to_string(g_names.size()) + " names, file entries " +
                 std::to_string(extra));
