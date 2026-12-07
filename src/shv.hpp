@@ -6,7 +6,7 @@
 #ifndef NOMINMAX
 #define NOMINMAX
 #endif
-#include <Windows.h>
+#include <windows.h>
 
 // Script Hook V exports are MSVC x64 C++ names. This mod loads them at
 // runtime, so the Script Hook V SDK does not have to be on the build machine.

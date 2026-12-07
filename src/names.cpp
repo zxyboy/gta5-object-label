@@ -161,7 +161,7 @@ void Add(std::string spawn, std::string english) {
     const unsigned int hash = Joaat(spawn);
     auto it = g_names.find(hash);
     if (it != g_names.end() && it->second.spawn != spawn) {
-        logf::Write("joaat collision: " + it->second.spawn + " / " + spawn);
+        modlog::Write("joaat collision: " + it->second.spawn + " / " + spawn);
         if (english.empty()) return;
     }
     if (it != g_names.end() && english.empty()) return;
@@ -377,7 +377,7 @@ int LoadExtraFile(const std::wstring& directory) {
     path /= L"ObjectLabel.models.txt";
     std::ifstream in(path);
     if (!in) {
-        logf::Write("no ObjectLabel.models.txt, using the built-in names");
+        modlog::Write("no ObjectLabel.models.txt, using the built-in names");
         return 0;
     }
     int added = 0;
@@ -423,6 +423,8 @@ int LoadExtraFile(const std::wstring& directory) {
 
 namespace names {
 
+unsigned int Hash(std::string_view text) { return Joaat(text); }
+
 int Load(const std::wstring& directory) {
     g_names.clear();
     g_words.clear();
@@ -433,7 +435,7 @@ int Load(const std::wstring& directory) {
     AddPairs(kVehicles, sizeof(kVehicles) / sizeof(kVehicles[0]));
     AddPairs(kPeds, sizeof(kPeds) / sizeof(kPeds[0]));
     const int extra = LoadExtraFile(directory);
-    logf::Write("loaded " + std::to_string(g_names.size()) + " names, file entries " +
+    modlog::Write("loaded " + std::to_string(g_names.size()) + " names, file entries " +
                 std::to_string(extra));
     return static_cast<int>(g_names.size());
 }

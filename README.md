@@ -30,6 +30,16 @@
 
 进游戏后走近长椅、垃圾桶或自动柜员机，头顶应出现英文。启动记录写在同一目录的 `ObjectLabel.log`。
 
+## 编译和测试
+
+源文件在项目根目录的 `src/`。不进游戏也能检查英文名和设置文件：
+
+- Windows：双击 `build.bat`。它会编译 `ObjectLabel.asi`，并运行 `objectlabel_tests.exe`。
+- Linux 或 WSL：在项目根目录运行 `sh test.sh`。检查程序在 `build/host/objectlabel_tests`。这台机器没有 GTA，所以这一步只验证名字对照和 `ObjectLabel.ini`。
+- 在 Linux 上交叉编译给 Windows 的插件：先安装 `g++-mingw-w64-x86-64`，再运行 `sh build-asi.sh`。产物是 `build/win/ObjectLabel.asi`。
+
+游戏里的画面仍然要装进匹配 Build 号的传承版里看。Build 3725 配 Script Hook V v3725.0。
+
 ## 补充名字
 
 不认识的物体显示 `Unknown object` 和哈希。把模型名写进 `ObjectLabel.models.txt`，一行一个，重启游戏后就会认：

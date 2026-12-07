@@ -410,14 +410,14 @@ void OnKeyboard(DWORD key, WORD repeats, BYTE scanCode, BOOL isExtended, BOOL is
 
 void ScriptMain() {
     const std::wstring directory = ModuleDirectory();
-    logf::Open(directory);
-    logf::Write("ObjectLabel 1.0");
+    modlog::Open(directory);
+    modlog::Write("ObjectLabel 1.0");
     if (shv::LastError()[0] != '\0' && std::strcmp(shv::LastError(), "ok") != 0) {
-        logf::Write(shv::LastError());
+        modlog::Write(shv::LastError());
     }
     config::Load(directory);
     const int count = names::Load(directory);
-    logf::Write("ready, " + std::to_string(count) + " english names");
+    modlog::Write("ready, " + std::to_string(count) + " english names");
     g_boot = GetTickCount64();
     g_hint = g_boot;
     while (true) {

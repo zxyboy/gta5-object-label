@@ -23,8 +23,8 @@ BOOL APIENTRY DllMain(HMODULE module, DWORD reason, LPVOID reserved) {
         g_module = module;
         DisableThreadLibraryCalls(module);
         if (!shv::Bind()) {
-            logf::Open(ModuleDirectory());
-            logf::Write(std::string("ObjectLabel failed to start: ") + shv::LastError());
+            modlog::Open(ModuleDirectory());
+            modlog::Write(std::string("ObjectLabel failed to start: ") + shv::LastError());
             return TRUE;
         }
         shv::KeyboardRegister(&OnKeyboard);

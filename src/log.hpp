@@ -2,9 +2,9 @@
 
 #include <string>
 
-namespace logf {
+namespace modlog {
 
 void Open(const std::wstring& directory);
 void Write(const std::string& line);
 
-}  // namespace logf
+}  // namespace modlog

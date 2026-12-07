@@ -1,0 +1,114 @@
+#include "config.hpp"
+#include "log.hpp"
+#include "names.hpp"
+
+#include <filesystem>
+#include <fstream>
+#include <iostream>
+#include <string>
+
+namespace {
+
+int g_failed = 0;
+
+void Expect(bool ok, const std::string& message) {
+    if (ok) return;
+    ++g_failed;
+    std::cerr << "FAIL " << message << '\n';
+}
+
+std::filesystem::path MakeWorkspace() {
+    const auto root = std::filesystem::temp_directory_path() / "objectlabel-test";
+    std::filesystem::remove_all(root);
+    std::filesystem::create_directories(root);
+    return root;
+}
+
+void WriteFile(const std::filesystem::path& path, const std::string& text) {
+    std::ofstream out(path, std::ios::out | std::ios::trunc);
+    out << text;
+}
+
+std::wstring Wide(const std::filesystem::path& path) {
+    return path.wstring();
+}
+
+void TestNames(const std::filesystem::path& dir) {
+    WriteFile(dir / "ObjectLabel.models.txt",
+              "prop_bench_01a = Park Bench\n"
+              "prop_custom_lamp_01a\n"
+              "prop_skip_lod = Hidden\n"
+              "# comment\n"
+              "\n");
+
+    const int count = names::Load(Wide(dir));
+    Expect(count > 100, "built-in catalog loaded, count=" + std::to_string(count));
+
+    const ObjectName bench = names::Resolve(names::Hash("prop_bench_01a"));
+    Expect(bench.known, "bench is known");
+    Expect(bench.title == "Park Bench", "bench title is Park Bench, got " + bench.title);
+    Expect(bench.model == "prop_bench_01a", "bench model id");
+
+    const ObjectName bin = names::Resolve(names::Hash("PROP_BIN_01A"));
+    Expect(bin.known && bin.title == "Trash Bin", "bin title is Trash Bin, got " + bin.title);
+
+    const ObjectName atm = names::Resolve(names::Hash("prop_atm_02"));
+    Expect(atm.known && atm.title == "ATM", "atm title, got " + atm.title);
+
+    const ObjectName soda = names::Resolve(names::Hash("prop_vend_soda_01"));
+    Expect(soda.known && soda.title == "Soda Machine", "soda title, got " + soda.title);
+
+    const ObjectName adder = names::Resolve(names::Hash("adder"));
+    Expect(adder.known && adder.title == "Adder", "adder title, got " + adder.title);
+
+    const ObjectName custom = names::Resolve(names::Hash("prop_custom_lamp_01a"));
+    Expect(custom.known && custom.title == "Custom Lamp", "custom title, got " + custom.title);
+
+    const ObjectName lod = names::Resolve(names::Hash("prop_skip_lod"));
+    Expect(lod.skip && !lod.known, "lod models are skipped");
+
+    const ObjectName missing = names::Resolve(names::Hash("not_a_real_prop_zz"));
+    Expect(!missing.known && !missing.skip, "unknown hash stays unknown");
+}
+
+void TestConfig(const std::filesystem::path& dir) {
+    WriteFile(dir / "ObjectLabel.ini",
+              "enabled=no\n"
+              "distance=1\n"
+              "max_labels=99\n"
+              "filter=9\n"
+              "show_model_id=off\n"
+              "show_distance=0\n"
+              "show_unknown=false\n");
+
+    config::Load(Wide(dir));
+    const Settings& settings = config::Get();
+    Expect(!settings.enabled, "enabled parses no");
+    Expect(settings.distance == 2.0f, "distance clamps to 2");
+    Expect(settings.maxLabels == 12, "max labels clamps to 12");
+    Expect(settings.filter == 0, "bad filter falls back to props");
+    Expect(!settings.showModelId && !settings.showDistance && !settings.showUnknown,
+           "bool flags parse off");
+
+    config::Get().enabled = true;
+    config::Get().distance = 12.5f;
+    config::Save();
+    config::Load(Wide(dir));
+    Expect(config::Get().enabled, "saved enabled flag reloads");
+    Expect(config::Get().distance > 12.0f && config::Get().distance < 13.0f, "saved distance reloads");
+}
+
+}  // namespace
+
+int main() {
+    const auto dir = MakeWorkspace();
+    modlog::Open(Wide(dir));
+    TestNames(dir);
+    TestConfig(dir);
+    if (g_failed != 0) {
+        std::cerr << g_failed << " check(s) failed\n";
+        return 1;
+    }
+    std::cout << "objectlabel tests passed\n";
+    return 0;
+}

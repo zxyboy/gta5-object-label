@@ -2,6 +2,7 @@
 
 #include <cstdint>
 #include <string>
+#include <string_view>
 
 struct ObjectName {
     bool known = false;
@@ -12,6 +13,7 @@ struct ObjectName {
 
 namespace names {
 
+unsigned int Hash(std::string_view text);
 int Load(const std::wstring& directory);
 ObjectName Resolve(unsigned int hash);
 

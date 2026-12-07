@@ -3,7 +3,7 @@
 #include <filesystem>
 #include <fstream>
 
-namespace logf {
+namespace modlog {
 namespace {
 std::ofstream g_file;
 }
@@ -21,4 +21,4 @@ void Write(const std::string& line) {
     g_file.flush();
 }
 
-}  // namespace logf
+}  // namespace modlog
