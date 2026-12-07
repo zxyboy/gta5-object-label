@@ -740,7 +740,10 @@ ACRONYMS = {
 }
 SHORT_WORDS = {
     "bth": "Bathroom", "bdr": "Bedroom", "btn": "Button", "ofc": "Office",
-    "adj": "Adjustable", "amb": "Ambient", "mdm": "Medium", "csr": "Counter",
+    "adj": "Adjustable", "amb": "", "anim": "", "miss": "", "mdm": "Medium", "csr": "Counter",
+    "test": "", "trukwreck": "Truck Wreck", "sunktyre": "Sunken Tyre", "frklft": "Forklift",
+    "cardpile": "Cardboard Pile", "rubweed": "Tumbleweed",
+    "ciggy": "Cigarette", "amp": "Amplifier", "ammunation": "Ammu-Nation", "brolly": "Umbrella",
     "matress": "Mattress", "gendoor": "Door", "disptray": "Display Tray",
     "newtun": "Tunnel", "lngprop": "Lounge", "off": "Off", "deadlift": "Deadlift",
     "hdd": "Hard Drive", "ecg": "ECG Monitor", "cnc": "CNC Machine", "vcr": "VCR",
@@ -866,6 +869,35 @@ def polish_english(text: str) -> str:
     return " ".join(kept).strip()
 
 
+PHRASE_FIXES = (
+    ("Lap Top", "Laptop"),
+    ("Cash Note", "Banknote"),
+    ("Tyre Damaged", "Damaged Tyre"),
+)
+# Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
+TRASH_WORDS = {
+    "trash", "bag", "wreck", "wreckage", "pile", "garbage", "junk", "debris", "litter",
+    "rubbish", "scrap", "flotsam",
+}
+
+
+def fix_phrases(text: str) -> str:
+    for old, new in PHRASE_FIXES:
+        text = re.sub(rf"\b{old}\b", new, text)
+    words = text.split()
+    if words == ["Rubbish", "Pile"]:
+        return "Rubbish Pile"
+    if words == ["Rubbish", "Truck"]:
+        return "Garbage Truck"
+    if len(words) > 1 and words[0] == "Rubbish":
+        rest = words[1:]
+        if any(w.lower() in TRASH_WORDS for w in rest):
+            words = rest
+        else:
+            words[0] = "Junk"
+    return " ".join(words)
+
+
 def split_compound_word(word: str) -> str:
     lw = word.lower()
     if lw in COMPOUND_WORDS:
@@ -925,6 +957,7 @@ def clean_and_translate(raw_line: str) -> str:
         ("prop_tool_broom", "Broom"),
         ("prop_bin_", "Trash Bin"),
         ("prop_atm", "ATM"),
+        ("prop_amb_40oz", "Malt Liquor Bottle"),
     )
     for prefix, phrase in phrases:
         if model_name.startswith(prefix):
@@ -1018,7 +1051,7 @@ def clean_and_translate(raw_line: str) -> str:
             if not dedup_words or dedup_words[-1].lower() != sub_w.lower():
                 dedup_words.append(sub_w)
 
-    final_english = polish_english(" ".join(dedup_words))
+    final_english = fix_phrases(polish_english(" ".join(dedup_words)))
     if not final_english:
         return ""
     if re.search(r'(^|_)(s?lod)(\d|$|_)', model_name) or model_name.endswith("lod"):
