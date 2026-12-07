@@ -14,6 +14,7 @@ struct Gloss {
 namespace dict {
 
 int Load(const std::wstring& directory);
+bool HasLevels();
 Gloss Lookup(const std::string& word);
 
 }  // namespace dict

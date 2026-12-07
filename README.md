@@ -55,7 +55,7 @@ prop_bench_01a = Park Bench
 prop_my_prop
 ```
 
-等号右边是你想看到的英文。只有左边时，模组会把模型名拆成英文。它先用内置的整词，再用离线词典把粘在一起的单词切开，例如 `prop_fireescape` 会显示成 `Fire Escape`。编号、`lod`、`tool` 这类标记会丢掉。这里写的一行会盖过自动生成的英文。
+等号右边是你想看到的英文。只有左边时，模组会把模型名拆成英文。它先用内置的整词，再用离线词典把粘在一起的单词切开，例如 `prop_fireescape` 会显示成 `Fire Escape`。游戏里写错的拼法也会换成正常英文，例如 `prop_turnstyle_01` 是 `Turnstile`，`prop_elecbox_17_cr` 是 `Electrical Box`。编号、`lod`、`tool` 这类标记会丢掉。这里写的一行会盖过自动生成的英文。
 
 ## 中文释义
 

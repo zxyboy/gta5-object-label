@@ -100,6 +100,12 @@ void TestNames(const std::filesystem::path& dir) {
     const ObjectName escape = names::Resolve(names::Hash("prop_fireescape"));
     Expect(escape.known && escape.title == "Fire Escape", "split model id, got " + escape.title);
 
+    const ObjectName turnstyle = names::Resolve(names::Hash("prop_turnstyle_01"));
+    Expect(turnstyle.known && turnstyle.title == "Turnstile", "turnstyle title, got " + turnstyle.title);
+
+    const ObjectName elecbox = names::Resolve(names::Hash("prop_elecbox_17_cr"));
+    Expect(elecbox.known && elecbox.title == "Electrical Box", "elecbox title, got " + elecbox.title);
+
     const ObjectName lod = names::Resolve(names::Hash("prop_skip_lod"));
     Expect(lod.skip && !lod.known, "lod models are skipped");
 

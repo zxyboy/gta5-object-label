@@ -25,6 +25,7 @@ struct Level {
 
 std::unordered_map<std::string, Row> g_rows;
 std::unordered_map<std::string, std::vector<Level>> g_levels;
+bool g_hasLevels = false;
 
 std::string Lower(std::string text);
 std::string Field(const std::string& line, size_t& at);
@@ -111,10 +112,14 @@ std::string Field(const std::string& line, size_t& pos) {
 
 }  // namespace
 
+bool HasLevels() { return g_hasLevels; }
+
 int Load(const std::wstring& directory) {
     g_rows.clear();
     g_levels.clear();
+    g_hasLevels = false;
     LoadLevels(directory);
+    g_hasLevels = !g_levels.empty();
     std::filesystem::path path(directory);
     path /= L"ObjectLabel.dict.txt";
     std::ifstream in(path);

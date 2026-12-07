@@ -124,6 +124,9 @@ bool NoiseToken(const std::string& token) {
     if (token == "int" || token == "ext" || token == "col" || token == "fx" || token == "dlc" || token == "anim") {
         return true;
     }
+    if (token == "prop" || token == "mp" || token == "cs" || token == "ld" || token == "ss" || token == "frg") {
+        return true;
+    }
     if (token.compare(0, 4, "slod") == 0) return true;
     if (token[0] == 'm' && AllDigitsFrom(token, 1)) return true;
     if (token.compare(0, 3, "int") == 0 && AllDigitsFrom(token, 3)) return true;
@@ -131,10 +134,17 @@ bool NoiseToken(const std::string& token) {
     return false;
 }
 
+bool UsableWord(const std::string& token) {
+    const Gloss gloss = dict::Lookup(token);
+    if (!gloss.found) return false;
+    if (dict::HasLevels()) return !gloss.level.empty();
+    return true;
+}
+
 std::string KnownPiece(const std::string& token) {
     const auto mapped = g_words.find(token);
     if (mapped != g_words.end()) return mapped->second;
-    if (dict::Lookup(token).found) return Capital(token);
+    if (UsableWord(token)) return Capital(token);
     return {};
 }
 
@@ -206,10 +216,19 @@ std::string MakeEnglish(const std::string& spawn) {
     if (!phrase.empty()) return phrase;
     phrase = Humanize(spawn);
     if (!phrase.empty()) return phrase;
-    std::string spaced = spawn;
-    for (char& c : spaced) {
-        if (c == '_') c = ' ';
+    std::string spaced;
+    std::string word;
+    auto flush = [&]() {
+        if (word.empty()) return;
+        if (!spaced.empty()) spaced += ' ';
+        spaced += Capital(word);
+        word.clear();
+    };
+    for (char c : spawn) {
+        if (c == '_') flush();
+        else word.push_back(c);
     }
+    flush();
     return spaced;
 }
 
@@ -286,6 +305,16 @@ void BuildWords() {
         {"trophy", "Trophy"}, {"vault", "Vault"}, {"mansion", "Mansion"},
         {"meth", "Meth"}, {"coke", "Coke"},
         {"hotdogstand", "Hot Dog Stand"}, {"burgerstand", "Burger Stand"},
+        {"aircon", "Air Conditioner"}, {"byard", "Boatyard"}, {"cuffs", "Handcuffs"},
+        {"disp", "Dispenser"}, {"elecbox", "Electrical Box"}, {"gdoor", "Garage Door"},
+        {"pjack", "Pump Jack"}, {"scafold", "Scaffold"}, {"scaffold", "Scaffold"},
+        {"stepl", "Stepladder"}, {"turnstyle", "Turnstile"}, {"turnstile", "Turnstile"},
+        {"wboard", "Whiteboard"}, {"num", "Number"}, {"billboard", "Billboard"},
+        {"showroom", "Showroom"}, {"churn", "Churn"}, {"flare", "Flare"},
+        {"poster", "Poster"}, {"soap", "Soap"}, {"golf", "Golf"}, {"surf", "Surf"},
+        {"board", "Board"}, {"ammo", "Ammo"}, {"drug", "Drug"}, {"package", "Package"},
+        {"protest", "Protest"}, {"muster", "Muster"}, {"paint", "Paint"}, {"dam", "Dam"},
+        {"jewel", "Jewel"}, {"scuba", "Scuba"}, {"michael", "Michael"},
         {"trashcan", "Trash Can"}, {"trashbin", "Trash Bin"},
         {"cardbord", "Cardboard"}, {"cardboard", "Cardboard"}, {"roadcone", "Traffic Cone"},
         {"streetlamp", "Street Light"}, {"streetlight", "Street Light"},
