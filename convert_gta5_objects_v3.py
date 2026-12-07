@@ -1,6 +1,12 @@
 import os
 import re
-import sys
+
+INPUT_FILE = "gta-v-data/ObjectList.ini"
+OUTPUT_FILE = "ObjectLabel.models.txt"
+HEADER = (
+    "# Model id = English. A line here replaces the generated name.\n"
+    "# Put this file next to ObjectLabel.asi.\n"
+)
 
 # 1. 常见 GTA 5 模型与 DLC 前缀（按长度降序排列以优先剥离完整复合前缀）
 PREFIXES = [
@@ -808,6 +814,17 @@ def clean_and_translate(raw_line: str) -> str:
     if model_name in exact_overrides:
         return f"{model_name} = {exact_overrides[model_name]}"
 
+    phrases = (
+        ("prop_vend_soda", "Soda Machine"),
+        ("prop_hotdogstand", "Hot Dog Stand"),
+        ("prop_tool_broom", "Broom"),
+        ("prop_bin_", "Trash Bin"),
+        ("prop_atm", "ATM"),
+    )
+    for prefix, phrase in phrases:
+        if model_name.startswith(prefix):
+            return f"{model_name} = {phrase}"
+
     cleaned = model_name.lower()
 
     for _ in range(3):
@@ -912,83 +929,39 @@ def clean_and_translate(raw_line: str) -> str:
     return f"{model_name} = {final_english}"
 
 
-def polish_file(path: str) -> None:
-    kept = []
-    changed = 0
-    dropped = 0
-    with open(path, encoding="utf-8") as fin:
-        for line in fin:
-            raw = line.rstrip("\n")
-            if " = " not in raw or raw.startswith("#"):
-                kept.append(raw)
-                continue
-            spawn, english = raw.split(" = ", 1)
-            polished = polish_english(english)
-            if not polished:
-                dropped += 1
-                continue
-            if polished != english:
-                changed += 1
-            kept.append(f"{spawn} = {polished}")
-    with open(path, "w", encoding="utf-8") as fout:
-        fout.write("\n".join(kept) + "\n")
-    print(f"已整理 {path}：改了 {changed} 行，去掉 {dropped} 行，保留 {len(kept)} 行")
-
-
 def main():
-    if len(sys.argv) > 1 and sys.argv[1] == "--polish":
-        polish_file(sys.argv[2] if len(sys.argv) > 2 else "ObjectLabel.models.txt")
+    if not os.path.exists(INPUT_FILE):
+        print(f"未找到输入文件: {INPUT_FILE}")
         return
-    input_file = "gta-v-data/ObjectList.ini"
-    output_file = "ObjectLabel.models.txt"
-
-    if not os.path.exists(input_file):
-        print(f"未找到输入文件: {input_file}")
-        return
-
-    catalog = {}
-    if len(sys.argv) > 1 and os.path.exists(sys.argv[1]):
-        with open(sys.argv[1], encoding="utf-8") as fin:
-            for line in fin:
-                if " = " not in line:
-                    continue
-                spawn, english = line.rstrip("\n").split(" = ", 1)
-                catalog[spawn] = english
 
     seen = {}
     order = []
-    with open(input_file, "r", encoding="utf-8") as fin:
+    with open(INPUT_FILE, "r", encoding="utf-8") as fin:
         for line in fin:
-            res = clean_and_translate(line)
-            model_name = line.strip().split("=")[0].strip() if line.strip() else ""
-            if not model_name or model_name.startswith("#"):
+            name = line.strip()
+            if not name or name.startswith("#") or name.startswith(";"):
                 continue
-            english = ""
-            if res and " = " in res:
-                _, english = res.split(" = ", 1)
-            if model_name in catalog and model_name not in {
-                "prop_bench_01a", "prop_aircon_s_06a", "prop_byard_pipe_01", "prop_elecbox_17_cr",
-                "prop_muster_wboard_01", "prop_paint_stepl02", "prop_prop_tree_01", "prop_scafold_05a",
-                "prop_soap_disp_01", "prop_turnstyle_01", "p_cs_cuffs_02_s", "p_oil_pjack_02_frg_s",
-                "ar_prop_ar_bblock_huge_01", "sum_mpapyacht_bar1_shell", "w_pi_pistolmk2_camo1",
-                "ex_mapmarker_11_elysian_island_3", "ch_prop_ch_bay_elev_door", "ba_prop_battle_champ_01",
-                "prop_ic_10", "ch1_04b_vinegrapes_01",
-            }:
-                english = catalog[model_name]
+            name = name.split("=", 1)[0].strip()
+            if not name:
+                continue
+            res = clean_and_translate(name)
+            if not res or " = " not in res:
+                continue
+            _, english = res.split(" = ", 1)
             english = polish_english(english)
             if not english:
                 continue
-            if model_name not in seen:
-                order.append(model_name)
-            seen[model_name] = english
+            if name not in seen:
+                order.append(name)
+            seen[name] = english
 
-    with open(output_file, "w", encoding="utf-8") as fout:
-        fout.write("# Model id = English. A line here replaces the generated name.\n")
-        fout.write("# Put this file next to ObjectLabel.asi.\n")
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as fout:
+        fout.write(HEADER)
+        fout.write("\n")
         for spawn in order:
             fout.write(f"{spawn} = {seen[spawn]}\n")
 
-    print(f"转换完成！共 {len(order)} 条，已保存至 {output_file}")
+    print(f"转换完成！共 {len(order)} 条，已保存至 {OUTPUT_FILE}")
 
 
 if __name__ == "__main__":
