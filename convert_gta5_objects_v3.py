@@ -568,6 +568,193 @@ SAFE_SEGMENTS = sorted([
 ], key=len, reverse=True)
 
 
+# Tokens that are leftover codes, not words. They are removed from the English.
+NOISE_WORDS = {
+    "thvy", "tstd", "hvstd", "deta", "rsref", "ilev", "prox", "cnst", "spwn",
+    "lirg", "ch", "ex", "abbmain", "abbrack", "stuts", "monkeyt", "tplt", "tpo",
+    "abat", "ovrlya",
+    "colfix", "mpchristmas", "fragtest", "plog", "embb", "hobar", "debrizz",
+    "tunswap", "gcshape", "scriptrt", "rootb", "lp2a", "as", "csx", "cs",
+    "mp", "ld", "col", "det", "gen", "lod", "slod", "frag", "frg", "proxy",
+    "dummy", "root", "dt", "ela", "wdn", "pq", "mn", "ao", "gua", "id1",
+}
+
+# Glued or abbreviated tokens that the catalog left as one word.
+EXTRA_WORDS = {
+    "fakeid": "Fake ID", "boxdl": "Box", "fncres": "Residential Fence",
+    "fncsec": "Security Fence", "fnccorgm": "Corrugated Fence", "fnclog": "Log Fence",
+    "fnclink": "Chainlink Fence", "arenalights": "Arena Lights", "arenastruc": "Arena Structure",
+    "lampa": "Lamp", "lampb": "Lamp", "lampc": "Lamp", "trpy": "Trophy",
+    "roofvent": "Roof Vent", "barier": "Barrier", "bedrmdoor": "Bedroom Door",
+    "tunn": "Tunnel", "cntl": "Control", "lrggate": "Large Gate", "satdish": "Satellite Dish",
+    "tshirt": "T-Shirt", "bdrm": "Bedroom", "emerg": "Emergency", "alrm": "Alarm",
+    "mguns": "Machine Guns", "assmg": "Assault MG", "fluoro": "Fluorescent Light",
+    "collisionfix": "Collision", "stairsdetail": "Stairs", "outter": "Outer",
+    "kitch": "Kitchen", "kitche": "Kitchen", "kdollar": "Thousand Dollar",
+    "boxmag": "Box Magazine", "flsh": "Flashlight", "inflategates": "Inflatable Gate",
+    "doorl": "Left Door", "doorr": "Right Door", "radiomast": "Radio Mast",
+    "boogieboard": "Boogie Board", "prtmachine": "Printer", "pris": "Prison",
+    "warem": "Warehouse", "tvstand": "TV Stand", "daught": "Daughter",
+    "wastel": "Wasteland", "sidelrg": "Large Side", "trans": "Glass",
+    "farmhs": "Farmhouse", "stilthouse": "Stilt House", "sdriver": "Screwdriver",
+    "conslift": "Construction Lift", "gascyl": "Gas Cylinder", "dstpillar": "Pillar",
+    "prlg": "Prologue", "towercrane": "Tower Crane", "coldr": "Cold Room",
+    "hazmat": "Hazmat Suit", "cargoship": "Cargo Ship", "hospitaldoors": "Hospital Door",
+    "cardpoker": "Card Poker", "brkbottle": "Broken Bottle", "cablespool": "Cable Spool",
+    "hrocket": "Homing Rocket", "rboost": "Rocket Boost", "balcfnc": "Balcony Fence",
+    "heistdoor": "Heist Door", "frenchdoors": "French Door", "cropduster": "Crop Duster",
+    "gunlocker": "Gun Locker", "duffbag": "Duffel Bag", "lightrig": "Light Rig",
+    "blckjack": "Blackjack", "truktrailer": "Truck Trailer", "conftable": "Conference Table",
+    "dinechair": "Dining Chair", "pornmag": "Magazine", "aitablet": "Tablet",
+    "sandcas": "Sandcastle", "sealife": "Sea Life", "sglasses": "Glasses",
+    "trailr": "Trailer", "paintbckt": "Paint Bucket", "oilbot": "Oil Bottle",
+    "statio": "Station", "lplate": "License Plate", "sidesml": "Small Side",
+    "metv": "TV", "sprunk": "Sprunk", "emp": "EMP", "vinewood": "Vinewood",
+    "flecca": "Fleeca", "gruppe": "Gruppe Sechs", "camhedz": "Camhedz",
+    "hotdogstand": "Hot Dog Stand", "gdoor": "Garage Door", "graf": "Graffiti",
+    "pstr": "Poster", "bdgr": "Bridge", "heli": "Helicopter", "batle": "Battle",
+    "intwaremed": "Warehouse", "billb": "Billboard", "deton": "Detonator",
+    "jugg": "Juggernaut", "mech": "Mechanic", "pharm": "Pharmacy",
+    "driser": "Riser", "telegwall": "Telegraph Pole", "hgrdoors": "Hangar Door",
+    "mchalkbrd": "Chalkboard", "snsmk": "SNS Mk II", "prplr": "Propeller",
+    "blnds": "Blinds", "bckstrs": "Stairs", "strgt": "Straight", "corr": "Corridor",
+    "midapt": "Apartment", "debr": "Debris", "stai": "Stairs", "atrgl": "Atrium Glass",
+    "abox": "Ammo Box", "tomd": "Tomb", "armk": "Mk II", "micro": "Micro",
+    "dest": "Destroyed", "cons": "Console", "scuz": "Dirt", "vfx": "Effect",
+    "mnds": "Mound", "plaq": "Plaque", "brdg": "Bridge", "strs": "Stairs",
+    "furn": "Furniture", "clsd": "Closed", "sprklr": "Sprinkler", "deadl": "Deadlift",
+    "trev": "Trevor", "sig": "Sign", "supp": "Suppressor", "cont": "Container",
+    "para": "Parachute", "rail": "Rail", "cigs": "Cigarette",
+    "contr": "Container", "elec": "Electric",
+    "serv": "Service", "mic": "Microphone", "bmu": "Building Maintenance Unit",
+    "lobby": "Lobby", "lobay": "Loading Bay", "coastboulder": "Boulder",
+    "searocks": "Sea Rock", "saltconcclustr": "Concrete Cluster",
+    "tat2stuff": "Tattoo Supply", "selectclothslrig": "Clothes Rail",
+    "carwareware": "Warehouse", "carware": "Warehouse", "carwareoffice": "Office",
+    "propintxmas": "Christmas", "cntrdoor": "Center Door",
+    "mpmidapart": "Apartment", "dwslope": "Downhill Slope", "arcad": "Arcade",
+    "sm": "Small", "blueprt": "Blueprint", "waresml": "Small Warehouse",
+    "cbcrate": "Crate", "studapart": "Studio Apartment", "mansiontv": "TV",
+    "concchips": "Concrete Chip", "crocclips": "Crocodile Clip", "monhut": "Hut",
+    "beggers": "Beggar", "sweed": "Seaweed", "bouy": "Buoy", "exting": "Extinguisher",
+    "fncply": "Plywood Fence", "forsalejr": "For Sale", "plas": "Plastic",
+    "ftowel": "Towel", "haybale": "Hay Bale", "acce": "Acceleration",
+    "motobike": "Motorcycle", "medstation": "Medical Station", "postit": "Sticky Note",
+    "saplin": "Sapling", "secdoor": "Security Door", "ventsystem": "Vent",
+    "warehseshelf": "Warehouse Shelf", "hloop": "Loop", "d2beds": "Bed",
+    "mirr": "Mirror", "kitc": "Kitchen", "chand": "Chandelier", "ktcn": "Kitchen",
+    "framebd": "Frame", "framehl": "Frame", "doorel": "Door",
+    "hospseating": "Hospital Seat", "porndvd": "DVD", "tatstuff": "Tattoo Supply",
+    "barbchair": "Barber Chair", "serverhub": "Server", "ledstrip": "LED Strip",
+    "abattoirsubshell": "Abattoir", "bmd": "BMD", "tun09junk": "Junk",
+    "osphatch": "Hatch", "edgeblends": "Edge", "boodyhand": "Bloody Hand",
+    "coastsmalrock": "Small Rock", "coastbigroc": "Big Rock", "coastrok": "Rock",
+    "farmshad": "Farm Shadow", "sidebrdlngb": "Sideboard", "cfemlight": "Light",
+    "strpprvrmcrt": "Private Room Curtain", "strpdrfrm": "Door Frame",
+    "strmncrt": "Main Curtain", "strpfrntpl": "Front Panel", "strpstglt": "Stage Light",
+    "strpstgtrm": "Stage Trim", "srvrtwrsfd": "Server", "btrmdr": "Bathroom Door",
+    "hndtrk": "Hand Truck", "nxg07b": "Weed", "tun07b": "Tunnel",
+    "x17dlc": "Facility", "mpint": "Interior", "smashedtray": "Smashed Tray",
+    "fleeca": "Fleeca", "hwbowl": "Bowl", "rugwooll": "Large Wool Rug",
+    "rugwoolm": "Medium Wool Rug", "rugwools": "Small Wool Rug",
+    "avunitl": "Large AV Unit", "avunitm": "Medium AV Unit", "avunits": "Small AV Unit",
+    "sofa2seat": "2-Seat Sofa", "sofa3seat": "3-Seat Sofa", "lightpendant": "Pendant Light",
+    "sideboardl": "Large Sideboard", "sideboardm": "Medium Sideboard",
+    "artwalll": "Large Wall Art", "artwallm": "Medium Wall Art", "artwalls": "Small Wall Art",
+    "bullpuprifle": "Bullpup Rifle", "carbinerifle": "Carbine Rifle",
+    "specialcarbine": "Special Carbine", "heavysniper": "Heavy Sniper",
+    "combatmg": "Combat MG", "marksmanrifle": "Marksman Rifle",
+    "pumpshotgun": "Pump Shotgun", "assaultrifle": "Assault Rifle",
+    "microsmg": "Micro SMG", "appistol": "AP Pistol", "combatpistol": "Combat Pistol",
+    "snspistol": "SNS Pistol", "heavypistol": "Heavy Pistol", "minismg": "Mini SMG",
+    "assaultsmg": "Assault SMG", "sniperrifle": "Sniper Rifle",
+    "bullpupshotgun": "Bullpup Shotgun", "heavyshotgun": "Heavy Shotgun",
+    "compactrifle": "Compact Rifle", "militaryrifle": "Military Rifle",
+    "heavyrifle": "Heavy Rifle", "tacticalrifle": "Tactical Rifle",
+    "machinepistol": "Machine Pistol", "ceramicpistol": "Ceramic Pistol",
+    "vintagepistol": "Vintage Pistol", "marksmanpistol": "Marksman Pistol",
+    "dbshotgun": "Double Barrel Shotgun", "sawnoffshotgun": "Sawed-Off Shotgun",
+    "assaultshotgun": "Assault Shotgun", "gusenberg": "Gusenberg Sweeper",
+    "grenadelauncher": "Grenade Launcher", "hominglauncher": "Homing Launcher",
+    "compactlauncher": "Compact Launcher", "railgun": "Railgun",
+    "stungun": "Stun Gun", "flaregun": "Flare Gun", "minigun": "Minigun",
+    "revolver": "Revolver", "navyrevolver": "Navy Revolver",
+    "doubleaction": "Double-Action Revolver",
+}
+
+WEAPON_STEMS = {
+    "bullpuprifle", "carbinerifle", "specialcarbine", "heavysniper", "combatmg",
+    "marksmanrifle", "pumpshotgun", "assaultrifle", "pistol", "smg", "revolver",
+    "snspistol", "heavypistol", "microsmg", "appistol", "combatpistol", "minismg",
+    "assaultsmg", "sniperrifle", "bullpupshotgun", "heavyshotgun", "compactrifle",
+    "militaryrifle", "heavyrifle", "tacticalrifle", "machinepistol", "mg",
+    "sawnoffshotgun", "assaultshotgun", "dbshotgun", "marksmanpistol",
+}
+
+
+def dictionary_words() -> set:
+    path = "ObjectLabel.dict.txt"
+    words = set()
+    if not os.path.exists(path):
+        return words
+    with open(path, encoding="utf-8") as fin:
+        for line in fin:
+            if not line or line[0] == "#":
+                continue
+            word = line.split("\t", 1)[0].strip().lower()
+            if word:
+                words.add(word)
+    return words
+
+
+DICT_WORDS = None
+
+
+def polish_token(token: str) -> str:
+    global DICT_WORDS
+    if DICT_WORDS is None:
+        DICT_WORDS = dictionary_words()
+    low = token.lower()
+    if low in NOISE_WORDS:
+        return ""
+    if re.fullmatch(r"(?:big|med|sml)[a-e]", low):
+        return ""
+    if re.fullmatch(r"(?:\d+[a-z]{0,2}|[a-z]\d+[a-z]?)", low) and not re.fullmatch(r"\d+x", low):
+        return ""
+    if low in EXTRA_WORDS:
+        return EXTRA_WORDS[low]
+    if low in DICT_WORDS:
+        return token
+    if low in ABBR_MAP:
+        expanded = ABBR_MAP[low]
+        if expanded.lower() in NOISE_WORDS:
+            return ""
+        return expanded
+    if low in COMPOUND_WORDS:
+        return COMPOUND_WORDS[low]
+    if low.endswith("mk") and low[:-2] in WEAPON_STEMS:
+        stem = EXTRA_WORDS.get(low[:-2], low[:-2].capitalize())
+        return f"{stem} Mk II"
+    if len(low) > 4 and low[-1] in "abclm" and low[:-1] in DICT_WORDS:
+        return low[:-1].capitalize()
+    return token
+
+
+def polish_english(text: str) -> str:
+    kept = []
+    for token in text.split():
+        piece = polish_token(token)
+        if not piece:
+            continue
+        for word in piece.split():
+            if word.lower() in NOISE_WORDS:
+                continue
+            if kept and kept[-1].lower() == word.lower():
+                continue
+            kept.append(word)
+    return " ".join(kept).strip()
+
+
 def split_compound_word(word: str) -> str:
     lw = word.lower()
     if lw in COMPOUND_WORDS:
@@ -716,7 +903,7 @@ def clean_and_translate(raw_line: str) -> str:
             if not dedup_words or dedup_words[-1].lower() != sub_w.lower():
                 dedup_words.append(sub_w)
 
-    final_english = " ".join(dedup_words).strip()
+    final_english = polish_english(" ".join(dedup_words))
     if not final_english:
         return ""
     if re.search(r'(^|_)(s?lod)(\d|$|_)', model_name) or model_name.endswith("lod"):
@@ -725,7 +912,33 @@ def clean_and_translate(raw_line: str) -> str:
     return f"{model_name} = {final_english}"
 
 
+def polish_file(path: str) -> None:
+    kept = []
+    changed = 0
+    dropped = 0
+    with open(path, encoding="utf-8") as fin:
+        for line in fin:
+            raw = line.rstrip("\n")
+            if " = " not in raw or raw.startswith("#"):
+                kept.append(raw)
+                continue
+            spawn, english = raw.split(" = ", 1)
+            polished = polish_english(english)
+            if not polished:
+                dropped += 1
+                continue
+            if polished != english:
+                changed += 1
+            kept.append(f"{spawn} = {polished}")
+    with open(path, "w", encoding="utf-8") as fout:
+        fout.write("\n".join(kept) + "\n")
+    print(f"已整理 {path}：改了 {changed} 行，去掉 {dropped} 行，保留 {len(kept)} 行")
+
+
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "--polish":
+        polish_file(sys.argv[2] if len(sys.argv) > 2 else "ObjectLabel.models.txt")
+        return
     input_file = "gta-v-data/ObjectList.ini"
     output_file = "ObjectLabel.models.txt"
 
@@ -762,6 +975,7 @@ def main():
                 "prop_ic_10", "ch1_04b_vinegrapes_01",
             }:
                 english = catalog[model_name]
+            english = polish_english(english)
             if not english:
                 continue
             if model_name not in seen:
