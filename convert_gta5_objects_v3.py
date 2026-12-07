@@ -1,5 +1,6 @@
 import os
 import re
+import sys
 
 # 1. 常见 GTA 5 模型与 DLC 前缀（按长度降序排列以优先剥离完整复合前缀）
 PREFIXES = [
@@ -53,15 +54,15 @@ PREFIXES = [
     "xm_prop_x17_", "xm_prop_base_", "xm_prop_lab_", "xm_prop_", "xm_int_lev_", "xm_int_prop_", "xm_base_cia_",
     "xm3_prop_xm3_", "xm3_prop_", "xm3_int1_", "xm3_int2_xm3_", "xm3_int2_", "xm3_int3_", "xm3_int4_", "xm3_des_xm3_",
     "xs_prop_arena_", "xs_prop_ar_", "xs_prop_x18_", "xs_prop_", "xs_propint2_", "xs_propint3_", "xs_propint4_", "xs_propint5_", "xs_propintarena_", "xs_combined2_", "xs_combined_", "xs_arenalights_", "xs_terrain_", "xs3_prop_",
-    "zprop_", "prop_prop_", "prop_cs_", "prop_ld_", "prop_ic_", "prop_hx_", "prop_mk_", "prop_mp_", "prop_"
+    "zprop_", "csx_", "prop_prop_", "prop_cs_", "prop_ld_", "prop_ic_", "prop_hx_", "prop_mk_", "prop_mp_", "prop_"
 ]
 PREFIXES.sort(key=len, reverse=True)
 
 # 2. 精确词与常见缩写映射字典
 ABBR_MAP = {
-    "acc": "Accessory", "armco": "Guardrail", "artwall": "Wall Art",
+    "acc": "Accessory", "aircon": "Air Conditioner", "armco": "Guardrail", "artwall": "Wall Art",
     "artwalll": "Large Wall Art", "artwallm": "Medium Wall Art", "artwalls": "Small Wall Art",
-    "bblock": "Building Block", "bedrm": "Bedroom", "bgnvla": "Bougainvillea",
+    "bblock": "Barrier Block", "bedrm": "Bedroom", "bgnvla": "Bougainvillea", "byard": "Boatyard",
     "bkr": "Biker", "bld": "Building", "blckjack": "Blackjack",
     "blk": "Black", "bot": "Bottle", "brdg": "Bridge", "brk": "Broken",
     "cab": "Cabinet", "ceil": "Ceiling", "champ": "Champagne",
@@ -70,7 +71,7 @@ ABBR_MAP = {
     "const": "Construction", "cont": "Container", "cor": "Corridor",
     "crn": "Corner", "crt": "Crate", "cs": "Cutscene",
     "dam": "Damaged", "dec": "Decoration", "det": "Detail", "din": "Dining",
-    "disp": "Display", "dl": "Left Door", "dr": "Right Door",
+    "disp": "Dispenser", "dl": "Left Door", "dr": "Right Door",
     "dyst": "Dystopian", "elec": "Electric", "elev": "Elevator",
     "em": "Emissive", "emi": "Emissive", "ent": "Entrance",
     "exec": "Executive", "exp": "Explosive", "ext": "Exterior",
@@ -119,7 +120,23 @@ ABBR_MAP = {
     "xmastree": "Christmas Tree", "binbag": "Trash Bag",
     "ceramic": "Ceramic", "hatch": "Hatch", "barge": "Barge",
     "logo": "Logo", "police": "Police", "carrier": "Carrier",
-    "vice": "Vice", "garbage": "Garbage", "orifice": "Orifice"
+    "vice": "Vice", "garbage": "Garbage", "orifice": "Orifice",
+    "cablemesh": "Cable Mesh", "cuffs": "Handcuffs", "elecbox": "Electrical Box",
+    "impexp": "Import Export", "inttruck": "Truck", "lflts": "Lights",
+    "mapmarker": "Map Marker", "mpapyacht": "Yacht", "openbag": "Open Bag",
+    "pistolmk": "Pistol Mk II", "pjack": "Pump Jack", "qub3d": "QUB3D",
+    "rsply": "Resupply", "rvrbldr": "Boulder", "scafold": "Scaffold",
+    "scaffold": "Scaffold", "smgmk": "SMG Mk II", "sprklr": "Sprinkler",
+    "stepl": "Stepladder", "trvlr": "Traveler", "turnstyle": "Turnstile",
+    "turnstile": "Turnstile", "vinegrapes": "Vine Grapes", "wboard": "Whiteboard",
+    "carrmp": "Car Ramp", "esdoor": "Door"
+}
+
+SKIP_WORDS = {
+    "lod", "slod", "proxy", "dummy", "mesh", "frag", "frg", "fragment",
+    "amo", "thvy", "hvstd", "col", "collision", "em", "emi", "emissive",
+    "det", "detail", "shad", "shadow", "root", "cs", "cutscene", "mp",
+    "multiplayer", "prop", "dlc", "bit", "gen", "generic", "load",
 }
 
 # 3. 完整保护词表（防止长单词内部被错误切分）
@@ -215,7 +232,7 @@ COMPOUND_WORDS = {
     "garagedoor": "Garage Door", "slidingdoor": "Sliding Door",
     "revolvingdoor": "Revolving Door", "rollerdoor": "Roller Door",
     "shutterdoor": "Shutter Door", "securitydoor": "Security Door",
-    "glassdoor": "Glass Door", "woodendoor": "Wooden Door",
+    "glassdoor": "Glass Door", "glassfix": "Glass", "woodendoor": "Wooden Door",
     "metaldoor": "Metal Door", "celldoor": "Cell Door",
     "elevator": "Elevator", "elevatordoor": "Elevator Door",
     "liftdoor": "Lift Door", "trapdoor": "Trapdoor",
@@ -581,7 +598,25 @@ def clean_and_translate(raw_line: str) -> str:
 
     exact_overrides = {
         "prop_bench_01a": "Park Bench",
-        "my_custom_prop": "Custom Prop",
+        "prop_aircon_s_06a": "Air Conditioner",
+        "prop_byard_pipe_01": "Boatyard Pipe",
+        "prop_elecbox_17_cr": "Electrical Box",
+        "prop_muster_wboard_01": "Muster Whiteboard",
+        "prop_paint_stepl02": "Paint Stepladder",
+        "prop_prop_tree_01": "Tree",
+        "prop_scafold_05a": "Scaffold",
+        "prop_soap_disp_01": "Soap Dispenser",
+        "prop_turnstyle_01": "Turnstile",
+        "p_cs_cuffs_02_s": "Handcuffs",
+        "p_oil_pjack_02_frg_s": "Oil Pump Jack",
+        "ch1_04b_vinegrapes_01": "Vine Grapes",
+        "w_pi_pistolmk2_camo1": "Pistol Mk II Camo",
+        "ar_prop_ar_bblock_huge_01": "Barrier Block",
+        "sum_mpapyacht_bar1_shell": "Yacht Bar Shell",
+        "ex_mapmarker_11_elysian_island_3": "Map Marker Elysian Island",
+        "ch_prop_ch_bay_elev_door": "Bay Elevator Door",
+        "ba_prop_battle_champ_01": "Battle Champagne",
+        "prop_ic_10": "Icon",
     }
     if model_name in exact_overrides:
         return f"{model_name} = {exact_overrides[model_name]}"
@@ -636,6 +671,8 @@ def clean_and_translate(raw_line: str) -> str:
         if tok_clean.isdigit():
             continue
 
+        if tok_clean in SKIP_WORDS or re.fullmatch(r'(?:big|med|sml)[a-e]', tok_clean):
+            continue
         if tok_clean in ABBR_MAP:
             words.append(ABBR_MAP[tok_clean])
         elif tok_clean in {'s', 'm', 'l'}:
@@ -651,44 +688,93 @@ def clean_and_translate(raw_line: str) -> str:
         elif tok_clean == 'off':
             words.append('Off' if idx > 0 else 'Office')
         else:
-            base = re.sub(r'\d+$', '', tok_clean)
-            if not base:
+            base = re.sub(r'^\d+', '', tok_clean)
+            base = re.sub(r'\d+$', '', base)
+            size = ""
+            sized = re.fullmatch(r'(.+?)(\d+x)', base)
+            if sized and sized.group(1):
+                base = sized.group(1)
+                size = sized.group(2)
+            if not base or base in SKIP_WORDS:
                 continue
             if base in ABBR_MAP:
                 words.append(ABBR_MAP[base])
             else:
                 words.append(split_compound_word(base))
+            if size:
+                words.append(size)
 
     dedup_words = []
     for w in words:
         for sub_w in w.split():
+            if len(sub_w) == 1:
+                continue
+            if re.fullmatch(r'\d+x', sub_w, re.I):
+                pass
+            elif re.fullmatch(r'(?:\d+[a-z]{0,2}|[a-z]\d+[a-z]?|0[lr])', sub_w, re.I):
+                continue
             if not dedup_words or dedup_words[-1].lower() != sub_w.lower():
                 dedup_words.append(sub_w)
 
     final_english = " ".join(dedup_words).strip()
     if not final_english:
-        final_english = model_name.replace('_', ' ').title()
+        return ""
+    if re.search(r'(^|_)(s?lod)(\d|$|_)', model_name) or model_name.endswith("lod"):
+        return ""
 
     return f"{model_name} = {final_english}"
 
 
 def main():
-    input_file = "ObjectList.ini"
-    output_file = "objects_en_v3.txt"
+    input_file = "gta-v-data/ObjectList.ini"
+    output_file = "ObjectLabel.models.txt"
 
     if not os.path.exists(input_file):
-        print(f"未找到输入文件: {input_file}，请确保它与脚本在同一目录下。")
+        print(f"未找到输入文件: {input_file}")
         return
 
-    count = 0
-    with open(input_file, "r", encoding="utf-8") as fin, open(output_file, "w", encoding="utf-8") as fout:
+    catalog = {}
+    if len(sys.argv) > 1 and os.path.exists(sys.argv[1]):
+        with open(sys.argv[1], encoding="utf-8") as fin:
+            for line in fin:
+                if " = " not in line:
+                    continue
+                spawn, english = line.rstrip("\n").split(" = ", 1)
+                catalog[spawn] = english
+
+    seen = {}
+    order = []
+    with open(input_file, "r", encoding="utf-8") as fin:
         for line in fin:
             res = clean_and_translate(line)
-            if res:
-                fout.write(res + "\n")
-                count += 1
+            model_name = line.strip().split("=")[0].strip() if line.strip() else ""
+            if not model_name or model_name.startswith("#"):
+                continue
+            english = ""
+            if res and " = " in res:
+                _, english = res.split(" = ", 1)
+            if model_name in catalog and model_name not in {
+                "prop_bench_01a", "prop_aircon_s_06a", "prop_byard_pipe_01", "prop_elecbox_17_cr",
+                "prop_muster_wboard_01", "prop_paint_stepl02", "prop_prop_tree_01", "prop_scafold_05a",
+                "prop_soap_disp_01", "prop_turnstyle_01", "p_cs_cuffs_02_s", "p_oil_pjack_02_frg_s",
+                "ar_prop_ar_bblock_huge_01", "sum_mpapyacht_bar1_shell", "w_pi_pistolmk2_camo1",
+                "ex_mapmarker_11_elysian_island_3", "ch_prop_ch_bay_elev_door", "ba_prop_battle_champ_01",
+                "prop_ic_10", "ch1_04b_vinegrapes_01",
+            }:
+                english = catalog[model_name]
+            if not english:
+                continue
+            if model_name not in seen:
+                order.append(model_name)
+            seen[model_name] = english
 
-    print(f"转换完成！共处理 {count} 条模型，已保存至 {output_file}")
+    with open(output_file, "w", encoding="utf-8") as fout:
+        fout.write("# Model id = English. A line here replaces the generated name.\n")
+        fout.write("# Put this file next to ObjectLabel.asi.\n")
+        for spawn in order:
+            fout.write(f"{spawn} = {seen[spawn]}\n")
+
+    print(f"转换完成！共 {len(order)} 条，已保存至 {output_file}")
 
 
 if __name__ == "__main__":

@@ -5,6 +5,7 @@
 #include "log.hpp"
 #include "names.hpp"
 
+#include <cctype>
 #include <filesystem>
 #include <fstream>
 #include <iostream>
@@ -42,13 +43,26 @@ void TestNames(const std::filesystem::path& dir) {
               "fire\tn\t/faɪə/\t火\n"
               "escape\tn\t/ɪˈskeɪp/\t逃跑\n");
     dict::Load(Wide(dir));
-    WriteFile(dir / "ObjectLabel.models.txt",
-              "prop_bench_01a = Park Bench\n"
-              "prop_custom_lamp_01a\n"
-              "prop_fireescape\n"
-              "prop_skip_lod = Hidden\n"
-              "# comment\n"
-              "\n");
+    std::string models =
+        "prop_bench_01a = Park Bench\n"
+        "prop_custom_lamp_01a\n"
+        "prop_fireescape\n"
+        "prop_skip_lod = Hidden\n"
+        "# comment\n"
+        "\n";
+    std::filesystem::path shipped;
+    for (const char* candidate : {"ObjectLabel.models.txt", "../ObjectLabel.models.txt", "../../ObjectLabel.models.txt"}) {
+        if (std::filesystem::exists(candidate)) {
+            shipped = candidate;
+            break;
+        }
+    }
+    Expect(!shipped.empty(), "shipped ObjectLabel.models.txt is readable");
+    if (!shipped.empty()) {
+        std::ifstream in(shipped);
+        models.append(std::istreambuf_iterator<char>(in), std::istreambuf_iterator<char>());
+    }
+    WriteFile(dir / "ObjectLabel.models.txt", models);
 
     const int count = names::Load(Wide(dir));
     Expect(count > 100, "built-in catalog loaded, count=" + std::to_string(count));
@@ -105,6 +119,16 @@ void TestNames(const std::filesystem::path& dir) {
 
     const ObjectName elecbox = names::Resolve(names::Hash("prop_elecbox_17_cr"));
     Expect(elecbox.known && elecbox.title == "Electrical Box", "elecbox title, got " + elecbox.title);
+    const ObjectName grapes = names::Resolve(names::Hash("ch1_04b_vinegrapes_01"));
+    Expect(grapes.known && grapes.title == "Vine Grapes", "vine grapes title, got " + grapes.title);
+    const ObjectName pistolMk = names::Resolve(names::Hash("w_pi_pistolmk2_camo1"));
+    Expect(pistolMk.known && pistolMk.title == "Pistol Mk II Camo", "pistol mk title, got " + pistolMk.title);
+    const ObjectName block = names::Resolve(names::Hash("ar_prop_ar_bblock_huge_01"));
+    Expect(block.known && block.title == "Barrier Block", "barrier block title, got " + block.title);
+    const ObjectName yacht = names::Resolve(names::Hash("sum_mpapyacht_bar1_shell"));
+    Expect(yacht.known && yacht.title == "Yacht Bar Shell", "yacht title, got " + yacht.title);
+    const ObjectName code = names::Resolve(names::Hash("apa_mp_apa_y1_l1a"));
+    Expect(!code.known, "map code stays unlabeled");
 
     const ObjectName lod = names::Resolve(names::Hash("prop_skip_lod"));
     Expect(lod.skip && !lod.known, "lod models are skipped");
@@ -117,6 +141,36 @@ void TestNames(const std::filesystem::path& dir) {
 
     const ObjectName nowhere = names::Nearby(0.0f, 0.0f, 5000.0f);
     Expect(!nowhere.known, "empty sky stays unknown");
+
+    if (!shipped.empty()) {
+        std::ifstream in(shipped);
+        std::string line;
+        int checked = 0;
+        while (std::getline(in, line)) {
+            const auto hash = line.find('#');
+            if (hash != std::string::npos) line = line.substr(0, hash);
+            const auto slash = line.find("//");
+            if (slash != std::string::npos) line = line.substr(0, slash);
+            const auto eq = line.find('=');
+            if (eq == std::string::npos) continue;
+            std::string spawn = line.substr(0, eq);
+            std::string english = line.substr(eq + 1);
+            auto trim = [](std::string text) {
+                size_t start = 0;
+                while (start < text.size() && std::isspace(static_cast<unsigned char>(text[start]))) ++start;
+                size_t end = text.size();
+                while (end > start && std::isspace(static_cast<unsigned char>(text[end - 1]))) --end;
+                return text.substr(start, end - start);
+            };
+            spawn = trim(std::move(spawn));
+            english = trim(std::move(english));
+            if (spawn.empty() || english.empty()) continue;
+            const ObjectName parsed = names::Resolve(names::Hash(spawn));
+            Expect(parsed.known && parsed.title == english, spawn + " parsed as \"" + parsed.title + "\"");
+            ++checked;
+        }
+        Expect(checked >= 11, "models file lines were parsed, count=" + std::to_string(checked));
+    }
 }
 
 void TestDict(const std::filesystem::path& dir) {

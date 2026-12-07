@@ -83,12 +83,13 @@ std::string CutTrailingVariant(const std::string& token) {
 }
 
 const char* kStrip[] = {
-    "hei_prop_heist_", "hei_prop_", "bkr_prop_", "ch_prop_", "xs_prop_", "ba_prop_",
+    "hei_prop_", "bkr_prop_", "ch_prop_", "xs_prop_", "ba_prop_",
     "apa_mp_h_", "apa_prop_", "gr_prop_", "imp_prop_", "ex_prop_", "sm_prop_",
     "stt_prop_", "vw_prop_", "h4_prop_", "tr_prop_", "xm3_prop_", "xm_prop_",
     "sf_prop_",     "v_ilev_", "v_res_", "v_club_", "v_med_", "v_ret_", "v_corp_",
     "v_ind_", "v_serv_", "prop_", "p_",
     "mp_m_freemode_", "mp_f_freemode_", "a_c_",
+    "w_pi_", "w_sg_", "w_ar_", "w_sb_", "w_mg_", "w_sr_", "w_lr_", "w_me_", "w_ex_", "w_am_", "w_at_",
     "s_m_y_", "s_f_y_", "s_m_m_", "s_f_m_",
     "a_m_y_", "a_f_y_", "a_m_m_", "a_f_m_", "a_m_o_", "a_f_o_",
     "g_m_y_", "g_m_m_", "g_f_y_", "g_f_m_",
@@ -127,6 +128,24 @@ bool NoiseToken(const std::string& token) {
     if (token == "prop" || token == "mp" || token == "cs" || token == "ld" || token == "ss" || token == "frg") {
         return true;
     }
+    if (token == "propint" || token == "propintarena") return true;
+    if (token.size() == 4 &&
+        (token.compare(0, 3, "big") == 0 || token.compare(0, 3, "med") == 0 || token.compare(0, 3, "sml") == 0)) {
+        return true;
+    }
+    if (token == "apa" || token == "sf" || token == "hei" || token == "vw" || token == "xm" || token == "imp" ||
+        token == "gr" || token == "sum" || token == "sr" || token == "des" || token == "ba" || token == "xs" ||
+        token == "uv" || token == "tg" || token == "det" || token == "rof" || token == "pi" || token == "lr") {
+        return true;
+    }
+    int letters = 0;
+    int digits = 0;
+    for (unsigned char c : token) {
+        if (std::isdigit(c)) ++digits;
+        else if (std::isalpha(c)) ++letters;
+        else return false;
+    }
+    if (digits > 0 && letters > 0 && letters <= 3) return true;
     if (token.compare(0, 4, "slod") == 0) return true;
     if (token[0] == 'm' && AllDigitsFrom(token, 1)) return true;
     if (token.compare(0, 3, "int") == 0 && AllDigitsFrom(token, 3)) return true;
@@ -189,6 +208,9 @@ std::string Humanize(const std::string& spawn) {
     auto flush = [&]() {
         if (word.empty()) return;
         word = CutTrailingVariant(word);
+        size_t digit = 0;
+        while (digit < word.size() && std::isdigit(static_cast<unsigned char>(word[digit]))) ++digit;
+        if (digit > 0) word.erase(0, digit);
         const std::string piece = EnglishPiece(word);
         if (!piece.empty()) {
             if (!result.empty()) result += ' ';
@@ -214,22 +236,7 @@ std::string FromPrefix(const std::string& spawn) {
 std::string MakeEnglish(const std::string& spawn) {
     std::string phrase = FromPrefix(spawn);
     if (!phrase.empty()) return phrase;
-    phrase = Humanize(spawn);
-    if (!phrase.empty()) return phrase;
-    std::string spaced;
-    std::string word;
-    auto flush = [&]() {
-        if (word.empty()) return;
-        if (!spaced.empty()) spaced += ' ';
-        spaced += Capital(word);
-        word.clear();
-    };
-    for (char c : spawn) {
-        if (c == '_') flush();
-        else word.push_back(c);
-    }
-    flush();
-    return spaced;
+    return Humanize(spawn);
 }
 
 bool IsLodName(const std::string& spawn) {
@@ -250,6 +257,7 @@ void Add(std::string spawn, std::string english) {
     }
     if (it != g_names.end() && english.empty()) return;
     if (english.empty()) english = MakeEnglish(spawn);
+    if (english.empty()) return;
     g_names[hash] = StoredName{std::move(spawn), std::move(english)};
 }
 
@@ -306,6 +314,16 @@ void BuildWords() {
         {"meth", "Meth"}, {"coke", "Coke"},
         {"hotdogstand", "Hot Dog Stand"}, {"burgerstand", "Burger Stand"},
         {"aircon", "Air Conditioner"}, {"byard", "Boatyard"}, {"cuffs", "Handcuffs"},
+        {"vinegrapes", "Vine Grapes"}, {"pistolmk", "Pistol Mk II"}, {"smgmk", "SMG Mk II"},
+        {"bblock", "Barrier Block"}, {"impexp", "Import Export"}, {"mapmarker", "Map Marker"},
+        {"inttruck", "Truck"}, {"carrmp", "Car Ramp"}, {"mpapyacht", "Yacht"},
+        {"elev", "Elevator"}, {"scrn", "Screen"}, {"ceil", "Ceiling"}, {"champ", "Champagne"},
+        {"luxe", "Deluxe"}, {"emis", "Light"}, {"deca", "Decal"}, {"refl", "Reflection"},
+        {"char", "Chair"}, {"ic", "Icon"}, {"pic", "Picture"},
+        {"rvrbldr", "Boulder"}, {"lflts", "Lights"}, {"trvlr", "Traveler"},
+        {"carmod", "Modification"}, {"hallpart", "Hall"},
+        {"bar", "Bar"},
+        {"beds", "Beds"}, {"ashtray", "Ashtray"}, {"dyst", "Dystopia"},
         {"disp", "Dispenser"}, {"elecbox", "Electrical Box"}, {"gdoor", "Garage Door"},
         {"pjack", "Pump Jack"}, {"scafold", "Scaffold"}, {"scaffold", "Scaffold"},
         {"stepl", "Stepladder"}, {"turnstyle", "Turnstile"}, {"turnstile", "Turnstile"},
