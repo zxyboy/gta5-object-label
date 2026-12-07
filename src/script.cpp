@@ -58,6 +58,8 @@ ULONGLONG g_hint = 0;
 ULONGLONG g_savedAt = 0;
 bool g_dirty = false;
 
+int g_lastPed = 0;
+
 int g_objects[4096];
 int g_vehicles[512];
 int g_peds[512];
@@ -331,8 +333,20 @@ void DrawStatus(bool enabled) {
     draw::Status(primary, showKeys ? keys : "");
 }
 
+int CurrentPlayerPed() {
+    const int ped = nat::GetPlayerPed(nat::PlayerId());
+    if (ped != 0) return ped;
+    return nat::PlayerPedId();
+}
+
 void Tick() {
-    if (nat::PauseMenu() || nat::Cutscene()) {
+    if (nat::PlayerSwitchInProgress()) {
+        ClearInput();
+        return;
+    }
+    const int player = CurrentPlayerPed();
+    const bool control = player != 0 && nat::PlayerControlOn(nat::PlayerId());
+    if ((nat::PauseMenu() || nat::Cutscene()) && !control) {
         ClearInput();
         return;
     }
@@ -343,14 +357,21 @@ void Tick() {
         return;
     }
 
-    const int player = nat::PlayerPedId();
-    if (player == 0 || !nat::Exists(player)) {
+    if (player == 0) {
         DrawStatus(true);
         return;
+    }
+    if (player != g_lastPed) {
+        modlog::Write("player ped " + std::to_string(g_lastPed) + " -> " + std::to_string(player));
+        g_lastPed = player;
     }
 
     const int vehicle = nat::VehiclePedIsIn(player);
     const ScrVec origin = nat::Coords(player);
+    if (!std::isfinite(origin.x) || !std::isfinite(origin.y) || !std::isfinite(origin.z)) {
+        DrawStatus(true);
+        return;
+    }
     std::vector<Cand> found;
     found.reserve(64);
     std::unordered_set<int> seen;

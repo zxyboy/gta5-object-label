@@ -20,6 +20,9 @@ namespace nat {
 
 constexpr unsigned long long kPlayerPedId = 0xD80958FC74E988A6;
 constexpr unsigned long long kPlayerId = 0x4F8644AF03D0E0D6;
+constexpr unsigned long long kGetPlayerPed = 0x43A66C31C68491C0;
+constexpr unsigned long long kIsPlayerControlOn = 0x49C32D60007AFA47;
+constexpr unsigned long long kPlayerSwitchInProgress = 0xD9D2CFFF49FAB35F;
 constexpr unsigned long long kDoesEntityExist = 0x7239B21A38F536BA;
 constexpr unsigned long long kGetEntityCoords = 0x3FEF770D40960D5A;
 constexpr unsigned long long kGetEntityModel = 0x9F47B058362C84B5;
@@ -145,6 +148,12 @@ R Invoke(unsigned long long hash, A0 a0, A1 a1, A2 a2, A3 a3, A4 a4, A5 a5, A6 a
 inline int PlayerPedId() { return Invoke<int>(kPlayerPedId); }
 
 inline int PlayerId() { return Invoke<int>(kPlayerId); }
+
+inline int GetPlayerPed(int player) { return Invoke<int>(kGetPlayerPed, player); }
+
+inline bool PlayerControlOn(int player) { return Invoke<int>(kIsPlayerControlOn, player) != 0; }
+
+inline bool PlayerSwitchInProgress() { return Invoke<int>(kPlayerSwitchInProgress) != 0; }
 
 inline bool Exists(int entity) { return Invoke<int>(kDoesEntityExist, entity) != 0; }
 
