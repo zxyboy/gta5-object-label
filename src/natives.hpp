@@ -53,6 +53,8 @@ constexpr unsigned long long kSetTextDropshadow = 0x465C84BC39F1C351;
 constexpr unsigned long long kSetTextWrap = 0x63145D9C883A1A70;
 constexpr unsigned long long kIsPauseMenuActive = 0xB0034A223497FFCB;
 constexpr unsigned long long kIsCutsceneActive = 0x991251AFC3981F84;
+constexpr unsigned long long kIsControlJustPressed = 0x580417101DDB492F;
+constexpr unsigned long long kUsingKeyboard = 0xA571D46727E2B718;
 
 template <typename T>
 void Push(T value) {
@@ -230,6 +232,12 @@ inline float TextWidth(const char* text, int font, float scale) {
     TextAdd(text);
     return Invoke<float>(kEndTextWidth, 1);
 }
+
+inline bool ControlJustPressed(int pad, int control) {
+    return Invoke<int>(kIsControlJustPressed, pad, control) != 0;
+}
+
+inline bool UsingKeyboard(int pad) { return Invoke<int>(kUsingKeyboard, pad) != 0; }
 
 inline bool PauseMenu() { return Invoke<int>(kIsPauseMenuActive) != 0; }
 

@@ -211,7 +211,10 @@ void ApplyInput() {
         changed = true;
         g_hint = GetTickCount64();
     }
-    if (Pressed(g_keyLookup) || Pressed(g_keyLookupMouse)) {
+    // Control 20 is INPUT_MULTIPLAYER_INFO: Xbox View/Back, PlayStation Share or the touchpad.
+    // The same control is Z on a keyboard, so only honor it while a pad is the active input.
+    const bool padLookup = !nat::UsingKeyboard(0) && nat::ControlJustPressed(0, 20);
+    if (Pressed(g_keyLookup) || Pressed(g_keyLookupMouse) || padLookup) {
         if (g_focusTitle.empty() || (gloss::Visible() && gloss::Title() == g_focusTitle)) gloss::Hide();
         else gloss::Show(g_focusTitle);
     }
@@ -346,7 +349,7 @@ void DrawStatus(bool enabled) {
     primary += "   show ";
     primary += std::to_string(cfg.maxLabels);
     if (!cfg.showUnknown) primary += "   named only";
-    const char* keys = "F7 hide  F8 filter  F9 model  F10 unknown  -/= range  [/] count  E word";
+    const char* keys = "F7 hide  F8 filter  F9 model  F10 unknown  -/= range  [/] count  E/Back";
     draw::Status(primary, showKeys ? keys : "");
 }
 
