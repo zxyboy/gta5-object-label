@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Object Label</title>
+<style>
+  :root {
+    --ink: #f4efe4;
+    --muted: #b7b2a6;
+    --gold: #ffd25a;
+    --plate: rgba(8, 10, 14, 0.82);
+    --line: rgba(255, 255, 255, 0.14);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    font-family: "Segoe UI", "PingFang SC", "Noto Sans SC", sans-serif;
+    color: var(--ink);
+    background: #07080a;
+  }
+  .app {
+    min-height: 100%;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+  }
+  header, footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    align-items: center;
+    padding: 14px 22px;
+    background: #101318;
+    border-bottom: 1px solid var(--line);
+  }
+  footer { border-bottom: 0; border-top: 1px solid var(--line); flex-wrap: wrap; }
+  h1 { font-size: 18px; font-weight: 650; letter-spacing: 0.04em; margin: 0; }
+  header p, footer p { margin: 0; color: var(--muted); font-size: 13px; }
+  .street {
+    position: relative;
+    overflow: hidden;
+    background:
+      linear-gradient(#1a1e18, #1a1e18) 0 0 / 100% 38% no-repeat,
+      linear-gradient(#2c302c, #2c302c) 0 38% / 100% 18% no-repeat,
+      repeating-linear-gradient(90deg, #1b1d1b 0 46px, #232623 46px 48px) 0 56% / 100% 44% no-repeat,
+      #141614;
+  }
+  .street::after {
+    content: "";
+    position: absolute;
+    left: 8%;
+    right: 8%;
+    top: 62%;
+    height: 3px;
+    background: repeating-linear-gradient(90deg, #d6b15a 0 28px, transparent 28px 52px);
+    opacity: 0.7;
+  }
+  .lamp {
+    position: absolute;
+    top: 8%;
+    width: 8px;
+    height: 46%;
+    background: #2a2e32;
+    border-radius: 4px;
+  }
+  .lamp::before {
+    content: "";
+    position: absolute;
+    top: -6px;
+    left: -18px;
+    width: 44px;
+    height: 12px;
+    background: #3a4046;
+    border-radius: 3px 3px 8px 8px;
+    box-shadow: 0 18px 40px 12px rgba(255, 196, 92, 0.28);
+  }
+  .lamp.a { left: 12%; }
+  .lamp.b { left: 74%; }
+  .prop, .player { position: absolute; transform: translate(-50%, -50%); }
+  .bench {
+    width: 92px; height: 28px; background: #6d4b32; border-radius: 4px 4px 2px 2px;
+    box-shadow: inset 0 8px 0 #8a6244, 0 10px 0 #3d2a1c;
+  }
+  .bin {
+    width: 34px; height: 48px; background: #3e4650; border-radius: 4px 4px 6px 6px;
+    box-shadow: inset 0 10px 0 #5c6772;
+  }
+  .atm {
+    width: 42px; height: 72px; background: #1e4d45; border-radius: 4px;
+    box-shadow: inset 0 16px 0 #d7efe8;
+  }
+  .soda {
+    width: 40px; height: 68px; background: #8d2430; border-radius: 4px;
+    box-shadow: inset 0 18px 0 #f2f2f2, inset 0 -14px 0 #5c1820;
+  }
+  .hydrant {
+    width: 22px; height: 36px; background: #c5362b; border-radius: 4px 4px 2px 2px;
+    box-shadow: inset 0 8px 0 #e7d36a;
+  }
+  .player .body {
+    width: 22px; height: 34px; background: #243044; border-radius: 8px 8px 4px 4px;
+    box-shadow: 0 16px 0 -6px #1b2433;
+  }
+  .player .head {
+    width: 16px; height: 16px; margin: 0 auto 2px; background: #e2c2a4; border-radius: 50%;
+  }
+  .tag {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translate(-50%, -115%);
+    min-width: 132px;
+    padding: 7px 10px 8px;
+    background: var(--plate);
+    border-radius: 6px;
+    text-align: center;
+    pointer-events: none;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  }
+  .tag strong { display: block; font-size: 16px; font-weight: 680; letter-spacing: 0.01em; }
+  .tag span { display: block; margin-top: 2px; color: #d0d0d0; font-size: 12px; font-family: Consolas, "Courier New", monospace; }
+  .tag.focus { outline: 1px solid rgba(255, 210, 90, 0.85); }
+  .tag.focus strong { color: var(--gold); }
+  .tag[hidden] { display: none; }
+  .hud {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    padding: 10px 12px;
+    background: var(--plate);
+    border-radius: 6px;
+    font-size: 14px;
+  }
+  .hud small { display: block; margin-top: 4px; color: var(--muted); font-size: 12px; }
+  .controls { display: flex; gap: 8px; flex-wrap: wrap; }
+  button {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: #1a1f27;
+    color: var(--ink);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font: inherit;
+    cursor: pointer;
+  }
+  button:hover { background: #242b36; }
+  button[aria-pressed="true"] { border-color: #8d7433; color: var(--gold); }
+  .move { display: grid; grid-template-columns: repeat(3, 36px); gap: 4px; }
+  .move button { padding: 8px 0; }
+  .move .up { grid-column: 2; }
+  .move .left { grid-column: 1; grid-row: 2; }
+  .move .down { grid-column: 2; grid-row: 2; }
+  .move .right { grid-column: 3; grid-row: 2; }
+  @media (max-width: 720px) {
+    header, footer { padding: 12px; align-items: flex-start; }
+    header p { display: none; }
+  }
+</style>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Object Label</h1>
+      <p>走近物体，头顶出现英文名。这是单机模组的浏览器预览。</p>
+    </header>
+    <div class="street" id="street">
+      <div class="lamp a"></div>
+      <div class="lamp b"></div>
+      <div class="hud" id="hud">
+        <div id="hud-main">Labels &nbsp; Props &nbsp; 8 m</div>
+        <small id="hud-keys">F7 开关 &nbsp; F8 种类 &nbsp; F9 模型名 &nbsp; -/= 距离</small>
+      </div>
+      <div class="prop bench" data-kind="prop" data-title="Bench" data-model="prop_bench_01a" style="left:38%; top:62%"></div>
+      <div class="prop bin" data-kind="prop" data-title="Trash Bin" data-model="prop_bin_05a" style="left:57%; top:54%"></div>
+      <div class="prop hydrant" data-kind="prop" data-title="Fire Hydrant" data-model="prop_fire_hydrant_1" style="left:48%; top:74%"></div>
+      <div class="prop soda" data-kind="prop" data-title="Soda Machine" data-model="prop_vend_soda_01" style="left:18%; top:42%"></div>
+      <div class="prop atm" data-kind="prop" data-title="ATM" data-model="prop_atm_01" style="left:82%; top:40%"></div>
+      <div class="player" id="player" style="left:31%; top:72%">
+        <div class="head"></div>
+        <div class="body"></div>
+      </div>
+    </div>
+    <footer>
+      <div class="controls">
+        <button type="button" id="toggle" aria-pressed="true">F7 显示中</button>
+        <button type="button" id="filter">F8 物体</button>
+        <button type="button" id="model" aria-pressed="true">F9 模型名</button>
+        <button type="button" id="near">- 更近</button>
+        <button type="button" id="far">= 更远</button>
+      </div>
+      <div class="move" aria-label="移动">
+        <button type="button" class="up" data-move="0,-1">↑</button>
+        <button type="button" class="left" data-move="-1,0">←</button>
+        <button type="button" class="down" data-move="0,1">↓</button>
+        <button type="button" class="right" data-move="1,0">→</button>
+      </div>
+      <p>方向键或按钮走近自动柜员机，英文名才会出现。</p>
+    </footer>
+  </div>
+  <script>
+    const street = document.getElementById("street");
+    const player = document.getElementById("player");
+    const hudMain = document.getElementById("hud-main");
+    const toggleBtn = document.getElementById("toggle");
+    const filterBtn = document.getElementById("filter");
+    const modelBtn = document.getElementById("model");
+    const props = [...street.querySelectorAll(".prop")];
+    const filters = ["物体", "物体+载具", "全部", "仅载具"];
+    const state = { x: 31, y: 72, range: 8, on: true, model: true, filter: 0, keys: true };
+
+    function pct(el, axis) {
+      const raw = axis === "x" ? el.style.left : el.style.top;
+      return parseFloat(raw);
+    }
+
+    function meters(el) {
+      const dx = pct(el, "x") - state.x;
+      const dy = pct(el, "y") - state.y;
+      return Math.hypot(dx, dy) * 0.22;
+    }
+
+    function placeTag(el) {
+      let tag = el.querySelector(".tag");
+      if (!tag) {
+        tag = document.createElement("div");
+        tag.className = "tag";
+        const title = document.createElement("strong");
+        const detail = document.createElement("span");
+        tag.append(title, detail);
+        el.appendChild(tag);
+      }
+      const dist = meters(el);
+      const show = state.on && dist <= state.range && dist > 0.3;
+      tag.hidden = !show;
+      if (!show) return dist;
+      tag.querySelector("strong").textContent = el.dataset.title;
+      const detail = [];
+      if (state.model) detail.push(el.dataset.model);
+      detail.push(dist.toFixed(1) + " m");
+      tag.querySelector("span").textContent = detail.join("   ");
+      return dist;
+    }
+
+    function render() {
+      player.style.left = state.x + "%";
+      player.style.top = state.y + "%";
+      let best = null;
+      let bestDist = Infinity;
+      for (const el of props) {
+        const dist = placeTag(el);
+        const tag = el.querySelector(".tag");
+        if (tag) tag.classList.remove("focus");
+        if (tag && !tag.hidden && dist < bestDist) {
+          bestDist = dist;
+          best = tag;
+        }
+      }
+      if (best && bestDist < 4.5) best.classList.add("focus");
+      hudMain.textContent = (state.on ? "Labels" : "Labels off") + "    " + filters[state.filter] + "    " + state.range + " m";
+      toggleBtn.textContent = state.on ? "F7 显示中" : "F7 已关闭";
+      toggleBtn.setAttribute("aria-pressed", String(state.on));
+      filterBtn.textContent = "F8 " + filters[state.filter];
+      modelBtn.setAttribute("aria-pressed", String(state.model));
+      document.getElementById("hud-keys").hidden = !state.keys;
+    }
+
+    function move(dx, dy) {
+      state.x = Math.min(92, Math.max(8, state.x + dx * 3));
+      state.y = Math.min(88, Math.max(18, state.y + dy * 3));
+      state.keys = false;
+      render();
+    }
+
+    toggleBtn.addEventListener("click", () => { state.on = !state.on; state.keys = false; render(); });
+    filterBtn.addEventListener("click", () => { state.filter = (state.filter + 1) % filters.length; state.keys = false; render(); });
+    modelBtn.addEventListener("click", () => { state.model = !state.model; state.keys = false; render(); });
+    document.getElementById("near").addEventListener("click", () => { state.range = Math.max(2, state.range - 1); state.keys = false; render(); });
+    document.getElementById("far").addEventListener("click", () => { state.range = Math.min(40, state.range + 1); state.keys = false; render(); });
+    document.querySelectorAll("[data-move]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const [dx, dy] = btn.dataset.move.split(",").map(Number);
+        move(dx, dy);
+      });
+    });
+    window.addEventListener("keydown", (event) => {
+      const key = event.key;
+      if (key === "ArrowUp" || key === "w") move(0, -1);
+      else if (key === "ArrowDown" || key === "s") move(0, 1);
+      else if (key === "ArrowLeft" || key === "a") move(-1, 0);
+      else if (key === "ArrowRight" || key === "d") move(1, 0);
+      else if (key === "F7") { event.preventDefault(); state.on = !state.on; render(); }
+      else if (key === "-" || key === "[") { state.range = Math.max(2, state.range - 1); render(); }
+      else if (key === "=" || key === "]") { state.range = Math.min(40, state.range + 1); render(); }
+      else return;
+      state.keys = false;
+      event.preventDefault();
+    });
+    render();
+  </script>
+</body>
+</html>
