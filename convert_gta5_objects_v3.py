@@ -1,0 +1,695 @@
+import os
+import re
+
+# 1. 常见 GTA 5 模型与 DLC 前缀（按长度降序排列以优先剥离完整复合前缀）
+PREFIXES = [
+    "m23_1_mp2023_01_g9ec_additions_", "m23_2_mp2023_02_g9ec_additions_",
+    "m23_1_mp2023_01_additions_", "m23_2_mp2023_02_additions_",
+    "m24_1_mp2024_01_additions_", "m24_2_mp2024_02_additions_",
+    "m25_1_mp2025_01_additions_", "m25_2_mp2025_02_additions_",
+    "xm3_mpchristmas3_additions_", "reh_mpsum2_additions_",
+    "m24_1_prop_m24_1_carrier_", "m24_2_prop_m24_2_des_",
+    "m23_1_prop_m31_", "m23_2_prop_m32_", "m24_1_prop_m41_",
+    "m24_2_prop_m42_2_", "m24_2_prop_m42_", "m25_1_prop_m51_", "m25_2_prop_m52_",
+    "m23_1_m231_1_", "m23_1_m231_2_", "m23_1_m231_3_",
+    "m23_2_int1_m232_", "m23_2_int2_m232_", "m23_2_int3_m232_",
+    "m23_2_int4_m232_", "m23_2_int5_m232_", "m23_2_int6_m232_", "m23_2_int7_m232_",
+    "m24_1_int_01_m241_1_", "m24_1_int_01_m241_5_", "m24_1_int_01_m241_",
+    "m24_1_int_02_m241_", "m24_1_mph_int_", "m24_1_mph_",
+    "m24_2_int_01_1_", "m24_2_int_01_2_", "m24_2_int_01_3_", "m24_2_int_01_",
+    "m24_2_int_02_og_", "m24_2_int_02_", "m24_2_int_03_2_", "m24_2_int_03_",
+    "m25_1_int_01_", "m25_1_int_02_03_", "m25_1_int_04_", "m25_1_int_05_",
+    "m25_2_int_01_", "m25_2_int_02_", "m25_2_int_03_",
+    "m23_1_prop_", "m23_2_prop_", "m24_1_prop_", "m24_2_prop_", "m25_1_prop_", "m25_2_prop_",
+    "m23_1_", "m23_2_", "m24_1_", "m24_2_", "m25_1_", "m25_2_",
+    "gr_dlc_gr_yacht_props_", "gr_prop_gr_prop_", "gr_prop_gr_", "gr_prop_",
+    "ar_prop_ar_", "ar_prop_", "as_prop_as_", "as_prop_",
+    "ba_prop_battle_", "ba_prop_club_", "ba_prop_", "ba_rig_dj_01_", "ba_rig_dj_02_", "ba_rig_dj_03_", "ba_rig_dj_04_", "ba_rig_dj_",
+    "bkr_prop_biker_", "bkr_prop_bkr_", "bkr_prop_clubhouse_", "bkr_prop_",
+    "ch_prop_ch_", "ch_prop_casino_", "ch_prop_arcade_", "ch_prop_", "ch_des_heist3_", "ch_p_ch_", "ch_p_",
+    "apa_mp_h_acc_", "apa_mp_h_stn_", "apa_mp_h_str_", "apa_mp_h_tab_", "apa_mp_h_din_", "apa_mp_h_lit_", "apa_mp_h_yacht_", "apa_mp_h_",
+    "apa_mp_apa_", "apa_p_h_acc_", "apa_p_", "apa_prop_", "apa_v_ilev_", "apa_ch2_04_",
+    "ex_mp_h_acc_", "ex_mp_h_", "ex_p_ex_", "ex_p_h_acc_", "ex_p_mp_", "ex_prop_ex_", "ex_prop_", "ex_office_", "ex_mapmarker_",
+    "h4_mp_h_acc_", "h4_mp_h_yacht_", "h4_mp_h_", "h4_mp_apa_", "h4_prop_battle_", "h4_prop_h4_", "h4_prop_", "h4_p_h4_", "h4_p_", "h4_int_lev_", "h4_int_", "h4_des_hs4_", "h4_rig_dj_",
+    "hei_heist_acc_", "hei_heist_stn_", "hei_heist_str_", "hei_heist_tab_", "hei_heist_din_", "hei_heist_lit_", "hei_heist_",
+    "hei_prop_hei_", "hei_prop_heist_", "hei_prop_carrier_", "hei_prop_", "hei_p_hei_", "hei_p_", "hei_v_ilev_",
+    "imp_prop_impexp_", "imp_prop_impex_", "imp_prop_", "imp_mapmarker_",
+    "ind_prop_dlc_", "ind_prop_", "lr_prop_", "lr2_prop_", "lts_prop_lts_", "lts_prop_", "lts_p_", "lux_prop_", "lux_p_",
+    "ng_proc_food_", "ng_proc_", "p_cs_", "p_amb_", "p_ld_", "p_v_", "p_",
+    "pil_prop_", "pil_p_", "port_xr_", "proc_", "reh_prop_reh_", "reh_prop_", "reh_p_", "reh_int3_", "reh_int4_",
+    "sf_mp_h_acc_", "sf_mp_h_yacht_", "sf_mp_h_", "sf_mp_apa_", "sf_prop_sf_art_", "sf_prop_sf_", "sf_prop_", "sf_p_h_acc_", "sf_p_mp_", "sf_p_sf_", "sf_p_",
+    "sm_prop_smug_", "sm_prop_", "sr_prop_spec_", "sr_prop_stunt_", "sr_prop_sr_", "sr_prop_", "sr_mp_spec_races_",
+    "stt_prop_stunt_", "stt_prop_track_", "stt_prop_",
+    "sum_mp_h_acc_", "sum_mp_h_yacht_", "sum_mp_h_", "sum_mp_apa_", "sum_prop_ac_", "sum_prop_sum_", "sum_prop_", "sum_p_h_acc_", "sum_p_mp_", "sum_mpapyacht_",
+    "tr_prop_tr_", "tr_prop_",
+    "v_res_fa_", "v_res_fh_", "v_res_m_", "v_res_r_", "v_res_tre_", "v_res_tt_", "v_res_d_", "v_res_",
+    "v_ret_247_", "v_ret_fh_", "v_ret_gc_", "v_ret_ml_", "v_ret_ps_", "v_ret_ta_", "v_ret_",
+    "v_serv_bs_", "v_serv_ct_", "v_serv_metro_", "v_serv_",
+    "v_med_cor_", "v_med_lab_", "v_med_p_", "v_med_",
+    "v_ind_cf_", "v_ind_cm_", "v_ind_cs_", "v_ind_rc_", "v_ind_ss_", "v_ind_",
+    "v_corp_bk_", "v_corp_cd_", "v_corp_", "v_club_roc_", "v_club_vu_", "v_club_", "v_ilev_fib_", "v_ilev_",
+    "vw_prop_vw_", "vw_prop_casino_art_", "vw_prop_casino_", "vw_prop_cas_", "vw_prop_", "vw_des_vine_", "vw_p_",
+    "w_ar_", "w_pi_", "w_sb_", "w_sg_", "w_sr_", "w_mg_", "w_lr_", "w_me_", "w_ex_", "w_at_", "w_am_",
+    "xm_prop_x17_", "xm_prop_base_", "xm_prop_lab_", "xm_prop_", "xm_int_lev_", "xm_int_prop_", "xm_base_cia_",
+    "xm3_prop_xm3_", "xm3_prop_", "xm3_int1_", "xm3_int2_xm3_", "xm3_int2_", "xm3_int3_", "xm3_int4_", "xm3_des_xm3_",
+    "xs_prop_arena_", "xs_prop_ar_", "xs_prop_x18_", "xs_prop_", "xs_propint2_", "xs_propint3_", "xs_propint4_", "xs_propint5_", "xs_propintarena_", "xs_combined2_", "xs_combined_", "xs_arenalights_", "xs_terrain_", "xs3_prop_",
+    "zprop_", "prop_prop_", "prop_cs_", "prop_ld_", "prop_ic_", "prop_hx_", "prop_mk_", "prop_mp_", "prop_"
+]
+PREFIXES.sort(key=len, reverse=True)
+
+# 2. 精确词与常见缩写映射字典
+ABBR_MAP = {
+    "acc": "Accessory", "armco": "Guardrail", "artwall": "Wall Art",
+    "artwalll": "Large Wall Art", "artwallm": "Medium Wall Art", "artwalls": "Small Wall Art",
+    "bblock": "Building Block", "bedrm": "Bedroom", "bgnvla": "Bougainvillea",
+    "bkr": "Biker", "bld": "Building", "blckjack": "Blackjack",
+    "blk": "Black", "bot": "Bottle", "brdg": "Bridge", "brk": "Broken",
+    "cab": "Cabinet", "ceil": "Ceiling", "champ": "Champagne",
+    "chr": "Chair", "cig": "Cigarette", "cigs": "Cigarettes",
+    "clsd": "Closed", "col": "Collision", "conc": "Concrete",
+    "const": "Construction", "cont": "Container", "cor": "Corridor",
+    "crn": "Corner", "crt": "Crate", "cs": "Cutscene",
+    "dam": "Damaged", "dec": "Decoration", "det": "Detail", "din": "Dining",
+    "disp": "Display", "dl": "Left Door", "dr": "Right Door",
+    "dyst": "Dystopian", "elec": "Electric", "elev": "Elevator",
+    "em": "Emissive", "emi": "Emissive", "ent": "Entrance",
+    "exec": "Executive", "exp": "Explosive", "ext": "Exterior",
+    "fac": "Facility", "fib": "FIB", "fnc": "Fence",
+    "fnclink": "Chainlink Fence", "fncwood": "Wooden Fence", "frag": "Fragment",
+    "frm": "Frame", "fur": "Furniture", "furn": "Furniture",
+    "gar": "Garage", "gen": "Generic", "grg": "Garage",
+    "hei": "Heist", "hottub": "Hot Tub", "ind": "Industrial",
+    "int": "Interior", "jmp": "Jump", "kit": "Kitchen", "ktn": "Kitchen",
+    "ld": "Load", "lev": "Level", "lgt": "Light", "lit": "Lit",
+    "lng": "Lounge", "lob": "Lobby", "lod": "LOD", "lp": "Light Proxy",
+    "lrg": "Large", "man": "Mansion", "mb": "Master Bedroom",
+    "med": "Medical", "mgrv": "Mangrove", "mil": "Military",
+    "misc": "Misc", "mk2": "Mk II", "mon": "Monitor",
+    "mp": "Multiplayer", "msn": "Mansion", "narc": "Narcotics",
+    "off": "Office", "olndr": "Oleander", "opn": "Open",
+    "orn": "Ornament", "para": "Parachute", "ped": "Pedestrian",
+    "pharma": "Pharmaceutical", "pic": "Picture", "pkg": "Package",
+    "plaq": "Plaque", "plt": "Plant", "pod": "Podium",
+    "prx": "Proxy", "pstr": "Poster", "rec": "Reception",
+    "ref": "Reflection", "res": "Residential", "rf": "Roof",
+    "rm": "Room", "rnd": "Round", "rub": "Rubbish",
+    "scn": "Screen", "scrn": "Screen", "sec": "Security",
+    "serv": "Service", "shad": "Shadow", "shlf": "Shelf",
+    "sml": "Small", "snd": "Sound", "spa": "Spa", "spwn": "Spawn",
+    "sr": "Smuggler", "stn": "Seating", "str": "Storage",
+    "strs": "Stairs", "stt": "Stunt", "sub": "Submarine",
+    "supp": "Suppressor", "tab": "Table", "tbl": "Table",
+    "tech": "Technical", "term": "Terminal", "trk": "Track",
+    "tro": "Trophy", "trolly": "Trolley", "tun": "Tunnel",
+    "tv": "TV", "veh": "Vehicle", "vend": "Vending Machine",
+    "vw": "Casino", "ware": "Warehouse", "wc": "Restroom",
+    "win": "Window", "wp": "Wallpaper", "wpn": "Weapon",
+    "ws": "Workshop", "xl": "Extra Large", "xxl": "Huge",
+    "xs": "Extra Small", "xxs": "Tiny", "yah": "Yacht",
+    "sofa2seat": "2-Seat Sofa", "sofa3seat": "3-Seat Sofa",
+    "sofacorn": "Corner Sofa", "chairarm": "Armchair",
+    "chairstool": "Bar Stool", "chairstrip": "Strip Chair",
+    "floorlamp": "Floor Lamp", "lamptable": "Table Lamp",
+    "lightpendant": "Pendant Light", "rugwooll": "Large Wool Rug",
+    "rugwoolm": "Medium Wool Rug", "rugwools": "Small Wool Rug",
+    "avunitl": "Large AV Unit", "avunitm": "Medium AV Unit", "avunits": "Small AV Unit",
+    "sideboardl": "Large Sideboard", "sideboardm": "Medium Sideboard", "sideboards": "Small Sideboard",
+    "shelffloorm": "Medium Floor Shelf", "shelffreel": "Free Standing Shelf", "shelfwallm": "Medium Wall Shelf",
+    "raygun": "Up-n-Atomizer Raygun", "ammu": "Ammunation",
+    "xmastree": "Christmas Tree", "binbag": "Trash Bag",
+    "ceramic": "Ceramic", "hatch": "Hatch", "barge": "Barge",
+    "logo": "Logo", "police": "Police", "carrier": "Carrier",
+    "vice": "Vice", "garbage": "Garbage", "orifice": "Orifice"
+}
+
+# 3. 完整保护词表（防止长单词内部被错误切分）
+PROTECTED_WORDS = {
+    "ceramic", "hatch", "hatches", "barge", "logo", "police", "carrier",
+    "vice", "garbage", "orifice", "scarab", "canister", "canopy", "candy",
+    "candle", "candles", "cannon", "canoe", "analogue", "decanter", "planter",
+    "cartridge", "scanner", "channel", "mechanic", "bicycle", "motorcycle",
+    "helicopter", "parachute", "barricade", "arcade", "cabinet", "cabinets",
+    "battery", "barrier", "barriers", "barrel", "barrels", "camera", "cameras",
+    "carcass", "carpet", "carpets", "carton", "cart", "carts", "card", "cards",
+    "cardboard", "guitar", "guitars", "mortar", "tarpaulin", "target", "targets",
+    "dart", "darts", "part", "parts", "party", "apartment", "partition",
+    "curtain", "curtains", "fountain", "mountain", "captain", "certain",
+    "pendant", "servant", "hydrant", "implant", "plant", "plants", "planted",
+    "elephant", "merchant", "sergeant", "instant", "distant", "constant",
+    "cigarette", "cigarettes", "toilet", "toilets", "wallet", "wallets",
+    "pallet", "pallets", "mallet", "bullet", "bullets", "ticket", "tickets",
+    "bucket", "buckets", "jacket", "jackets", "pocket", "pockets", "rocket",
+    "rockets", "socket", "sockets", "bracket", "blanket", "market", "basket",
+    "casket", "gasket", "musket", "trinket", "turret", "ferret", "secret",
+    "concrete", "discrete", "athlete", "complete", "delete", "obsolete",
+    "satellite", "dynamite", "granite", "infinite", "opposite", "favorite",
+    "website", "parasite", "thermite", "ignite", "unite", "invite", "white",
+    "lights", "doors", "crates", "tables", "chairs", "windows", "walls",
+    "floors", "stairs", "steps", "pipes", "wires", "cables", "tubes",
+    "boxes", "bottles", "glasses", "plates", "bowls", "cups", "cans",
+    "bags", "sacks", "packs", "racks", "stacks", "tracks", "blocks",
+    "rocks", "stones", "bricks", "planks", "boards", "panels", "tiles",
+    "signs", "posters", "paintings", "pictures", "frames", "mirrors",
+    "lamps", "screens", "monitors", "speakers", "buttons", "switches",
+    "levers", "wheels", "tyres", "tires", "seats", "beds", "sofas",
+    "stools", "desks", "shelves", "lockers", "safes", "vaults", "gates",
+    "fences", "pillars", "columns", "beams", "girders", "rails", "railings",
+    "shutters", "blinds", "towels", "clothes", "shoes", "boots", "hats",
+    "helmets", "masks", "gloves", "guns", "rifles", "pistols", "weapons",
+    "bombs", "mines", "grenades", "missiles", "shells", "bullets", "keys",
+    "coins", "bills", "notes", "books", "papers", "files", "folders",
+    "tools", "hammers", "wrenches", "pliers", "drills", "saws", "knives",
+    "trees", "bushes", "plants", "flowers", "leaves", "weeds", "crops",
+    "fruits", "apples", "oranges", "bananas", "grapes", "lemons", "limes"
+}
+
+# 4. 复合词拆分词典（仅针对确实粘连的词组）
+COMPOUND_WORDS = {
+    "coffeemachine": "Coffee Machine", "fruitbowl": "Fruit Bowl",
+    "beerfridge": "Beer Fridge", "barfridge": "Bar Fridge",
+    "cameradrone": "Camera Drone", "djdeck": "DJ Deck",
+    "smokemachine": "Smoke Machine", "barstool": "Bar Stool",
+    "wineglass": "Wine Glass", "shotglass": "Shot Glass",
+    "champagneflute": "Champagne Flute", "coffeetable": "Coffee Table",
+    "sidetable": "Side Table", "diningtable": "Dining Table",
+    "diningchair": "Dining Chair", "easychair": "Easy Chair",
+    "officechair": "Office Chair", "officedesk": "Office Desk",
+    "desklamp": "Desk Lamp", "floorlamp": "Floor Lamp",
+    "tablelamp": "Table Lamp", "walllamp": "Wall Lamp",
+    "ceilinglamp": "Ceiling Lamp", "pendantlight": "Pendant Light",
+    "spotlight": "Spotlight", "worklight": "Work Light",
+    "streetlight": "Streetlight", "walllight": "Wall Light",
+    "ceilinglight": "Ceiling Light", "taillight": "Taillight",
+    "headlight": "Headlight", "floodlight": "Floodlight",
+    "neonlight": "Neon Light", "skylight": "Skylight",
+    "flashlight": "Flashlight", "searchlight": "Searchlight",
+    "roadcone": "Road Cone", "trafficcone": "Traffic Cone",
+    "trashbin": "Trash Bin", "wastebin": "Waste Bin",
+    "recyclebin": "Recycle Bin", "rubbishbin": "Rubbish Bin",
+    "trashcan": "Trash Can", "garbagecan": "Garbage Can",
+    "firehydrant": "Fire Hydrant", "fireextinguisher": "Fire Extinguisher",
+    "gaspump": "Gas Pump", "fuelpump": "Fuel Pump",
+    "vendingmachine": "Vending Machine", "slotmachine": "Slot Machine",
+    "arcademachine": "Arcade Machine", "washingmachine": "Washing Machine",
+    "sewingmachine": "Sewing Machine", "pinballmachine": "Pinball Machine",
+    "phonebox": "Phone Box", "postbox": "Post Box", "mailbox": "Mailbox",
+    "fusebox": "Fuse Box", "electricbox": "Electrical Box",
+    "powerbox": "Power Box", "junctionbox": "Junction Box",
+    "toolbox": "Tool Box", "toolchest": "Tool Chest",
+    "ammo": "Ammo", "ammobox": "Ammo Box", "ammocrate": "Ammo Crate",
+    "woodencrate": "Wooden Crate", "metalcrate": "Metal Crate",
+    "plasticcrate": "Plastic Crate", "weaponcrate": "Weapon Crate",
+    "supplycrate": "Supply Crate", "cargocrate": "Cargo Crate",
+    "picnictable": "Picnic Table", "pooltable": "Pool Table",
+    "pokertable": "Poker Table", "roulettetable": "Roulette Table",
+    "blackjacktable": "Blackjack Table", "tennistable": "Tennis Table",
+    "pingpongtable": "Ping Pong Table", "airhockeytable": "Air Hockey Table",
+    "foosballtable": "Foosball Table", "operatingtable": "Operating Table",
+    "bedsidetable": "Bedside Table", "consoletable": "Console Table",
+    "tvstand": "TV Stand", "tvcabinet": "TV Cabinet",
+    "filecabinet": "File Cabinet", "filingcabinet": "Filing Cabinet",
+    "medicinecabinet": "Medicine Cabinet", "displaycabinet": "Display Cabinet",
+    "gunlocker": "Gun Locker", "weaponlocker": "Weapon Locker",
+    "storagelocker": "Storage Locker", "gunsafe": "Gun Safe",
+    "wallsafe": "Wall Safe", "vaultdoor": "Vault Door",
+    "garagedoor": "Garage Door", "slidingdoor": "Sliding Door",
+    "revolvingdoor": "Revolving Door", "rollerdoor": "Roller Door",
+    "shutterdoor": "Shutter Door", "securitydoor": "Security Door",
+    "glassdoor": "Glass Door", "woodendoor": "Wooden Door",
+    "metaldoor": "Metal Door", "celldoor": "Cell Door",
+    "elevator": "Elevator", "elevatordoor": "Elevator Door",
+    "liftdoor": "Lift Door", "trapdoor": "Trapdoor",
+    "bunkerdoor": "Bunker Door", "hangardoor": "Hangar Door",
+    "hangerdoor": "Hangar Door", "airlockdoor": "Airlock Door",
+    "watercooler": "Water Cooler", "waterbottle": "Water Bottle",
+    "beerbottle": "Beer Bottle", "winebottle": "Wine Bottle",
+    "whiskeybottle": "Whiskey Bottle", "sodacan": "Soda Can",
+    "beercan": "Beer Can", "spraycan": "Spray Can",
+    "paintcan": "Paint Can", "oilcan": "Oil Can",
+    "jerrycan": "Jerrycan", "gascan": "Gas Can",
+    "coffeecup": "Coffee Cup", "papercup": "Paper Cup",
+    "plasticcup": "Plastic Cup", "sodacup": "Soda Cup",
+    "icebucket": "Ice Bucket", "mopbucket": "Mop Bucket",
+    "cashpile": "Cash Pile", "cashstack": "Cash Stack",
+    "cashroll": "Cash Roll", "cashtrolley": "Cash Trolley",
+    "cashtrolly": "Cash Trolley", "goldbar": "Gold Bar",
+    "goldtrolley": "Gold Trolley", "goldtrolly": "Gold Trolley",
+    "moneybag": "Money Bag", "duffelbag": "Duffel Bag",
+    "dufflebag": "Duffel Bag", "gymbag": "Gym Bag",
+    "sportsbag": "Sports Bag", "golfbag": "Golf Bag",
+    "shoppingbag": "Shopping Bag", "paperbag": "Paper Bag",
+    "plasticbag": "Plastic Bag", "bodybag": "Body Bag",
+    "sleepingbag": "Sleeping Bag", "punchingbag": "Punching Bag",
+    "sandbag": "Sandbag", "airbag": "Airbag",
+    "briefcase": "Briefcase", "suitcase": "Suitcase",
+    "guncase": "Gun Case", "guitarcase": "Guitar Case",
+    "laptop": "Laptop", "desktop": "Desktop",
+    "keyboard": "Keyboard", "mousepad": "Mousepad",
+    "flatscreen": "Flat Screen", "greenscreen": "Green Screen",
+    "touchscreen": "Touchscreen", "videowall": "Video Wall",
+    "whiteboard": "Whiteboard", "blackboard": "Blackboard",
+    "chalkboard": "Chalkboard", "clipboard": "Clipboard",
+    "corkboard": "Corkboard", "pinboard": "Pinboard",
+    "noticeboard": "Notice Board", "dartboard": "Dartboard",
+    "billboard": "Billboard", "scoreboard": "Scoreboard",
+    "surfboard": "Surfboard", "skateboard": "Skateboard",
+    "snowboard": "Snowboard", "boogieboard": "Boogie Board",
+    "ironingboard": "Ironing Board", "cuttingboard": "Cutting Board",
+    "choppingboard": "Chopping Board", "motherboard": "Motherboard",
+    "circuitboard": "Circuit Board", "switchboard": "Switchboard",
+    "dashboard": "Dashboard", "sideboard": "Sideboard",
+    "headboard": "Headboard", "footboard": "Footboard",
+    "cupboard": "Cupboard", "wardrobe": "Wardrobe",
+    "bookcase": "Bookcase", "bookshelf": "Bookshelf",
+    "wallart": "Wall Art", "blueprint": "Blueprint",
+    "footprints": "Footprints", "fingerprint": "Fingerprint",
+    "keycard": "Keycard", "swipecard": "Swipe Card",
+    "creditcard": "Credit Card", "businesscard": "Business Card",
+    "idcard": "ID Card", "playingcard": "Playing Card",
+    "postcard": "Postcard", "birthdaycard": "Birthday Card",
+    "keypad": "Keypad", "notepad": "Notepad",
+    "notebook": "Notebook", "sketchbook": "Sketchbook",
+    "comicbook": "Comic Book", "textbook": "Textbook",
+    "phonebook": "Phonebook", "scrapbook": "Scrapbook",
+    "headphones": "Headphones", "earphones": "Earphones",
+    "microphone": "Microphone", "megaphone": "Megaphone",
+    "telephone": "Telephone", "payphone": "Payphone",
+    "smartphone": "Smartphone", "cellphone": "Cellphone",
+    "walkietalkie": "Walkie-Talkie", "boombox": "Boombox",
+    "jukebox": "Jukebox", "turntable": "Turntable",
+    "subwoofer": "Subwoofer", "loudspeaker": "Loudspeaker",
+    "aircon": "Air Conditioner", "airconditioner": "Air Conditioner",
+    "radiator": "Radiator", "heater": "Heater",
+    "ceilingfan": "Ceiling Fan", "deskfan": "Desk Fan",
+    "floorfan": "Floor Fan", "standingfan": "Standing Fan",
+    "extractorfan": "Extractor Fan", "ventilation": "Ventilation",
+    "airvent": "Air Vent", "manhole": "Manhole",
+    "drainpipe": "Drainpipe", "waterpipe": "Water Pipe",
+    "gaspipe": "Gas Pipe", "exhaustpipe": "Exhaust Pipe",
+    "fireescape": "Fire Escape", "staircase": "Staircase",
+    "escalator": "Escalator", "handrail": "Handrail",
+    "guardrail": "Guardrail", "crashbarrier": "Crash Barrier",
+    "roadblock": "Roadblock", "speedbump": "Speed Bump",
+    "bollard": "Bollard", "lamppost": "Lamppost",
+    "lightpole": "Light Pole", "utilitypole": "Utility Pole",
+    "telegraphpole": "Telegraph Pole", "flagpole": "Flagpole",
+    "signpost": "Signpost", "roadsign": "Road Sign",
+    "streetsign": "Street Sign", "stopsign": "Stop Sign",
+    "trafficlight": "Traffic Light", "parkingmeter": "Parking Meter",
+    "ticketmachine": "Ticket Machine", "cashregister": "Cash Register",
+    "shoppingcart": "Shopping Cart", "shoppingtrolley": "Shopping Trolley",
+    "luggagecart": "Luggage Cart", "handtruck": "Hand Truck",
+    "sacktruck": "Sack Truck", "pallettruck": "Pallet Truck",
+    "forklift": "Forklift", "bulldozer": "Bulldozer",
+    "excavator": "Excavator", "wheelbarrow": "Wheelbarrow",
+    "lawnmower": "Lawnmower", "leafblower": "Leaf Blower",
+    "chainsaw": "Chainsaw", "circularsaw": "Circular Saw",
+    "bandsaw": "Bandsaw", "hacksaw": "Hacksaw",
+    "handsaw": "Handsaw", "tablesaw": "Table Saw",
+    "sledgehammer": "Sledgehammer", "jackhammer": "Jackhammer",
+    "screwdriver": "Screwdriver", "powerdrill": "Power Drill",
+    "impactdriver": "Impact Driver", "anglegrinder": "Angle Grinder",
+    "benchgrinder": "Bench Grinder", "blowtorch": "Blowtorch",
+    "solderingiron": "Soldering Iron", "weldingmask": "Welding Mask",
+    "hardhat": "Hard Hat", "safetyglasses": "Safety Glasses",
+    "gasmask": "Gas Mask", "skimask": "Ski Mask",
+    "nightvision": "Night Vision", "binoculars": "Binoculars",
+    "telescope": "Telescope", "microscope": "Microscope",
+    "stethoscope": "Stethoscope", "wheelchair": "Wheelchair",
+    "stretcher": "Stretcher", "firstaid": "First Aid",
+    "medkit": "Medkit", "pillbottle": "Pill Bottle",
+    "ashtray": "Ashtray", "cigarbox": "Cigar Box",
+    "cigarettepack": "Cigarette Pack", "matchbox": "Matchbox",
+    "lighter": "Lighter", "candleholder": "Candle Holder",
+    "chandelier": "Chandelier", "lampshade": "Lampshade",
+    "flowerpot": "Flowerpot", "plantpot": "Plant Pot",
+    "wateringcan": "Watering Can", "birdbath": "Birdbath",
+    "birdhouse": "Birdhouse", "doghouse": "Doghouse",
+    "dogbowl": "Dog Bowl", "fishtank": "Fish Tank",
+    "aquarium": "Aquarium", "palmtree": "Palm Tree",
+    "pinetree": "Pine Tree", "oaktree": "Oak Tree",
+    "christmas": "Christmas", "snowman": "Snowman",
+    "gravestone": "Gravestone", "tombstone": "Tombstone",
+    "headstone": "Headstone", "scarecrow": "Scarecrow",
+    "windmill": "Windmill", "watertower": "Water Tower",
+    "radiomast": "Radio Mast", "satellitedish": "Satellite Dish",
+    "solarpanel": "Solar Panel", "windturbine": "Wind Turbine",
+    "generator": "Generator", "transformer": "Transformer",
+    "compressor": "Compressor", "aircompressor": "Air Compressor",
+    "pressurewasher": "Pressure Washer", "vacuumcleaner": "Vacuum Cleaner",
+    "toaster": "Toaster", "microwave": "Microwave",
+    "blender": "Blender", "juicer": "Juicer",
+    "kettle": "Kettle", "teapot": "Teapot",
+    "fryingpan": "Frying Pan", "saucepan": "Saucepan",
+    "cookingpot": "Cooking Pot", "cuttingknife": "Cutting Knife",
+    "butcherknife": "Butcher Knife", "pocketknife": "Pocket Knife",
+    "switchblade": "Switchblade", "battleaxe": "Battle Axe",
+    "fireaxe": "Fire Axe", "pickaxe": "Pickaxe",
+    "crowbar": "Crowbar", "nightstick": "Nightstick",
+    "baseballbat": "Baseball Bat", "golfclub": "Golf Club",
+    "poolcue": "Pool Cue", "tennisracket": "Tennis Racket",
+    "basketball": "Basketball", "football": "Football",
+    "soccerball": "Soccer Ball", "baseball": "Baseball",
+    "golfball": "Golf Ball", "tennisball": "Tennis Ball",
+    "bowlingball": "Bowling Ball", "bowlingpin": "Bowling Pin",
+    "dumbell": "Dumbbell", "dumbbell": "Dumbbell",
+    "barbell": "Barbell", "kettlebell": "Kettlebell",
+    "treadmill": "Treadmill", "exercisebike": "Exercise Bike",
+    "punchbag": "Punching Bag", "yogamat": "Yoga Mat",
+    "lifejacket": "Life Jacket", "lifebuoy": "Lifebuoy",
+    "lifering": "Life Ring", "rowboat": "Rowboat",
+    "speedboat": "Speedboat", "sailboat": "Sailboat",
+    "lifeboat": "Lifeboat", "jetski": "Jet Ski",
+    "shipwreck": "Shipwreck", "cargoship": "Cargo Ship",
+    "airship": "Airship", "airplane": "Airplane",
+    "seaplane": "Seaplane", "biplane": "Biplane",
+    "helipad": "Helipad", "runway": "Runway",
+    "hangar": "Hangar", "controltower": "Control Tower",
+    "cockpit": "Cockpit", "fuselage": "Fuselage",
+    "propeller": "Propeller", "landinggear": "Landing Gear",
+    "ejectorseat": "Ejector Seat", "carseat": "Car Seat",
+    "carbattery": "Car Battery", "carengine": "Car Engine",
+    "cardoor": "Car Door", "carhood": "Car Hood",
+    "cartrunk": "Car Trunk", "carwheel": "Car Wheel",
+    "steeringwheel": "Steering Wheel", "gearbox": "Gearbox",
+    "spoiler": "Spoiler", "bumper": "Bumper",
+    "exhaust": "Exhaust", "muffler": "Muffler",
+    "licenseplate": "License Plate", "numberplate": "Number Plate",
+    "roadbarrier": "Road Barrier", "concretebarrier": "Concrete Barrier",
+    "plasticbarrier": "Plastic Barrier", "waterbarrier": "Water Barrier",
+    "chainlink": "Chainlink", "barbedwire": "Barbed Wire",
+    "razorwire": "Razor Wire", "electricfence": "Electric Fence",
+    "woodenfence": "Wooden Fence", "metalfence": "Metal Fence",
+    "stonewall": "Stone Wall", "brickwall": "Brick Wall",
+    "concretewall": "Concrete Wall", "glasswall": "Glass Wall",
+    "retainingwall": "Retaining Wall", "wallpaper": "Wallpaper",
+    "floorboards": "Floorboards", "carpet": "Carpet",
+    "doormat": "Doormat", "bathmat": "Bathmat",
+    "bathtub": "Bathtub", "showerhead": "Showerhead",
+    "showerdoor": "Shower Door", "showercurtain": "Shower Curtain",
+    "toiletpaper": "Toilet Paper", "toiletroll": "Toilet Roll",
+    "toiletbrush": "Toilet Brush", "soapdispenser": "Soap Dispenser",
+    "handdryer": "Hand Dryer", "papertowel": "Paper Towel",
+    "towelrack": "Towel Rack", "towelrail": "Towel Rail",
+    "laundrybasket": "Laundry Basket", "clothesrack": "Clothes Rack",
+    "coathanger": "Coat Hanger", "coatrack": "Coat Rack",
+    "shoerack": "Shoe Rack", "umbrellastand": "Umbrella Stand",
+    "bikerack": "Bike Rack", "gunrack": "Gun Rack",
+    "winerack": "Wine Rack", "spicerack": "Spice Rack",
+    "serverrack": "Server Rack", "mainframe": "Mainframe",
+    "harddrive": "Hard Drive", "flashdrive": "Flash Drive",
+    "usbdrive": "USB Drive", "memorycard": "Memory Card",
+    "graphicscard": "Graphics Card",
+    "powersupply": "Power Supply", "powercord": "Power Cord",
+    "extensioncord": "Extension Cord", "powerstrip": "Power Strip",
+    "walloutlet": "Wall Outlet", "lightswitch": "Light Switch",
+    "circuitbreaker": "Circuit Breaker", "controlpanel": "Control Panel",
+    "securitypanel": "Security Panel", "securitycamera": "Security Camera",
+    "cctv": "CCTV", "metaldetector": "Metal Detector",
+    "smokealarm": "Smoke Alarm", "firedetector": "Fire Detector",
+    "firealarm": "Fire Alarm", "sprinkler": "Sprinkler",
+    "handcuffs": "Handcuffs", "zipties": "Zip Ties",
+    "ducttape": "Duct Tape", "gaffertape": "Gaffer Tape",
+    "maskingtape": "Masking Tape", "cautiontape": "Caution Tape",
+    "policetape": "Police Tape", "crimescene": "Crime Scene",
+    "bodyoutline": "Body Outline", "evidence": "Evidence",
+    "assaultrifle": "Assault Rifle", "carbinerifle": "Carbine Rifle",
+    "sniperrifle": "Sniper Rifle", "marksmanrifle": "Marksman Rifle",
+    "bullpuprifle": "Bullpup Rifle", "heavyrifle": "Heavy Rifle",
+    "battlerifle": "Battle Rifle", "precisionrifle": "Precision Rifle",
+    "pumpshotgun": "Pump Shotgun", "sawnoff": "Sawed-Off Shotgun",
+    "assaultshotgun": "Assault Shotgun", "bullpupshotgun": "Bullpup Shotgun",
+    "heavyshotgun": "Heavy Shotgun", "doublebarrel": "Double Barrel Shotgun",
+    "combatmg": "Combat MG", "minigun": "Minigun",
+    "railgun": "Railgun", "stungun": "Stun Gun",
+    "flaregun": "Flare Gun", "nailgun": "Nail Gun",
+    "spraygun": "Spray Gun", "tattoogun": "Tattoo Gun",
+    "microsmg": "Micro SMG", "assaultsmg": "Assault SMG",
+    "compactsmg": "Compact SMG", "minismg": "Mini SMG",
+    "appistol": "AP Pistol", "combatpistol": "Combat Pistol",
+    "heavypistol": "Heavy Pistol", "vintagepistol": "Vintage Pistol",
+    "snspistol": "SNS Pistol", "ceramicpistol": "Ceramic Pistol",
+    "heavyrevolver": "Heavy Revolver", "revolver": "Revolver",
+    "grenadelauncher": "Grenade Launcher", "rocketlauncher": "Rocket Launcher",
+    "hominglauncher": "Homing Launcher", "compactgl": "Compact Grenade Launcher",
+    "compactml": "Compact Missile Launcher", "pipebomb": "Pipe Bomb",
+    "stickybomb": "Sticky Bomb", "proximitymine": "Proximity Mine",
+    "landmine": "Landmine", "antitankmine": "Anti-Tank Mine",
+    "teargas": "Tear Gas", "smokegrenade": "Smoke Grenade",
+    "fraggrenade": "Frag Grenade", "flashbang": "Flashbang",
+    "molotov": "Molotov", "brassknuckles": "Brass Knuckles",
+    "knuckle": "Knuckle Duster", "machete": "Machete",
+    "machette": "Machete", "hatchet": "Hatchet",
+    "stonehatchet": "Stone Hatchet", "battleaxe": "Battle Axe",
+    "crowbar": "Crowbar", "nightstick": "Nightstick",
+    "dagger": "Dagger",
+    "knife": "Knife", "bowieknife": "Bowie Knife",
+    "suppressor": "Suppressor", "silencer": "Silencer",
+    "foregrip": "Foregrip", "afgrip": "Foregrip",
+    "extendedclip": "Extended Clip", "drummag": "Drum Magazine",
+    "boxmag": "Box Magazine", "holographicsight": "Holographic Sight",
+    "thermalscope": "Thermal Scope", "nightvisionscope": "Night Vision Scope",
+    "luckywheel": "Lucky Wheel",
+    "chiptray": "Chip Tray", "pokerchips": "Poker Chips",
+    "3cardpoker": "3 Card Poker", "blackjack": "Blackjack",
+    "roulette": "Roulette", "clawmachine": "Claw Machine"
+}
+
+# 5. 安全词根拆分表（仅包含不易误伤普通单词的清晰词根）
+SAFE_SEGMENTS = sorted([
+    "coffee", "machine", "fruit", "bowl", "beer", "fridge", "camera", "drone",
+    "smoke", "bar", "stool", "wine", "glass", "shot", "champagne", "flute",
+    "table", "side", "dining", "chair", "easy", "office", "desk", "lamp",
+    "floor", "wall", "ceiling", "pendant", "spot", "work", "street", "tail",
+    "head", "flood", "neon", "sky", "flash", "search", "road", "cone",
+    "traffic", "trash", "bin", "waste", "recycle", "rubbish", "fire", "hydrant",
+    "extinguisher", "gas", "pump", "fuel", "vending", "slot", "arcade",
+    "washing", "sewing", "pinball", "phone", "post", "mail", "fuse",
+    "electric", "power", "junction", "tool", "chest", "ammo", "crate",
+    "wooden", "metal", "plastic", "weapon", "supply", "cargo", "picnic",
+    "pool", "poker", "roulette", "blackjack", "tennis", "hockey", "foosball",
+    "operating", "bedside", "console", "stand", "cabinet", "file", "filing",
+    "medicine", "display", "gun", "locker", "storage", "safe", "vault",
+    "door", "garage", "sliding", "revolving", "roller", "shutter", "security",
+    "cell", "elevator", "lift", "trap", "bunker", "hangar", "hanger",
+    "airlock", "water", "cooler", "bottle", "whiskey", "soda", "can",
+    "spray", "paint", "oil", "jerry", "cup", "paper", "ice", "bucket",
+    "mop", "cash", "pile", "stack", "roll", "trolley", "trolly", "gold",
+    "money", "bag", "duffel", "duffle", "gym", "sports", "golf", "shopping",
+    "body", "sleeping", "punching", "sand", "air", "brief", "case", "suit",
+    "guitar", "lap", "top", "screen", "flat", "green", "touch", "video",
+    "white", "black", "chalk", "clip", "cork", "pin", "notice", "dart",
+    "bill", "score", "surf", "skate", "snow", "boogie", "ironing", "cutting",
+    "chopping", "mother", "circuit", "switch", "dash", "foot",
+    "ward", "robe", "book", "shelf", "art", "blue", "print", "finger",
+    "key", "card", "swipe", "credit", "business", "playing", "pad", "note",
+    "sketch", "comic", "text", "scrap", "ear", "micro", "mega", "tele",
+    "pay", "smart", "walkie", "talkie", "boom", "juke", "turn", "loud",
+    "speaker", "radiator", "heater", "fan", "vent", "man", "hole", "drain",
+    "pipe", "exhaust", "escape", "stair", "hand", "rail", "guard", "crash",
+    "barrier", "block", "speed", "bump", "pole", "utility", "telegraph",
+    "flag", "sign", "stop", "light", "parking", "meter", "ticket", "register",
+    "cart", "truck", "pallet", "fork", "wheel", "barrow", "lawn", "mower",
+    "leaf", "blower", "chain", "saw", "band", "hack", "sledge", "hammer",
+    "jack", "screw", "driver", "drill", "impact", "angle", "grinder", "bench",
+    "blow", "torch", "welding", "mask", "hard", "hat", "safety", "glasses",
+    "ski", "night", "vision", "scope", "tank", "fish", "palm",
+    "pine", "oak", "tree", "grave", "stone", "tomb", "scare", "crow",
+    "wind", "mill", "tower", "radio", "mast", "satellite", "dish", "solar",
+    "panel", "turbine", "generator", "compressor", "washer", "vacuum",
+    "toaster", "wave", "blender", "juicer", "kettle", "pot", "pan", "knife",
+    "axe", "pick", "stick", "base", "ball", "club", "cue", "racket",
+    "basket", "soccer", "bowling", "bell", "mat", "life", "jacket", "ring",
+    "row", "boat", "ship", "wreck", "plane", "sea", "run", "way", "wing",
+    "seat", "car", "battery", "engine", "hood", "trunk", "steering", "gear",
+    "box", "bumper", "muffler", "license", "plate", "number", "concrete",
+    "link", "barbed", "wire", "razor", "fence", "brick", "carpet", "bath",
+    "tub", "shower", "brush", "soap", "dispenser", "dryer", "towel", "rack",
+    "laundry", "clothes", "coat", "shoe", "umbrella", "spice",
+    "server", "drive", "flash", "usb", "memory", "graphics", "cord", "strip",
+    "outlet", "breaker", "control", "detector", "alarm", "sprinkler",
+    "cuffs", "zip", "ties", "duct", "tape", "gaffer", "masking", "caution",
+    "police", "crime", "scene", "evidence", "assault", "rifle", "carbine",
+    "sniper", "marksman", "bullpup", "heavy", "battle", "precision", "pump",
+    "shotgun", "combat", "mini", "stun", "flare", "nail", "smg", "pistol",
+    "vintage", "revolver", "grenade", "launcher", "rocket", "homing", "bomb",
+    "mine", "tear", "frag", "dagger", "sword", "blade", "suppressor",
+    "silencer", "grip", "clip", "drum", "mag", "sight", "thermal", "lucky",
+    "chip", "tray", "claw", "house", "room", "hall", "lobby",
+    "kitchen", "bedroom", "bathroom", "restroom", "corridor", "tunnel",
+    "bridge", "ramp", "jump", "loop", "tube", "track", "gate", "arch",
+    "pillar", "column", "beam", "girder", "roof", "window", "mirror",
+    "curtain", "blind", "rug", "sofa", "couch", "bed", "pillow", "blanket",
+    "mattress", "cushion", "ottoman", "bench", "drawer",
+    "wardrobe", "dresser", "vanity", "sink", "faucet", "toilet", "urinal",
+    "vase", "flower", "plant", "bush", "fern", "cactus", "ivy", "grass",
+    "weed", "rock", "boulder", "pebble", "sand", "dirt", "mud", "snow",
+    "puddle", "pond", "fountain", "statue", "sculpture",
+    "bust", "trophy", "plaque", "medal", "award", "painting", "picture",
+    "photo", "poster", "frame", "clock", "watch", "necklace",
+    "bracelet", "diamond", "jewel", "crown", "purse", "wallet",
+    "backpack", "holster", "belt", "shirt", "pants", "jeans", "dress",
+    "skirt", "boot", "cap", "helmet", "goggles",
+    "jar", "mug", "dish",
+    "fork", "spoon", "ladle", "whisk", "spatula",
+    "bread", "burger", "pizza", "taco", "donut", "cake", "cookie", "candy",
+    "apple", "banana", "orange", "grape", "lemon", "lime", "pineapple",
+    "steak", "meat", "chicken", "egg", "milk", "tea",
+    "juice", "rum", "vodka", "tequila",
+    "cigar", "cigarette", "bong", "pill", "syringe", "bandage",
+    "crutch", "tablet", "computer", "monitor", "tv",
+    "remote", "controller", "cable", "plug",
+    "button", "lever", "gauge", "scanner", "radar",
+    "sonar", "beacon", "antenna", "robot", "turret", "missile",
+    "torpedo", "anchor", "buoy", "cylinder", "container", "trailer", "wagon", "crane",
+    "hoist", "winch", "pulley", "hook", "rope", "strap", "net",
+    "tarp", "sheet", "cloth", "rag", "sponge", "broom",
+    "shovel", "spade", "rake", "hoe", "wrench", "spanner",
+    "pliers", "scissors", "scalpel", "needle", "pen", "pencil",
+    "roller", "magazine", "newspaper", "map", "folder", "binder",
+    "envelope", "letter", "stamp", "coin", "silver"
+], key=len, reverse=True)
+
+
+def split_compound_word(word: str) -> str:
+    lw = word.lower()
+    if lw in COMPOUND_WORDS:
+        return COMPOUND_WORDS[lw]
+    if lw in PROTECTED_WORDS or len(lw) <= 5:
+        return word.capitalize()
+
+    for seg in SAFE_SEGMENTS:
+        if len(seg) < 3:
+            continue
+        if lw.startswith(seg) and len(lw) > len(seg):
+            rest = lw[len(seg):]
+            if rest in SAFE_SEGMENTS or rest in PROTECTED_WORDS:
+                return f"{seg.capitalize()} {rest.capitalize()}"
+        if lw.endswith(seg) and len(lw) > len(seg):
+            prefix = lw[:-len(seg)]
+            if prefix in SAFE_SEGMENTS or prefix in PROTECTED_WORDS:
+                return f"{prefix.capitalize()} {seg.capitalize()}"
+
+    return word.capitalize()
+
+
+def clean_and_translate(raw_line: str) -> str:
+    line = raw_line.strip()
+    if not line:
+        return ""
+    model_name = line.split("=")[0].strip() if "=" in line else line
+
+    exact_overrides = {
+        "prop_bench_01a": "Park Bench",
+        "my_custom_prop": "Custom Prop",
+    }
+    if model_name in exact_overrides:
+        return f"{model_name} = {exact_overrides[model_name]}"
+
+    cleaned = model_name.lower()
+
+    for _ in range(3):
+        changed = False
+        for p in PREFIXES:
+            if cleaned.startswith(p) and len(cleaned) > len(p):
+                cleaned = cleaned[len(p):]
+                changed = True
+                break
+        new_cleaned = re.sub(r'^(?:m\d{2,3}|ch\d+|dt\d+|bh\d+|kt\d+|po\d+|sc\d+|sm\d+|ss\d+|vb\d+|hw\d+|id\d+|v_\d+)_', '', cleaned)
+        if new_cleaned != cleaned and len(new_cleaned) > 1:
+            cleaned = new_cleaned
+            changed = True
+        if not changed:
+            break
+
+    suffix_patterns = [
+        r'_(?:slod\d*|lod\d*|dslod|col\d*|colopen|proxy|pxy|dummy|dmy|root\d*|skin\d*|frag|anim|mesh|ref|shad|shadow)$',
+        r'_(?:\d+[a-z]*|[a-z]\d+)$',
+        r'_(?:0l|0r|l1|l2|l3|r1|r2|r3|h1|h2|s1|s2|s3|p1|p2|cr\d*|tu|sf|wl|uv|ns|em|emi)$',
+    ]
+    for _ in range(4):
+        prev = cleaned
+        for pat in suffix_patterns:
+            candidate = re.sub(pat, '', cleaned)
+            if len(candidate) >= 2:
+                cleaned = candidate
+        if cleaned == prev:
+            break
+
+    cleaned = cleaned.strip('_')
+    tokens = [t for t in cleaned.split('_') if t]
+
+    if len(tokens) > 1 and tokens[-1] in {'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 's', 'm', 'p', 'w', 'x', 'y', 'z'}:
+        tokens.pop()
+    if len(tokens) > 1 and tokens[-1] in {'l', 'r'}:
+        prev_tok = tokens[-2]
+        if any(k in prev_tok for k in ['door', 'gate', 'window', 'win', 'elev', 'lift', 'shutter', 'blind', 'side', 'wing', 'mirror', 'tyre', 'wall', 'sign', 'chicane', 'pit']):
+            tokens[-1] = 'Left' if tokens[-1] == 'l' else 'Right'
+        else:
+            tokens.pop()
+
+    words = []
+    for idx, tok in enumerate(tokens):
+        tok_clean = re.sub(r'(?:0\d+[a-z]*|\d{2,}[a-z]*)$', '', tok)
+        if len(tok_clean) < 2:
+            tok_clean = tok
+        if tok_clean.isdigit():
+            continue
+
+        if tok_clean in ABBR_MAP:
+            words.append(ABBR_MAP[tok_clean])
+        elif tok_clean in {'s', 'm', 'l'}:
+            if tok_clean == 'l' and idx > 0 and any(k in tokens[idx - 1] for k in ['door', 'gate', 'elev', 'lift']):
+                words.append('Left')
+            elif tok_clean == 'l':
+                words.append('Large')
+            elif tok_clean == 'm' and idx > 0:
+                words.append('Medium')
+        elif tok_clean == 'r':
+            if idx > 0 and any(k in tokens[idx - 1] for k in ['door', 'gate', 'elev', 'lift', 'side', 'wing', 'wall', 'sign', 'tyre']):
+                words.append('Right')
+        elif tok_clean == 'off':
+            words.append('Off' if idx > 0 else 'Office')
+        else:
+            base = re.sub(r'\d+$', '', tok_clean)
+            if not base:
+                continue
+            if base in ABBR_MAP:
+                words.append(ABBR_MAP[base])
+            else:
+                words.append(split_compound_word(base))
+
+    dedup_words = []
+    for w in words:
+        for sub_w in w.split():
+            if not dedup_words or dedup_words[-1].lower() != sub_w.lower():
+                dedup_words.append(sub_w)
+
+    final_english = " ".join(dedup_words).strip()
+    if not final_english:
+        final_english = model_name.replace('_', ' ').title()
+
+    return f"{model_name} = {final_english}"
+
+
+def main():
+    input_file = "ObjectList.ini"
+    output_file = "objects_en_v3.txt"
+
+    if not os.path.exists(input_file):
+        print(f"未找到输入文件: {input_file}，请确保它与脚本在同一目录下。")
+        return
+
+    count = 0
+    with open(input_file, "r", encoding="utf-8") as fin, open(output_file, "w", encoding="utf-8") as fout:
+        for line in fin:
+            res = clean_and_translate(line)
+            if res:
+                fout.write(res + "\n")
+                count += 1
+
+    print(f"转换完成！共处理 {count} 条模型，已保存至 {output_file}")
+
+
+if __name__ == "__main__":
+    main()
