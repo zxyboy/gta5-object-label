@@ -742,7 +742,7 @@ SHORT_WORDS = {
     "bth": "Bathroom", "bdr": "Bedroom", "btn": "Button", "ofc": "Office",
     "adj": "Adjustable", "amb": "", "anim": "", "miss": "", "mdm": "Medium", "csr": "Counter",
     "test": "", "trukwreck": "Truck Wreck", "sunktyre": "Sunken Tyre", "frklft": "Forklift",
-    "cardpile": "Cardboard Pile", "rubweed": "Tumbleweed",
+    "cardpile": "Cardboard Pile", "rubweed": "Tumbleweed", "plasbot": "Plastic Bottle",
     "ciggy": "Cigarette", "amp": "Amplifier", "ammunation": "Ammu-Nation", "brolly": "Umbrella",
     "matress": "Mattress", "gendoor": "Door", "disptray": "Display Tray",
     "newtun": "Tunnel", "lngprop": "Lounge", "off": "Off", "deadlift": "Deadlift",
@@ -889,6 +889,8 @@ def fix_phrases(text: str) -> str:
         return "Rubbish Pile"
     if words == ["Rubbish", "Truck"]:
         return "Garbage Truck"
+    if len(words) > 1 and words[0] == "Litter" and words[1] != "Picker":
+        words = words[1:]
     if len(words) > 1 and words[0] == "Rubbish":
         rest = words[1:]
         if any(w.lower() in TRASH_WORDS for w in rest):
