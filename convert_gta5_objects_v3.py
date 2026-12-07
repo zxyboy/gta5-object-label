@@ -584,7 +584,14 @@ NOISE_WORDS = {
     "mp", "ld", "col", "det", "gen", "lod", "slod", "frag", "frg", "proxy",
     "dummy", "root", "dt", "ela", "wdn", "pq", "mn", "ao", "gua", "id1",
     "des", "nxg", "atr", "exc", "lnb", "knt", "jh", "dyn", "fb", "ca",
+    "mesh", "ych", "reh", "mph", "osp", "lgb", "lga", "sta", "mst", "rpt",
+    "hlw", "ele", "wdr", "loa", "prh", "amo", "dev", "pre", "ing",
 }
+
+LEADING_CODES = re.compile(
+    r"^(?:xs|xs3|sum|reh|hei|ba|vw|sf|tr|h4|gr|ex|exc|apa|bkr|imp|sm|xm|xm3|ch|lr|lr2|"
+    r"lts|lux|pil|stt|sr|ar|as|bh1|dt1|id1|kt1|sc1|ss1|vb|hw1|po1|cs\d*|ela|ng|des|db|lf)_"
+)
 
 # Glued or abbreviated tokens that the catalog left as one word.
 EXTRA_WORDS = {
@@ -725,6 +732,61 @@ DICT_WORDS = None
 
 KEEP_SHORT = {"tv", "mg", "id", "pc", "dj", "av", "mk"}
 ROMAN = {"ii": "II", "iii": "III", "iv": "IV"}
+ACRONYMS = {
+    "tv": "TV", "mg": "MG", "smg": "SMG", "id": "ID", "pc": "PC", "dj": "DJ",
+    "av": "AV", "atm": "ATM", "cctv": "CCTV", "fmj": "FMJ", "cia": "CIA",
+    "emp": "EMP", "led": "LED", "dvd": "DVD", "usb": "USB", "gps": "GPS",
+    "rpg": "RPG", "sns": "SNS", "bmd": "BMD", "fib": "FIB", "mk": "Mk",
+}
+SHORT_WORDS = {
+    "bth": "Bathroom", "bdr": "Bedroom", "btn": "Button", "ofc": "Office",
+    "adj": "Adjustable", "amb": "Ambient", "mdm": "Medium", "csr": "Counter",
+    "matress": "Mattress", "gendoor": "Door", "disptray": "Display Tray",
+    "newtun": "Tunnel", "lngprop": "Lounge", "off": "Off", "deadlift": "Deadlift",
+    "hdd": "Hard Drive", "ecg": "ECG Monitor", "cnc": "CNC Machine", "vcr": "VCR",
+    "advancedrifle": "Advanced Rifle", "cutscene": "",
+}
+LEVEL_WORDS = None
+
+
+def level_words() -> set:
+    path = "ObjectLabel.levels.txt"
+    words = set()
+    if not os.path.exists(path):
+        return words
+    with open(path, encoding="utf-8") as fin:
+        for line in fin:
+            if not line or line[0] == "#":
+                continue
+            word = line.split("\t", 1)[0].strip().lower()
+            if word:
+                words.add(word)
+    return words
+
+
+def split_glued(word: str):
+    """Split a glued token such as logpile into common words, fewest pieces first."""
+    global LEVEL_WORDS
+    if LEVEL_WORDS is None:
+        LEVEL_WORDS = level_words()
+    n = len(word)
+    if n < 6:
+        return None
+    best = [None] * (n + 1)
+    best[0] = []
+    for i in range(n):
+        if best[i] is None:
+            continue
+        for j in range(i + 3, n + 1):
+            part = word[i:j]
+            if part in LEVEL_WORDS:
+                cand = best[i] + [part]
+                if best[j] is None or len(cand) < len(best[j]):
+                    best[j] = cand
+    parts = best[n]
+    if not parts or len(parts) < 2 or len(parts) > 3:
+        return None
+    return " ".join(p.capitalize() for p in parts)
 
 
 def show_token(token: str) -> str:
@@ -733,8 +795,12 @@ def show_token(token: str) -> str:
     return token.capitalize()
 
 
-def translate_token(token: str) -> str:
-    """Turn one model-name piece into English, or return nothing for a code fragment."""
+def translate_token(token: str, raw: bool = True) -> str:
+    """Turn one model-name piece into English, or return nothing for a code fragment.
+
+    raw is False when the token is already English from an earlier pass, so it is
+    not split or dropped again.
+    """
     global DICT_WORDS
     if DICT_WORDS is None:
         DICT_WORDS = dictionary_words()
@@ -743,10 +809,16 @@ def translate_token(token: str) -> str:
         return ""
     if low in ROMAN:
         return ROMAN[low]
+    if low in ACRONYMS:
+        return ACRONYMS[low]
+    if low in SHORT_WORDS:
+        return SHORT_WORDS[low]
     if re.fullmatch(r"\d+x", low):
         return low
     if low in EXTRA_WORDS:
         return EXTRA_WORDS[low]
+    if raw and low in NOISE_WORDS:
+        return ""
     if low in ABBR_MAP:
         expanded = ABBR_MAP[low]
         return "" if expanded.lower() in NOISE_WORDS else expanded
@@ -765,11 +837,18 @@ def translate_token(token: str) -> str:
         return show_token(token)
     if len(low) > 4 and low[-1] in "abclm" and low[:-1] in DICT_WORDS:
         return low[:-1].capitalize()
+    if not raw:
+        return show_token(token)
+    glued = split_glued(low)
+    if glued:
+        return glued
+    if len(low) == 3:
+        return ""
     return split_compound_word(low)
 
 
 def polish_token(token: str) -> str:
-    return translate_token(token)
+    return translate_token(token, raw=False)
 
 
 def polish_english(text: str) -> str:
@@ -853,13 +932,18 @@ def clean_and_translate(raw_line: str) -> str:
 
     cleaned = model_name.lower()
 
-    for _ in range(3):
+    for _ in range(4):
         changed = False
         for p in PREFIXES:
             if cleaned.startswith(p) and len(cleaned) > len(p):
                 cleaned = cleaned[len(p):]
                 changed = True
                 break
+        if not changed:
+            stripped = LEADING_CODES.sub("", cleaned)
+            if stripped != cleaned and len(stripped) > 1:
+                cleaned = stripped
+                changed = True
         new_cleaned = re.sub(r'^(?:m\d{2,3}|ch\d+|dt\d+|bh\d+|kt\d+|po\d+|sc\d+|sm\d+|ss\d+|vb\d+|hw\d+|id\d+|v_\d+)_', '', cleaned)
         if new_cleaned != cleaned and len(new_cleaned) > 1:
             cleaned = new_cleaned
@@ -901,8 +985,8 @@ def clean_and_translate(raw_line: str) -> str:
         if tok_clean.isdigit():
             continue
 
-        if tok_clean == 'off' and idx > 0:
-            words.append('Off')
+        if tok_clean == 'off':
+            words.append('Off' if idx > 0 and idx == len(tokens) - 1 else 'Office')
             continue
         if tok_clean in {'l', 'r'} and idx > 0 and any(
             k in tokens[idx - 1] for k in ['door', 'gate', 'elev', 'lift', 'side', 'wing', 'wall', 'sign', 'tyre']
