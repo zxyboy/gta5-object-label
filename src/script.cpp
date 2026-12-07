@@ -10,6 +10,7 @@
 #include "dict.hpp"
 #include "names.hpp"
 #include "natives.hpp"
+#include "reload.hpp"
 #include "shv.hpp"
 
 #include <algorithm>
@@ -360,7 +361,9 @@ void DrawStatus(bool enabled) {
     primary += std::to_string(cfg.maxLabels);
     if (!cfg.showUnknown) primary += "   named only";
     const char* keys = "F7 hide  F8 filter  F9 model  F10 unk  -/= range  [/] count  E word  F5 close  F6 save";
-    draw::Status(primary, showKeys ? keys : "");
+    const std::string notice = reload::Notice();
+    if (!notice.empty()) draw::Status(primary, notice);
+    else draw::Status(primary, showKeys ? keys : "");
 }
 
 int CurrentPlayerPed() {
@@ -518,9 +521,11 @@ void ScriptMain() {
     fav::Load(directory);
     const int count = names::Load(directory);
     modlog::Write("ready, " + std::to_string(count) + " english names");
+    reload::Start(directory);
     g_boot = GetTickCount64();
     g_hint = g_boot;
     while (true) {
+        reload::Poll();
         Tick();
         shv::ScriptWait(0);
     }

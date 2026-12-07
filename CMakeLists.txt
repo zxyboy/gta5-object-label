@@ -32,6 +32,7 @@ if(WIN32)
         src/draw.cpp
         src/script.cpp
         src/gloss.cpp
+        src/reload.cpp
     )
     target_link_libraries(ObjectLabel PRIVATE objectlabel_core ole32 uuid user32 gdi32)
     if(MSVC)

@@ -48,7 +48,7 @@
 
 ## 补充名字
 
-内置名单来自 `gta-v-data`。载具、武器，以及资料里写了英文的行人，用那份英文。`ObjectList.ini` 里的物体只有模型名，模组按单词生成英文。哈希对不上时，再用 `objectslocations` 里的坐标，0.8 米内对上的就用那个模型的英文。仍然对不上的显示 `Unknown object` 和哈希。把模型名写进 `ObjectLabel.models.txt`，一行一个，重启游戏后就会认，并且盖过内置名字：
+内置名单来自 `gta-v-data`。载具、武器，以及资料里写了英文的行人，用那份英文。`ObjectList.ini` 里的物体只有模型名，模组按单词生成英文。哈希对不上时，再用 `objectslocations` 里的坐标，0.8 米内对上的就用那个模型的英文。仍然对不上的显示 `Unknown object` 和哈希。把模型名写进 `ObjectLabel.models.txt`，一行一个，保存后一两秒内就会认，并且盖过内置名字：
 
 ```
 prop_bench_01a = Park Bench
@@ -56,6 +56,17 @@ prop_my_prop
 ```
 
 等号右边是你想看到的英文。只有左边时，模组会把模型名拆成英文。它先用内置的整词，再用离线词典把粘在一起的单词切开，例如 `prop_fireescape` 会显示成 `Fire Escape`。游戏里写错的拼法也会换成正常英文，例如 `prop_turnstyle_01` 是 `Turnstile`，`prop_elecbox_17_cr` 是 `Electrical Box`。编号、`lod`、`tool` 这类标记会丢掉。这里写的一行会盖过自动生成的英文。
+
+## 不重启游戏更新文件
+
+游戏开着时，可以直接改插件目录里的这些文件并保存：
+
+- `ObjectLabel.models.txt`：模型名对应的英文
+- `ObjectLabel.dict.txt`、`ObjectLabel.levels.txt`：中文释义和单词等级
+- `ObjectLabel.ini`：设置
+- `ObjectLabel.favorites.csv`：收藏
+
+插件每秒检查一次文件的修改时间。文件停止变化约一秒后才读入，所以保存到一半不会被读进去。模型名和词典在后台线程读入，读完后在两帧之间整体换上，游戏不卡顿。换好后状态栏会显示几秒 `Reloaded ObjectLabel.models.txt`，`ObjectLabel.log` 里也会记一行。已经打开的单词窗口保持原样，下一次查词时才用新词典。
 
 ## 中文释义
 

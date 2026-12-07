@@ -8,6 +8,7 @@
 #include <cctype>
 #include <filesystem>
 #include <fstream>
+#include <memory>
 #include <string>
 #include <string_view>
 #include <unordered_map>
@@ -21,7 +22,25 @@ struct StoredName {
     std::string english;
 };
 
-std::unordered_map<unsigned int, StoredName> g_names;
+}  // namespace
+
+namespace names {
+
+struct Table {
+    std::unordered_map<unsigned int, StoredName> names;
+};
+
+}  // namespace names
+
+namespace {
+
+std::shared_ptr<const names::Table> g_table = std::make_shared<names::Table>();
+// Set for the duration of names::Build on the thread doing the build.
+thread_local names::Table* t_build = nullptr;
+thread_local const dict::Table* t_dict = nullptr;
+
+// Filled once before the first build and read-only afterwards, so background builds can share them.
+bool g_rulesReady = false;
 std::vector<std::pair<std::string, std::string>> g_prefixes;
 std::unordered_map<std::string, std::string> g_words;
 
@@ -154,9 +173,10 @@ bool NoiseToken(const std::string& token) {
 }
 
 bool UsableWord(const std::string& token) {
-    const Gloss gloss = dict::Lookup(token);
+    if (!t_dict) return false;
+    const Gloss gloss = dict::Lookup(*t_dict, token);
     if (!gloss.found) return false;
-    if (dict::HasLevels()) return !gloss.level.empty();
+    if (dict::HasLevels(*t_dict)) return !gloss.level.empty();
     return true;
 }
 
@@ -249,16 +269,17 @@ void Add(std::string spawn, std::string english) {
     spawn = Lower(Trim(std::move(spawn)));
     english = Trim(std::move(english));
     if (spawn.empty() || spawn.find(' ') != std::string::npos) return;
+    auto& names = t_build->names;
     const unsigned int hash = Joaat(spawn);
-    auto it = g_names.find(hash);
-    if (it != g_names.end() && it->second.spawn != spawn) {
+    auto it = names.find(hash);
+    if (it != names.end() && it->second.spawn != spawn) {
         modlog::Write("joaat collision: " + it->second.spawn + " / " + spawn);
         if (english.empty()) return;
     }
-    if (it != g_names.end() && english.empty()) return;
+    if (it != names.end() && english.empty()) return;
     if (english.empty()) english = MakeEnglish(spawn);
     if (english.empty()) return;
-    g_names[hash] = StoredName{std::move(spawn), std::move(english)};
+    names[hash] = StoredName{std::move(spawn), std::move(english)};
 }
 
 void AddList(const char* const* list, size_t count) {
@@ -533,10 +554,8 @@ int LoadExtraFile(const std::wstring& directory) {
             spawn = line.substr(0, eq);
             english = line.substr(eq + 1);
         }
-        const size_t before = g_names.size();
         Add(std::move(spawn), std::move(english));
-        if (g_names.size() != before) ++added;
-        else ++added;
+        ++added;
     }
     return added;
 }
@@ -591,11 +610,17 @@ namespace names {
 
 unsigned int Hash(std::string_view text) { return Joaat(text); }
 
-int Load(const std::wstring& directory) {
-    g_names.clear();
-    g_words.clear();
+void PrepareRules() {
+    if (g_rulesReady) return;
     BuildWords();
     BuildPrefixes();
+    g_rulesReady = true;
+}
+
+std::shared_ptr<const Table> Build(const std::wstring& directory, std::shared_ptr<const dict::Table> words) {
+    auto table = std::make_shared<Table>();
+    t_build = table.get();
+    t_dict = words.get();
     AddList(kProps, sizeof(kProps) / sizeof(kProps[0]));
     AddPairs(kPropEnglish, sizeof(kPropEnglish) / sizeof(kPropEnglish[0]));
     AddPairs(kVehicles, sizeof(kVehicles) / sizeof(kVehicles[0]));
@@ -603,15 +628,33 @@ int Load(const std::wstring& directory) {
     AddPairs(kDataNamed, sizeof(kDataNamed) / sizeof(kDataNamed[0]));
     AddList(kDataObjects, sizeof(kDataObjects) / sizeof(kDataObjects[0]));
     const int extra = LoadExtraFile(directory);
-    modlog::Write("loaded " + std::to_string(g_names.size()) + " names, file entries " +
-                std::to_string(extra));
-    return static_cast<int>(g_names.size());
+    t_build = nullptr;
+    t_dict = nullptr;
+    modlog::Write("loaded " + std::to_string(table->names.size()) + " names, file entries " +
+                  std::to_string(extra));
+    return table;
+}
+
+void Install(std::shared_ptr<const Table> table) {
+    if (table) g_table = std::move(table);
+}
+
+std::shared_ptr<const Table> Current() { return g_table; }
+
+int Size(const Table& table) { return static_cast<int>(table.names.size()); }
+
+int Load(const std::wstring& directory) {
+    PrepareRules();
+    auto table = Build(directory, dict::Current());
+    const int size = Size(*table);
+    Install(std::move(table));
+    return size;
 }
 
 ObjectName Resolve(unsigned int hash) {
     ObjectName result;
-    const auto it = g_names.find(hash);
-    if (it == g_names.end()) return result;
+    const auto it = g_table->names.find(hash);
+    if (it == g_table->names.end()) return result;
     if (IsLodName(it->second.spawn)) {
         result.skip = true;
         return result;

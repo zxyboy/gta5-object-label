@@ -171,6 +171,16 @@ void TestNames(const std::filesystem::path& dir) {
         }
         Expect(checked >= 11, "models file lines were parsed, count=" + std::to_string(checked));
     }
+
+    WriteFile(dir / "ObjectLabel.models.txt", "prop_bench_01a = Reloaded Bench\n");
+    auto rebuilt = names::Build(Wide(dir), dict::Current());
+    Expect(names::Resolve(names::Hash("prop_bench_01a")).title != "Reloaded Bench",
+           "a build is not visible before it is installed");
+    names::Install(rebuilt);
+    const ObjectName reloaded = names::Resolve(names::Hash("prop_bench_01a"));
+    Expect(reloaded.known && reloaded.title == "Reloaded Bench", "reloaded title, got " + reloaded.title);
+    const ObjectName stillAtm = names::Resolve(names::Hash("prop_atm_02"));
+    Expect(stillAtm.known && stillAtm.title == "ATM", "built-in names survive a reload, got " + stillAtm.title);
 }
 
 void TestDict(const std::filesystem::path& dir) {

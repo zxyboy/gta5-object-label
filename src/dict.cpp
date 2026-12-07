@@ -10,7 +10,6 @@
 #include <vector>
 
 namespace dict {
-namespace {
 
 struct Row {
     std::string pos;
@@ -23,12 +22,38 @@ struct Level {
     std::string level;
 };
 
-std::unordered_map<std::string, Row> g_rows;
-std::unordered_map<std::string, std::vector<Level>> g_levels;
-bool g_hasLevels = false;
+struct Table {
+    std::unordered_map<std::string, Row> rows;
+    std::unordered_map<std::string, std::vector<Level>> levels;
+    bool hasLevels = false;
+};
 
-std::string Lower(std::string text);
-std::string Field(const std::string& line, size_t& at);
+namespace {
+
+std::shared_ptr<const Table> g_table = std::make_shared<Table>();
+
+std::string Lower(std::string text) {
+    for (char& c : text) {
+        if (c >= 'A' && c <= 'Z') c = static_cast<char>(c + 32);
+    }
+    return text;
+}
+
+std::string Field(const std::string& line, size_t& pos) {
+    if (pos >= line.size()) return {};
+    const size_t tab = line.find('\t', pos);
+    const size_t end = tab == std::string::npos ? line.size() : tab;
+    std::string out = line.substr(pos, end - pos);
+    pos = tab == std::string::npos ? line.size() : tab + 1;
+    return out;
+}
+
+void StripBom(std::string& line) {
+    if (line.size() >= 3 && static_cast<unsigned char>(line[0]) == 0xEF &&
+        static_cast<unsigned char>(line[1]) == 0xBB && static_cast<unsigned char>(line[2]) == 0xBF) {
+        line.erase(0, 3);
+    }
+}
 
 int Rank(const std::string& level) {
     if (level == "A1") return 1;
@@ -40,9 +65,9 @@ int Rank(const std::string& level) {
     return 99;
 }
 
-std::string BestLevel(const std::string& word, const std::string& pos) {
-    const auto it = g_levels.find(word);
-    if (it == g_levels.end()) return {};
+std::string BestLevel(const Table& table, const std::string& word, const std::string& pos) {
+    const auto it = table.levels.find(word);
+    if (it == table.levels.end()) return {};
     std::string matched;
     std::string any;
     int matchedRank = 99;
@@ -62,7 +87,7 @@ std::string BestLevel(const std::string& word, const std::string& pos) {
     return any;
 }
 
-void LoadLevels(const std::wstring& directory) {
+void LoadLevels(const std::wstring& directory, Table& table) {
     std::filesystem::path path(directory);
     path /= L"ObjectLabel.levels.txt";
     std::ifstream in(path);
@@ -75,11 +100,7 @@ void LoadLevels(const std::wstring& directory) {
     while (std::getline(in, line)) {
         if (first) {
             first = false;
-            if (line.size() >= 3 && static_cast<unsigned char>(line[0]) == 0xEF &&
-                static_cast<unsigned char>(line[1]) == 0xBB &&
-                static_cast<unsigned char>(line[2]) == 0xBF) {
-                line.erase(0, 3);
-            }
+            StripBom(line);
         }
         if (!line.empty() && line.back() == '\r') line.pop_back();
         if (line.empty() || line[0] == '#') continue;
@@ -89,54 +110,30 @@ void LoadLevels(const std::wstring& directory) {
         row.pos = Field(line, at);
         row.level = Field(line, at);
         if (word.empty() || Rank(row.level) > 6) continue;
-        g_levels[word].push_back(std::move(row));
+        table.levels[word].push_back(std::move(row));
     }
-    modlog::Write("word levels " + std::to_string(g_levels.size()));
-}
-
-std::string Lower(std::string text) {
-    for (char& c : text) {
-        if (c >= 'A' && c <= 'Z') c = static_cast<char>(c + 32);
-    }
-    return text;
-}
-
-std::string Field(const std::string& line, size_t& pos) {
-    if (pos >= line.size()) return {};
-    const size_t tab = line.find('\t', pos);
-    const size_t end = tab == std::string::npos ? line.size() : tab;
-    std::string out = line.substr(pos, end - pos);
-    pos = tab == std::string::npos ? line.size() : tab + 1;
-    return out;
+    modlog::Write("word levels " + std::to_string(table.levels.size()));
 }
 
 }  // namespace
 
-bool HasLevels() { return g_hasLevels; }
-
-int Load(const std::wstring& directory) {
-    g_rows.clear();
-    g_levels.clear();
-    g_hasLevels = false;
-    LoadLevels(directory);
-    g_hasLevels = !g_levels.empty();
+std::shared_ptr<const Table> Build(const std::wstring& directory) {
+    auto table = std::make_shared<Table>();
+    LoadLevels(directory, *table);
+    table->hasLevels = !table->levels.empty();
     std::filesystem::path path(directory);
     path /= L"ObjectLabel.dict.txt";
     std::ifstream in(path);
     if (!in) {
         modlog::Write("no ObjectLabel.dict.txt");
-        return 0;
+        return table;
     }
     std::string line;
     bool first = true;
     while (std::getline(in, line)) {
         if (first) {
             first = false;
-            if (line.size() >= 3 && static_cast<unsigned char>(line[0]) == 0xEF &&
-                static_cast<unsigned char>(line[1]) == 0xBB &&
-                static_cast<unsigned char>(line[2]) == 0xBF) {
-                line.erase(0, 3);
-            }
+            StripBom(line);
         }
         if (!line.empty() && line.back() == '\r') line.pop_back();
         if (line.empty() || line[0] == '#') continue;
@@ -147,24 +144,45 @@ int Load(const std::wstring& directory) {
         row.phonetic = Field(line, at);
         row.chinese = Field(line, at);
         if (word.empty() || (row.chinese.empty() && row.phonetic.empty())) continue;
-        g_rows.emplace(std::move(word), std::move(row));
+        table->rows.emplace(std::move(word), std::move(row));
     }
-    modlog::Write("dictionary entries " + std::to_string(g_rows.size()));
-    return static_cast<int>(g_rows.size());
+    modlog::Write("dictionary entries " + std::to_string(table->rows.size()));
+    return table;
 }
 
-Gloss Lookup(const std::string& word) {
+void Install(std::shared_ptr<const Table> table) {
+    if (table) g_table = std::move(table);
+}
+
+std::shared_ptr<const Table> Current() { return g_table; }
+
+int Size(const Table& table) { return static_cast<int>(table.rows.size()); }
+
+int Load(const std::wstring& directory) {
+    auto table = Build(directory);
+    const int size = Size(*table);
+    Install(std::move(table));
+    return size;
+}
+
+bool HasLevels(const Table& table) { return table.hasLevels; }
+
+bool HasLevels() { return HasLevels(*g_table); }
+
+Gloss Lookup(const Table& table, const std::string& word) {
     Gloss gloss;
     gloss.word = Lower(word);
-    const auto it = g_rows.find(gloss.word);
-    if (it != g_rows.end()) {
+    const auto it = table.rows.find(gloss.word);
+    if (it != table.rows.end()) {
         gloss.found = true;
         gloss.pos = it->second.pos;
         gloss.phonetic = it->second.phonetic;
         gloss.chinese = it->second.chinese;
     }
-    gloss.level = BestLevel(gloss.word, gloss.pos);
+    gloss.level = BestLevel(table, gloss.word, gloss.pos);
     return gloss;
 }
+
+Gloss Lookup(const std::string& word) { return Lookup(*g_table, word); }
 
 }  // namespace dict
