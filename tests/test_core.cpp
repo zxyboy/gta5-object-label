@@ -1,4 +1,5 @@
 #include "config.hpp"
+#include "dict.hpp"
 #include "gap.hpp"
 #include "log.hpp"
 #include "names.hpp"
@@ -102,6 +103,19 @@ void TestNames(const std::filesystem::path& dir) {
     Expect(!nowhere.known, "empty sky stays unknown");
 }
 
+void TestDict(const std::filesystem::path& dir) {
+    WriteFile(dir / "ObjectLabel.dict.txt",
+              "# comment\n"
+              "bench\tn\t/bɛntʃ/\t长凳\n"
+              "dog\tn\t/dɒɡ/\t狗\n");
+    Expect(dict::Load(Wide(dir)) == 2, "dictionary loads two words");
+    const Gloss bench = dict::Lookup("Bench");
+    Expect(bench.found && bench.pos == "n" && bench.phonetic == "/bɛntʃ/" && bench.chinese == "长凳",
+           "bench gloss, got " + bench.pos + " " + bench.chinese);
+    const Gloss missing = dict::Lookup("zzzznotaword");
+    Expect(!missing.found, "unknown word stays missing");
+}
+
 void TestGap() {
     // Touching the face of a 1.6 m wide prop: origin is 0.8 m from the center plus the body radius.
     const float touching = SurfaceGap(1.10f, 0.0f, 0.0f, -0.80f, -0.40f, -0.50f, 0.80f, 0.40f, 0.50f);
@@ -145,6 +159,7 @@ int main() {
     const auto dir = MakeWorkspace();
     modlog::Open(Wide(dir));
     TestNames(dir);
+    TestDict(dir);
     TestGap();
     TestConfig(dir);
     if (g_failed != 0) {

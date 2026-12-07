@@ -10,6 +10,7 @@ add_library(objectlabel_core STATIC
     src/log.cpp
     src/config.cpp
     src/names.cpp
+    src/dict.cpp
 )
 target_include_directories(objectlabel_core PUBLIC src)
 set_target_properties(objectlabel_core PROPERTIES POSITION_INDEPENDENT_CODE ON)
@@ -29,8 +30,9 @@ if(WIN32)
         src/shv.cpp
         src/draw.cpp
         src/script.cpp
+        src/gloss.cpp
     )
-    target_link_libraries(ObjectLabel PRIVATE objectlabel_core)
+    target_link_libraries(ObjectLabel PRIVATE objectlabel_core ole32 uuid user32 gdi32)
     if(MSVC)
         target_compile_options(ObjectLabel PRIVATE /W4 /EHsc /utf-8)
         target_compile_definitions(ObjectLabel PRIVATE _CRT_SECURE_NO_WARNINGS UNICODE _UNICODE)
@@ -51,6 +53,9 @@ if(WIN32)
         COMMAND ${CMAKE_COMMAND} -E copy_if_different
             "${CMAKE_SOURCE_DIR}/ObjectLabel.models.txt"
             "$<TARGET_FILE_DIR:ObjectLabel>/ObjectLabel.models.txt"
+        COMMAND ${CMAKE_COMMAND} -E copy_if_different
+            "${CMAKE_SOURCE_DIR}/ObjectLabel.dict.txt"
+            "$<TARGET_FILE_DIR:ObjectLabel>/ObjectLabel.dict.txt"
     )
 endif()
 

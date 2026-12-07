@@ -3,8 +3,10 @@
 #include "config.hpp"
 #include "draw.hpp"
 #include "gap.hpp"
+#include "gloss.hpp"
 #include "log.hpp"
 #include "module.hpp"
+#include "dict.hpp"
 #include "names.hpp"
 #include "natives.hpp"
 #include "shv.hpp"
@@ -52,6 +54,17 @@ HoldKey g_keyPlus{VK_OEM_PLUS};
 HoldKey g_keyNumPlus{VK_ADD};
 HoldKey g_keyCountDown{VK_OEM_4};
 HoldKey g_keyCountUp{VK_OEM_6};
+HoldKey g_keyLookup{'E'};
+HoldKey g_keyLookupMouse{VK_XBUTTON1};
+
+std::string g_focusTitle;
+
+bool Pressed(HoldKey& key) {
+    const bool down = (GetAsyncKeyState(key.vk) & 0x8000) != 0;
+    const bool edge = down && !key.down;
+    key.down = down;
+    return edge;
+}
 
 ULONGLONG g_boot = 0;
 ULONGLONG g_hint = 0;
@@ -198,6 +211,10 @@ void ApplyInput() {
         changed = true;
         g_hint = GetTickCount64();
     }
+    if (Pressed(g_keyLookup) || Pressed(g_keyLookupMouse)) {
+        if (g_focusTitle.empty() || (gloss::Visible() && gloss::Title() == g_focusTitle)) gloss::Hide();
+        else gloss::Show(g_focusTitle);
+    }
     const int countDelta = HeldStep(g_keyCountUp) - HeldStep(g_keyCountDown);
     if (countDelta != 0) {
         cfg.maxLabels += countDelta;
@@ -329,7 +346,7 @@ void DrawStatus(bool enabled) {
     primary += "   show ";
     primary += std::to_string(cfg.maxLabels);
     if (!cfg.showUnknown) primary += "   named only";
-    const char* keys = "F7 hide   F8 filter   F9 model   F10 unknown   -/= distance   [/] count";
+    const char* keys = "F7 hide  F8 filter  F9 model  F10 unknown  -/= range  [/] count  E word";
     draw::Status(primary, showKeys ? keys : "");
 }
 
@@ -342,22 +359,26 @@ int CurrentPlayerPed() {
 void Tick() {
     if (nat::PlayerSwitchInProgress()) {
         ClearInput();
+        g_focusTitle.clear();
         return;
     }
     const int player = CurrentPlayerPed();
     const bool control = player != 0 && nat::PlayerControlOn(nat::PlayerId());
     if ((nat::PauseMenu() || nat::Cutscene()) && !control) {
         ClearInput();
+        g_focusTitle.clear();
         return;
     }
     ApplyInput();
     const Settings& cfg = config::Get();
     if (!cfg.enabled) {
+        g_focusTitle.clear();
         DrawStatus(false);
         return;
     }
 
     if (player == 0) {
+        g_focusTitle.clear();
         DrawStatus(true);
         return;
     }
@@ -369,6 +390,7 @@ void Tick() {
     const int vehicle = nat::VehiclePedIsIn(player);
     const ScrVec origin = nat::Coords(player);
     if (!std::isfinite(origin.x) || !std::isfinite(origin.y) || !std::isfinite(origin.z)) {
+        g_focusTitle.clear();
         DrawStatus(true);
         return;
     }
@@ -450,6 +472,7 @@ void Tick() {
         label.detail = DetailOf(shown[focus], cfg);
         draw::World(label);
     }
+    g_focusTitle = focus >= 0 ? shown[focus].title : std::string();
     DrawStatus(true);
 }
 
@@ -478,6 +501,7 @@ void ScriptMain() {
         modlog::Write(shv::LastError());
     }
     config::Load(directory);
+    dict::Load(directory);
     const int count = names::Load(directory);
     modlog::Write("ready, " + std::to_string(count) + " english names");
     g_boot = GetTickCount64();
