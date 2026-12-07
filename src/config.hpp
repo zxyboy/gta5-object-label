@@ -11,6 +11,8 @@ struct Settings {
     bool showModelId = false;
     bool showDistance = true;
     bool showUnknown = true;
+    // Hide anything a wall, terrain, or closed door stands between it and the camera.
+    bool lineOfSight = true;
 };
 
 namespace config {

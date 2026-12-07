@@ -19,6 +19,7 @@
 #include <cstdio>
 #include <cstring>
 #include <string>
+#include <unordered_map>
 #include <unordered_set>
 #include <vector>
 
@@ -28,6 +29,7 @@ std::atomic<int> g_toggle{0};
 std::atomic<int> g_filter{0};
 std::atomic<int> g_model{0};
 std::atomic<int> g_unknown{0};
+std::atomic<int> g_sightToggle{0};
 
 struct HoldKey {
     int vk;
@@ -81,6 +83,19 @@ int g_objects[4096];
 int g_vehicles[512];
 int g_peds[512];
 int g_pickups[256];
+
+struct Sight {
+    bool clear;
+    ULONGLONG at;
+};
+
+// Probe results are reused for a few frames so a crowded room costs a handful of rays per frame.
+std::unordered_map<int, Sight> g_sight;
+ScrVec g_cam{};
+int g_probesLeft = 0;
+ULONGLONG g_sightPrunedAt = 0;
+constexpr int kProbesPerFrame = 20;
+constexpr ULONGLONG kSightFresh = 250;
 
 struct Cand {
     float x;
@@ -181,6 +196,7 @@ void ClearInput() {
     g_filter.store(0);
     g_model.store(0);
     g_unknown.store(0);
+    g_sightToggle.store(0);
 }
 
 void ApplyInput() {
@@ -203,6 +219,12 @@ void ApplyInput() {
     }
     if (g_unknown.exchange(0)) {
         cfg.showUnknown = !cfg.showUnknown;
+        changed = true;
+        g_hint = GetTickCount64();
+    }
+    if (g_sightToggle.exchange(0)) {
+        cfg.lineOfSight = !cfg.lineOfSight;
+        g_sight.clear();
         changed = true;
         g_hint = GetTickCount64();
     }
@@ -258,6 +280,44 @@ std::string DetailOf(const Cand& cand, const Settings& cfg) {
     return detail;
 }
 
+// A ray that stops close to the point it aimed at has reached the object: props sit on the
+// floor, so the ground right under them is often what the ray touches first.
+bool Reaches(const nat::ProbeHit& hit, int entity, float x, float y, float z, float slack) {
+    if (!hit.hit || hit.entity == entity) return true;
+    const float dx = hit.x - x;
+    const float dy = hit.y - y;
+    const float dz = hit.z - z;
+    return dx * dx + dy * dy + dz * dz < slack * slack;
+}
+
+bool InSight(int entity, int player, const ScrVec& centre, const ScrVec& top, float slack) {
+    const ULONGLONG now = GetTickCount64();
+    const auto it = g_sight.find(entity);
+    if (it != g_sight.end() && now - it->second.at < kSightFresh) return it->second.clear;
+    if (g_probesLeft <= 0) return it != g_sight.end() && it->second.clear;
+    --g_probesLeft;
+    bool clear = Reaches(nat::Probe(g_cam.x, g_cam.y, g_cam.z, centre.x, centre.y, centre.z, player), entity,
+                         centre.x, centre.y, centre.z, slack);
+    if (!clear) {
+        clear = Reaches(nat::Probe(g_cam.x, g_cam.y, g_cam.z, top.x, top.y, top.z, player), entity, top.x,
+                        top.y, top.z, slack);
+    }
+    g_sight[entity] = Sight{clear, now};
+    return clear;
+}
+
+void BeginSight() {
+    g_cam = nat::CamCoord();
+    g_probesLeft = kProbesPerFrame;
+    const ULONGLONG now = GetTickCount64();
+    if (now - g_sightPrunedAt < 2000) return;
+    g_sightPrunedAt = now;
+    for (auto it = g_sight.begin(); it != g_sight.end();) {
+        if (now - it->second.at > 2000) it = g_sight.erase(it);
+        else ++it;
+    }
+}
+
 void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg, float px, float py,
               float pz, std::unordered_set<int>& seen, std::vector<Cand>& out) {
     if (entity == 0 || entity == player || (vehicle != 0 && entity == vehicle)) return;
@@ -310,6 +370,20 @@ void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg
     if (!nat::WorldToScreen(pos.x, pos.y, top, &sx, &sy)) return;
     if (sx < -0.02f || sx > 1.02f || sy < -0.02f || sy > 1.02f) return;
 
+    if (cfg.lineOfSight) {
+        ScrVec centre = pos;
+        centre.z += 0.3f;
+        float slack = 0.6f;
+        if (sized) {
+            centre = nat::OffsetInWorld(entity, (minimum.x + maximum.x) * 0.5f, (minimum.y + maximum.y) * 0.5f,
+                                        (minimum.z + maximum.z) * 0.5f);
+            slack = std::min(2.5f, std::max(0.6f, width * 0.5f));
+        }
+        ScrVec peak = pos;
+        peak.z = top - 0.12f;
+        if (!InSight(entity, player, centre, peak, slack)) return;
+    }
+
     if (!name.known) {
         if (kind == 2) name.title = "Unknown vehicle";
         else if (kind == 1) name.title = "Unknown person";
@@ -360,7 +434,8 @@ void DrawStatus(bool enabled) {
     primary += "   show ";
     primary += std::to_string(cfg.maxLabels);
     if (!cfg.showUnknown) primary += "   named only";
-    const char* keys = "F7 hide  F8 filter  F9 model  F10 unk  F11 reload  -/= range  [/] count  E word  F5 close  F6 save";
+    if (!cfg.lineOfSight) primary += "   through walls";
+    const char* keys = "F3 walls  F7 hide  F8 filter  F9 model  F10 unk  F11 reload  -/= range  [/] count  E word  F6 save";
     if (!notice.empty()) draw::Status(primary, notice);
     else draw::Status(primary, showKeys ? keys : "");
 }
@@ -409,6 +484,7 @@ void Tick() {
         DrawStatus(true);
         return;
     }
+    if (cfg.lineOfSight) BeginSight();
     std::vector<Cand> found;
     found.reserve(64);
     std::unordered_set<int> seen;
@@ -507,6 +583,7 @@ void OnKeyboard(DWORD key, WORD repeats, BYTE scanCode, BOOL isExtended, BOOL is
     else if (key == VK_F9) g_model.store(1);
     else if (key == VK_F10) g_unknown.store(1);
     else if (key == VK_F11) reload::Request();
+    else if (key == VK_F3) g_sightToggle.store(1);
 }
 
 void ScriptMain() {

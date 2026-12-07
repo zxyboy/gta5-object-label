@@ -56,6 +56,15 @@ constexpr unsigned long long kIsCutsceneActive = 0x991251AFC3981F84;
 constexpr unsigned long long kIsControlJustPressed = 0x580417101DDB492F;
 constexpr unsigned long long kIsDisabledControlJustPressed = 0x91AEF906BCA88877;
 constexpr unsigned long long kUsingKeyboard = 0xA571D46727E2B718;
+constexpr unsigned long long kGetFinalRenderedCamCoord = 0xA200EB1EE790F448;
+constexpr unsigned long long kGetOffsetInWorld = 0x1899F328B0E12848;
+constexpr unsigned long long kStartExpensiveLosProbe = 0x377906D8A31E5586;
+constexpr unsigned long long kGetShapeTestResult = 0x3D87450E15D98694;
+
+// Shape test flags: 1 map, 16 objects. Options 7 let glass, see-through and
+// non-colliding surfaces pass.
+constexpr int kProbeMapAndObjects = 1 | 16;
+constexpr int kProbeOptions = 7;
 
 template <typename T>
 void Push(T value) {
@@ -247,5 +256,36 @@ inline bool UsingKeyboard(int pad) { return Invoke<int>(kUsingKeyboard, pad) != 
 inline bool PauseMenu() { return Invoke<int>(kIsPauseMenuActive) != 0; }
 
 inline bool Cutscene() { return Invoke<int>(kIsCutsceneActive) != 0; }
+
+inline ScrVec CamCoord() { return Invoke<ScrVec>(kGetFinalRenderedCamCoord); }
+
+inline ScrVec OffsetInWorld(int entity, float x, float y, float z) {
+    return Invoke<ScrVec>(kGetOffsetInWorld, entity, x, y, z);
+}
+
+struct ProbeHit {
+    bool hit = false;
+    float x = 0.0f;
+    float y = 0.0f;
+    float z = 0.0f;
+    int entity = 0;
+};
+
+inline ProbeHit Probe(float x1, float y1, float z1, float x2, float y2, float z2, int ignore) {
+    const int handle = Invoke<int>(kStartExpensiveLosProbe, x1, y1, z1, x2, y2, z2, kProbeMapAndObjects,
+                                   ignore, kProbeOptions);
+    int hit = 0;
+    ScrVec end{};
+    ScrVec normal{};
+    int entity = 0;
+    Invoke<int>(kGetShapeTestResult, handle, &hit, &end, &normal, &entity);
+    ProbeHit out;
+    out.hit = hit != 0;
+    out.x = end.x;
+    out.y = end.y;
+    out.z = end.z;
+    out.entity = entity;
+    return out;
+}
 
 }  // namespace nat

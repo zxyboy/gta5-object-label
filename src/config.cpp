@@ -51,6 +51,7 @@ void Apply(Settings& settings, const std::string& key, const std::string& value)
     else if (key == "show_model_id") settings.showModelId = ParseBool(value, settings.showModelId);
     else if (key == "show_distance") settings.showDistance = ParseBool(value, settings.showDistance);
     else if (key == "show_unknown") settings.showUnknown = ParseBool(value, settings.showUnknown);
+    else if (key == "line_of_sight") settings.lineOfSight = ParseBool(value, settings.lineOfSight);
 }
 
 }  // namespace
@@ -91,8 +92,10 @@ void Save() {
     std::ofstream out(path, std::ios::out | std::ios::trunc);
     if (!out) return;
     out << "# ObjectLabel\n";
-    out << "# F7 toggle   F8 filter   F9 model id   F10 unknown   -/= distance   [/] count   E word   F5 close   F6 save\n";
+    out << "# F7 toggle   F8 filter   F9 model id   F10 unknown   F3 line of sight   F11 reload\n";
+    out << "# -/= distance   [/] count   E word   F5 close   F6 save\n";
     out << "# filter: 0 props, 1 props+vehicles, 2 everything, 3 vehicles\n";
+    out << "# line_of_sight: 1 only what the camera can see, 0 also through walls\n";
     out << "enabled=" << (g_settings.enabled ? 1 : 0) << "\n";
     out << "distance=" << g_settings.distance << "\n";
     out << "max_labels=" << g_settings.maxLabels << "\n";
@@ -100,6 +103,7 @@ void Save() {
     out << "show_model_id=" << (g_settings.showModelId ? 1 : 0) << "\n";
     out << "show_distance=" << (g_settings.showDistance ? 1 : 0) << "\n";
     out << "show_unknown=" << (g_settings.showUnknown ? 1 : 0) << "\n";
+    out << "line_of_sight=" << (g_settings.lineOfSight ? 1 : 0) << "\n";
 }
 
 }  // namespace config
