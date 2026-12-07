@@ -201,7 +201,7 @@ COMPOUND_WORDS = {
     "tablelamp": "Table Lamp", "walllamp": "Wall Lamp",
     "ceilinglamp": "Ceiling Lamp", "pendantlight": "Pendant Light",
     "spotlight": "Spotlight", "worklight": "Work Light",
-    "streetlight": "Streetlight", "walllight": "Wall Light",
+    "streetlight": "Street Light", "streetlights": "Street Light", "walllight": "Wall Light",
     "ceilinglight": "Ceiling Light", "taillight": "Taillight",
     "headlight": "Headlight", "floodlight": "Floodlight",
     "neonlight": "Neon Light", "skylight": "Skylight",
