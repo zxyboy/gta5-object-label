@@ -21,7 +21,7 @@
 ## 安装
 
 1. 安装和当前游戏版本匹配的 [Script Hook V](http://www.dev-c.com/gtav/scripthookv/)。
-2. 安装 Visual Studio 2022（含“使用 C++ 的桌面开发”）和 CMake。
+2. 安装 Visual Studio 2026 或 2022，勾选“使用 C++ 的桌面开发”。用 2026 时，CMake 要 4.2 或更新的版本。
 3. 双击 `build.bat`。
 4. 把下面三个文件复制到 GTA V 根目录，和 `ScriptHookV.asi` 放在一起：
    - `build\Release\ObjectLabel.asi`
