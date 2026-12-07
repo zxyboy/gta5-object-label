@@ -94,6 +94,12 @@ void TestNames(const std::filesystem::path& dir) {
 
     const ObjectName missing = names::Resolve(names::Hash("not_a_real_prop_zz"));
     Expect(!missing.known && !missing.skip, "unknown hash stays unknown");
+
+    const ObjectName placed = names::Nearby(-301.65726f, -829.5886f, 31.419765f);
+    Expect(placed.known && placed.title == "ATM", "placed atm, got " + placed.title);
+
+    const ObjectName nowhere = names::Nearby(0.0f, 0.0f, 5000.0f);
+    Expect(!nowhere.known, "empty sky stays unknown");
 }
 
 void TestGap() {

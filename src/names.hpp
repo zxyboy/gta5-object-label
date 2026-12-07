@@ -16,5 +16,6 @@ namespace names {
 unsigned int Hash(std::string_view text);
 int Load(const std::wstring& directory);
 ObjectName Resolve(unsigned int hash);
+ObjectName Nearby(float x, float y, float z);
 
 }  // namespace names

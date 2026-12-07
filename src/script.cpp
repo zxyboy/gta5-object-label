@@ -245,6 +245,10 @@ void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg
     ObjectName name = names::Resolve(model);
     if (name.skip) return;
     if (!name.known && kind == 2) FillVehicle(model, name);
+    if (!name.known) {
+        const ObjectName placed = names::Nearby(pos.x, pos.y, pos.z);
+        if (placed.known && !placed.skip) name = placed;
+    }
     if (!name.known && !cfg.showUnknown) return;
 
     ScrVec minimum{};

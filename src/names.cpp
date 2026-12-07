@@ -3,6 +3,7 @@
 #include "log.hpp"
 
 #include <algorithm>
+#include <cmath>
 #include <cctype>
 #include <filesystem>
 #include <fstream>
@@ -444,6 +445,45 @@ int LoadExtraFile(const std::wstring& directory) {
 #include "catalog_vehicles.inl"
 #include "catalog_peds.inl"
 #include "catalog_data.inl"
+#include "catalog_spots.inl"
+
+const SpotCell* FindCell(int key) {
+    const SpotCell* begin = kSpotCells;
+    const SpotCell* end = kSpotCells + sizeof(kSpotCells) / sizeof(kSpotCells[0]);
+    const SpotCell* it = std::lower_bound(begin, end, key, [](const SpotCell& cell, int want) {
+        return cell.key < want;
+    });
+    if (it == end || it->key != key) return nullptr;
+    return it;
+}
+
+bool FindPlacement(float x, float y, float z, const char*& model) {
+    const int ix = static_cast<int>(std::floor(x / 64.0f));
+    const int iy = static_cast<int>(std::floor(y / 64.0f));
+    float best = 0.64f;
+    int found = -1;
+    for (int ox = -1; ox <= 1; ++ox) {
+        for (int oy = -1; oy <= 1; ++oy) {
+            const int key = ((ix + ox + 512) << 16) | ((iy + oy + 512) & 0xFFFF);
+            const SpotCell* cell = FindCell(key);
+            if (!cell) continue;
+            const int last = cell->begin + cell->count;
+            for (int i = cell->begin; i < last; ++i) {
+                const float dx = kSpots[i].x - x;
+                const float dy = kSpots[i].y - y;
+                const float dz = kSpots[i].z - z;
+                const float dist2 = dx * dx + dy * dy + dz * dz;
+                if (dist2 < best) {
+                    best = dist2;
+                    found = static_cast<int>(kSpots[i].name);
+                }
+            }
+        }
+    }
+    if (found < 0 || found >= static_cast<int>(sizeof(kSpotNames) / sizeof(kSpotNames[0]))) return false;
+    model = kSpotNames[found];
+    return model != nullptr && model[0] != '\0';
+}
 
 }  // namespace
 
@@ -480,6 +520,12 @@ ObjectName Resolve(unsigned int hash) {
     result.title = it->second.english;
     result.model = it->second.spawn;
     return result;
+}
+
+ObjectName Nearby(float x, float y, float z) {
+    const char* model = nullptr;
+    if (!FindPlacement(x, y, z, model)) return {};
+    return Resolve(Hash(model));
 }
 
 }  // namespace names

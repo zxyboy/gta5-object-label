@@ -5,7 +5,7 @@
 struct Settings {
     bool enabled = true;
     float distance = 8.0f;
-    int maxLabels = 6;
+    int maxLabels = 20;
     // 0 props, 1 props and vehicles, 2 everything, 3 vehicles only
     int filter = 0;
     bool showModelId = false;
