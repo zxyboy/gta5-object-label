@@ -12,7 +12,8 @@ std::string Clean(std::string text) {
     for (char& c : text) {
         if (c == '~') c = '-';
     }
-    if (text.size() > 90) text.resize(90);
+    // One text component holds at most 99 characters.
+    if (text.size() > 98) text.resize(98);
     return text;
 }
 

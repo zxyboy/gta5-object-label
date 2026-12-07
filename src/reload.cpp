@@ -8,6 +8,7 @@
 
 #include <windows.h>
 
+#include <atomic>
 #include <filesystem>
 #include <memory>
 #include <mutex>
@@ -19,37 +20,21 @@ namespace {
 
 using Stamp = std::filesystem::file_time_type;
 
-struct Watch {
-    const wchar_t* file;
-    Stamp loaded{};
-    Stamp seen{};
-};
-
-enum : int { kIni, kFavorites, kLevels, kDict, kModels, kCount };
-
-Watch g_watch[kCount] = {
-    {L"ObjectLabel.ini"},
-    {L"ObjectLabel.favorites.csv"},
-    {L"ObjectLabel.levels.txt"},
-    {L"ObjectLabel.dict.txt"},
-    {L"ObjectLabel.models.txt"},
-};
-
 std::wstring g_dir;
-ULONGLONG g_nextCheck = 0;
+std::atomic<bool> g_requested{false};
+Stamp g_levelsLoaded{};
+Stamp g_dictLoaded{};
 
 struct Job {
     std::wstring dir;
     bool rebuildDict = false;
     std::shared_ptr<const dict::Table> words;
-    std::string what;
 };
 
 struct Result {
     std::shared_ptr<const dict::Table> words;
     std::shared_ptr<const names::Table> names;
     bool dictChanged = false;
-    std::string what;
 };
 
 std::mutex g_mu;
@@ -65,16 +50,14 @@ Stamp StampOf(const wchar_t* file) {
     return ec ? Stamp{} : stamp;
 }
 
-std::string Narrow(const wchar_t* text) {
-    std::string out;
-    for (; *text; ++text) out.push_back(static_cast<char>(*text));
-    return out;
+void Say(const std::string& text) {
+    g_notice = text;
+    g_noticeUntil = GetTickCount64() + 4000;
 }
 
 DWORD WINAPI Worker(LPVOID param) {
     std::unique_ptr<Job> job(static_cast<Job*>(param));
     auto result = std::make_unique<Result>();
-    result->what = job->what;
     result->dictChanged = job->rebuildDict;
     result->words = job->rebuildDict ? dict::Build(job->dir) : job->words;
     result->names = names::Build(job->dir, result->words);
@@ -83,23 +66,6 @@ DWORD WINAPI Worker(LPVOID param) {
     g_busy = false;
     return 0;
 }
-
-// A file counts as changed once its time differs from the loaded one and has held
-// still for one check, so a save that is still being written is not read half-done.
-bool Settled(Watch& watch) {
-    const Stamp now = StampOf(watch.file);
-    if (now == watch.loaded) {
-        watch.seen = now;
-        return false;
-    }
-    if (now != watch.seen) {
-        watch.seen = now;
-        return false;
-    }
-    return true;
-}
-
-void Accept(Watch& watch) { watch.loaded = watch.seen; }
 
 struct Old {
     std::shared_ptr<const dict::Table> words;
@@ -134,63 +100,34 @@ void InstallReady() {
         dict::Install(result->words);
     }
     const int count = names::Size(*result->names);
+    const int words = dict::Size(*dict::Current());
     names::Install(result->names);
-    const std::string what = result->what;
     result.reset();
     ReleaseLater(std::move(old));
-    modlog::Write("reloaded " + what + ", " + std::to_string(count) + " english names");
-    g_notice = "Reloaded " + what;
-    g_noticeUntil = GetTickCount64() + 4000;
+    modlog::Write("reloaded, " + std::to_string(count) + " english names, " + std::to_string(words) +
+                  " dictionary entries");
+    Say("Reloaded  " + std::to_string(count) + " names  " + std::to_string(words) + " words");
 }
 
-}  // namespace
-
-void Start(const std::wstring& directory) {
-    g_dir = directory;
-    for (Watch& watch : g_watch) {
-        watch.loaded = StampOf(watch.file);
-        watch.seen = watch.loaded;
-    }
-    g_nextCheck = GetTickCount64() + 1000;
-}
-
-void Poll() {
-    InstallReady();
-    const ULONGLONG now = GetTickCount64();
-    if (g_dir.empty() || now < g_nextCheck) return;
-    g_nextCheck = now + 1000;
-
-    if (Settled(g_watch[kIni])) {
-        Accept(g_watch[kIni]);
-        config::Load(g_dir);
-        modlog::Write("reloaded ObjectLabel.ini");
-    }
-    if (Settled(g_watch[kFavorites])) {
-        Accept(g_watch[kFavorites]);
-        fav::Load(g_dir);
-    }
-
+void StartReload() {
     {
         std::lock_guard<std::mutex> lock(g_mu);
         if (g_busy || g_ready) return;
     }
-    const bool levels = Settled(g_watch[kLevels]);
-    const bool words = Settled(g_watch[kDict]);
-    const bool models = Settled(g_watch[kModels]);
-    if (!levels && !words && !models) return;
+    config::Load(g_dir);
+    fav::Load(g_dir);
 
+    const Stamp levels = StampOf(L"ObjectLabel.levels.txt");
+    const Stamp words = StampOf(L"ObjectLabel.dict.txt");
     auto job = std::make_unique<Job>();
     job->dir = g_dir;
-    job->rebuildDict = levels || words;
+    // The dictionary is the slow part, so it is only reread when one of its files changed.
+    job->rebuildDict = levels != g_levelsLoaded || words != g_dictLoaded;
     job->words = dict::Current();
-    for (int i : {kLevels, kDict, kModels}) {
-        const bool changed = (i == kLevels && levels) || (i == kDict && words) || (i == kModels && models);
-        if (!changed) continue;
-        Accept(g_watch[i]);
-        if (!job->what.empty()) job->what += ", ";
-        job->what += Narrow(g_watch[i].file);
-    }
-    modlog::Write("reloading " + job->what);
+    g_levelsLoaded = levels;
+    g_dictLoaded = words;
+    modlog::Write(job->rebuildDict ? "reloading models and dictionary" : "reloading models");
+
     {
         std::lock_guard<std::mutex> lock(g_mu);
         g_busy = true;
@@ -202,9 +139,26 @@ void Poll() {
         std::lock_guard<std::mutex> lock(g_mu);
         g_busy = false;
         modlog::Write("reload thread failed");
+        Say("Reload failed");
         return;
     }
     CloseHandle(thread);
+    Say("Reloading...");
+}
+
+}  // namespace
+
+void Start(const std::wstring& directory) {
+    g_dir = directory;
+    g_levelsLoaded = StampOf(L"ObjectLabel.levels.txt");
+    g_dictLoaded = StampOf(L"ObjectLabel.dict.txt");
+}
+
+void Request() { g_requested.store(true); }
+
+void Poll() {
+    InstallReady();
+    if (g_requested.exchange(false) && !g_dir.empty()) StartReload();
 }
 
 std::string Notice() {

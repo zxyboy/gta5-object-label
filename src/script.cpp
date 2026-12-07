@@ -346,10 +346,10 @@ void ScanPool(int* handles, int count, int kind, int player, int vehicle, const 
 void DrawStatus(bool enabled) {
     const ULONGLONG now = GetTickCount64();
     const bool showKeys = (g_boot != 0 && now - g_boot < 7000) || (g_hint != 0 && now - g_hint < 7000);
+    const std::string notice = reload::Notice();
     if (!enabled) {
-        if (showKeys) {
-            draw::Status("F7    show English names on nearby objects", "");
-        }
+        if (!notice.empty()) draw::Status(notice, "");
+        else if (showKeys) draw::Status("F7    show English names on nearby objects", "");
         return;
     }
     const Settings& cfg = config::Get();
@@ -360,8 +360,7 @@ void DrawStatus(bool enabled) {
     primary += "   show ";
     primary += std::to_string(cfg.maxLabels);
     if (!cfg.showUnknown) primary += "   named only";
-    const char* keys = "F7 hide  F8 filter  F9 model  F10 unk  -/= range  [/] count  E word  F5 close  F6 save";
-    const std::string notice = reload::Notice();
+    const char* keys = "F7 hide  F8 filter  F9 model  F10 unk  F11 reload  -/= range  [/] count  E word  F5 close  F6 save";
     if (!notice.empty()) draw::Status(primary, notice);
     else draw::Status(primary, showKeys ? keys : "");
 }
@@ -507,6 +506,7 @@ void OnKeyboard(DWORD key, WORD repeats, BYTE scanCode, BOOL isExtended, BOOL is
     else if (key == VK_F8) g_filter.store(1);
     else if (key == VK_F9) g_model.store(1);
     else if (key == VK_F10) g_unknown.store(1);
+    else if (key == VK_F11) reload::Request();
 }
 
 void ScriptMain() {
