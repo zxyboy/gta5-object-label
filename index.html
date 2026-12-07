@@ -184,7 +184,7 @@
       <div class="controls">
         <button type="button" id="toggle" aria-pressed="true">F7 显示中</button>
         <button type="button" id="filter">F8 物体</button>
-        <button type="button" id="model" aria-pressed="true">F9 模型名</button>
+        <button type="button" id="model" aria-pressed="false">F9 模型名</button>
         <button type="button" id="near">- 更近</button>
         <button type="button" id="far">= 更远</button>
       </div>
@@ -206,7 +206,7 @@
     const modelBtn = document.getElementById("model");
     const props = [...street.querySelectorAll(".prop")];
     const filters = ["物体", "物体+载具", "全部", "仅载具"];
-    const state = { x: 31, y: 72, range: 8, on: true, model: true, filter: 0, keys: true };
+    const state = { x: 31, y: 72, range: 8, on: true, model: false, filter: 0, keys: true };
 
     function pct(el, axis) {
       const raw = axis === "x" ? el.style.left : el.style.top;

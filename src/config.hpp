@@ -8,7 +8,7 @@ struct Settings {
     int maxLabels = 6;
     // 0 props, 1 props and vehicles, 2 everything, 3 vehicles only
     int filter = 0;
-    bool showModelId = true;
+    bool showModelId = false;
     bool showDistance = true;
     bool showUnknown = true;
 };
