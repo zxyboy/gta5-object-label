@@ -36,10 +36,10 @@ bool ParseBool(const std::string& value, bool fallback) {
 }
 
 void Clamp(Settings& settings) {
-    if (settings.distance < 2.0f) settings.distance = 2.0f;
+    if (settings.distance < 1.0f) settings.distance = 1.0f;
     if (settings.distance > 40.0f) settings.distance = 40.0f;
     if (settings.maxLabels < 1) settings.maxLabels = 1;
-    if (settings.maxLabels > 12) settings.maxLabels = 12;
+    if (settings.maxLabels > 30) settings.maxLabels = 30;
     if (settings.filter < 0 || settings.filter > 3) settings.filter = 0;
 }
 
@@ -91,7 +91,7 @@ void Save() {
     std::ofstream out(path, std::ios::out | std::ios::trunc);
     if (!out) return;
     out << "# ObjectLabel\n";
-    out << "# F7 toggle   F8 filter   F9 model id   F10 unknown   -/= distance\n";
+    out << "# F7 toggle   F8 filter   F9 model id   F10 unknown   -/= distance   [/] count\n";
     out << "# filter: 0 props, 1 props+vehicles, 2 everything, 3 vehicles\n";
     out << "enabled=" << (g_settings.enabled ? 1 : 0) << "\n";
     out << "distance=" << g_settings.distance << "\n";

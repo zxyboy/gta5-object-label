@@ -33,6 +33,7 @@ constexpr unsigned long long kGetVehiclePedIsIn = 0x9A9112A0FE9A4713;
 constexpr unsigned long long kGetDisplayNameFromVehicleModel = 0xB215AAC32D25D019;
 constexpr unsigned long long kGetLabelText = 0x7B5280EBA9840C72;
 constexpr unsigned long long kGetModelDimensions = 0x03E8D3D5F549087A;
+constexpr unsigned long long kOffsetFromWorld = 0x2274BC1C4885E333;
 constexpr unsigned long long kGetScreenCoord = 0x34E82F05DF2974F5;
 constexpr unsigned long long kDrawRect = 0x3A618A217E5154F0;
 constexpr unsigned long long kBeginText = 0x25FBB336DF1804CB;
@@ -179,6 +180,10 @@ inline const char* LabelText(const char* key) {
 
 inline void ModelDimensions(unsigned int model, ScrVec* minimum, ScrVec* maximum) {
     Invoke<int>(kGetModelDimensions, model, minimum, maximum);
+}
+
+inline ScrVec OffsetFromWorld(int entity, float x, float y, float z) {
+    return Invoke<ScrVec>(kOffsetFromWorld, entity, x, y, z);
 }
 
 inline bool WorldToScreen(float x, float y, float z, float* sx, float* sy) {

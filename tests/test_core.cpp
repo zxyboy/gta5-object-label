@@ -1,4 +1,5 @@
 #include "config.hpp"
+#include "gap.hpp"
 #include "log.hpp"
 #include "names.hpp"
 
@@ -95,6 +96,16 @@ void TestNames(const std::filesystem::path& dir) {
     Expect(!missing.known && !missing.skip, "unknown hash stays unknown");
 }
 
+void TestGap() {
+    // Touching the face of a 1.6 m wide prop: origin is 0.8 m from the center plus the body radius.
+    const float touching = SurfaceGap(1.10f, 0.0f, 0.0f, -0.80f, -0.40f, -0.50f, 0.80f, 0.40f, 0.50f);
+    Expect(touching == 0.0f, "contact distance is 0, got " + std::to_string(touching));
+
+    // Same prop, standing 1 m clear of the surface. Old center distance would read about 2.1 m.
+    const float clear = SurfaceGap(2.10f, 0.0f, 0.0f, -0.80f, -0.40f, -0.50f, 0.80f, 0.40f, 0.50f);
+    Expect(clear > 0.95f && clear < 1.05f, "one meter of clearance, got " + std::to_string(clear));
+}
+
 void TestConfig(const std::filesystem::path& dir) {
     WriteFile(dir / "ObjectLabel.ini",
               "enabled=no\n"
@@ -108,8 +119,8 @@ void TestConfig(const std::filesystem::path& dir) {
     config::Load(Wide(dir));
     const Settings& settings = config::Get();
     Expect(!settings.enabled, "enabled parses no");
-    Expect(settings.distance == 2.0f, "distance clamps to 2");
-    Expect(settings.maxLabels == 12, "max labels clamps to 12");
+    Expect(settings.distance == 1.0f, "distance clamps to 1");
+    Expect(settings.maxLabels == 30, "max labels clamps to 30");
     Expect(settings.filter == 0, "bad filter falls back to props");
     Expect(!settings.showModelId && !settings.showDistance && !settings.showUnknown,
            "bool flags parse off");
@@ -128,6 +139,7 @@ int main() {
     const auto dir = MakeWorkspace();
     modlog::Open(Wide(dir));
     TestNames(dir);
+    TestGap();
     TestConfig(dir);
     if (g_failed != 0) {
         std::cerr << g_failed << " check(s) failed\n";

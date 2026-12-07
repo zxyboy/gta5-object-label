@@ -2,6 +2,7 @@
 
 #include "config.hpp"
 #include "draw.hpp"
+#include "gap.hpp"
 #include "log.hpp"
 #include "module.hpp"
 #include "names.hpp"
@@ -23,7 +24,34 @@ std::atomic<int> g_toggle{0};
 std::atomic<int> g_filter{0};
 std::atomic<int> g_model{0};
 std::atomic<int> g_unknown{0};
-std::atomic<int> g_distance{0};
+
+struct HoldKey {
+    int vk;
+    bool down = false;
+    ULONGLONG next = 0;
+};
+
+int HeldStep(HoldKey& key) {
+    const bool down = (GetAsyncKeyState(key.vk) & 0x8000) != 0;
+    const ULONGLONG now = GetTickCount64();
+    int step = 0;
+    if (down && !key.down) {
+        step = 1;
+        key.next = now + 350;
+    } else if (down && now >= key.next) {
+        step = 1;
+        key.next = now + 70;
+    }
+    key.down = down;
+    return step;
+}
+
+HoldKey g_keyMinus{VK_OEM_MINUS};
+HoldKey g_keyNumMinus{VK_SUBTRACT};
+HoldKey g_keyPlus{VK_OEM_PLUS};
+HoldKey g_keyNumPlus{VK_ADD};
+HoldKey g_keyCountDown{VK_OEM_4};
+HoldKey g_keyCountUp{VK_OEM_6};
 
 ULONGLONG g_boot = 0;
 ULONGLONG g_hint = 0;
@@ -134,7 +162,6 @@ void ClearInput() {
     g_filter.store(0);
     g_model.store(0);
     g_unknown.store(0);
-    g_distance.store(0);
 }
 
 void ApplyInput() {
@@ -160,11 +187,20 @@ void ApplyInput() {
         changed = true;
         g_hint = GetTickCount64();
     }
-    const int delta = g_distance.exchange(0);
-    if (delta != 0) {
-        cfg.distance += static_cast<float>(delta);
-        if (cfg.distance < 2.0f) cfg.distance = 2.0f;
+    const int distanceDelta = HeldStep(g_keyPlus) + HeldStep(g_keyNumPlus) - HeldStep(g_keyMinus) -
+                              HeldStep(g_keyNumMinus);
+    if (distanceDelta != 0) {
+        cfg.distance += static_cast<float>(distanceDelta);
+        if (cfg.distance < 1.0f) cfg.distance = 1.0f;
         if (cfg.distance > 40.0f) cfg.distance = 40.0f;
+        changed = true;
+        g_hint = GetTickCount64();
+    }
+    const int countDelta = HeldStep(g_keyCountUp) - HeldStep(g_keyCountDown);
+    if (countDelta != 0) {
+        cfg.maxLabels += countDelta;
+        if (cfg.maxLabels < 1) cfg.maxLabels = 1;
+        if (cfg.maxLabels > 30) cfg.maxLabels = 30;
         changed = true;
         g_hint = GetTickCount64();
     }
@@ -200,7 +236,8 @@ void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg
     const float dy = pos.y - py;
     const float dz = pos.z - pz;
     const float dist2 = dx * dx + dy * dy + dz * dz;
-    if (dist2 > cfg.distance * cfg.distance || dist2 < 0.04f) return;
+    const float reach = cfg.distance + 20.0f;
+    if (dist2 > reach * reach) return;
     if (!nat::Visible(entity) || nat::AttachedTo(entity, player)) return;
     if (kind == 1 && (nat::PedIsPlayer(entity) || nat::PedInVehicle(entity))) return;
 
@@ -219,6 +256,15 @@ void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg
                        width < 80.0f;
     if (sized && (height > 45.0f || width > 40.0f)) return;
     if (sized && !name.known && height < 0.28f && width < 0.28f) return;
+
+    float gap = std::sqrt(dist2);
+    if (sized) {
+        const ScrVec local = nat::OffsetFromWorld(entity, px, py, pz);
+        gap = SurfaceGap(local.x, local.y, local.z, minimum.x, minimum.y, minimum.z, maximum.x,
+                          maximum.y, maximum.z);
+    }
+    if (gap < 0.08f) gap = 0.0f;
+    if (gap > cfg.distance) return;
 
     float top = pos.z + 0.85f;
     if (sized) top = pos.z + std::max(minimum.z, maximum.z) + 0.12f;
@@ -241,7 +287,7 @@ void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg
     Cand cand;
     cand.x = sx;
     cand.y = sy;
-    cand.dist = std::sqrt(dist2);
+    cand.dist = gap;
     const float ox = sx - 0.5f;
     const float oy = sy - 0.5f;
     cand.screen = ox * ox + oy * oy;
@@ -274,8 +320,10 @@ void DrawStatus(bool enabled) {
     primary += FilterName(cfg.filter);
     primary += "   ";
     primary += Meters(cfg.distance);
+    primary += "   show ";
+    primary += std::to_string(cfg.maxLabels);
     if (!cfg.showUnknown) primary += "   named only";
-    const char* keys = "F7 hide    F8 filter    F9 model id    F10 unknown    -/= distance";
+    const char* keys = "F7 hide   F8 filter   F9 model   F10 unknown   -/= distance   [/] count";
     draw::Status(primary, showKeys ? keys : "");
 }
 
@@ -390,17 +438,6 @@ void OnKeyboard(DWORD key, WORD repeats, BYTE scanCode, BOOL isExtended, BOOL is
     (void)isWithAlt;
     const bool down = isUpNow == FALSE;
     const bool edge = down && wasDownBefore == FALSE;
-    const bool repeat = down && wasDownBefore == TRUE;
-    if (!edge && !repeat) return;
-
-    if (key == VK_OEM_MINUS || key == VK_SUBTRACT || key == VK_OEM_4) {
-        g_distance.fetch_sub(1);
-        return;
-    }
-    if (key == VK_OEM_PLUS || key == VK_ADD || key == VK_OEM_6) {
-        g_distance.fetch_add(1);
-        return;
-    }
     if (!edge) return;
     if (key == VK_F7) g_toggle.store(1);
     else if (key == VK_F8) g_filter.store(1);
