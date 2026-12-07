@@ -1,0 +1,224 @@
+#pragma once
+
+#include "shv.hpp"
+
+#include <cstdint>
+#include <cstring>
+#include <type_traits>
+
+// Script native vectors are three floats on 8-byte slots.
+struct ScrVec {
+    float x;
+    unsigned int pad0;
+    float y;
+    unsigned int pad1;
+    float z;
+    unsigned int pad2;
+};
+
+namespace nat {
+
+constexpr unsigned long long kPlayerPedId = 0xD80958FC74E988A6;
+constexpr unsigned long long kPlayerId = 0x4F8644AF03D0E0D6;
+constexpr unsigned long long kDoesEntityExist = 0x7239B21A38F536BA;
+constexpr unsigned long long kGetEntityCoords = 0x3FEF770D40960D5A;
+constexpr unsigned long long kGetEntityModel = 0x9F47B058362C84B5;
+constexpr unsigned long long kGetEntityType = 0x8ACD366038D14505;
+constexpr unsigned long long kIsEntityOnScreen = 0xE659E47AF827484B;
+constexpr unsigned long long kIsEntityVisible = 0x47D6F43D77935C75;
+constexpr unsigned long long kIsEntityAttachedToEntity = 0xEFBE71898A993728;
+constexpr unsigned long long kIsPedAPlayer = 0x12534C348C6CB68B;
+constexpr unsigned long long kIsPedInAnyVehicle = 0x997ABD671D25CA0B;
+constexpr unsigned long long kGetVehiclePedIsIn = 0x9A9112A0FE9A4713;
+constexpr unsigned long long kGetDisplayNameFromVehicleModel = 0xB215AAC32D25D019;
+constexpr unsigned long long kGetLabelText = 0x7B5280EBA9840C72;
+constexpr unsigned long long kGetModelDimensions = 0x03E8D3D5F549087A;
+constexpr unsigned long long kGetScreenCoord = 0x34E82F05DF2974F5;
+constexpr unsigned long long kDrawRect = 0x3A618A217E5154F0;
+constexpr unsigned long long kBeginText = 0x25FBB336DF1804CB;
+constexpr unsigned long long kAddText = 0x6C188BE134E074AA;
+constexpr unsigned long long kEndText = 0xCD015E5BB0D96A57;
+constexpr unsigned long long kBeginTextWidth = 0x54CE8AC98E120CAB;
+constexpr unsigned long long kEndTextWidth = 0x85F061DA64ED2F67;
+constexpr unsigned long long kSetTextFont = 0x66E0276CC5F6B9DA;
+constexpr unsigned long long kSetTextScale = 0x07C837F9A01C34C9;
+constexpr unsigned long long kSetTextColour = 0xBE6B23FFA53FB442;
+constexpr unsigned long long kSetTextCentre = 0xC02F4DBFB51D988B;
+constexpr unsigned long long kSetTextOutline = 0x2513DFB0FB8400FE;
+constexpr unsigned long long kSetTextDropshadow = 0x465C84BC39F1C351;
+constexpr unsigned long long kSetTextWrap = 0x63145D9C883A1A70;
+constexpr unsigned long long kIsPauseMenuActive = 0xB0034A223497FFCB;
+constexpr unsigned long long kIsCutsceneActive = 0x991251AFC3981F84;
+
+template <typename T>
+void Push(T value) {
+    static_assert(sizeof(T) <= sizeof(unsigned long long), "native arg too wide");
+    unsigned long long bits = 0;
+    std::memcpy(&bits, &value, sizeof(T));
+    shv::NativePush64(bits);
+}
+
+inline void CallRaw(unsigned long long hash) { shv::NativeInit(hash); }
+
+template <typename R>
+R Read(unsigned long long* result) {
+    if (!result) return R{};
+    if constexpr (std::is_pointer_v<R>) {
+        return *reinterpret_cast<R*>(result);
+    } else if constexpr (std::is_same_v<R, ScrVec>) {
+        return *reinterpret_cast<ScrVec*>(result);
+    } else {
+        R out{};
+        std::memcpy(&out, result, sizeof(R));
+        return out;
+    }
+}
+
+template <typename R>
+R Invoke(unsigned long long hash) {
+    shv::NativeInit(hash);
+    return Read<R>(shv::NativeCall());
+}
+
+template <typename R, typename A0>
+R Invoke(unsigned long long hash, A0 a0) {
+    shv::NativeInit(hash);
+    Push(a0);
+    return Read<R>(shv::NativeCall());
+}
+
+template <typename R, typename A0, typename A1>
+R Invoke(unsigned long long hash, A0 a0, A1 a1) {
+    shv::NativeInit(hash);
+    Push(a0);
+    Push(a1);
+    return Read<R>(shv::NativeCall());
+}
+
+template <typename R, typename A0, typename A1, typename A2>
+R Invoke(unsigned long long hash, A0 a0, A1 a1, A2 a2) {
+    shv::NativeInit(hash);
+    Push(a0);
+    Push(a1);
+    Push(a2);
+    return Read<R>(shv::NativeCall());
+}
+
+template <typename R, typename A0, typename A1, typename A2, typename A3>
+R Invoke(unsigned long long hash, A0 a0, A1 a1, A2 a2, A3 a3) {
+    shv::NativeInit(hash);
+    Push(a0);
+    Push(a1);
+    Push(a2);
+    Push(a3);
+    return Read<R>(shv::NativeCall());
+}
+
+template <typename R, typename A0, typename A1, typename A2, typename A3, typename A4>
+R Invoke(unsigned long long hash, A0 a0, A1 a1, A2 a2, A3 a3, A4 a4) {
+    shv::NativeInit(hash);
+    Push(a0);
+    Push(a1);
+    Push(a2);
+    Push(a3);
+    Push(a4);
+    return Read<R>(shv::NativeCall());
+}
+
+template <typename R, typename A0, typename A1, typename A2, typename A3, typename A4, typename A5,
+          typename A6, typename A7, typename A8>
+R Invoke(unsigned long long hash, A0 a0, A1 a1, A2 a2, A3 a3, A4 a4, A5 a5, A6 a6, A7 a7, A8 a8) {
+    shv::NativeInit(hash);
+    Push(a0);
+    Push(a1);
+    Push(a2);
+    Push(a3);
+    Push(a4);
+    Push(a5);
+    Push(a6);
+    Push(a7);
+    Push(a8);
+    return Read<R>(shv::NativeCall());
+}
+
+inline int PlayerPedId() { return Invoke<int>(kPlayerPedId); }
+
+inline int PlayerId() { return Invoke<int>(kPlayerId); }
+
+inline bool Exists(int entity) { return Invoke<int>(kDoesEntityExist, entity) != 0; }
+
+inline ScrVec Coords(int entity) { return Invoke<ScrVec>(kGetEntityCoords, entity, 1); }
+
+inline unsigned int Model(int entity) {
+    return Invoke<unsigned int>(kGetEntityModel, entity);
+}
+
+inline int EntityType(int entity) { return Invoke<int>(kGetEntityType, entity); }
+
+inline bool OnScreen(int entity) { return Invoke<int>(kIsEntityOnScreen, entity) != 0; }
+
+inline bool Visible(int entity) { return Invoke<int>(kIsEntityVisible, entity) != 0; }
+
+inline bool AttachedTo(int from, int to) {
+    return Invoke<int>(kIsEntityAttachedToEntity, from, to) != 0;
+}
+
+inline bool PedIsPlayer(int ped) { return Invoke<int>(kIsPedAPlayer, ped) != 0; }
+
+inline bool PedInVehicle(int ped) { return Invoke<int>(kIsPedInAnyVehicle, ped, 0) != 0; }
+
+inline int VehiclePedIsIn(int ped) { return Invoke<int>(kGetVehiclePedIsIn, ped, 0); }
+
+inline const char* VehicleLabelKey(unsigned int model) {
+    return Invoke<const char*>(kGetDisplayNameFromVehicleModel, model);
+}
+
+inline const char* LabelText(const char* key) {
+    return Invoke<const char*>(kGetLabelText, key);
+}
+
+inline void ModelDimensions(unsigned int model, ScrVec* minimum, ScrVec* maximum) {
+    Invoke<int>(kGetModelDimensions, model, minimum, maximum);
+}
+
+inline bool WorldToScreen(float x, float y, float z, float* sx, float* sy) {
+    return Invoke<int>(kGetScreenCoord, x, y, z, sx, sy) != 0;
+}
+
+inline void Rect(float x, float y, float w, float h, int r, int g, int b, int a) {
+    Invoke<int>(kDrawRect, x, y, w, h, r, g, b, a, 0);
+}
+
+inline void TextFont(int font) { Invoke<int>(kSetTextFont, font); }
+
+inline void TextScale(float scale) { Invoke<int>(kSetTextScale, scale, scale); }
+
+inline void TextColour(int r, int g, int b, int a) { Invoke<int>(kSetTextColour, r, g, b, a); }
+
+inline void TextCentre(bool centre) { Invoke<int>(kSetTextCentre, centre ? 1 : 0); }
+
+inline void TextOutline() { Invoke<int>(kSetTextOutline); }
+
+inline void TextShadow() { Invoke<int>(kSetTextDropshadow, 1, 0, 0, 0, 180); }
+
+inline void TextWrap() { Invoke<int>(kSetTextWrap, 0.0f, 1.0f); }
+
+inline void TextBegin() { Invoke<int>(kBeginText, "STRING"); }
+
+inline void TextAdd(const char* text) { Invoke<int>(kAddText, text); }
+
+inline void TextEnd(float x, float y) { Invoke<int>(kEndText, x, y, 0); }
+
+inline float TextWidth(const char* text, int font, float scale) {
+    TextFont(font);
+    TextScale(scale);
+    Invoke<int>(kBeginTextWidth, "STRING");
+    TextAdd(text);
+    return Invoke<float>(kEndTextWidth, 1);
+}
+
+inline bool PauseMenu() { return Invoke<int>(kIsPauseMenuActive) != 0; }
+
+inline bool Cutscene() { return Invoke<int>(kIsCutsceneActive) != 0; }
+
+}  // namespace nat

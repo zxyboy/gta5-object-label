@@ -1,0 +1,23 @@
+#pragma once
+
+#include <string>
+
+struct Settings {
+    bool enabled = true;
+    float distance = 8.0f;
+    int maxLabels = 6;
+    // 0 props, 1 props and vehicles, 2 everything, 3 vehicles only
+    int filter = 0;
+    bool showModelId = true;
+    bool showDistance = true;
+    bool showUnknown = true;
+};
+
+namespace config {
+
+Settings& Get();
+void Load(const std::wstring& directory);
+void Save();
+const std::wstring& Directory();
+
+}  // namespace config

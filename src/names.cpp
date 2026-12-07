@@ -1,0 +1,455 @@
+#include "names.hpp"
+
+#include "log.hpp"
+
+#include <algorithm>
+#include <cctype>
+#include <filesystem>
+#include <fstream>
+#include <string>
+#include <string_view>
+#include <unordered_map>
+#include <utility>
+#include <vector>
+
+namespace {
+
+struct StoredName {
+    std::string spawn;
+    std::string english;
+};
+
+std::unordered_map<unsigned int, StoredName> g_names;
+std::vector<std::pair<std::string, std::string>> g_prefixes;
+std::unordered_map<std::string, std::string> g_words;
+
+unsigned int Joaat(std::string_view text) {
+    unsigned int hash = 0;
+    for (unsigned char c : text) {
+        if (c >= 'A' && c <= 'Z') c = static_cast<unsigned char>(c + 32);
+        hash += c;
+        hash += hash << 10;
+        hash ^= hash >> 6;
+    }
+    hash += hash << 3;
+    hash ^= hash >> 11;
+    hash += hash << 15;
+    return hash;
+}
+
+std::string Trim(std::string text) {
+    size_t start = 0;
+    while (start < text.size() && std::isspace(static_cast<unsigned char>(text[start]))) ++start;
+    size_t end = text.size();
+    while (end > start && std::isspace(static_cast<unsigned char>(text[end - 1]))) --end;
+    return text.substr(start, end - start);
+}
+
+std::string Lower(std::string text) {
+    for (char& c : text) {
+        if (c >= 'A' && c <= 'Z') c = static_cast<char>(c + 32);
+    }
+    return text;
+}
+
+std::string TitleWord(const std::string& word) {
+    auto mapped = g_words.find(word);
+    if (mapped != g_words.end()) return mapped->second;
+    if (word.empty()) return {};
+    std::string out = word;
+    if (out[0] >= 'a' && out[0] <= 'z') out[0] = static_cast<char>(out[0] - 32);
+    return out;
+}
+
+bool IsVariantToken(const std::string& token) {
+    if (token.empty()) return true;
+    size_t i = 0;
+    while (i < token.size() && std::isdigit(static_cast<unsigned char>(token[i]))) ++i;
+    if (i == 0) return false;
+    return i == token.size() || (i + 1 == token.size());
+}
+
+std::string CutTrailingVariant(const std::string& token) {
+    if (token.empty()) return token;
+    int i = static_cast<int>(token.size()) - 1;
+    if (i >= 1 && std::isalpha(static_cast<unsigned char>(token[i])) &&
+        std::isdigit(static_cast<unsigned char>(token[i - 1]))) {
+        --i;
+    }
+    const int digitEnd = i;
+    while (i >= 0 && std::isdigit(static_cast<unsigned char>(token[i]))) --i;
+    if (i >= 0 && i < digitEnd) return token.substr(0, static_cast<size_t>(i + 1));
+    return token;
+}
+
+const char* kStrip[] = {
+    "hei_prop_heist_", "hei_prop_", "bkr_prop_", "ch_prop_", "xs_prop_", "ba_prop_",
+    "apa_mp_h_", "apa_prop_", "gr_prop_", "imp_prop_", "ex_prop_", "sm_prop_",
+    "stt_prop_", "vw_prop_", "h4_prop_", "tr_prop_", "xm3_prop_", "xm_prop_",
+    "sf_prop_", "v_ilev_", "v_res_", "v_club_", "v_med_", "v_ret_", "v_corp_",
+    "v_ind_", "v_serv_", "prop_", "p_",
+};
+
+std::string StripCodePrefix(std::string spawn) {
+    const std::string lower = spawn;
+    size_t best = 0;
+    for (const char* prefix : kStrip) {
+        const size_t n = std::char_traits<char>::length(prefix);
+        if (n > best && lower.compare(0, n, prefix) == 0) best = n;
+    }
+    if (best > 0 && best < lower.size()) return lower.substr(best);
+    return lower;
+}
+
+bool DropToken(const std::string& token) {
+    if (token.empty() || IsVariantToken(token)) return true;
+    if (token == "lod" || token == "slod" || token == "proxy" || token == "dummy") return true;
+    if (g_words.find(token) != g_words.end()) return false;
+    return token.size() <= 3;
+}
+
+std::string Humanize(const std::string& spawn) {
+    std::string body = StripCodePrefix(spawn);
+    std::string word;
+    std::string result;
+    auto flush = [&]() {
+        if (word.empty()) return;
+        word = CutTrailingVariant(word);
+        if (!DropToken(word)) {
+            if (!result.empty()) result += ' ';
+            result += TitleWord(word);
+        }
+        word.clear();
+    };
+    for (char c : body) {
+        if (c == '_') flush();
+        else word.push_back(c);
+    }
+    flush();
+    return result;
+}
+
+std::string FromPrefix(const std::string& spawn) {
+    for (const auto& rule : g_prefixes) {
+        if (spawn.compare(0, rule.first.size(), rule.first) == 0) return rule.second;
+    }
+    return {};
+}
+
+std::string MakeEnglish(const std::string& spawn) {
+    std::string phrase = FromPrefix(spawn);
+    if (!phrase.empty()) return phrase;
+    phrase = Humanize(spawn);
+    if (!phrase.empty()) return phrase;
+    std::string spaced = spawn;
+    for (char& c : spaced) {
+        if (c == '_') c = ' ';
+    }
+    return spaced;
+}
+
+bool IsLodName(const std::string& spawn) {
+    if (spawn.find("_lod") != std::string::npos) return true;
+    if (spawn.find("_slod") != std::string::npos) return true;
+    return spawn.size() >= 3 && spawn.compare(spawn.size() - 3, 3, "lod") == 0;
+}
+
+void Add(std::string spawn, std::string english) {
+    spawn = Lower(Trim(std::move(spawn)));
+    english = Trim(std::move(english));
+    if (spawn.empty() || spawn.find(' ') != std::string::npos) return;
+    const unsigned int hash = Joaat(spawn);
+    auto it = g_names.find(hash);
+    if (it != g_names.end() && it->second.spawn != spawn) {
+        logf::Write("joaat collision: " + it->second.spawn + " / " + spawn);
+        if (english.empty()) return;
+    }
+    if (it != g_names.end() && english.empty()) return;
+    if (english.empty()) english = MakeEnglish(spawn);
+    g_names[hash] = StoredName{std::move(spawn), std::move(english)};
+}
+
+void AddList(const char* const* list, size_t count) {
+    for (size_t i = 0; i < count; ++i) Add(list[i], "");
+}
+
+void AddPairs(const std::pair<const char*, const char*>* list, size_t count) {
+    for (size_t i = 0; i < count; ++i) Add(list[i].first, list[i].second);
+}
+
+void AddWord(const char* token, const char* english) { g_words.emplace(token, english); }
+
+void BuildWords() {
+    const std::pair<const char*, const char*> words[] = {
+        {"atm", "ATM"}, {"tv", "TV"}, {"pc", "PC"}, {"gps", "GPS"}, {"usb", "USB"},
+        {"fbi", "FIB"}, {"fib", "FIB"}, {"suv", "SUV"}, {"mg", "MG"}, {"rpg", "RPG"},
+        {"smg", "SMG"}, {"bbq", "Barbecue"},
+        {"box", "Box"}, {"bed", "Bed"}, {"bin", "Bin"}, {"bar", "Bar"}, {"gun", "Gun"},
+        {"bag", "Bag"}, {"cup", "Cup"}, {"can", "Can"}, {"pot", "Pot"}, {"log", "Log"},
+        {"fan", "Fan"}, {"key", "Key"}, {"bus", "Bus"}, {"van", "Van"}, {"cab", "Cab"},
+        {"hut", "Hut"}, {"rug", "Rug"}, {"mat", "Mat"}, {"lid", "Lid"}, {"jar", "Jar"},
+        {"keg", "Keg"}, {"tap", "Tap"}, {"ice", "Ice"}, {"oil", "Oil"}, {"gas", "Gas"},
+        {"cop", "Cop"}, {"dog", "Dog"}, {"cat", "Cat"},
+        {"door", "Door"}, {"gendoor", "Door"}, {"firedoor", "Door"},
+        {"sofa", "Sofa"}, {"chair", "Chair"}, {"table", "Table"}, {"desk", "Desk"},
+        {"bench", "Bench"}, {"stool", "Stool"}, {"seat", "Seat"},
+        {"lamp", "Lamp"}, {"light", "Light"}, {"plant", "Plant"}, {"tree", "Tree"},
+        {"bush", "Bush"}, {"palm", "Palm"}, {"fridge", "Fridge"}, {"toilet", "Toilet"},
+        {"sink", "Sink"}, {"monitor", "Monitor"}, {"laptop", "Laptop"}, {"keyboard", "Keyboard"},
+        {"mouse", "Mouse"}, {"printer", "Printer"}, {"phone", "Phone"}, {"radio", "Radio"},
+        {"speaker", "Speaker"}, {"camera", "Camera"}, {"clock", "Clock"}, {"mirror", "Mirror"},
+        {"shelf", "Shelf"}, {"cabinet", "Cabinet"}, {"drawer", "Drawer"}, {"safe", "Safe"},
+        {"crate", "Crate"}, {"barrel", "Barrel"}, {"fence", "Fence"}, {"gate", "Gate"},
+        {"sign", "Sign"}, {"pump", "Pump"}, {"cone", "Cone"}, {"barrier", "Barrier"},
+        {"bollard", "Bollard"}, {"hydrant", "Hydrant"}, {"mailbox", "Mailbox"},
+        {"dumpster", "Dumpster"}, {"trash", "Trash"}, {"cash", "Cash"}, {"gold", "Gold"},
+        {"money", "Money"}, {"weed", "Weed"}, {"beer", "Beer"}, {"wine", "Wine"},
+        {"food", "Food"}, {"coffee", "Coffee"}, {"burger", "Burger"}, {"pizza", "Pizza"},
+        {"bottle", "Bottle"}, {"case", "Case"}, {"pile", "Pile"}, {"trolly", "Trolley"},
+        {"trolley", "Trolley"}, {"register", "Register"}, {"till", "Cash Register"},
+        {"computer", "Computer"}, {"screen", "Screen"}, {"guitar", "Guitar"},
+        {"jukebox", "Jukebox"}, {"arcade", "Arcade Machine"}, {"sofa", "Sofa"},
+        {"couch", "Couch"}, {"bedside", "Bedside Table"},
+        {"streetlight", "Street Light"}, {"traffic", "Traffic"}, {"vend", "Vending"},
+        {"soda", "Soda"}, {"snack", "Snack"}, {"snak", "Snack"}, {"water", "Water"},
+        {"open", "Open"}, {"old", "Old"}, {"new", "New"}, {"small", "Small"}, {"large", "Large"},
+        {"wood", "Wood"}, {"metal", "Metal"}, {"glass", "Glass"}, {"stone", "Stone"},
+        {"concrete", "Concrete"}, {"plastic", "Plastic"},
+        {"pistol", "Pistol"}, {"shotgun", "Shotgun"}, {"rifle", "Rifle"}, {"knife", "Knife"},
+        {"bat", "Bat"}, {"grenade", "Grenade"}, {"molotov", "Molotov"},
+    };
+    for (const auto& word : words) AddWord(word.first, word.second);
+}
+
+void BuildPrefixes() {
+    const std::pair<const char*, const char*> rules[] = {
+        {"prop_vend_soda_", "Soda Machine"},
+        {"prop_vend_snak_", "Snack Machine"},
+        {"prop_vend_water_", "Water Cooler"},
+        {"prop_vend_coffe_", "Coffee Machine"},
+        {"prop_vend_fags_", "Cigarette Machine"},
+        {"prop_fleeca_atm", "Fleeca ATM"},
+        {"prop_atm_", "ATM"},
+        {"prop_news_disp_", "Newspaper Box"},
+        {"prop_phonebox_", "Phone Booth"},
+        {"prop_fire_hydrant_", "Fire Hydrant"},
+        {"prop_gas_pump_", "Gas Pump"},
+        {"prop_gas_airunit", "Air Pump"},
+        {"prop_gas_tank_", "Gas Tank"},
+        {"prop_vintage_pump", "Vintage Gas Pump"},
+        {"prop_streetlight_", "Street Light"},
+        {"prop_traffic_", "Traffic Light"},
+        {"prop_busstop_", "Bus Stop"},
+        {"prop_bus_stop_", "Bus Stop"},
+        {"prop_dumpster_", "Dumpster"},
+        {"prop_recyclebin_", "Recycle Bin"},
+        {"prop_rub_binbag_", "Trash Bag"},
+        {"prop_rub_", "Debris"},
+        {"prop_bin_", "Trash Bin"},
+        {"prop_postbox_", "Mailbox"},
+        {"prop_parknmeter_", "Parking Meter"},
+        {"prop_parkingpay", "Parking Meter"},
+        {"prop_park_ticket_", "Parking Ticket Machine"},
+        {"prop_parking_sign_", "Parking Sign"},
+        {"prop_off_chair_", "Office Chair"},
+        {"prop_skid_chair_", "Camping Chair"},
+        {"prop_chair_", "Chair"},
+        {"prop_picnictable_", "Picnic Table"},
+        {"prop_table_", "Table"},
+        {"prop_bench_", "Bench"},
+        {"prop_roadcone", "Traffic Cone"},
+        {"prop_mp_cone_", "Traffic Cone"},
+        {"prop_bollard_", "Bollard"},
+        {"prop_mp_barrier_", "Barrier"},
+        {"prop_barrier_", "Barrier"},
+        {"prop_fncconstruc_", "Construction Fence"},
+        {"prop_fnclink_", "Chain Fence"},
+        {"prop_fncwood_", "Wooden Fence"},
+        {"prop_parasol_", "Parasol"},
+        {"prop_patio_lounger", "Lounge Chair"},
+        {"prop_gazebo_", "Gazebo"},
+        {"prop_bbq_", "Barbecue"},
+        {"prop_skid_tent_", "Tent"},
+        {"prop_tv_", "Television"},
+        {"prop_monitor_", "Monitor"},
+        {"prop_laptop_", "Laptop"},
+        {"prop_keyboard_", "Keyboard"},
+        {"prop_mouse_", "Mouse"},
+        {"prop_printer_", "Printer"},
+        {"prop_pc_", "Computer"},
+        {"prop_barrel_", "Barrel"},
+        {"prop_crate_", "Crate"},
+        {"prop_boxpile_", "Boxes"},
+        {"prop_cardbordbox_", "Cardboard Box"},
+        {"prop_cs_cardbox_", "Cardboard Box"},
+        {"prop_cs_package_", "Package"},
+        {"prop_pot_plant_", "Potted Plant"},
+        {"prop_plant_", "Plant"},
+        {"prop_bush_", "Bush"},
+        {"prop_tree_", "Tree"},
+        {"prop_palm_", "Palm"},
+        {"prop_weed_", "Weed"},
+        {"bkr_prop_weed_", "Weed"},
+        {"prop_amb_beer_", "Beer"},
+        {"prop_cs_beer_", "Beer"},
+        {"prop_beer_", "Beer"},
+        {"prop_wine_", "Wine"},
+        {"prop_champ", "Champagne"},
+        {"prop_coffee_", "Coffee"},
+        {"prop_fib_coffee", "Coffee"},
+        {"prop_food_", "Food"},
+        {"prop_cs_burger_", "Burger"},
+        {"prop_till_", "Cash Register"},
+        {"prop_cash_case_", "Cash Case"},
+        {"prop_cash_pile_", "Cash"},
+        {"prop_money_bag_", "Money Bag"},
+        {"prop_poly_bag_money", "Money Bag"},
+        {"prop_security_case_", "Security Case"},
+        {"prop_gun_case_", "Gun Case"},
+        {"prop_box_guncase_", "Gun Case"},
+        {"prop_idol_case_", "Display Case"},
+        {"prop_gold_bar", "Gold Bar"},
+        {"prop_gold_cont_", "Gold"},
+        {"hei_prop_hei_cash_trolly_", "Cash Trolley"},
+        {"hei_prop_heist_cash_pile", "Cash"},
+        {"ch_prop_ch_cash_trolly_", "Cash Trolley"},
+        {"ch_prop_gold_trolly_", "Gold Trolley"},
+        {"vw_prop_casino_roulette_", "Roulette Table"},
+        {"vw_prop_casino_slot_", "Slot Machine"},
+        {"vw_prop_casino_blckjack_", "Blackjack Table"},
+        {"prop_arcade_", "Arcade Machine"},
+        {"prop_jukebox_", "Jukebox"},
+        {"prop_pooltable_", "Pool Table"},
+        {"prop_dart_", "Dartboard"},
+        {"prop_speaker_", "Speaker"},
+        {"prop_boombox_", "Boombox"},
+        {"prop_portable_hifi_", "Radio"},
+        {"prop_radio_", "Radio"},
+        {"prop_el_guitar_", "Guitar"},
+        {"prop_acc_guitar_", "Guitar"},
+        {"prop_wall_light_", "Wall Light"},
+        {"prop_ind_light_", "Industrial Light"},
+        {"prop_oldlight_", "Light"},
+        {"prop_toilet_", "Toilet"},
+        {"prop_sink_", "Sink"},
+        {"prop_fridge_", "Fridge"},
+        {"v_res_fridgemod", "Fridge"},
+        {"v_res_tre_fridge", "Fridge"},
+        {"v_res_tre_bedside", "Bedside Table"},
+        {"v_res_tre_bed", "Bed"},
+        {"v_res_d_bed", "Bed"},
+        {"v_res_lestersbed", "Bed"},
+        {"v_res_msonbed", "Bed"},
+        {"v_res_tre_sofa", "Sofa"},
+        {"v_res_d_sofa", "Sofa"},
+        {"v_res_j_sofa", "Sofa"},
+        {"v_res_mp_sofa", "Sofa"},
+        {"v_res_tt_sofa", "Sofa"},
+        {"v_res_r_sofa", "Sofa"},
+        {"v_res_fh_diningtable", "Dining Table"},
+        {"v_res_fh_coftable", "Coffee Table"},
+        {"v_corp_officedesk", "Office Desk"},
+        {"v_corp_deskset", "Office Desk"},
+        {"prop_office_desk_", "Office Desk"},
+        {"v_corp_offchair", "Office Chair"},
+        {"v_corp_bk_chair", "Office Chair"},
+        {"v_corp_cd_chair", "Office Chair"},
+        {"v_ret_gc_cashreg", "Cash Register"},
+        {"prop_sign_freeway", "Freeway Sign"},
+        {"prop_sign_interstate_", "Highway Sign"},
+        {"prop_sign_road_", "Road Sign"},
+        {"prop_sign_", "Sign"},
+        {"prop_facgate_", "Gate"},
+        {"prop_gate_", "Gate"},
+        {"prop_ld_jail_door", "Jail Door"},
+        {"prop_door_", "Door"},
+    };
+    g_prefixes.clear();
+    g_prefixes.reserve(sizeof(rules) / sizeof(rules[0]));
+    for (const auto& rule : rules) g_prefixes.emplace_back(rule.first, rule.second);
+    std::sort(g_prefixes.begin(), g_prefixes.end(), [](const auto& a, const auto& b) {
+        return a.first.size() > b.first.size();
+    });
+}
+
+int LoadExtraFile(const std::wstring& directory) {
+    std::filesystem::path path(directory);
+    path /= L"ObjectLabel.models.txt";
+    std::ifstream in(path);
+    if (!in) {
+        logf::Write("no ObjectLabel.models.txt, using the built-in names");
+        return 0;
+    }
+    int added = 0;
+    std::string line;
+    bool first = true;
+    while (std::getline(in, line)) {
+        if (first) {
+            first = false;
+            if (line.size() >= 3 && static_cast<unsigned char>(line[0]) == 0xEF &&
+                static_cast<unsigned char>(line[1]) == 0xBB &&
+                static_cast<unsigned char>(line[2]) == 0xBF) {
+                line.erase(0, 3);
+            }
+        }
+        const auto comment = line.find('#');
+        if (comment != std::string::npos) line.resize(comment);
+        const auto slashes = line.find("//");
+        if (slashes != std::string::npos) line.resize(slashes);
+        line = Trim(line);
+        if (line.empty() || line[0] == ';') continue;
+        std::string spawn;
+        std::string english;
+        const auto eq = line.find('=');
+        if (eq == std::string::npos) {
+            spawn = line;
+        } else {
+            spawn = line.substr(0, eq);
+            english = line.substr(eq + 1);
+        }
+        const size_t before = g_names.size();
+        Add(std::move(spawn), std::move(english));
+        if (g_names.size() != before) ++added;
+        else ++added;
+    }
+    return added;
+}
+
+#include "catalog_props.inl"
+#include "catalog_vehicles.inl"
+#include "catalog_peds.inl"
+
+}  // namespace
+
+namespace names {
+
+int Load(const std::wstring& directory) {
+    g_names.clear();
+    g_words.clear();
+    BuildWords();
+    BuildPrefixes();
+    AddList(kProps, sizeof(kProps) / sizeof(kProps[0]));
+    AddPairs(kPropEnglish, sizeof(kPropEnglish) / sizeof(kPropEnglish[0]));
+    AddPairs(kVehicles, sizeof(kVehicles) / sizeof(kVehicles[0]));
+    AddPairs(kPeds, sizeof(kPeds) / sizeof(kPeds[0]));
+    const int extra = LoadExtraFile(directory);
+    logf::Write("loaded " + std::to_string(g_names.size()) + " names, file entries " +
+                std::to_string(extra));
+    return static_cast<int>(g_names.size());
+}
+
+ObjectName Resolve(unsigned int hash) {
+    ObjectName result;
+    const auto it = g_names.find(hash);
+    if (it == g_names.end()) return result;
+    if (IsLodName(it->second.spawn)) {
+        result.skip = true;
+        return result;
+    }
+    result.known = true;
+    result.title = it->second.english;
+    result.model = it->second.spawn;
+    return result;
+}
+
+}  // namespace names

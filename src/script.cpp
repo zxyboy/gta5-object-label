@@ -1,0 +1,427 @@
+#include "script.hpp"
+
+#include "config.hpp"
+#include "draw.hpp"
+#include "log.hpp"
+#include "module.hpp"
+#include "names.hpp"
+#include "natives.hpp"
+#include "shv.hpp"
+
+#include <algorithm>
+#include <atomic>
+#include <cmath>
+#include <cstdio>
+#include <cstring>
+#include <string>
+#include <unordered_set>
+#include <vector>
+
+namespace {
+
+std::atomic<int> g_toggle{0};
+std::atomic<int> g_filter{0};
+std::atomic<int> g_model{0};
+std::atomic<int> g_unknown{0};
+std::atomic<int> g_distance{0};
+
+ULONGLONG g_boot = 0;
+ULONGLONG g_hint = 0;
+ULONGLONG g_savedAt = 0;
+bool g_dirty = false;
+
+int g_objects[4096];
+int g_vehicles[512];
+int g_peds[512];
+int g_pickups[256];
+
+struct Cand {
+    float x;
+    float y;
+    float dist;
+    float screen;
+    int kind;
+    bool known;
+    std::string title;
+    std::string model;
+};
+
+bool SameText(const char* a, const char* b) {
+    if (!a || !b) return false;
+    while (*a && *b) {
+        unsigned char ca = static_cast<unsigned char>(*a++);
+        unsigned char cb = static_cast<unsigned char>(*b++);
+        if (ca >= 'A' && ca <= 'Z') ca = static_cast<unsigned char>(ca + 32);
+        if (cb >= 'A' && cb <= 'Z') cb = static_cast<unsigned char>(cb + 32);
+        if (ca != cb) return false;
+    }
+    return *a == 0 && *b == 0;
+}
+
+bool AsciiText(const char* text) {
+    if (!text || !*text) return false;
+    for (const unsigned char* p = reinterpret_cast<const unsigned char*>(text); *p; ++p) {
+        if (*p < 32 || *p > 126) return false;
+    }
+    return true;
+}
+
+std::string TitleKey(std::string text) {
+    for (char& c : text) {
+        if (c >= 'A' && c <= 'Z') c = static_cast<char>(c + 32);
+    }
+    bool cap = true;
+    for (char& c : text) {
+        if (c == ' ' || c == '_' || c == '-') {
+            cap = true;
+            continue;
+        }
+        if (cap && c >= 'a' && c <= 'z') c = static_cast<char>(c - 32);
+        cap = false;
+    }
+    return text;
+}
+
+void FillVehicle(unsigned int model, ObjectName& name) {
+    const char* keyPtr = nat::VehicleLabelKey(model);
+    if (!AsciiText(keyPtr)) return;
+    const std::string key = keyPtr;
+    if (SameText(key.c_str(), "NULL") || SameText(key.c_str(), "CARNOTFOUND")) return;
+
+    const char* localPtr = nat::LabelText(key.c_str());
+    if (AsciiText(localPtr) && !SameText(localPtr, "NULL") && !SameText(localPtr, key.c_str())) {
+        name.title = localPtr;
+    } else {
+        name.title = TitleKey(key);
+    }
+    name.model = key;
+    for (char& c : name.model) {
+        if (c >= 'A' && c <= 'Z') c = static_cast<char>(c + 32);
+    }
+    name.known = !name.title.empty();
+}
+
+bool Want(int filter, int kind) {
+    switch (filter) {
+        case 1: return kind == 3 || kind == 2;
+        case 2: return kind == 1 || kind == 2 || kind == 3;
+        case 3: return kind == 2;
+        default: return kind == 3;
+    }
+}
+
+const char* FilterName(int filter) {
+    switch (filter) {
+        case 1: return "Props + Vehicles";
+        case 2: return "Everything";
+        case 3: return "Vehicles";
+        default: return "Props";
+    }
+}
+
+std::string Meters(float meters) {
+    char buf[32];
+    if (std::fabs(meters - std::round(meters)) < 0.05f) {
+        std::snprintf(buf, sizeof(buf), "%.0f m", meters);
+    } else {
+        std::snprintf(buf, sizeof(buf), "%.1f m", meters);
+    }
+    return buf;
+}
+
+void ClearInput() {
+    g_toggle.store(0);
+    g_filter.store(0);
+    g_model.store(0);
+    g_unknown.store(0);
+    g_distance.store(0);
+}
+
+void ApplyInput() {
+    Settings& cfg = config::Get();
+    bool changed = false;
+    if (g_toggle.exchange(0)) {
+        cfg.enabled = !cfg.enabled;
+        changed = true;
+        g_hint = GetTickCount64();
+    }
+    if (g_filter.exchange(0)) {
+        cfg.filter = (cfg.filter + 1) % 4;
+        changed = true;
+        g_hint = GetTickCount64();
+    }
+    if (g_model.exchange(0)) {
+        cfg.showModelId = !cfg.showModelId;
+        changed = true;
+        g_hint = GetTickCount64();
+    }
+    if (g_unknown.exchange(0)) {
+        cfg.showUnknown = !cfg.showUnknown;
+        changed = true;
+        g_hint = GetTickCount64();
+    }
+    const int delta = g_distance.exchange(0);
+    if (delta != 0) {
+        cfg.distance += static_cast<float>(delta);
+        if (cfg.distance < 2.0f) cfg.distance = 2.0f;
+        if (cfg.distance > 40.0f) cfg.distance = 40.0f;
+        changed = true;
+        g_hint = GetTickCount64();
+    }
+    if (changed) g_dirty = true;
+    const ULONGLONG now = GetTickCount64();
+    if (g_dirty && now - g_savedAt > 200) {
+        config::Save();
+        g_dirty = false;
+        g_savedAt = now;
+    }
+}
+
+std::string DetailOf(const Cand& cand, const Settings& cfg) {
+    std::string detail;
+    if (cfg.showModelId) detail = cand.model;
+    if (cfg.showDistance) {
+        if (!detail.empty()) detail += "   ";
+        char buf[32];
+        std::snprintf(buf, sizeof(buf), "%.1f m", cand.dist);
+        detail += buf;
+    }
+    return detail;
+}
+
+void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg, float px, float py,
+              float pz, std::unordered_set<int>& seen, std::vector<Cand>& out) {
+    if (entity == 0 || entity == player || (vehicle != 0 && entity == vehicle)) return;
+    if (!seen.insert(entity).second) return;
+    if (!nat::Exists(entity)) return;
+
+    const ScrVec pos = nat::Coords(entity);
+    const float dx = pos.x - px;
+    const float dy = pos.y - py;
+    const float dz = pos.z - pz;
+    const float dist2 = dx * dx + dy * dy + dz * dz;
+    if (dist2 > cfg.distance * cfg.distance || dist2 < 0.04f) return;
+    if (!nat::Visible(entity) || nat::AttachedTo(entity, player)) return;
+    if (kind == 1 && (nat::PedIsPlayer(entity) || nat::PedInVehicle(entity))) return;
+
+    const unsigned int model = nat::Model(entity);
+    ObjectName name = names::Resolve(model);
+    if (name.skip) return;
+    if (!name.known && kind == 2) FillVehicle(model, name);
+    if (!name.known && !cfg.showUnknown) return;
+
+    ScrVec minimum{};
+    ScrVec maximum{};
+    nat::ModelDimensions(model, &minimum, &maximum);
+    const float height = std::fabs(maximum.z - minimum.z);
+    const float width = std::max(std::fabs(maximum.x - minimum.x), std::fabs(maximum.y - minimum.y));
+    const bool sized = std::isfinite(height) && std::isfinite(width) && height > 0.02f && height < 80.0f &&
+                       width < 80.0f;
+    if (sized && (height > 45.0f || width > 40.0f)) return;
+    if (sized && !name.known && height < 0.28f && width < 0.28f) return;
+
+    float top = pos.z + 0.85f;
+    if (sized) top = pos.z + std::max(minimum.z, maximum.z) + 0.12f;
+    float sx = 0.0f;
+    float sy = 0.0f;
+    if (!nat::WorldToScreen(pos.x, pos.y, top, &sx, &sy)) return;
+    if (sx < -0.02f || sx > 1.02f || sy < -0.02f || sy > 1.02f) return;
+
+    if (!name.known) {
+        if (kind == 2) name.title = "Unknown vehicle";
+        else if (kind == 1) name.title = "Unknown person";
+        else name.title = "Unknown object";
+    }
+    if (name.model.empty()) {
+        char hex[16];
+        std::snprintf(hex, sizeof(hex), "0x%08X", model);
+        name.model = hex;
+    }
+
+    Cand cand;
+    cand.x = sx;
+    cand.y = sy;
+    cand.dist = std::sqrt(dist2);
+    const float ox = sx - 0.5f;
+    const float oy = sy - 0.5f;
+    cand.screen = ox * ox + oy * oy;
+    cand.kind = kind;
+    cand.known = name.known;
+    cand.title = std::move(name.title);
+    cand.model = std::move(name.model);
+    out.push_back(std::move(cand));
+}
+
+void ScanPool(int* handles, int count, int kind, int player, int vehicle, const Settings& cfg, float px,
+              float py, float pz, std::unordered_set<int>& seen, std::vector<Cand>& out) {
+    if (!Want(cfg.filter, kind)) return;
+    for (int i = 0; i < count; ++i) {
+        Consider(handles[i], kind, player, vehicle, cfg, px, py, pz, seen, out);
+    }
+}
+
+void DrawStatus(bool enabled) {
+    const ULONGLONG now = GetTickCount64();
+    const bool showKeys = (g_boot != 0 && now - g_boot < 7000) || (g_hint != 0 && now - g_hint < 7000);
+    if (!enabled) {
+        if (showKeys) {
+            draw::Status("F7    show English names on nearby objects", "");
+        }
+        return;
+    }
+    const Settings& cfg = config::Get();
+    std::string primary = "Labels   ";
+    primary += FilterName(cfg.filter);
+    primary += "   ";
+    primary += Meters(cfg.distance);
+    if (!cfg.showUnknown) primary += "   named only";
+    const char* keys = "F7 hide    F8 filter    F9 model id    F10 unknown    -/= distance";
+    draw::Status(primary, showKeys ? keys : "");
+}
+
+void Tick() {
+    if (nat::PauseMenu() || nat::Cutscene()) {
+        ClearInput();
+        return;
+    }
+    ApplyInput();
+    const Settings& cfg = config::Get();
+    if (!cfg.enabled) {
+        DrawStatus(false);
+        return;
+    }
+
+    const int player = nat::PlayerPedId();
+    if (player == 0 || !nat::Exists(player)) {
+        DrawStatus(true);
+        return;
+    }
+
+    const int vehicle = nat::VehiclePedIsIn(player);
+    const ScrVec origin = nat::Coords(player);
+    std::vector<Cand> found;
+    found.reserve(64);
+    std::unordered_set<int> seen;
+    seen.reserve(128);
+
+    int objects = shv::WorldGetAllObjects(g_objects, 4096);
+    int pickups = shv::WorldGetAllPickups(g_pickups, 256);
+    int vehicles = shv::WorldGetAllVehicles(g_vehicles, 512);
+    int peds = shv::WorldGetAllPeds(g_peds, 512);
+    if (objects < 0) objects = 0;
+    if (pickups < 0) pickups = 0;
+    if (vehicles < 0) vehicles = 0;
+    if (peds < 0) peds = 0;
+    if (objects > 4096) objects = 4096;
+    if (pickups > 256) pickups = 256;
+    if (vehicles > 512) vehicles = 512;
+    if (peds > 512) peds = 512;
+    ScanPool(g_objects, objects, 3, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
+    ScanPool(g_pickups, pickups, 3, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
+    ScanPool(g_vehicles, vehicles, 2, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
+    ScanPool(g_peds, peds, 1, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
+
+    std::sort(found.begin(), found.end(), [](const Cand& a, const Cand& b) { return a.dist < b.dist; });
+    if (found.size() > 40) found.resize(40);
+
+    std::vector<Cand> shown;
+    shown.reserve(static_cast<size_t>(cfg.maxLabels));
+    for (const Cand& cand : found) {
+        bool crowded = false;
+        for (const Cand& other : shown) {
+            const float dx = cand.x - other.x;
+            const float dy = cand.y - other.y;
+            if (dx * dx + dy * dy < 0.0016f) {
+                crowded = true;
+                break;
+            }
+        }
+        if (crowded) continue;
+        shown.push_back(cand);
+        if (static_cast<int>(shown.size()) >= cfg.maxLabels) break;
+    }
+
+    int focus = -1;
+    float best = 0.05f;
+    for (int i = 0; i < static_cast<int>(shown.size()); ++i) {
+        if (shown[i].screen < best) {
+            best = shown[i].screen;
+            focus = i;
+        }
+    }
+
+    for (int i = 0; i < static_cast<int>(shown.size()); ++i) {
+        if (i == focus) continue;
+        WorldLabel label;
+        label.x = shown[i].x;
+        label.y = shown[i].y;
+        label.dist = shown[i].dist;
+        label.maxDist = cfg.distance;
+        label.kind = shown[i].kind;
+        label.focused = false;
+        label.known = shown[i].known;
+        label.title = shown[i].title;
+        label.detail = DetailOf(shown[i], cfg);
+        draw::World(label);
+    }
+    if (focus >= 0) {
+        WorldLabel label;
+        label.x = shown[focus].x;
+        label.y = shown[focus].y;
+        label.dist = shown[focus].dist;
+        label.maxDist = cfg.distance;
+        label.kind = shown[focus].kind;
+        label.focused = true;
+        label.known = shown[focus].known;
+        label.title = shown[focus].title;
+        label.detail = DetailOf(shown[focus], cfg);
+        draw::World(label);
+    }
+    DrawStatus(true);
+}
+
+}  // namespace
+
+void OnKeyboard(DWORD key, WORD repeats, BYTE scanCode, BOOL isExtended, BOOL isWithAlt,
+                BOOL wasDownBefore, BOOL isUpNow) {
+    (void)repeats;
+    (void)scanCode;
+    (void)isExtended;
+    (void)isWithAlt;
+    const bool down = isUpNow == FALSE;
+    const bool edge = down && wasDownBefore == FALSE;
+    const bool repeat = down && wasDownBefore == TRUE;
+    if (!edge && !repeat) return;
+
+    if (key == VK_OEM_MINUS || key == VK_SUBTRACT || key == VK_OEM_4) {
+        g_distance.fetch_sub(1);
+        return;
+    }
+    if (key == VK_OEM_PLUS || key == VK_ADD || key == VK_OEM_6) {
+        g_distance.fetch_add(1);
+        return;
+    }
+    if (!edge) return;
+    if (key == VK_F7) g_toggle.store(1);
+    else if (key == VK_F8) g_filter.store(1);
+    else if (key == VK_F9) g_model.store(1);
+    else if (key == VK_F10) g_unknown.store(1);
+}
+
+void ScriptMain() {
+    const std::wstring directory = ModuleDirectory();
+    logf::Open(directory);
+    logf::Write("ObjectLabel 1.0");
+    if (shv::LastError()[0] != '\0' && std::strcmp(shv::LastError(), "ok") != 0) {
+        logf::Write(shv::LastError());
+    }
+    config::Load(directory);
+    const int count = names::Load(directory);
+    logf::Write("ready, " + std::to_string(count) + " english names");
+    g_boot = GetTickCount64();
+    g_hint = g_boot;
+    while (true) {
+        Tick();
+        shv::ScriptWait(0);
+    }
+}

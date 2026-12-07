@@ -1,0 +1,22 @@
+#pragma once
+
+#include <string>
+
+struct WorldLabel {
+    float x = 0.0f;
+    float y = 0.0f;
+    float dist = 0.0f;
+    float maxDist = 8.0f;
+    int kind = 3;
+    bool focused = false;
+    bool known = false;
+    std::string title;
+    std::string detail;
+};
+
+namespace draw {
+
+void World(const WorldLabel& label);
+void Status(const std::string& primary, const std::string& secondary);
+
+}  // namespace draw
