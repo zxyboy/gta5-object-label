@@ -16,7 +16,8 @@
 | F10 | 显示或隐藏不认识的物体 |
 | `-` / `=` | 缩短或加长感应距离，也可以用小键盘加减 |
 | `[` / `]` | 减少或增加同时显示的数量，载具、物体、武器共用这一个数量 |
-| `E`、鼠标侧键，或手柄 Back | 黄字对准时查出中文、词性、音标，并朗读英文。再按一次同一个词就关掉 |
+| `E`、鼠标侧键，或手柄 Back | 黄字对准时查出中文、词性、音标、单词等级，并朗读英文。再按一次同一个词就关掉 |
+| `F6` 或手柄方向键右 | 把当前查到的词收进收藏。窗口开着时才有效 |
 
 左上角会显示当前种类、感应距离和同时显示几个。默认 8 米，同时标 20 个。标出的米数是人物到物体表面的空隙，碰上时是 0.0 m。走进去的那辆车、拿在手上的东西不会被标出来。游戏画面本身画不了中文和音标，所以释义出现在屏幕右上角的单独窗口里。`E` 和手柄 Back 仍然会传给游戏。手柄 Back 就是展开小地图的那个键：Xbox 上是 View（两个重叠的小方块），PlayStation 上多半是 Share 或触摸板。
 
@@ -25,11 +26,12 @@
 1. 安装和当前游戏版本匹配的 [Script Hook V](http://www.dev-c.com/gtav/scripthookv/)。
 2. 安装 Visual Studio 2026 或 2022，勾选“使用 C++ 的桌面开发”。用 2026 时，CMake 要 4.2 或更新的版本。
 3. 双击 `build.bat`。
-4. 把下面四个文件复制到 GTA V 根目录，和 `ScriptHookV.asi` 放在一起：
+4. 把下面五个文件复制到 GTA V 根目录，和 `ScriptHookV.asi` 放在一起：
    - `build\Release\ObjectLabel.asi`
    - `ObjectLabel.ini`
    - `ObjectLabel.models.txt`
    - `ObjectLabel.dict.txt`
+   - `ObjectLabel.levels.txt`
 
 进游戏后走近长椅、垃圾桶或自动柜员机，头顶应出现英文。启动记录写在同一目录的 `ObjectLabel.log`。
 
@@ -56,7 +58,11 @@ prop_my_prop
 
 ## 中文释义
 
-对准黄字后按 `E`、鼠标侧键或手柄 Back。窗口按单词列出词性、中文和音标，并用 Windows 语音读出整句英文。词典在 `ObjectLabel.dict.txt`，和插件放在同一目录，离线使用，来自 ECDICT（MIT）。没有这个文件时，窗口会写 `not in the offline dictionary`。同一个黄字再按一次就收起窗口。换一个物体不会自动弹出，要对准后再按一次。
+对准黄字后按 `E`、鼠标侧键或手柄 Back。窗口按单词列出等级、词性、中文和音标，并用 Windows 语音读出整句英文。等级是 A1、A2、B1、B2、C1、C2。词表来自 CEFR-J Wordlist 1.5（投野由纪夫，东京外国语大学投野研究室）和 Octanove Vocabulary Profile 1.0（CC BY-SA 4.0）。词典里没有等级的词不显示等级。
+
+词典在 `ObjectLabel.dict.txt`，等级在 `ObjectLabel.levels.txt`，都和插件放在同一目录，离线使用。释义来自 ECDICT（MIT）。没有词典文件时，窗口会写 `not in the offline dictionary`。同一个黄字再按一次就收起窗口。换一个物体不会自动弹出，要对准后再按一次。
+
+窗口开着时按 `F6`，或手柄方向键右，把这几个词写入 `ObjectLabel.favorites.csv`。这就是导出的文件，用 Excel 或记事本打开即可。同一个词只收一次。已经收过的词，窗口会写“已收藏”。删掉表格里的那一行，再按 `F6` 可以重新收藏。
 
 ## 设置
 

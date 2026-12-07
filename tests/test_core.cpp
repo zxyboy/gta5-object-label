@@ -1,5 +1,6 @@
 #include "config.hpp"
 #include "dict.hpp"
+#include "fav.hpp"
 #include "gap.hpp"
 #include "log.hpp"
 #include "names.hpp"
@@ -7,6 +8,7 @@
 #include <filesystem>
 #include <fstream>
 #include <iostream>
+#include <iterator>
 #include <string>
 
 namespace {
@@ -107,13 +109,45 @@ void TestDict(const std::filesystem::path& dir) {
     WriteFile(dir / "ObjectLabel.dict.txt",
               "# comment\n"
               "bench\tn\t/bɛntʃ/\t长凳\n"
-              "dog\tn\t/dɒɡ/\t狗\n");
-    Expect(dict::Load(Wide(dir)) == 2, "dictionary loads two words");
+              "dog\tn\t/dɒɡ/\t狗\n"
+              "door\tn\t/dɒ:/\t门\n");
+    WriteFile(dir / "ObjectLabel.levels.txt",
+              "# levels\n"
+              "bench\tn\tA1\n"
+              "door\tn\tA2\n"
+              "door\tv\tB1\n"
+              "dog\tv\tB2\n");
+    Expect(dict::Load(Wide(dir)) == 3, "dictionary loads three words");
     const Gloss bench = dict::Lookup("Bench");
-    Expect(bench.found && bench.pos == "n" && bench.phonetic == "/bɛntʃ/" && bench.chinese == "长凳",
-           "bench gloss, got " + bench.pos + " " + bench.chinese);
+    Expect(bench.found && bench.pos == "n" && bench.phonetic == "/bɛntʃ/" && bench.chinese == "长凳" &&
+               bench.level == "A1",
+           "bench gloss, got " + bench.level + " " + bench.pos + " " + bench.chinese);
+    const Gloss door = dict::Lookup("door");
+    Expect(door.level == "A2", "door uses the noun level, got " + door.level);
+    const Gloss dog = dict::Lookup("dog");
+    Expect(dog.level == "B2", "dog falls back to another part of speech, got " + dog.level);
     const Gloss missing = dict::Lookup("zzzznotaword");
-    Expect(!missing.found, "unknown word stays missing");
+    Expect(!missing.found && missing.level.empty(), "unknown word stays missing");
+}
+
+void TestFavorites(const std::filesystem::path& dir) {
+    Expect(fav::Load(Wide(dir)) == 0, "favorites start empty");
+    Favorite bench;
+    bench.word = "Bench";
+    bench.level = "A1";
+    bench.pos = "n";
+    bench.phonetic = "/bɛntʃ/";
+    bench.chinese = "长凳";
+    bench.object = "Park Bench";
+    Expect(fav::Add(bench) == 1, "first favorite is stored");
+    Expect(fav::Add(bench) == 0, "the same word is not stored twice");
+    Expect(fav::Has("bench") && fav::Count() == 1, "favorite can be found");
+    std::ifstream saved(dir / "ObjectLabel.favorites.csv");
+    std::string body((std::istreambuf_iterator<char>(saved)), std::istreambuf_iterator<char>());
+    Expect(body.find("bench") != std::string::npos && body.find("A1") != std::string::npos &&
+               body.find("长凳") != std::string::npos,
+           "export file contains the word");
+    Expect(fav::Load(Wide(dir)) == 1 && fav::Has("Bench"), "export file loads again");
 }
 
 void TestGap() {
@@ -160,6 +194,7 @@ int main() {
     modlog::Open(Wide(dir));
     TestNames(dir);
     TestDict(dir);
+    TestFavorites(dir);
     TestGap();
     TestConfig(dir);
     if (g_failed != 0) {

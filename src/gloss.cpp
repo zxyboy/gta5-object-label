@@ -4,6 +4,7 @@
 #include "gloss.hpp"
 
 #include "dict.hpp"
+#include "fav.hpp"
 
 #include <windows.h>
 #include <sapi.h>
@@ -23,6 +24,7 @@ std::mutex g_mu;
 std::wstring g_text;
 std::wstring g_speak;
 std::string g_title;
+std::vector<Gloss> g_shown;
 bool g_visible = false;
 HWND g_hwnd = nullptr;
 HANDLE g_ready = nullptr;
@@ -55,19 +57,31 @@ std::vector<std::string> Words(const std::string& title) {
 std::string Card(const std::string& title) {
     std::string out = title;
     out += "\n";
+    g_shown.clear();
     const auto words = Words(title);
     if (words.empty()) {
         out += "\nNo word to look up.";
         return out;
     }
+    bool saved = true;
     for (const std::string& word : words) {
-        const Gloss gloss = dict::Lookup(word);
+        Gloss gloss = dict::Lookup(word);
+        g_shown.push_back(gloss);
+        if (!fav::Has(gloss.word)) saved = false;
         out += "\n";
         out += word;
         out += "\n";
         if (!gloss.found) {
+            if (!gloss.level.empty()) {
+                out += gloss.level;
+                out += "\n";
+            }
             out += "not in the offline dictionary\n";
             continue;
+        }
+        if (!gloss.level.empty()) {
+            out += gloss.level;
+            out += "  ";
         }
         if (!gloss.pos.empty()) {
             out += gloss.pos;
@@ -80,7 +94,26 @@ std::string Card(const std::string& title) {
             out += "\n";
         }
     }
+    if (saved) {
+        out += "\n已收藏 ";
+        out += std::to_string(fav::Count());
+        out += " 个词\n已写入 ObjectLabel.favorites.csv\n";
+    } else {
+        out += "\nF6 或方向键右收藏\n";
+    }
     return out;
+}
+
+void Publish(const std::string& title, bool speak) {
+    const std::wstring card = Widen(Card(title));
+    {
+        std::lock_guard<std::mutex> lock(g_mu);
+        g_title = title;
+        g_text = card;
+        g_speak = speak ? Widen(title) : std::wstring();
+        g_visible = true;
+    }
+    if (g_hwnd) PostMessageW(g_hwnd, kShow, 0, 0);
 }
 
 void Speak(const std::wstring& title) {
@@ -99,7 +132,7 @@ void Place(HWND hwnd, const std::wstring& text) {
     for (wchar_t c : text) {
         if (c == L'\n') ++lines;
     }
-    if (lines > 18) lines = 18;
+    if (lines > 24) lines = 24;
     const int width = 460;
     const int height = 28 + lines * 24;
     RECT work{};
@@ -208,16 +241,30 @@ void Ensure() {
 
 void Show(const std::string& title) {
     Ensure();
-    const std::wstring card = Widen(Card(title));
-    const std::wstring spoken = Widen(title);
-    {
-        std::lock_guard<std::mutex> lock(g_mu);
-        g_title = title;
-        g_text = card;
-        g_speak = spoken;
-        g_visible = true;
+    Publish(title, true);
+}
+
+int Favorite() {
+    if (!g_visible || g_shown.empty()) return -1;
+    const std::vector<Gloss> shown = g_shown;
+    const std::string title = g_title;
+    int added = 0;
+    bool failed = false;
+    for (const Gloss& gloss : shown) {
+        ::Favorite item;
+        item.word = gloss.word;
+        item.level = gloss.level;
+        item.pos = gloss.pos;
+        item.phonetic = gloss.phonetic;
+        item.chinese = gloss.chinese;
+        item.object = title;
+        const int result = fav::Add(item);
+        if (result < 0) failed = true;
+        else added += result;
     }
-    if (g_hwnd) PostMessageW(g_hwnd, kShow, 0, 0);
+    Publish(title, false);
+    if (added == 0 && failed) return -1;
+    return added;
 }
 
 void Hide() {

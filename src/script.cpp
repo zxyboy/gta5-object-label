@@ -2,6 +2,7 @@
 
 #include "config.hpp"
 #include "draw.hpp"
+#include "fav.hpp"
 #include "gap.hpp"
 #include "gloss.hpp"
 #include "log.hpp"
@@ -56,6 +57,7 @@ HoldKey g_keyCountDown{VK_OEM_4};
 HoldKey g_keyCountUp{VK_OEM_6};
 HoldKey g_keyLookup{'E'};
 HoldKey g_keyLookupMouse{VK_XBUTTON1};
+HoldKey g_keyFavorite{VK_F6};
 
 std::string g_focusTitle;
 
@@ -218,6 +220,10 @@ void ApplyInput() {
         if (g_focusTitle.empty() || (gloss::Visible() && gloss::Title() == g_focusTitle)) gloss::Hide();
         else gloss::Show(g_focusTitle);
     }
+    // D-pad right is control 190. It is usually disabled during play, so read both states.
+    const bool padFavorite = gloss::Visible() && !nat::UsingKeyboard(0) &&
+                             (nat::ControlJustPressed(0, 190) || nat::DisabledControlJustPressed(0, 190));
+    if (gloss::Visible() && (Pressed(g_keyFavorite) || padFavorite)) gloss::Favorite();
     const int countDelta = HeldStep(g_keyCountUp) - HeldStep(g_keyCountDown);
     if (countDelta != 0) {
         cfg.maxLabels += countDelta;
@@ -349,7 +355,7 @@ void DrawStatus(bool enabled) {
     primary += "   show ";
     primary += std::to_string(cfg.maxLabels);
     if (!cfg.showUnknown) primary += "   named only";
-    const char* keys = "F7 hide  F8 filter  F9 model  F10 unknown  -/= range  [/] count  E/Back";
+    const char* keys = "F7 hide  F8 filter  F9 model  F10 unknown  -/= range  [/] count  E/Back  F6 save";
     draw::Status(primary, showKeys ? keys : "");
 }
 
@@ -505,6 +511,7 @@ void ScriptMain() {
     }
     config::Load(directory);
     dict::Load(directory);
+    fav::Load(directory);
     const int count = names::Load(directory);
     modlog::Write("ready, " + std::to_string(count) + " english names");
     g_boot = GetTickCount64();

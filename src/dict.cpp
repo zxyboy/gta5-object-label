@@ -7,6 +7,7 @@
 #include <string>
 #include <unordered_map>
 #include <utility>
+#include <vector>
 
 namespace dict {
 namespace {
@@ -17,7 +18,80 @@ struct Row {
     std::string chinese;
 };
 
+struct Level {
+    std::string pos;
+    std::string level;
+};
+
 std::unordered_map<std::string, Row> g_rows;
+std::unordered_map<std::string, std::vector<Level>> g_levels;
+
+std::string Lower(std::string text);
+std::string Field(const std::string& line, size_t& at);
+
+int Rank(const std::string& level) {
+    if (level == "A1") return 1;
+    if (level == "A2") return 2;
+    if (level == "B1") return 3;
+    if (level == "B2") return 4;
+    if (level == "C1") return 5;
+    if (level == "C2") return 6;
+    return 99;
+}
+
+std::string BestLevel(const std::string& word, const std::string& pos) {
+    const auto it = g_levels.find(word);
+    if (it == g_levels.end()) return {};
+    std::string matched;
+    std::string any;
+    int matchedRank = 99;
+    int anyRank = 99;
+    for (const Level& row : it->second) {
+        const int rank = Rank(row.level);
+        if (rank < anyRank) {
+            anyRank = rank;
+            any = row.level;
+        }
+        if (!pos.empty() && row.pos == pos && rank < matchedRank) {
+            matchedRank = rank;
+            matched = row.level;
+        }
+    }
+    if (!matched.empty()) return matched;
+    return any;
+}
+
+void LoadLevels(const std::wstring& directory) {
+    std::filesystem::path path(directory);
+    path /= L"ObjectLabel.levels.txt";
+    std::ifstream in(path);
+    if (!in) {
+        modlog::Write("no ObjectLabel.levels.txt");
+        return;
+    }
+    std::string line;
+    bool first = true;
+    while (std::getline(in, line)) {
+        if (first) {
+            first = false;
+            if (line.size() >= 3 && static_cast<unsigned char>(line[0]) == 0xEF &&
+                static_cast<unsigned char>(line[1]) == 0xBB &&
+                static_cast<unsigned char>(line[2]) == 0xBF) {
+                line.erase(0, 3);
+            }
+        }
+        if (!line.empty() && line.back() == '\r') line.pop_back();
+        if (line.empty() || line[0] == '#') continue;
+        size_t at = 0;
+        const std::string word = Lower(Field(line, at));
+        Level row;
+        row.pos = Field(line, at);
+        row.level = Field(line, at);
+        if (word.empty() || Rank(row.level) > 6) continue;
+        g_levels[word].push_back(std::move(row));
+    }
+    modlog::Write("word levels " + std::to_string(g_levels.size()));
+}
 
 std::string Lower(std::string text) {
     for (char& c : text) {
@@ -39,6 +113,8 @@ std::string Field(const std::string& line, size_t& pos) {
 
 int Load(const std::wstring& directory) {
     g_rows.clear();
+    g_levels.clear();
+    LoadLevels(directory);
     std::filesystem::path path(directory);
     path /= L"ObjectLabel.dict.txt";
     std::ifstream in(path);
@@ -76,11 +152,13 @@ Gloss Lookup(const std::string& word) {
     Gloss gloss;
     gloss.word = Lower(word);
     const auto it = g_rows.find(gloss.word);
-    if (it == g_rows.end()) return gloss;
-    gloss.found = true;
-    gloss.pos = it->second.pos;
-    gloss.phonetic = it->second.phonetic;
-    gloss.chinese = it->second.chinese;
+    if (it != g_rows.end()) {
+        gloss.found = true;
+        gloss.pos = it->second.pos;
+        gloss.phonetic = it->second.phonetic;
+        gloss.chinese = it->second.chinese;
+    }
+    gloss.level = BestLevel(gloss.word, gloss.pos);
     return gloss;
 }
 

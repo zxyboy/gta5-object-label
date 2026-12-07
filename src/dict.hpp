@@ -7,6 +7,7 @@ struct Gloss {
     std::string word;
     std::string pos;
     std::string phonetic;
+    std::string level;
     std::string chinese;
 };
 
