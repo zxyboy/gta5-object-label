@@ -898,6 +898,9 @@ SHORT_WORDS = {
     "beerlog": "Logger Beer", "beerbar": "Barracho Beer",
     "beeram": "A.M. Beer", "beerpride": "Pride Beer",
     "flowerdisp": "Flower Display",
+    "bootdisp": "Boot Display", "cashreg": "Cash Register",
+    "knifehold": "Knife Case", "calc": "Calculator",
+    "shred": "Paper Shredder", "staple": "Stapler", "print": "Printer",
     "skidders": "Skid Marks", "shitter": "Toilet", "officeext": "Office Exterior",
     "elburroheight": "El Burro Heights", "elburroheights": "El Burro Heights",
     "downtn": "Downtown", "lsia": "LSIA", "delperro": "Del Perro",
@@ -1576,6 +1579,10 @@ def clean_and_translate(raw_line: str) -> str:
         "v_ret_hd_prod6_": "Hair Product",
         "v_ret_hd_unit1_": "Display Unit",
         "v_ret_hd_unit2_": "Display Unit",
+        "v_ret_gc_ear01": "Ear Protection",
+        "v_ret_gc_ear02": "Ear Protection",
+        "v_ret_gc_ear03": "Ear Protection",
+        "v_ret_gc_mags": "Gun Mags",
     }
     if model_name in exact_overrides:
         return f"{model_name} = {exact_overrides[model_name]}"
