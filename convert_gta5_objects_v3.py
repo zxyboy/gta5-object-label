@@ -595,7 +595,7 @@ LEADING_CODES = re.compile(
 
 # Glued or abbreviated tokens that the catalog left as one word.
 EXTRA_WORDS = {
-    "fakeid": "Fake ID", "boxdl": "Box", "fncres": "Residential Fence",
+    "fakeid": "", "boxdl": "Driver's License Box", "fncres": "Residential Fence",
     "sns": "SNS", "emis": "Light", "refl": "Reflection", "scr": "Screen",
     "num": "Number", "bd": "Board", "dia": "Diamond", "hrt": "Heart", "spd": "Spade",
     "forsale": "For Sale", "offchair": "Office Chair", "facgate": "Facility Gate",
@@ -754,6 +754,11 @@ SHORT_WORDS = {
     "dollboxfolded": "Folded Doll Box", "fullscoop": "Full Scoop", "fullsieve": "Full Sieve",
     "mould": "Mold", "powderedmilk": "Powdered Milk", "testtubes": "Test Tubes",
     "mortalpestle": "Mortar and Pestle", "cokebag": "Cocaine Bag", "cokecabinet": "Cocaine Cabinet",
+    "gcase": "Gun Case", "boxdriverl": "Driver's License Box",
+    "bundledriverl": "Driver's License Bundle", "singledriverl": "Driver's License",
+    "bundlepassports": "Passport Bundle", "foiltipper": "Foil Tipper",
+    "magnifyingglass": "Magnifying Glass", "fertiliser": "Fertilizer",
+    "hcacid": "Hydrochloric Acid", "sacid": "Sulfuric Acid", "papercutter": "Paper Cutter",
     "brolly": "Umbrella",
     "matress": "Mattress", "gendoor": "Door", "disptray": "Display Tray",
     "newtun": "Tunnel", "lngprop": "Lounge", "off": "Off", "deadlift": "Deadlift",
@@ -901,6 +906,8 @@ PHRASE_FIXES = (
     ("Mortar And Pestle", "Mortar and Pestle"),
     ("Box Cocaine", "Cocaine Box"),
     ("Bag Cocaine", "Cocaine Bag"),
+    ("Box Passport", "Passport Box"),
+    ("Pen Clip Board", "Pen Clipboard"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
@@ -979,6 +986,7 @@ def clean_and_translate(raw_line: str) -> str:
         "ch_prop_ch_bay_elev_door": "Bay Elevator Door",
         "ba_prop_battle_champ_01": "Battle Champagne",
         "prop_ic_10": "Icon",
+        "bkr_prop_fakeid_cd_01a": "CD",
     }
     if model_name in exact_overrides:
         return f"{model_name} = {exact_overrides[model_name]}"
