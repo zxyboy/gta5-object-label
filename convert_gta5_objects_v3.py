@@ -573,6 +573,99 @@ SAFE_SEGMENTS = sorted([
     "envelope", "letter", "stamp", "coin", "silver"
 ], key=len, reverse=True)
 
+# Extra pieces a glued token may be cut into. The value is the label, so a
+# short model code can become the real word.
+SEGMENT_LABELS = {
+    "hose": "Hose", "reel": "Reel", "freight": "Freight", "plywood": "Plywood",
+    "stud": "Stud", "heist": "Heist", "record": "Record", "records": "Records",
+    "jacket": "Jacket", "jackets": "Jackets", "high": "High", "viz": "Vis",
+    "bank": "Bank", "chicken": "Chicken", "crates": "Crates", "wicker": "Wicker",
+    "soap": "Soap", "dispenser": "Dispenser", "dressing": "Dressing",
+    "barricade": "Barricade", "urban": "Urban", "weed": "Weed", "weeds": "Weeds",
+    "decal": "Decal", "screw": "Screw", "driver": "Driver", "portable": "Portable",
+    "traffic": "Traffic", "divider": "Divider", "grave": "Grave", "yard": "Yard",
+    "laundry": "Laundry", "overall": "Overall", "headphones": "Headphones",
+    "exercise": "Exercise", "whiskey": "Whiskey", "quarter": "Quarter",
+    "pile": "Pile", "sleeper": "Sleeper", "sleepers": "Sleepers",
+    "conveyor": "Conveyor", "belt": "Belt", "diagnostic": "Diagnostic",
+    "station": "Station", "scattered": "Scattered", "eviction": "Eviction",
+    "notice": "Notice", "penthouse": "Penthouse", "arrow": "Arrow",
+    "marking": "Marking", "chest": "Chest", "chests": "Chests", "closed": "Closed",
+    "open": "Open", "front": "Front", "short": "Short", "closet": "Closet",
+    "padded": "Padded", "zimmer": "Zimmer", "autopsy": "Autopsy",
+    "filing": "Filing", "latex": "Latex", "glove": "Glove", "gloves": "Gloves",
+    "isolator": "Isolator", "narrow": "Narrow", "central": "Central",
+    "keyboard": "Keyboard", "fillet": "Fillet", "fillets": "Fillets",
+    "bandsaw": "Bandsaw", "mincer": "Mincer", "conduit": "Conduit",
+    "overlay": "Overlay", "overlays": "Overlays", "chunk": "Chunk",
+    "chunks": "Chunks", "seam": "Seam", "seams": "Seams", "cattle": "Cattle",
+    "hoist": "Hoist", "production": "Production", "middle": "Middle",
+    "section": "Section", "join": "Join", "charm": "Charm", "beef": "Beef",
+    "bleeder": "Bleeder", "vest": "Vest", "blood": "Blood", "shell": "Shell",
+    "cooler": "Cooler", "roll": "Roll", "shutter": "Shutter", "switch": "Switch",
+    "building": "Building", "between": "Between", "skin": "Skin", "pull": "Pull",
+    "copy": "Copy", "static": "Static", "tips": "Tips", "bucket": "Bucket",
+    "buckets": "Buckets", "exit": "Exit", "entrance": "Entrance", "cloth": "Cloth",
+    "gold": "Gold", "server": "Server", "clean": "Clean", "units": "Units",
+    "frames": "Frames", "dirt": "Dirt", "shadow": "Shadow", "shadows": "Shadows",
+    "doors": "Doors", "windows": "Windows", "flat": "Flat", "main": "Main",
+    "meat": "Meat", "pen": "Pen", "pens": "Pens", "gate": "Gate", "fence": "Fence",
+    "rack": "Rack", "pipes": "Pipes", "drain": "Drain", "drains": "Drains",
+    "signs": "Signs", "hooks": "Hooks", "mats": "Mats", "wheel": "Wheel",
+    "produce": "Produce",
+    "wndw": "Window", "shad": "Shadow", "shads": "Shadows", "frm": "Frame",
+    "bdrm": "Bedroom", "sml": "Small", "lrg": "Large", "corr": "Corridor",
+    "flr": "Floor", "ovly": "Overlay", "ovlys": "Overlays", "ovrly": "Overlay",
+    "plat": "Platform", "bld": "Building", "drs": "Doors", "lgt": "Light",
+    "dvr": "Driver",
+}
+_SEGMENT_LEX = None
+
+
+def segment_lexicon():
+    global _SEGMENT_LEX
+    if _SEGMENT_LEX is None:
+        lex = {word: word.capitalize() for word in SAFE_SEGMENTS}
+        lex.update(SEGMENT_LABELS)
+        _SEGMENT_LEX = lex
+    return _SEGMENT_LEX
+
+
+def segment_known(word: str):
+    """Split a glued token into known words, or return nothing."""
+    lex = segment_lexicon()
+    lw = word.lower()
+    if lw in lex and len(lw) >= 3:
+        return lex[lw]
+    n = len(lw)
+    if n < 6:
+        return None
+    best = [None] * (n + 1)
+    best[0] = []
+    for i in range(n):
+        if best[i] is None or len(best[i]) >= 4:
+            continue
+        for j in range(i + 3, n + 1):
+            part = lw[i:j]
+            if part in lex:
+                cand = best[i] + [part]
+                if best[j] is None or len(cand) < len(best[j]):
+                    best[j] = cand
+    parts = best[n]
+    if not parts or not 2 <= len(parts) <= 4:
+        return None
+    return " ".join(lex[part] for part in parts)
+
+
+def abattoir_name(token: str):
+    """Name a slaughterhouse shell piece when the rest is real words."""
+    for prefix in ("abattoir", "abb", "ab"):
+        if token.startswith(prefix) and len(token) > len(prefix) + 2:
+            tail = segment_known(token[len(prefix):])
+            if tail:
+                return f"Abattoir {tail}"
+    return None
+
 
 # Tokens that are leftover codes, not words. They are removed from the English.
 NOISE_WORDS = {
@@ -909,6 +1002,28 @@ SHORT_WORDS = {
     "fhglassfrm": "Glass Frame", "fhglassfrmsml": "Small Glass Frame",
     "fhglassairfrm": "Glass Pane",
     "gassweets": "Gas Station Sweets", "gassweetcount": "Gas Station Sweet Counter",
+    "airp": "Airport", "mntn": "Mountain", "smll": "Small",
+    "screwdvr": "Screwdriver", "screwdrivr": "Screwdriver",
+    "scortchmark": "Scorch Mark", "ropetyre": "Rope Tyre",
+    "proto": "Prototype", "sprink": "Sprinkler",
+    "glsshards": "Glass Shards", "choc": "Chocolate",
+    "balep": "Bale", "cfcarcass": "Carcass", "gravyard": "Graveyard",
+    "paynspray": "Pay 'n' Spray", "dinetble": "Dining Table",
+    "hdphones": "Headphones", "portaglass": "Portable Glass",
+    "trafficdiv": "Traffic Divider", "chickcrates": "Chicken Crates",
+    "whickchair": "Wicker Chair", "whickerchair": "Wicker Chair",
+    "flatscreentv": "Flat Screen TV", "soapdispencer": "Soap Dispenser",
+    "cbankvaulgate": "Bank Vault Gate", "cbankvauldoor": "Bank Vault Door",
+    "cbankcountdoor": "Bank Counter Door", "genbankdoor": "Bank Door",
+    "carrierdoorl": "Left Carrier Door", "carrierdoorr": "Right Carrier Door",
+    "trlrdoor": "Trailer Door", "shamp": "Shampoo", "snak": "Snacks",
+    "quartpipe": "Quarter Pipe", "rasberryclean": "Raspberry Cleaner",
+    "stoneshroom": "Stone Mushroom", "notop": "No Top", "exer": "Exercise",
+    "diggerbkt": "Digger Bucket", "armscrate": "Arms Crate",
+    "servercln": "Server", "lsfd": "Fire Department",
+    "lsservices": "Los Santos Services", "sapd": "Police Department",
+    "asssmg": "Assault SMG", "hvyrif": "Heavy Rifle",
+    "mainbitrolldoor": "Main Roller Door", "dressdummy": "Dress Form",
     "pharmbetta": "Betta Boxes", "pharmbox": "Medicine Boxes",
     "pharmdeo": "Deodorant", "pharmstuff": "Battery Packs",
     "popbot": "Cola Bottle", "popcan": "Soda Can",
@@ -1142,14 +1257,47 @@ def polish_english(text: str) -> str:
         for word in piece.split():
             if word.lower() in NOISE_WORDS:
                 continue
-            if kept and kept[-1].lower() == word.lower():
-                continue
-            kept.append(word)
+            # Planter1a is the same planter. 4x is a real size, so it stays.
+            pieces = [word]
+            variant = re.fullmatch(r"([A-Za-z]{3,})(\d+)([a-z]{1,2})", word)
+            if variant and not variant.group(2).endswith("x"):
+                global DICT_WORDS
+                if DICT_WORDS is None:
+                    DICT_WORDS = dictionary_words()
+                stem, tail = variant.group(1), variant.group(3).lower()
+                if stem.lower() in DICT_WORDS:
+                    if tail == "l":
+                        pieces = [stem, "Left"]
+                    elif tail == "r":
+                        pieces = [stem, "Right"]
+                    elif tail == "on":
+                        pieces = [stem, "On"]
+                    elif tail == "off":
+                        pieces = [stem, "Off"]
+                    elif len(tail) == 1 and tail in "abcf":
+                        pieces = [stem]
+            for word in pieces:
+                if kept and kept[-1].lower() == word.lower():
+                    continue
+                kept.append(word)
     return " ".join(kept).strip()
 
 
 PHRASE_FIXES = (
     ("Lap Top", "Laptop"),
+    ("Screw Driver", "Screwdriver"),
+    ("Crate Closed", "Closed Crate"),
+    ("Crate Open", "Open Crate"),
+    ("Meat Box Small", "Small Meat Box"),
+    ("Glove Box Blue", "Blue Glove Box"),
+    ("Glove Box Green", "Green Glove Box"),
+    ("Glove Box Red", "Red Glove Box"),
+    ("Platform Static", "Static Platform"),
+    ("Seams Main", "Main Seams"),
+    ("Flag Fire Department", "Fire Department Flag"),
+    ("Flag Los Santos Services", "Los Santos Services Flag"),
+    ("Flag Police Department", "Police Department Flag"),
+    ("Sign Airport", "Airport Sign"),
     ("Cash Note", "Banknote"),
     ("Tyre Damaged", "Damaged Tyre"),
     ("Security Camera Camera", "Security Camera"),
@@ -1328,6 +1476,11 @@ def split_compound_word(word: str) -> str:
         return COMPOUND_WORDS[lw]
     if lw in PROTECTED_WORDS or len(lw) <= 5:
         return word.capitalize()
+
+    # A place name or a brand stays in PROTECTED_WORDS so it is not cut apart.
+    segmented = segment_known(lw)
+    if segmented and " " in segmented:
+        return segmented
 
     for seg in SAFE_SEGMENTS:
         if len(seg) < 3:
@@ -1606,6 +1759,9 @@ def clean_and_translate(raw_line: str) -> str:
         "v_ret_gc_ear03": "Ear Protection",
         "v_ret_gc_mags": "Gun Mags",
         "v_ret_fh_fry02": "Frying Pan",
+        "prop_choc_ego": "Ego Chaser",
+        "prop_choc_meto": "Meteorite",
+        "prop_choc_pq": "Chocolate",
         "v_ret_csr_signa": "Showroom Sign A",
         "v_ret_csr_signb": "Showroom Sign B",
         "v_ret_csr_signc": "Showroom Sign C",
@@ -1732,6 +1888,11 @@ def clean_and_translate(raw_line: str) -> str:
         if sized and sized.group(1):
             base = sized.group(1)
             size = sized.group(2)
+        if model_name.startswith("v_11_"):
+            abb = abattoir_name(base)
+            if abb:
+                words.append(abb)
+                continue
         piece = translate_token(base)
         if piece:
             words.append(piece)
