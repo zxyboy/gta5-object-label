@@ -40,7 +40,8 @@ constexpr unsigned long long kOffsetFromWorld = 0x2274BC1C4885E333;
 constexpr unsigned long long kGetScreenCoord = 0x34E82F05DF2974F5;
 constexpr unsigned long long kDrawRect = 0x3A618A217E5154F0;
 constexpr unsigned long long kBeginText = 0x25FBB336DF1804CB;
-constexpr unsigned long long kAddText = 0x6C188BE134E074AA;
+constexpr unsigned long long kAddTextLiteral = 0x5F68520888E69014;
+constexpr unsigned long long kAddTextEntry = 0x32CA01C3;
 constexpr unsigned long long kEndText = 0xCD015E5BB0D96A57;
 constexpr unsigned long long kBeginTextWidth = 0x54CE8AC98E120CAB;
 constexpr unsigned long long kEndTextWidth = 0x85F061DA64ED2F67;
@@ -229,16 +230,32 @@ inline void TextShadow() { Invoke<int>(kSetTextDropshadow, 1, 0, 0, 0, 180); }
 
 inline void TextWrap() { Invoke<int>(kSetTextWrap, 0.0f, 1.0f); }
 
-inline void TextBegin() { Invoke<int>(kBeginText, "STRING"); }
+// STRING's "~a~" is also the area-name slot. A component that starts with a digit,
+// such as "2.2 m", leaves that slot filled with the current district ("Strawberry"
+// in south Los Santos) and the distance is drawn after it.
+inline const char* Shield(const char* text) {
+    static char buf[160];
+    if (!text || text[0] < '0' || text[0] > '9') return text;
+    buf[0] = ' ';
+    std::strncpy(buf + 1, text, sizeof(buf) - 2);
+    buf[sizeof(buf) - 1] = '\0';
+    return buf;
+}
 
-inline void TextAdd(const char* text) { Invoke<int>(kAddText, text); }
+inline void TextBegin() {
+    Invoke<int>(kAddTextEntry, "OL_TXT", "~a~");
+    Invoke<int>(kBeginText, "OL_TXT");
+}
+
+inline void TextAdd(const char* text) { Invoke<int>(kAddTextLiteral, Shield(text)); }
 
 inline void TextEnd(float x, float y) { Invoke<int>(kEndText, x, y, 0); }
 
 inline float TextWidth(const char* text, int font, float scale) {
     TextFont(font);
     TextScale(scale);
-    Invoke<int>(kBeginTextWidth, "STRING");
+    Invoke<int>(kAddTextEntry, "OL_TXT", "~a~");
+    Invoke<int>(kBeginTextWidth, "OL_TXT");
     TextAdd(text);
     return Invoke<float>(kEndTextWidth, 1);
 }

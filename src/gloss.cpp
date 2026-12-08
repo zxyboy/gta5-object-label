@@ -157,11 +157,13 @@ void Place(HWND hwnd, const std::wstring& text) {
     const int gameW = game.right - game.left;
     const int gameH = game.bottom - game.top;
     if (gameW < 1 || gameH < 1) return;
-    // Cash and wanted stars sit in the top-right. The weapon icon sits in the bottom-right.
-    const int topInset = gameH * 17 / 100;
-    const int bottomInset = gameH * 20 / 100;
-    int topSafe = game.top + (topInset > 148 ? topInset : 148);
-    int bottomLimit = game.bottom - (bottomInset > 160 ? bottomInset : 160);
+    // Cash and wanted stars occupy about the top 12% once the safe zone is applied.
+    // A fixed pixel inset pushes this card down over the right-side prompts on a
+    // short window, the same way a low top-left bar covers the help text.
+    const int topInset = gameH * 14 / 100;
+    const int bottomInset = gameH * 18 / 100;
+    int topSafe = game.top + topInset;
+    int bottomLimit = game.bottom - bottomInset;
     if (bottomLimit - topSafe < 120) {
         topSafe = game.top + 16;
         bottomLimit = game.bottom - 16;
