@@ -864,6 +864,10 @@ SHORT_WORDS = {
     "pctower": "PC Tower", "avengerchair": "Avenger Chair",
     "vancrate": "Van Crate", "moderncrate": "Crate", "xplv": "Explosive",
     "lightbl": "Long Light", "lbth": "Booth", "cyllight": "Cylinder Light",
+    "studiolo": "Study", "cmptower": "Computer Tower", "aven": "Avenger",
+    "serversml": "Small Server", "servermed": "Medium Server",
+    "serverhubsml": "Small Server Hub", "serverh": "Server Racks",
+    "serverhsml": "Small Server Room", "serverp": "Server Row",
     "skidders": "Skid Marks", "shitter": "Toilet", "officeext": "Office Exterior",
     "elburroheight": "El Burro Heights", "elburroheights": "El Burro Heights",
     "downtn": "Downtown", "lsia": "LSIA", "delperro": "Del Perro",
@@ -1191,6 +1195,7 @@ PHRASE_FIXES = (
     ("Door Booth Left", "Left Booth Door"),
     ("Door Booth Right", "Right Booth Door"),
     ("Residential PC Tower", "PC Tower"),
+    ("Tinsel Avenger", "Avenger Tinsel"),
     ("Carrier Reflect", "Carrier Reflection"),
     ("DJ Set West Beach", "West Beach DJ Set"),
     ("Bag Record Crate", "Record Crate Bag"),
@@ -1508,6 +1513,11 @@ def clean_and_translate(raw_line: str) -> str:
         "m24_1_mp2024_01_additions_missionrow": "Mission Row Bail Office",
         "m24_1_mp2024_01_additions_paletobay": "Paleto Bay Bail Office",
         "m24_1_mp2024_01_additions_vinewood": "Vinewood Bail Office",
+        "xm_prop_agt_cia_door_el_l": "Left Elevator Door",
+        "xm_prop_agt_cia_door_el_r": "Right Elevator Door",
+        "xm_prop_agt_cia_door_el_02_l": "Left Elevator Door",
+        "xm_prop_agt_cia_door_el_02_r": "Right Elevator Door",
+        "xm_prop_agt_door_01": "Bunker Door",
     }
     if model_name in exact_overrides:
         return f"{model_name} = {exact_overrides[model_name]}"
