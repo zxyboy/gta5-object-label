@@ -334,6 +334,7 @@ void BuildWords() {
         {"trophy", "Trophy"}, {"vault", "Vault"}, {"mansion", "Mansion"},
         {"meth", "Meth"}, {"coke", "Coke"},
         {"hotdogstand", "Hot Dog Stand"}, {"burgerstand", "Burger Stand"},
+        {"chemcan", "Chemical Can"},
         {"aircon", "Air Conditioner"}, {"byard", "Boatyard"}, {"cuffs", "Handcuffs"},
         {"vinegrapes", "Vine Grapes"}, {"pistolmk", "Pistol Mk II"}, {"smgmk", "SMG Mk II"},
         {"bblock", "Barrier Block"}, {"impexp", "Import Export"}, {"mapmarker", "Map Marker"},
@@ -565,15 +566,18 @@ int LoadExtraFile(const std::wstring& directory) {
 #include "catalog_peds.inl"
 #include "catalog_data.inl"
 #include "catalog_spots.inl"
+#include "catalog_world.inl"
 
-const SpotCell* FindCell(int key) {
-    const SpotCell* begin = kSpotCells;
-    const SpotCell* end = kSpotCells + sizeof(kSpotCells) / sizeof(kSpotCells[0]);
+const SpotCell* FindIn(const SpotCell* begin, const SpotCell* end, int key) {
     const SpotCell* it = std::lower_bound(begin, end, key, [](const SpotCell& cell, int want) {
         return cell.key < want;
     });
     if (it == end || it->key != key) return nullptr;
     return it;
+}
+
+const SpotCell* FindCell(int key) {
+    return FindIn(kSpotCells, kSpotCells + sizeof(kSpotCells) / sizeof(kSpotCells[0]), key);
 }
 
 bool FindPlacement(float x, float y, float z, const char*& model) {
@@ -602,6 +606,117 @@ bool FindPlacement(float x, float y, float z, const char*& model) {
     if (found < 0 || found >= static_cast<int>(sizeof(kSpotNames) / sizeof(kSpotNames[0]))) return false;
     model = kSpotNames[found];
     return model != nullptr && model[0] != '\0';
+}
+
+int CellKey(float x, float y, int ox, int oy) {
+    const int ix = static_cast<int>(std::floor(x / 64.0f));
+    const int iy = static_cast<int>(std::floor(y / 64.0f));
+    return ((ix + ox + 512) << 16) | ((iy + oy + 512) & 0xFFFF);
+}
+
+const char* FactText(unsigned int hash) {
+    const FactEntry* begin = kFacts;
+    const FactEntry* end = kFacts + sizeof(kFacts) / sizeof(kFacts[0]);
+    const FactEntry* it = std::lower_bound(begin, end, hash, [](const FactEntry& entry, unsigned int want) {
+        return entry.hash < want;
+    });
+    if (it == end || it->hash != hash) return nullptr;
+    if (it->text >= sizeof(kFactTexts) / sizeof(kFactTexts[0])) return nullptr;
+    return kFactTexts[it->text];
+}
+
+const char* ZoneTitle(float x, float y, float z) {
+    const char* best = nullptr;
+    float bestVolume = 0.0f;
+    const int count = static_cast<int>(sizeof(kZones) / sizeof(kZones[0]));
+    for (int i = 0; i < count; ++i) {
+        const ZoneBox& box = kZones[i];
+        if (x < box.x0 || x > box.x1 || y < box.y0 || y > box.y1 || z < box.z0 || z > box.z1) continue;
+        const float volume = (box.x1 - box.x0) * (box.y1 - box.y0) * (box.z1 - box.z0);
+        if (best && volume >= bestVolume) continue;
+        if (box.name >= sizeof(kZoneNames) / sizeof(kZoneNames[0])) continue;
+        best = kZoneNames[box.name];
+        bestVolume = volume;
+    }
+    return best && best[0] ? best : nullptr;
+}
+
+int GatherPlaces(float x, float y, float z, float radius, PlaceMark* out, int cap) {
+    if (!out || cap <= 0 || !(radius > 0.0f)) return 0;
+    const float limit = radius * radius;
+    int count = 0;
+    for (int ox = -1; ox <= 1; ++ox) {
+        for (int oy = -1; oy <= 1; ++oy) {
+            const SpotCell* cell = FindIn(kPlaceCells, kPlaceCells + sizeof(kPlaceCells) / sizeof(kPlaceCells[0]),
+                                          CellKey(x, y, ox, oy));
+            if (!cell) continue;
+            const int last = cell->begin + cell->count;
+            for (int i = cell->begin; i < last; ++i) {
+                const float dx = kPlaces[i].x - x;
+                const float dy = kPlaces[i].y - y;
+                const float dz = kPlaces[i].z - z;
+                const float dist2 = dx * dx + dy * dy + dz * dz;
+                if (dist2 > limit) continue;
+                if (kPlaces[i].name >= sizeof(kPlaceNames) / sizeof(kPlaceNames[0])) continue;
+                const char* title = kPlaceNames[kPlaces[i].name];
+                if (!title || !title[0]) continue;
+                if (count < cap) {
+                    out[count] = PlaceMark{kPlaces[i].x, kPlaces[i].y, kPlaces[i].z, title};
+                    ++count;
+                    continue;
+                }
+                int far = 0;
+                float farDist = -1.0f;
+                for (int n = 0; n < count; ++n) {
+                    const float ex = out[n].x - x;
+                    const float ey = out[n].y - y;
+                    const float ez = out[n].z - z;
+                    const float ed = ex * ex + ey * ey + ez * ez;
+                    if (ed > farDist) {
+                        farDist = ed;
+                        far = n;
+                    }
+                }
+                if (dist2 < farDist) out[far] = PlaceMark{kPlaces[i].x, kPlaces[i].y, kPlaces[i].z, title};
+            }
+        }
+    }
+    std::sort(out, out + count, [x, y, z](const PlaceMark& a, const PlaceMark& b) {
+        const float ax = a.x - x;
+        const float ay = a.y - y;
+        const float az = a.z - z;
+        const float bx = b.x - x;
+        const float by = b.y - y;
+        const float bz = b.z - z;
+        return ax * ax + ay * ay + az * az < bx * bx + by * by + bz * bz;
+    });
+    return count;
+}
+
+const char* RadioAt(float x, float y, float z, float radius) {
+    if (!(radius > 0.0f)) return nullptr;
+    float best = radius * radius;
+    int found = -1;
+    for (int ox = -1; ox <= 1; ++ox) {
+        for (int oy = -1; oy <= 1; ++oy) {
+            const SpotCell* cell = FindIn(kRadioCells, kRadioCells + sizeof(kRadioCells) / sizeof(kRadioCells[0]),
+                                          CellKey(x, y, ox, oy));
+            if (!cell) continue;
+            const int last = cell->begin + cell->count;
+            for (int i = cell->begin; i < last; ++i) {
+                const float dx = kRadios[i].x - x;
+                const float dy = kRadios[i].y - y;
+                const float dz = kRadios[i].z - z;
+                const float dist2 = dx * dx + dy * dy + dz * dz;
+                if (dist2 >= best) continue;
+                best = dist2;
+                found = static_cast<int>(kRadios[i].name);
+            }
+        }
+    }
+    if (found < 0 || found >= static_cast<int>(sizeof(kRadioNames) / sizeof(kRadioNames[0]))) return nullptr;
+    const char* station = kRadioNames[found];
+    return station && station[0] ? station : nullptr;
 }
 
 }  // namespace
@@ -669,6 +784,22 @@ ObjectName Nearby(float x, float y, float z) {
     const char* model = nullptr;
     if (!FindPlacement(x, y, z, model)) return {};
     return Resolve(Hash(model));
+}
+
+const char* Fact(unsigned int hash) { return FactText(hash); }
+
+const char* Zone(float x, float y, float z) { return ZoneTitle(x, y, z); }
+
+const char* PlaceNear(float x, float y, float z, float radius) {
+    PlaceMark mark;
+    if (GatherPlaces(x, y, z, radius, &mark, 1) != 1) return nullptr;
+    return mark.title;
+}
+
+const char* Station(float x, float y, float z, float radius) { return RadioAt(x, y, z, radius); }
+
+int CollectPlaces(float x, float y, float z, float radius, PlaceMark* out, int cap) {
+    return GatherPlaces(x, y, z, radius, out, cap);
 }
 
 }  // namespace names

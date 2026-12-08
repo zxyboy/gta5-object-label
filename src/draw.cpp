@@ -122,6 +122,12 @@ void Colour(const WorldLabel& label, int& r, int& g, int& b) {
         b = 176;
         return;
     }
+    if (label.kind == 4) {
+        r = 255;
+        g = 196;
+        b = 140;
+        return;
+    }
     r = 255;
     g = 236;
     b = 214;

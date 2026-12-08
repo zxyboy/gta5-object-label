@@ -104,8 +104,13 @@ struct Cand {
     float screen;
     int kind;
     bool known;
+    bool place = false;
     std::string title;
     std::string model;
+    std::string note;
+    float wx = 0.0f;
+    float wy = 0.0f;
+    float wz = 0.0f;
 };
 
 bool SameText(const char* a, const char* b) {
@@ -165,10 +170,10 @@ void FillVehicle(unsigned int model, ObjectName& name) {
 
 bool Want(int filter, int kind) {
     switch (filter) {
-        case 1: return kind == 3 || kind == 2;
-        case 2: return kind == 1 || kind == 2 || kind == 3;
+        case 1: return kind == 3 || kind == 2 || kind == 4;
+        case 2: return kind == 1 || kind == 2 || kind == 3 || kind == 4;
         case 3: return kind == 2;
-        default: return kind == 3;
+        default: return kind == 3 || kind == 4;
     }
 }
 
@@ -269,8 +274,11 @@ void ApplyInput() {
 }
 
 std::string DetailOf(const Cand& cand, const Settings& cfg) {
-    std::string detail;
-    if (cfg.showModelId) detail = cand.model;
+    std::string detail = cand.note;
+    if (cfg.showModelId && !cand.model.empty()) {
+        if (!detail.empty()) detail += "   ";
+        detail += cand.model;
+    }
     if (cfg.showDistance) {
         if (!detail.empty()) detail += "   ";
         char buf[32];
@@ -278,6 +286,40 @@ std::string DetailOf(const Cand& cand, const Settings& cfg) {
         detail += buf;
     }
     return detail;
+}
+
+bool Storefront(const std::string& title) {
+    if (title == "Door" || title == "Garage Door" || title == "Shop") return true;
+    if (title.size() >= 5 && title.compare(title.size() - 5, 5, " Door") == 0) {
+        return title.find("Shop") != std::string::npos || title.find("Garage") != std::string::npos ||
+               title.find("Store") != std::string::npos;
+    }
+    return false;
+}
+
+void AppendNote(std::string& note, const char* part, const std::string& title) {
+    if (!part || !part[0]) return;
+    if (SameText(part, title.c_str())) return;
+    const size_t length = std::strlen(part);
+    if (!note.empty()) {
+        if (note.size() + 3 + length > 90) return;
+        note += " / ";
+    } else if (length > 90) {
+        return;
+    }
+    note += part;
+}
+
+std::string NoteFor(unsigned int model, const ObjectName& name, float x, float y, float z) {
+    std::string note;
+    const char* fact = model == 0 ? nullptr : names::Fact(model);
+    if (!fact && !name.model.empty()) fact = names::Fact(names::Hash(name.model));
+    AppendNote(note, fact, name.title);
+    if (name.title == "Radio" || name.title == "Boombox") {
+        AppendNote(note, names::Station(x, y, z, 6.0f), name.title);
+    }
+    AppendNote(note, names::Zone(x, y, z), name.title);
+    return note;
 }
 
 // A ray that stops close to the point it aimed at has reached the object: props sit on the
@@ -342,6 +384,12 @@ void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg
         const ObjectName placed = names::Nearby(pos.x, pos.y, pos.z);
         if (placed.known && !placed.skip) name = placed;
     }
+    if (Storefront(name.title)) {
+        if (const char* place = names::PlaceNear(pos.x, pos.y, pos.z, 15.0f)) {
+            name.title = place;
+            name.known = true;
+        }
+    }
     if (!name.known && !cfg.showUnknown) return;
 
     ScrVec minimum{};
@@ -404,9 +452,82 @@ void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg
     cand.screen = ox * ox + oy * oy;
     cand.kind = kind;
     cand.known = name.known;
+    cand.place = false;
+    cand.wx = pos.x;
+    cand.wy = pos.y;
+    cand.wz = pos.z;
+    cand.note = NoteFor(model, name, pos.x, pos.y, pos.z);
     cand.title = std::move(name.title);
     cand.model = std::move(name.model);
     out.push_back(std::move(cand));
+}
+
+int PlaceKey(float x, float y, float z) {
+    const int ix = static_cast<int>(std::floor(x * 2.0f));
+    const int iy = static_cast<int>(std::floor(y * 2.0f));
+    const int iz = static_cast<int>(std::floor(z * 2.0f));
+    const unsigned int hash = static_cast<unsigned int>(ix) * 73856093u ^
+                              static_cast<unsigned int>(iy) * 19349663u ^
+                              static_cast<unsigned int>(iz) * 83492791u;
+    int key = static_cast<int>(hash & 0x7fffffffu);
+    if (key == 0) key = 1;
+    return -key;
+}
+
+bool PlaceInSight(int key, int player, float x, float y, float z) {
+    const ULONGLONG now = GetTickCount64();
+    const auto it = g_sight.find(key);
+    if (it != g_sight.end() && now - it->second.at < kSightFresh) return it->second.clear;
+    if (g_probesLeft <= 0) return it != g_sight.end() && it->second.clear;
+    --g_probesLeft;
+    const float tx = x;
+    const float ty = y;
+    const float tz = z + 0.6f;
+    const bool clear = Reaches(nat::Probe(g_cam.x, g_cam.y, g_cam.z, tx, ty, tz, player), 0, tx, ty, tz, 2.0f);
+    g_sight[key] = Sight{clear, now};
+    return clear;
+}
+
+void AddPlaces(int player, const Settings& cfg, float px, float py, float pz, std::vector<Cand>& out) {
+    if (!Want(cfg.filter, 4)) return;
+    PlaceMark marks[24];
+    const int count = names::CollectPlaces(px, py, pz, cfg.distance, marks, 24);
+    for (int i = 0; i < count; ++i) {
+        const PlaceMark& mark = marks[i];
+        if (!mark.title || !mark.title[0]) continue;
+        const float dx = mark.x - px;
+        const float dy = mark.y - py;
+        const float dz = mark.z - pz;
+        const float dist2 = dx * dx + dy * dy + dz * dz;
+        const float gap = std::sqrt(dist2);
+        if (gap > cfg.distance) continue;
+        float sx = 0.0f;
+        float sy = 0.0f;
+        if (!nat::WorldToScreen(mark.x, mark.y, mark.z + 1.2f, &sx, &sy)) continue;
+        if (sx < -0.02f || sx > 1.02f || sy < -0.02f || sy > 1.02f) continue;
+        if (cfg.lineOfSight && !PlaceInSight(PlaceKey(mark.x, mark.y, mark.z), player, mark.x, mark.y, mark.z)) {
+            continue;
+        }
+        Cand cand;
+        cand.x = sx;
+        cand.y = sy;
+        cand.dist = gap;
+        const float ox = sx - 0.5f;
+        const float oy = sy - 0.5f;
+        cand.screen = ox * ox + oy * oy;
+        cand.kind = 4;
+        cand.known = true;
+        cand.place = true;
+        cand.title = mark.title;
+        cand.wx = mark.x;
+        cand.wy = mark.y;
+        cand.wz = mark.z;
+        ObjectName name;
+        name.title = cand.title;
+        name.known = true;
+        cand.note = NoteFor(0, name, mark.x, mark.y, mark.z);
+        out.push_back(std::move(cand));
+    }
 }
 
 void ScanPool(int* handles, int count, int kind, int player, int vehicle, const Settings& cfg, float px,
@@ -506,6 +627,7 @@ void Tick() {
     ScanPool(g_pickups, pickups, 3, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
     ScanPool(g_vehicles, vehicles, 2, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
     ScanPool(g_peds, peds, 1, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
+    AddPlaces(player, cfg, origin.x, origin.y, origin.z, found);
 
     std::sort(found.begin(), found.end(), [](const Cand& a, const Cand& b) { return a.dist < b.dist; });
     if (found.size() > 40) found.resize(40);
@@ -520,6 +642,18 @@ void Tick() {
             if (dx * dx + dy * dy < 0.0016f) {
                 crowded = true;
                 break;
+            }
+        }
+        if (!crowded && cand.place) {
+            for (const Cand& other : shown) {
+                if (other.title != cand.title) continue;
+                const float dx = cand.wx - other.wx;
+                const float dy = cand.wy - other.wy;
+                const float dz = cand.wz - other.wz;
+                if (dx * dx + dy * dy + dz * dz < 36.0f) {
+                    crowded = true;
+                    break;
+                }
             }
         }
         if (crowded) continue;

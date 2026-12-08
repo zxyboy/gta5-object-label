@@ -142,6 +142,32 @@ void TestNames(const std::filesystem::path& dir) {
     const ObjectName nowhere = names::Nearby(0.0f, 0.0f, 5000.0f);
     Expect(!nowhere.known, "empty sky stays unknown");
 
+    const char* airport = names::Zone(-600.0f, -2400.0f, 40.0f);
+    Expect(airport && std::string(airport) == "Los Santos International Airport",
+           std::string("airport zone, got ") + (airport ? airport : "null"));
+
+    const char* garage = names::PlaceNear(-814.3945f, 183.2831f, 71.48192f, 5.0f);
+    Expect(garage && std::string(garage) == "Michael - Beverly Hills",
+           std::string("michael garage, got ") + (garage ? garage : "null"));
+
+    const char* shop = names::PlaceNear(27.248524f, -1343.679f, 28.49696f, 5.0f);
+    Expect(shop && std::string(shop) == "24/7", std::string("shop, got ") + (shop ? shop : "null"));
+
+    const char* adderFact = names::Fact(names::Hash("adder"));
+    Expect(adderFact && std::string(adderFact).find("Truffade") != std::string::npos &&
+               std::string(adderFact).find("Super") != std::string::npos,
+           std::string("adder fact, got ") + (adderFact ? adderFact : "null"));
+
+    const char* boarFact = names::Fact(names::Hash("a_c_boar"));
+    Expect(boarFact && std::string(boarFact) == "Animal",
+           std::string("boar fact, got ") + (boarFact ? boarFact : "null"));
+
+    const ObjectName tower = names::Resolve(names::Hash("ch2_03_radio_tower_01"));
+    Expect(tower.known && tower.title == "Radio Tower", "radio tower, got " + tower.title);
+
+    const ObjectName antenna = names::Resolve(names::Hash("sc1_23_antenna"));
+    Expect(antenna.known && antenna.title == "Antenna", "antenna, got " + antenna.title);
+
     if (!shipped.empty()) {
         std::ifstream in(shipped);
         std::string line;
