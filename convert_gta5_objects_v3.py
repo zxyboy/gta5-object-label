@@ -82,7 +82,7 @@ ABBR_MAP = {
     "em": "Emissive", "emi": "Emissive", "ent": "Entrance",
     "exec": "Executive", "exp": "Explosive", "ext": "Exterior",
     "fac": "Facility", "fib": "FIB", "fnc": "Fence",
-    "fnclink": "Chainlink Fence", "fncwood": "Wooden Fence", "frag": "Fragment",
+    "fnclink": "Chain-Link Fence", "fncwood": "Wooden Fence", "frag": "Fragment",
     "frm": "Frame", "fur": "Furniture", "furn": "Furniture",
     "gar": "Garage", "gen": "Generic", "grg": "Garage",
     "hei": "Heist", "hottub": "Hot Tub", "ind": "Industrial",
@@ -603,7 +603,7 @@ EXTRA_WORDS = {
     "rollerp": "Roller", "mang": "Mangrove", "atm": "ATM", "bbq": "Barbecue",
     "printmachine": "Printer",
     "fncsec": "Security Fence", "fnccorgm": "Corrugated Fence", "fnclog": "Log Fence",
-    "fnclink": "Chainlink Fence", "arenalights": "Arena Lights", "arenastruc": "Arena Structure",
+    "fnclink": "Chain-Link Fence", "arenalights": "Arena Lights", "arenastruc": "Arena Structure",
     "lampa": "Lamp", "lampb": "Lamp", "lampc": "Lamp", "trpy": "Trophy",
     "roofvent": "Roof Vent", "barier": "Barrier", "bedrmdoor": "Bedroom Door",
     "tunn": "Tunnel", "cntl": "Control", "lrggate": "Large Gate", "satdish": "Satellite Dish",
@@ -642,7 +642,7 @@ EXTRA_WORDS = {
     "abox": "Ammo Box", "tomd": "Tomb", "armk": "Mk II", "micro": "Micro",
     "dest": "Destroyed", "cons": "Console", "scuz": "Dirt", "vfx": "Effect",
     "mnds": "Mound", "plaq": "Plaque", "brdg": "Bridge", "strs": "Stairs",
-    "furn": "Furniture", "clsd": "Closed", "sprklr": "Sprinkler", "deadl": "Deadlift",
+    "furn": "Furniture", "clsd": "Closed", "sprklr": "Sprinkler", "deadl": "Deadline",
     "trev": "Trevor", "sig": "Sign", "supp": "Suppressor", "cont": "Container",
     "para": "Parachute", "rail": "Rail", "cigs": "Cigarette",
     "contr": "Container", "elec": "Electric",
@@ -807,6 +807,22 @@ SHORT_WORDS = {
     "trailerparka": "Trailer Park", "trailerparkb": "Trailer Park",
     "trailerparkc": "Trailer Park", "trailerparkd": "Trailer Park",
     "trailerparke": "Trailer Park",
+    "crnr": "Corner", "gatepost": "Gate Post", "gatel": "Left Gate", "gater": "Right Gate",
+    "fncpeir": "Pier Fence", "bshelf": "Shelf", "nugets": "Nuggets",
+    "gardnght": "Garden Light", "gatecom": "Compound Gate", "glasscutter": "Glass Cutter",
+    "grumandoor": "Gruman Door", "gshotsensor": "Gunshot Sensor",
+    "hayb": "Hay Bale", "haybailer": "Hay Baler", "haybail": "Hay Bale",
+    "hifi": "Hi-Fi", "homeles": "Homeless", "coverd": "Covered",
+    "gardoor": "Garage Door", "pseat": "Seat", "accel": "Acceleration",
+    "runier": "Ruiner", "icrocket": "Rocket", "deiseltank": "Diesel Tank",
+    "oldcrane": "Old Crane", "inout": "In-Out", "bloodsplat": "Blood Splatter",
+    "jyard": "Junkyard", "mpdoor": "Door", "balastrude": "Balustrade",
+    "bankdoors": "Bank Doors", "breakmast": "Broken Mast",
+    "dstcover": "Cover", "dstplanter": "Planter", "dstsign": "Sign",
+    "filmset": "Film Set", "dorway": "Doorway", "loggneon": "Logger Neon",
+    "motox": "Motocross", "specops": "Spec Ops",
+    "rollerpress": "Roller Press", "commaclub": "Comma Club",
+    "aextra": "", "dtest": "",
     "streamerengine": "Streamer Engine", "streamerfuselage": "Streamer Fuselage",
     "streamerleftwing": "Left Streamer Wing", "streamerrightwing": "Right Streamer Wing",
     "streamertail": "Streamer Tail", "streamertailwing": "Streamer Tail Wing",
@@ -913,7 +929,8 @@ def translate_token(token: str, raw: bool = True) -> str:
     # A finished name may contain a short word such as CD. Only a raw model token is dropped.
     if raw and len(low) <= 2 and low not in KEEP_SHORT:
         return ""
-    if re.fullmatch(r"(?:\d+[a-z]{0,2}|[a-z]\d+[a-z]?)", low):
+    # A finished amount such as 100 may stay. Only a raw variant code is dropped.
+    if raw and re.fullmatch(r"(?:\d+[a-z]{0,2}|[a-z]\d+[a-z]?)", low):
         return ""
     if low.endswith("mk") and low[:-2] in WEAPON_STEMS:
         stem = EXTRA_WORDS.get(low[:-2]) or split_compound_word(low[:-2])
@@ -1004,6 +1021,25 @@ PHRASE_FIXES = (
     ("Vending Machine Coffee", "Coffee Vending Machine"),
     ("Door Maintenance", "Maintenance Door"),
     ("Meth Tray", "Meth Drying Tray"),
+    ("Chain-Link Fence Gate Left", "Left Chain-Link Gate"),
+    ("Chain-Link Fence Gate Right", "Right Chain-Link Gate"),
+    ("Chain-Link Gate Left", "Left Chain-Link Gate"),
+    ("Chain-Link Gate Right", "Right Chain-Link Gate"),
+    ("Chain-Link Fence Gate Post", "Chain-Link Gate Post"),
+    ("Chain-Link Fence Gate", "Chain-Link Gate"),
+    ("Hot Tub Covered", "Covered Hot Tub"),
+    ("For Sale Tri", "For Sale Sign"),
+    ("Funfair Zoltan", "Zoltan Fortune Teller"),
+    ("Large Gold Alt", "Large Gold"),
+    ("Horo Box", "Cardboard Box"),
+    ("Mask Motocross Trip", "Patterned Motocross Mask"),
+    ("Mask Spec Ops Trip", "Patterned Spec Ops Mask"),
+    ("Mask Motocross", "Motocross Mask"),
+    ("Mask Spec Ops", "Spec Ops Mask"),
+    ("Residential Fence Left Gate", "Left Residential Fence Gate"),
+    ("Residential Fence Right Gate", "Right Residential Fence Gate"),
+    ("Trophy Comma Club", "Comma Club Trophy"),
+    ("Casino Three Card Poker", "Three Card Poker"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
@@ -1015,6 +1051,17 @@ TRASH_WORDS = {
 def fix_phrases(text: str) -> str:
     for old, new in PHRASE_FIXES:
         text = re.sub(rf"\b{old}\b", new, text)
+    def swap_amount(match):
+        amount = match.group(2).replace("-", " ")
+        return f"{amount} {match.group(3)} {match.group(1)}"
+
+    text = re.sub(
+        r'\b(Chip|Plaque|Barbell|Trophy|Beer Bottle) (\d+(?:-Thousand)?)-((?:Dollar|Kilogram|Million|Year|Race|Ounce))\b',
+        swap_amount,
+        text,
+    )
+    text = re.sub(r'\b(\d+)-Thousand-', r'\1 Thousand ', text)
+    text = re.sub(r'\b(\d+)-(Dollar|Kilogram|Million|Year|Race|Ounce)\b', r'\1 \2', text)
     words = text.split()
     if len(words) > 1 and words[-1] == "Damaged":
         words = ["Damaged", *words[:-1]]
@@ -1183,6 +1230,28 @@ def cloud_english(model: str):
     return names.get(kind, "Cloud")
 
 
+def restaurant_english(model: str):
+    """Burger Shot and Cluckin' Bell props. bs and cb are the restaurants."""
+    brands = (
+        ("prop_food_bs_", "Burger Shot"),
+        ("prop_food_cb_", "Cluckin' Bell"),
+    )
+    items = {
+        "bshelf": "Shelf", "burg": "Burger", "burger": "Burger", "chips": "Fries",
+        "coffee": "Coffee", "cups": "Cups", "juice": "Juice", "soda": "Soda",
+        "tray": "Tray", "bag": "Bag", "nugets": "Nuggets", "donuts": "Donuts",
+    }
+    for prefix, brand in brands:
+        if not model.startswith(prefix):
+            continue
+        item = re.sub(r"\d+[a-z]*$", "", model[len(prefix):].split("_", 1)[0])
+        thing = items.get(item)
+        if thing:
+            return f"{brand} {thing}"
+        return None
+    return None
+
+
 def rubble_english(model: str):
     """Cutscene rubble piles. The trailing letter is only a variant."""
     if not model.startswith("cs_x_") or model.endswith("rubweed"):
@@ -1204,6 +1273,7 @@ def clean_and_translate(raw_line: str) -> str:
         or checkpoint_english(model_name)
         or cloud_english(model_name)
         or rubble_english(model_name)
+        or restaurant_english(model_name)
     )
     if named:
         return f"{model_name} = {named}"
@@ -1264,7 +1334,7 @@ def clean_and_translate(raw_line: str) -> str:
             if stripped != cleaned and len(stripped) > 1:
                 cleaned = stripped
                 changed = True
-        new_cleaned = re.sub(r'^(?:m\d{2,3}|ch\d+|dt\d+|bh\d+|kt\d+|po\d+|sc\d+|sm\d+|ss\d+|vb\d+|hw\d+|id\d+|v_\d+)_', '', cleaned)
+        new_cleaned = re.sub(r'^(?:m\d{2,3}|ch\d+|dt\d+|bh\d+|kt\d+|po\d+|sc\d+|sm\d+|ss\d+|vb\d+|hw\d+|id_\d+|id\d+|v_\d+)_', '', cleaned)
         if new_cleaned != cleaned and len(new_cleaned) > 1:
             cleaned = new_cleaned
             changed = True
@@ -1273,12 +1343,14 @@ def clean_and_translate(raw_line: str) -> str:
 
     suffix_patterns = [
         r'_(?:slod\d*|lod\d*|dslod|col\d*|colopen|proxy|pxy|dummy|dmy|root\d*|skin\d*|frag|anim|mesh|ref|shad|shadow)$',
-        r'_(?:\d+[a-z]*|[a-z]\d+)$',
+        r'_(?:\d+[a-z]{0,2}|[a-z]\d+)$',
         r'_(?:0l|0r|l1|l2|l3|r1|r2|r3|h1|h2|s1|s2|s3|p1|p2|cr\d*|tu|sf|wl|uv|ns|em|emi)$',
     ]
     for _ in range(4):
         prev = cleaned
         for pat in suffix_patterns:
+            if re.search(r'_\d+k?(?:dollar|mil|kg|oz|yo|races)$', cleaned):
+                continue
             candidate = re.sub(pat, '', cleaned)
             if len(candidate) >= 2:
                 cleaned = candidate
@@ -1303,6 +1375,18 @@ def clean_and_translate(raw_line: str) -> str:
         if len(tok_clean) < 2:
             tok_clean = tok
         if tok_clean.isdigit():
+            continue
+        if tok_clean == "3cardpoker":
+            words.append("Three Card Poker")
+            continue
+        valued = re.fullmatch(r'(\d+)(k?)(dollar|mil|kg|oz|yo|races)', tok_clean)
+        if valued and (valued.group(2) == "" or valued.group(3) == "dollar"):
+            number, kilo, unit = valued.groups()
+            label = {
+                "dollar": "Dollar", "mil": "Million", "kg": "Kilogram",
+                "oz": "Ounce", "yo": "Year", "races": "Race",
+            }[unit]
+            words.append(f"{number}-Thousand-{label}" if kilo else f"{number}-{label}")
             continue
 
         if tok_clean == 'off':
