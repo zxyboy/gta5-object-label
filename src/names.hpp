@@ -14,6 +14,13 @@ struct ObjectName {
     std::string model;
 };
 
+struct PlaceMark {
+    float x = 0.0f;
+    float y = 0.0f;
+    float z = 0.0f;
+    const char* title = nullptr;
+};
+
 namespace names {
 
 struct Table;
@@ -31,5 +38,10 @@ int Size(const Table& table);
 int Load(const std::wstring& directory);
 ObjectName Resolve(unsigned int hash);
 ObjectName Nearby(float x, float y, float z);
+const char* Fact(unsigned int hash);
+const char* Zone(float x, float y, float z);
+const char* PlaceNear(float x, float y, float z, float radius);
+const char* Station(float x, float y, float z, float radius);
+int CollectPlaces(float x, float y, float z, float radius, PlaceMark* out, int cap);
 
 }  // namespace names
