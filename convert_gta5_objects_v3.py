@@ -122,7 +122,7 @@ ABBR_MAP = {
     "avunitl": "Large AV Unit", "avunitm": "Medium AV Unit", "avunits": "Small AV Unit",
     "sideboardl": "Large Sideboard", "sideboardm": "Medium Sideboard", "sideboards": "Small Sideboard",
     "shelffloorm": "Medium Floor Shelf", "shelffreel": "Free Standing Shelf", "shelfwallm": "Medium Wall Shelf",
-    "raygun": "Up-n-Atomizer Raygun", "ammu": "Ammunition",
+    "raygun": "Up-n-Atomizer Ray Gun", "ammu": "Ammunition",
     "xmastree": "Christmas Tree", "binbag": "Trash Bag",
     "ceramic": "Ceramic", "hatch": "Hatch", "barge": "Barge",
     "logo": "Logo", "police": "Police", "carrier": "Carrier",
@@ -772,6 +772,10 @@ SHORT_WORDS = {
     "hangerdoorl": "Left Hangar Door", "hangerdoorr": "Right Hangar Door",
     "magnethoist": "Magnet Hoist", "magneticlocks": "Magnetic Locks",
     "roostercrate": "Rooster Crate",
+    "sminigun": "Minigun", "loadingdoors": "Loading Doors", "lightp": "Light",
+    "streamerengine": "Streamer Engine", "streamerfuselage": "Streamer Fuselage",
+    "streamerleftwing": "Left Streamer Wing", "streamerrightwing": "Right Streamer Wing",
+    "streamertail": "Streamer Tail", "streamertailwing": "Streamer Tail Wing",
     "liftshaft": "Elevator Shaft", "malldoors": "Mall Doors", "penthousedoor": "Penthouse Door",
     "pene": "Penetrator", "dege": "Arcade Cabinet", "degenatron": "Arcade Cabinet",
     "gett": "Getting", "sizz": "Sizzle",
@@ -935,6 +939,7 @@ PHRASE_FIXES = (
     ("Mall Doors Left", "Left Mall Doors"),
     ("Mall Doors Right", "Right Mall Doors"),
     ("Duffel Bag Gruppe Sechs", "Gruppe Sechs Duffel Bag"),
+    ("MG Minigun", "Minigun"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
