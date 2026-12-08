@@ -796,7 +796,10 @@ SHORT_WORDS = {
     "apdlc": "",
     "lampmod": "Lamp", "staffup": "Upstairs Staff", "wlpp": "Wall", "decdirt": "Dirt",
     "petersuit": "Peter's Suit",
-    "casinochips": "Casino Chips", "coff": "Coffee", "striplight": "Strip Light",
+    "casinochips": "Casino Chips", "coff": "Coffee", "coffe": "Coffee",
+    "striplight": "Strip Light",
+    "champset": "Champagne Set", "toulene": "Toluene",
+    "maint": "Maintenance", "grapessed": "Grapeseed", "grapeseed": "Grapeseed",
     "streamerengine": "Streamer Engine", "streamerfuselage": "Streamer Fuselage",
     "streamerleftwing": "Left Streamer Wing", "streamerrightwing": "Right Streamer Wing",
     "streamertail": "Streamer Tail", "streamertailwing": "Streamer Tail Wing",
@@ -991,6 +994,8 @@ PHRASE_FIXES = (
     ("Club Speaker Large", "Large Club Speaker"),
     ("Club Speaker Small", "Small Club Speaker"),
     ("TV Checkpoint", "MeTV Checkpoint"),
+    ("Vending Machine Coffee", "Coffee Vending Machine"),
+    ("Door Maintenance", "Maintenance Door"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
