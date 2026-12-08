@@ -181,13 +181,14 @@ void World(const WorldLabel& label) {
 
 void Status(const std::string& primary, const std::string& secondary) {
     if (primary.empty() && secondary.empty()) return;
-    const float x = 0.016f;
-    const float y = 0.016f;
-    // Stay in the top-left. The cash and wanted stars use the top-right.
+    const float x = 0.012f;
+    // Flush with the top edge. The game's own hint ("press E to ...") starts
+    // just below that, around the safe-zone margin, so a bar at y=0.016 covers it.
+    const float y = 0.000f;
     const float maxWidth = 0.40f;
-    const float primaryScale = 0.34f;
-    const float secondaryScale = 0.28f;
-    const float lineGap = 0.022f;
+    const float primaryScale = 0.28f;
+    const float secondaryScale = 0.24f;
+    const float lineGap = 0.016f;
     const std::vector<std::string> primaryLines = Wrap(primary, 4, primaryScale, maxWidth);
     const std::vector<std::string> secondaryLines = Wrap(secondary, 4, secondaryScale, maxWidth);
     float width = 0.0f;
@@ -198,8 +199,8 @@ void Status(const std::string& primary, const std::string& secondary) {
         width = std::max(width, nat::TextWidth(Clean(line).c_str(), 4, secondaryScale));
     }
     width = std::min(width, maxWidth);
-    const float height = 0.010f + (primaryLines.size() + secondaryLines.size()) * lineGap;
-    nat::Rect(x + width * 0.5f, y + height * 0.42f, width + 0.016f, height, 8, 10, 14, 150);
+    const float height = 0.002f + (primaryLines.size() + secondaryLines.size()) * lineGap;
+    nat::Rect(x + width * 0.5f, y + height * 0.5f, width + 0.012f, height, 8, 10, 14, 150);
     float cursor = y;
     for (const std::string& line : primaryLines) {
         DrawLine(line, x, cursor, 4, primaryScale, 255, 244, 220, 240, false);
@@ -209,10 +210,10 @@ void Status(const std::string& primary, const std::string& secondary) {
         DrawLine(line, x, cursor, 4, secondaryScale, 190, 190, 190, 230, false);
         cursor += lineGap;
     }
-    g_status.left = x - 0.006f;
+    g_status.left = x - 0.004f;
     g_status.top = 0.0f;
-    g_status.right = x + width + 0.014f;
-    g_status.bottom = y + height + 0.006f;
+    g_status.right = x + width + 0.010f;
+    g_status.bottom = y + height + 0.002f;
 }
 
 }  // namespace draw
