@@ -318,7 +318,6 @@ std::string NoteFor(unsigned int model, const ObjectName& name, float x, float y
     if (name.title == "Radio" || name.title == "Boombox") {
         AppendNote(note, names::Station(x, y, z, 6.0f), name.title);
     }
-    AppendNote(note, names::Zone(x, y, z), name.title);
     return note;
 }
 
@@ -699,6 +698,8 @@ void Tick() {
     }
     g_focusTitle = focus >= 0 ? shown[focus].title : std::string();
     DrawStatus(true);
+    const char* zone = names::Zone(origin.x, origin.y, origin.z);
+    if (zone && zone[0]) draw::Corner(zone);
 }
 
 }  // namespace

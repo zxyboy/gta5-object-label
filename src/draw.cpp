@@ -188,9 +188,8 @@ void World(const WorldLabel& label) {
 void Status(const std::string& primary, const std::string& secondary) {
     if (primary.empty() && secondary.empty()) return;
     const float x = 0.012f;
-    // Flush with the top edge. The game's own hint ("press E to ...") starts
-    // just below that, around the safe-zone margin, so a bar at y=0.016 covers it.
-    const float y = 0.000f;
+    // Below the game's own top-left hint, which sits on the safe-zone margin.
+    const float y = 0.070f;
     const float maxWidth = 0.40f;
     const float primaryScale = 0.28f;
     const float secondaryScale = 0.24f;
@@ -217,9 +216,24 @@ void Status(const std::string& primary, const std::string& secondary) {
         cursor += lineGap;
     }
     g_status.left = x - 0.004f;
-    g_status.top = 0.0f;
+    g_status.top = y;
     g_status.right = x + width + 0.010f;
     g_status.bottom = y + height + 0.002f;
+}
+
+void Corner(const std::string& text) {
+    if (text.empty()) return;
+    const std::string safe = Clean(text);
+    const float scale = 0.32f;
+    const float width = std::min(nat::TextWidth(safe.c_str(), 4, scale), 0.40f);
+    const float padX = 0.008f;
+    const float height = 0.028f;
+    const float right = 0.988f;
+    const float bottom = 0.962f;
+    const float boxW = width + padX * 2.0f;
+    const float x = right - boxW * 0.5f;
+    nat::Rect(x, bottom - height * 0.5f, boxW, height, 8, 10, 14, 160);
+    DrawLine(safe, x, bottom - height + 0.004f, 4, scale, 255, 236, 214, 230, true);
 }
 
 }  // namespace draw

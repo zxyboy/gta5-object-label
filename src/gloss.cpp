@@ -168,10 +168,10 @@ void Place(HWND hwnd, const std::wstring& text) {
         topSafe = game.top + 16;
         bottomLimit = game.bottom - 16;
     }
-    int width = 420;
-    const int maxWidth = gameW * 28 / 100;
-    if (maxWidth > 260 && width > maxWidth) width = maxWidth;
-    int height = 24 + lines * 22;
+    int width = 540;
+    const int maxWidth = gameW * 36 / 100;
+    if (maxWidth > 320 && width > maxWidth) width = maxWidth;
+    int height = 40 + lines * 36;
     const int room = bottomLimit - topSafe;
     if (room > 96 && height > room) height = room;
     const int x = game.right - width - 18;
@@ -212,11 +212,11 @@ void Paint(HWND hwnd) {
     DeleteObject(bg);
     SetBkMode(dc, TRANSPARENT);
     SetTextColor(dc, RGB(255, 214, 96));
-    HFONT font = CreateFontW(-20, 0, 0, 0, FW_NORMAL, FALSE, FALSE, FALSE, DEFAULT_CHARSET,
+    HFONT font = CreateFontW(-28, 0, 0, 0, FW_NORMAL, FALSE, FALSE, FALSE, DEFAULT_CHARSET,
                               OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS, CLEARTYPE_QUALITY,
                               DEFAULT_PITCH | FF_DONTCARE, L"Microsoft YaHei UI");
     HGDIOBJ old = SelectObject(dc, font);
-    RECT textRect{16, 12, client.right - 16, client.bottom - 12};
+    RECT textRect{22, 18, client.right - 22, client.bottom - 18};
     DrawTextW(dc, text.c_str(), -1, &textRect, DT_LEFT | DT_TOP | DT_WORDBREAK | DT_NOPREFIX);
     SelectObject(dc, old);
     DeleteObject(font);

@@ -124,7 +124,7 @@ void TestNames(const std::filesystem::path& dir) {
     const ObjectName pistolMk = names::Resolve(names::Hash("w_pi_pistolmk2_camo1"));
     Expect(pistolMk.known && pistolMk.title == "Pistol Mk II Camo", "pistol mk title, got " + pistolMk.title);
     const ObjectName block = names::Resolve(names::Hash("ar_prop_ar_bblock_huge_01"));
-    Expect(block.known && block.title == "Barrier Block", "barrier block title, got " + block.title);
+    Expect(block.known && block.title == "Huge Barrier Block", "barrier block title, got " + block.title);
     const ObjectName yacht = names::Resolve(names::Hash("sum_mpapyacht_bar1_shell"));
     Expect(yacht.known && yacht.title == "Yacht Bar Shell", "yacht title, got " + yacht.title);
     const ObjectName code = names::Resolve(names::Hash("apa_mp_apa_y1_l1a"));

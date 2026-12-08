@@ -96,6 +96,7 @@ void Save() {
     out << "# -/= distance   [/] count   E word   F5 close   F6 save\n";
     out << "# filter: 0 props, 1 props+vehicles, 2 everything, 3 vehicles\n";
     out << "# line_of_sight: 1 only what the camera can see, 0 also through walls\n";
+    out << "# ObjectLabel.hash.txt: 0xHASH = English name, used before Unknown object\n";
     out << "enabled=" << (g_settings.enabled ? 1 : 0) << "\n";
     out << "distance=" << g_settings.distance << "\n";
     out << "max_labels=" << g_settings.maxLabels << "\n";

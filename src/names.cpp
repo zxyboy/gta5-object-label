@@ -6,6 +6,8 @@
 #include <algorithm>
 #include <cmath>
 #include <cctype>
+#include <cstdio>
+#include <cstdlib>
 #include <filesystem>
 #include <fstream>
 #include <memory>
@@ -640,6 +642,69 @@ int LoadExtraFile(const std::wstring& directory) {
     return added;
 }
 
+bool ParseHash(const std::string& text, unsigned int& hash) {
+    std::string token = Lower(Trim(text));
+    if (token.empty()) return false;
+    int base = 10;
+    const char* digits = token.c_str();
+    if (token.size() > 2 && token[0] == '0' && token[1] == 'x') {
+        base = 16;
+        digits += 2;
+    } else {
+        for (unsigned char c : token) {
+            if (c >= 'a' && c <= 'f') {
+                base = 16;
+                break;
+            }
+            if (c < '0' || c > '9') return false;
+        }
+    }
+    if (*digits == '\0') return false;
+    char* end = nullptr;
+    const unsigned long value = std::strtoul(digits, &end, base);
+    if (!end || *end != '\0') return false;
+    hash = static_cast<unsigned int>(value);
+    return true;
+}
+
+// Fills hashes the catalogs do not already name. Existing labels stay as they are.
+int LoadHashFile(const std::wstring& directory) {
+    std::filesystem::path path(directory);
+    path /= L"ObjectLabel.hash.txt";
+    std::ifstream in(path);
+    if (!in) return 0;
+    int added = 0;
+    std::string line;
+    bool first = true;
+    while (std::getline(in, line)) {
+        if (first) {
+            first = false;
+            if (line.size() >= 3 && static_cast<unsigned char>(line[0]) == 0xEF &&
+                static_cast<unsigned char>(line[1]) == 0xBB &&
+                static_cast<unsigned char>(line[2]) == 0xBF) {
+                line.erase(0, 3);
+            }
+        }
+        const auto comment = line.find('#');
+        if (comment != std::string::npos) line.resize(comment);
+        line = Trim(line);
+        if (line.empty() || line[0] == ';') continue;
+        const auto eq = line.find('=');
+        if (eq == std::string::npos) continue;
+        unsigned int hash = 0;
+        if (!ParseHash(line.substr(0, eq), hash)) continue;
+        std::string english = Trim(line.substr(eq + 1));
+        if (english.empty()) continue;
+        if (t_build->names.find(hash) != t_build->names.end()) continue;
+        char hex[16];
+        std::snprintf(hex, sizeof(hex), "0x%08X", hash);
+        t_build->names[hash] = StoredName{hex, std::move(english)};
+        ++added;
+    }
+    if (added > 0) modlog::Write("hash names " + std::to_string(added));
+    return added;
+}
+
 #include "catalog_props.inl"
 #include "catalog_vehicles.inl"
 #include "catalog_peds.inl"
@@ -822,6 +887,7 @@ std::shared_ptr<const Table> Build(const std::wstring& directory, std::shared_pt
     AddPairs(kDataNamed, sizeof(kDataNamed) / sizeof(kDataNamed[0]));
     AddList(kDataObjects, sizeof(kDataObjects) / sizeof(kDataObjects[0]));
     const int extra = LoadExtraFile(directory);
+    LoadHashFile(directory);
     t_build = nullptr;
     t_dict = nullptr;
     modlog::Write("loaded " + std::to_string(table->names.size()) + " names, file entries " +
