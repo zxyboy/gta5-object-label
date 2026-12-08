@@ -761,6 +761,7 @@ SHORT_WORDS = {
     "hcacid": "Hydrochloric Acid", "sacid": "Sulfuric Acid", "papercutter": "Paper Cutter",
     "moneyream": "Ream of Money", "paperream": "Ream of Paper",
     "wpnwall": "Weapon Wall", "bloodymachete": "Bloody Machete", "chemset": "Chemistry Set",
+    "usaf": "Air Force Jet",
     "liftshaft": "Elevator Shaft", "malldoors": "Mall Doors", "penthousedoor": "Penthouse Door",
     "pene": "Penetrator", "dege": "Arcade Cabinet", "degenatron": "Arcade Cabinet",
     "gett": "Getting", "sizz": "Sizzle",
