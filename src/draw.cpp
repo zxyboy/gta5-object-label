@@ -1,9 +1,11 @@
 #include "draw.hpp"
 
+#include "gloss.hpp"
 #include "natives.hpp"
 
 #include <algorithm>
 #include <string>
+#include <vector>
 
 namespace draw {
 namespace {
@@ -35,6 +37,64 @@ void DrawLine(const std::string& text, float x, float y, int font, float scale, 
     nat::TextBegin();
     nat::TextAdd(safe.c_str());
     nat::TextEnd(x, y);
+}
+
+struct Band {
+    float left = 0.012f;
+    float top = 0.012f;
+    float right = 0.42f;
+    float bottom = 0.07f;
+};
+
+Band g_status;
+
+std::vector<std::string> Wrap(const std::string& text, int font, float scale, float maxWidth) {
+    std::vector<std::string> lines;
+    std::string line;
+    std::string word;
+    auto take = [&](const std::string& piece) {
+        if (piece.empty()) return;
+        if (line.empty()) {
+            line = piece;
+            return;
+        }
+        const std::string trial = line + " " + piece;
+        if (nat::TextWidth(trial.c_str(), font, scale) > maxWidth) {
+            lines.push_back(line);
+            line = piece;
+        } else {
+            line = trial;
+        }
+    };
+    for (char c : text) {
+        if (c == ' ') {
+            take(word);
+            word.clear();
+        } else {
+            word.push_back(c);
+        }
+    }
+    take(word);
+    if (!line.empty()) lines.push_back(line);
+    if (lines.size() > 4) lines.resize(4);
+    return lines;
+}
+
+bool Hits(float x, float top, float width, float height, const Band& band) {
+    const float left = x - width * 0.5f;
+    const float right = x + width * 0.5f;
+    const float bottom = top + height;
+    return right > band.left && left < band.right && bottom > band.top && top < band.bottom;
+}
+
+void Avoid(float& x, float& top, float width, float height, const Band& band, bool preferDown) {
+    if (!Hits(x, top, width, height, band)) return;
+    if (preferDown) {
+        top = band.bottom + 0.004f;
+        return;
+    }
+    x = band.left - 0.006f - width * 0.5f;
+    if (Hits(x, top, width, height, band)) top = band.bottom + 0.004f;
 }
 
 void Colour(const WorldLabel& label, int& r, int& g, int& b) {
@@ -89,9 +149,19 @@ void World(const WorldLabel& label) {
 
     float x = label.x;
     const float half = width * 0.5f;
-    x = std::clamp(x, half + 0.004f, 1.0f - half - 0.004f);
     float top = label.y - height - 0.006f;
-    if (top < 0.008f) top = 0.008f;
+    Avoid(x, top, width, height, g_status, true);
+    float gx0 = 0.0f, gy0 = 0.0f, gx1 = 0.0f, gy1 = 0.0f;
+    if (gloss::Occupies(gx0, gy0, gx1, gy1)) {
+        Band glossBand;
+        glossBand.left = gx0;
+        glossBand.top = gy0;
+        glossBand.right = gx1;
+        glossBand.bottom = gy1;
+        Avoid(x, top, width, height, glossBand, false);
+    }
+    x = std::clamp(x, half + 0.004f, 1.0f - half - 0.004f);
+    top = std::clamp(top, 0.008f, 0.90f);
 
     float fade = 1.0f;
     if (label.maxDist > 0.1f) {
@@ -111,15 +181,38 @@ void World(const WorldLabel& label) {
 
 void Status(const std::string& primary, const std::string& secondary) {
     if (primary.empty() && secondary.empty()) return;
-    const float x = 0.015f;
-    float y = 0.018f;
+    const float x = 0.016f;
+    const float y = 0.016f;
+    // Stay in the top-left. The cash and wanted stars use the top-right.
+    const float maxWidth = 0.40f;
+    const float primaryScale = 0.34f;
+    const float secondaryScale = 0.28f;
+    const float lineGap = 0.022f;
+    const std::vector<std::string> primaryLines = Wrap(primary, 4, primaryScale, maxWidth);
+    const std::vector<std::string> secondaryLines = Wrap(secondary, 4, secondaryScale, maxWidth);
     float width = 0.0f;
-    if (!primary.empty()) width = std::max(width, nat::TextWidth(Clean(primary).c_str(), 4, 0.34f));
-    if (!secondary.empty()) width = std::max(width, nat::TextWidth(Clean(secondary).c_str(), 4, 0.28f));
-    const float height = secondary.empty() ? 0.032f : 0.052f;
+    for (const std::string& line : primaryLines) {
+        width = std::max(width, nat::TextWidth(Clean(line).c_str(), 4, primaryScale));
+    }
+    for (const std::string& line : secondaryLines) {
+        width = std::max(width, nat::TextWidth(Clean(line).c_str(), 4, secondaryScale));
+    }
+    width = std::min(width, maxWidth);
+    const float height = 0.010f + (primaryLines.size() + secondaryLines.size()) * lineGap;
     nat::Rect(x + width * 0.5f, y + height * 0.42f, width + 0.016f, height, 8, 10, 14, 150);
-    if (!primary.empty()) DrawLine(primary, x, y, 4, 0.34f, 255, 244, 220, 240, false);
-    if (!secondary.empty()) DrawLine(secondary, x, y + 0.024f, 4, 0.28f, 190, 190, 190, 230, false);
+    float cursor = y;
+    for (const std::string& line : primaryLines) {
+        DrawLine(line, x, cursor, 4, primaryScale, 255, 244, 220, 240, false);
+        cursor += lineGap;
+    }
+    for (const std::string& line : secondaryLines) {
+        DrawLine(line, x, cursor, 4, secondaryScale, 190, 190, 190, 230, false);
+        cursor += lineGap;
+    }
+    g_status.left = x - 0.006f;
+    g_status.top = 0.0f;
+    g_status.right = x + width + 0.014f;
+    g_status.bottom = y + height + 0.006f;
 }
 
 }  // namespace draw

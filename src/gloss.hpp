@@ -10,5 +10,7 @@ int Favorite();
 void Hide();
 bool Visible();
 std::string Title();
+// Screen area of the open definition window, in 0–1 game coordinates.
+bool Occupies(float& x0, float& y0, float& x1, float& y1);
 
 }  // namespace gloss

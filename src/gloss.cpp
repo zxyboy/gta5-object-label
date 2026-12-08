@@ -30,6 +30,9 @@ ULONGLONG g_hideAt = 0;
 HWND g_hwnd = nullptr;
 HANDLE g_ready = nullptr;
 ISpVoice* g_voice = nullptr;
+RECT g_card{};
+RECT g_game{};
+bool g_hasPlace = false;
 
 std::wstring Widen(const std::string& text) {
     if (text.empty()) return {};
@@ -134,13 +137,52 @@ void Place(HWND hwnd, const std::wstring& text) {
     for (wchar_t c : text) {
         if (c == L'\n') ++lines;
     }
-    if (lines > 24) lines = 24;
-    const int width = 460;
-    const int height = 28 + lines * 24;
-    RECT work{};
-    SystemParametersInfoW(SPI_GETWORKAREA, 0, &work, 0);
-    SetWindowPos(hwnd, HWND_TOPMOST, work.right - width - 28, work.top + 72, width, height,
-                 SWP_NOACTIVATE | SWP_SHOWWINDOW);
+    if (lines > 22) lines = 22;
+    RECT game{};
+    HWND owner = FindWindowW(L"grcWindow", nullptr);
+    if (owner) {
+        RECT client{};
+        if (GetClientRect(owner, &client)) {
+            POINT origin{0, 0};
+            ClientToScreen(owner, &origin);
+            game.left = origin.x;
+            game.top = origin.y;
+            game.right = origin.x + client.right;
+            game.bottom = origin.y + client.bottom;
+        }
+    }
+    if (game.right <= game.left || game.bottom <= game.top) {
+        SystemParametersInfoW(SPI_GETWORKAREA, 0, &game, 0);
+    }
+    const int gameW = game.right - game.left;
+    const int gameH = game.bottom - game.top;
+    if (gameW < 1 || gameH < 1) return;
+    // Cash and wanted stars sit in the top-right. The weapon icon sits in the bottom-right.
+    const int topInset = gameH * 17 / 100;
+    const int bottomInset = gameH * 20 / 100;
+    int topSafe = game.top + (topInset > 148 ? topInset : 148);
+    int bottomLimit = game.bottom - (bottomInset > 160 ? bottomInset : 160);
+    if (bottomLimit - topSafe < 120) {
+        topSafe = game.top + 16;
+        bottomLimit = game.bottom - 16;
+    }
+    int width = 420;
+    const int maxWidth = gameW * 28 / 100;
+    if (maxWidth > 260 && width > maxWidth) width = maxWidth;
+    int height = 24 + lines * 22;
+    const int room = bottomLimit - topSafe;
+    if (room > 96 && height > room) height = room;
+    const int x = game.right - width - 18;
+    {
+        std::lock_guard<std::mutex> lock(g_mu);
+        g_game = game;
+        g_card.left = x;
+        g_card.top = topSafe;
+        g_card.right = x + width;
+        g_card.bottom = topSafe + height;
+        g_hasPlace = true;
+    }
+    SetWindowPos(hwnd, HWND_TOPMOST, x, topSafe, width, height, SWP_NOACTIVATE | SWP_SHOWWINDOW);
 }
 
 void Paint(HWND hwnd) {
@@ -221,7 +263,12 @@ LRESULT CALLBACK Proc(HWND hwnd, UINT msg, WPARAM wparam, LPARAM lparam) {
             return 0;
         }
         if (visible) {
-            SetWindowPos(hwnd, HWND_TOPMOST, 0, 0, 0, 0, SWP_NOMOVE | SWP_NOSIZE | SWP_NOACTIVATE | SWP_SHOWWINDOW);
+            std::wstring text;
+            {
+                std::lock_guard<std::mutex> lock(g_mu);
+                text = g_text;
+            }
+            Place(hwnd, text);
         }
         return 0;
     }
@@ -313,6 +360,19 @@ void Hide() {
 bool Visible() {
     std::lock_guard<std::mutex> lock(g_mu);
     return g_visible;
+}
+
+bool Occupies(float& x0, float& y0, float& x1, float& y1) {
+    std::lock_guard<std::mutex> lock(g_mu);
+    if (!g_visible || !g_hasPlace) return false;
+    const float width = static_cast<float>(g_game.right - g_game.left);
+    const float height = static_cast<float>(g_game.bottom - g_game.top);
+    if (width < 1.0f || height < 1.0f) return false;
+    x0 = static_cast<float>(g_card.left - g_game.left) / width;
+    y0 = static_cast<float>(g_card.top - g_game.top) / height;
+    x1 = static_cast<float>(g_card.right - g_game.left) / width;
+    y1 = static_cast<float>(g_card.bottom - g_game.top) / height;
+    return x1 > x0 && y1 > y0;
 }
 
 std::string Title() {
