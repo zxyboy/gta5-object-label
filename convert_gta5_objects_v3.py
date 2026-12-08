@@ -747,6 +747,8 @@ SHORT_WORDS = {
     "ciggy": "Cigarette", "cigbuts": "Cigarette Butts", "cigends": "Cigarette Butts",
     "ciglight": "Cigarette Lighter", "cigpak": "Cigarette Pack", "methcigs": "Meth Cigarettes",
     "amp": "Amplifier", "ammunation": "Ammunition", "wareshelf": "Warehouse Shelf",
+    "bikechock": "Bike Chock", "wlife": "Wildlife", "boxpp": "Box",
+    "pbus": "Prison Bus", "policet": "Police Transporter", "secpanel": "Security Panel",
     "brolly": "Umbrella",
     "matress": "Mattress", "gendoor": "Door", "disptray": "Display Tray",
     "newtun": "Tunnel", "lngprop": "Lounge", "off": "Off", "deadlift": "Deadlift",
@@ -886,6 +888,8 @@ PHRASE_FIXES = (
     ("Security Camera Monitor", "Security Monitor"),
     ("Pot Pouri", "Potpourri"),
     ("Crate Ammunition", "Ammunition Crate"),
+    ("Crate Jewellery", "Jewellery Crate"),
+    ("Crate Wildlife", "Wildlife Crate"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
@@ -898,6 +902,8 @@ def fix_phrases(text: str) -> str:
     for old, new in PHRASE_FIXES:
         text = re.sub(rf"\b{old}\b", new, text)
     words = text.split()
+    if len(words) > 1 and words[-1] == "Damaged":
+        words = ["Damaged", *words[:-1]]
     if words == ["Rubbish", "Pile"]:
         return "Rubbish Pile"
     if words == ["Rubbish", "Truck"]:
