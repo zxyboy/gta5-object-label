@@ -886,6 +886,12 @@ SHORT_WORDS = {
     "firbel": "Fire Bell", "crdbox": "Cardboard Box",
     "shvbrush": "Shaving Brush", "looroll": "Toilet Roll",
     "cliipbit": "Hair Clip", "aboxes": "Ammo Boxes", "bktmop": "Mop Bucket",
+    "washpow": "Washing Powder", "windowair": "Window Air Conditioner",
+    "windowsmall": "Small Window", "windowutil": "Utility Window",
+    "tablesml": "Small Table", "paproll": "Paper Towel",
+    "baracho": "Barracho", "shelfrk": "Shelf Rack", "methsweets": "Sweets Shelf",
+    "liqshelfa": "Liquor Shelf", "liqshelfb": "Liquor Shelf",
+    "liqshelfc": "Liquor Shelf", "liqshelfd": "Liquor Shelf", "liqshelfe": "Liquor Shelf",
     "skidders": "Skid Marks", "shitter": "Toilet", "officeext": "Office Exterior",
     "elburroheight": "El Burro Heights", "elburroheights": "El Burro Heights",
     "downtn": "Downtown", "lsia": "LSIA", "delperro": "Del Perro",
@@ -1229,6 +1235,8 @@ PHRASE_FIXES = (
     ("Metro Pole Right", "Right Metro Pole"),
     ("Station Metro Pole", "Metro Station Pole"),
     ("Abstract Mansion", "Abstract Man"),
+    ("Neon Barracho", "Barracho Neon"),
+    ("Neon Blarneys", "Blarneys Neon"),
     ("Carrier Reflect", "Carrier Reflection"),
     ("DJ Set West Beach", "West Beach DJ Set"),
     ("Bag Record Crate", "Record Crate Bag"),
@@ -1551,6 +1559,7 @@ def clean_and_translate(raw_line: str) -> str:
         "xm_prop_agt_cia_door_el_02_l": "Left Elevator Door",
         "xm_prop_agt_cia_door_el_02_r": "Right Elevator Door",
         "xm_prop_agt_door_01": "Bunker Door",
+        "v_ret_wind2": "Window",
     }
     if model_name in exact_overrides:
         return f"{model_name} = {exact_overrides[model_name]}"
@@ -1636,6 +1645,12 @@ def clean_and_translate(raw_line: str) -> str:
             words.append(f"{number}-Thousand-{label}" if kilo else f"{number}-{label}")
             continue
 
+        if tok in {"1socket", "2socket"}:
+            words.append("Single Socket" if tok.startswith("1") else "Double Socket")
+            continue
+        if model_name.startswith("v_ret_ta_") and re.fullmatch(r"mag\d*", tok):
+            words.append("Magazine")
+            continue
         if model_name.startswith("v_serv_bs_"):
             if tok == "cond":
                 words.append("Hair Conditioner")
