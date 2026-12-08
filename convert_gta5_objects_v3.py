@@ -793,6 +793,7 @@ SHORT_WORDS = {
     "yrdwallsafe": "Yard Wall Safe", "ceilingllight": "Ceiling Light",
     "soundsheild": "Sound Shield",
     "notbrd": "Notice Board", "brd": "Board", "deskdressing": "Desk Decorations",
+    "apdlc": "",
     "lampmod": "Lamp", "staffup": "Upstairs Staff", "wlpp": "Wall", "decdirt": "Dirt",
     "petersuit": "Peter's Suit",
     "casinochips": "Casino Chips", "coff": "Coffee", "striplight": "Strip Light",
@@ -982,6 +983,14 @@ PHRASE_FIXES = (
     ("Milk And Cookies", "Milk and Cookies"),
     ("Yeti Furniture", "Yeti Fur"),
     ("Light Main Upstairs Staff", "Main Upstairs Staff Light"),
+    ("DJ Kitchen Mixer", "DJ Mixer"),
+    ("DJ Kitchen Speaker", "DJ Speaker"),
+    ("Crate Biohazard", "Biohazard Crate"),
+    ("Club Speaker DJ", "DJ Club Speaker"),
+    ("Club Speaker Medical", "Medium Club Speaker"),
+    ("Club Speaker Large", "Large Club Speaker"),
+    ("Club Speaker Small", "Small Club Speaker"),
+    ("TV Checkpoint", "MeTV Checkpoint"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
@@ -1093,12 +1102,35 @@ def arcade_english(model: str):
     return " ".join([ARCADE_GAMES[tokens[0]], *extras])
 
 
+CHECKPOINT_BRANDS = {
+    "flow": "Flow",
+    "jackal": "Jackal",
+    "metv": "MeTV",
+    "raine": "Raine",
+    "shark": "Shark",
+    "sprunk": "Sprunk",
+}
+
+
+def checkpoint_english(model: str):
+    """Arena checkpoints wear a sponsor name. cp is the checkpoint, not a copy."""
+    if not model.startswith("ar_prop_ig_"):
+        return None
+    rest = model[len("ar_prop_ig_"):]
+    if rest.startswith("cp_"):
+        return "Loop Checkpoint" if rest.startswith("cp_loop") else "Checkpoint"
+    brand, _, tail = rest.partition("_cp_")
+    if not tail or brand not in CHECKPOINT_BRANDS:
+        return None
+    return f"{CHECKPOINT_BRANDS[brand]} Checkpoint"
+
+
 def clean_and_translate(raw_line: str) -> str:
     line = raw_line.strip()
     if not line:
         return ""
     model_name = line.split("=")[0].strip() if "=" in line else line
-    named = arcade_english(model_name)
+    named = arcade_english(model_name) or checkpoint_english(model_name)
     if named:
         return f"{model_name} = {named}"
 
