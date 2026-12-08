@@ -428,7 +428,7 @@ COMPOUND_WORDS = {
     "walloutlet": "Wall Outlet", "lightswitch": "Light Switch",
     "circuitbreaker": "Circuit Breaker", "controlpanel": "Control Panel",
     "securitypanel": "Security Panel", "securitycamera": "Security Camera",
-    "cctv": "CCTV", "metaldetector": "Metal Detector",
+    "cctv": "Security Camera", "metaldetector": "Metal Detector",
     "smokealarm": "Smoke Alarm", "firedetector": "Fire Detector",
     "firealarm": "Fire Alarm", "sprinkler": "Sprinkler",
     "handcuffs": "Handcuffs", "zipties": "Zip Ties",
@@ -734,7 +734,7 @@ KEEP_SHORT = {"tv", "mg", "id", "pc", "dj", "av", "mk"}
 ROMAN = {"ii": "II", "iii": "III", "iv": "IV"}
 ACRONYMS = {
     "tv": "TV", "mg": "MG", "smg": "SMG", "id": "ID", "pc": "PC", "dj": "DJ",
-    "av": "AV", "atm": "ATM", "cctv": "CCTV", "fmj": "FMJ", "cia": "CIA",
+    "av": "AV", "atm": "ATM", "cctv": "Security Camera", "fmj": "FMJ", "cia": "CIA",
     "emp": "EMP", "led": "LED", "dvd": "DVD", "usb": "USB", "gps": "GPS",
     "rpg": "RPG", "sns": "SNS", "bmd": "BMD", "fib": "FIB", "mk": "Mk",
 }
@@ -742,6 +742,7 @@ SHORT_WORDS = {
     "bth": "Bathroom", "bdr": "Bedroom", "btn": "Button", "ofc": "Office",
     "adj": "Adjustable", "amb": "", "anim": "", "miss": "", "mdm": "Medium", "csr": "Counter",
     "test": "", "trukwreck": "Truck Wreck", "sunktyre": "Sunken Tyre", "frklft": "Forklift",
+    "cam": "Camera", "atta": "Mount",
     "cardpile": "Cardboard Pile", "rubweed": "Tumbleweed", "plasbot": "Plastic Bottle",
     "ciggy": "Cigarette", "amp": "Amplifier", "ammunation": "Ammu-Nation", "brolly": "Umbrella",
     "matress": "Mattress", "gendoor": "Door", "disptray": "Display Tray",
@@ -873,6 +874,9 @@ PHRASE_FIXES = (
     ("Lap Top", "Laptop"),
     ("Cash Note", "Banknote"),
     ("Tyre Damaged", "Damaged Tyre"),
+    ("Security Camera Camera", "Security Camera"),
+    ("Security Camera Small", "Small Security Camera"),
+    ("Security Camera Monitor", "Security Monitor"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
