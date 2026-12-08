@@ -135,7 +135,7 @@ ABBR_MAP = {
     "scaffold": "Scaffold", "smgmk": "SMG Mk II", "sprklr": "Sprinkler",
     "stepl": "Stepladder", "trvlr": "Traveler", "turnstyle": "Turnstile",
     "turnstile": "Turnstile", "vinegrapes": "Vine Grapes", "wboard": "Whiteboard",
-    "carrmp": "Car Ramp", "esdoor": "Door"
+    "carrmp": "Carrier", "esdoor": "Door"
 }
 
 SKIP_WORDS = {
@@ -827,6 +827,15 @@ SHORT_WORDS = {
     "lightproxy": "", "wbeach": "West Beach", "djlp": "Record Crate",
     "hdoor": "Interior Door", "bobbleheadlightrig": "Bobblehead Light Rig",
     "supermod": "Lowrider Workshop", "lframe": "Frame",
+    "gtaplus": "GTA Plus", "gplanks": "Gangplank",
+    "deckobservationpod": "Observation Deck", "lrunwaylights": "Runway Lights",
+    "opaquewins": "Opaque Windows", "reardecal": "Rear Decal",
+    "dmmy": "", "shadowpxy": "Shadow", "idoors": "Interior Doors",
+    "rearovrly": "Rear Overlay", "rearpipes": "Rear Pipes",
+    "lampsref": "Lamp Reflection", "ovrlya": "Overlay", "ovrlyb": "Overlay",
+    "carrierhang": "Carrier Hangar", "carrierhangref": "Carrier Hangar Reflection",
+    "carrierhang2ref": "Carrier Hangar Reflection", "carrierhang3ref": "Carrier Hangar Reflection",
+    "carstair": "Carrier Stair", "hangrear": "Hangar Rear",
     "elburroheight": "El Burro Heights", "elburroheights": "El Burro Heights",
     "downtn": "Downtown", "lsia": "LSIA", "delperro": "Del Perro",
     "paletobay": "Paleto Bay", "cypressflats": "Cypress Flats",
@@ -1136,6 +1145,8 @@ PHRASE_FIXES = (
     ("Residential Fence Right Gate", "Right Residential Fence Gate"),
     ("Trophy Comma Club", "Comma Club Trophy"),
     ("Casino Three Card Poker", "Three Card Poker"),
+    ("GTA Plus Floor Round", "GTA Plus Round Floor"),
+    ("Carrier Reflect", "Carrier Reflection"),
     ("DJ Set West Beach", "West Beach DJ Set"),
     ("Bag Record Crate", "Record Crate Bag"),
 )
@@ -1441,6 +1452,11 @@ def clean_and_translate(raw_line: str) -> str:
         "dt_additions_po1_fiz_hd": "Port Decal",
         "lr2_prop_ibi_01": "Rugby Ball",
         "lr2_prop_ibi_02": "Goalpost",
+        "m24_1_mp2024_01_additions_delperro": "Del Perro Bail Office",
+        "m24_1_mp2024_01_additions_davis": "Davis Bail Office",
+        "m24_1_mp2024_01_additions_missionrow": "Mission Row Bail Office",
+        "m24_1_mp2024_01_additions_paletobay": "Paleto Bay Bail Office",
+        "m24_1_mp2024_01_additions_vinewood": "Vinewood Bail Office",
     }
     if model_name in exact_overrides:
         return f"{model_name} = {exact_overrides[model_name]}"
@@ -1536,6 +1552,10 @@ def clean_and_translate(raw_line: str) -> str:
             continue
         base = re.sub(r'^\d+', '', tok_clean)
         base = re.sub(r'\d+$', '', base)
+        # On the carrier, hang1 is a hangar. A tunnel hang lamp is a hanging lamp.
+        if "mph_hang" in model_name and re.fullmatch(r"hang\d*", base):
+            words.append("Hangar")
+            continue
         size = ""
         sized = re.fullmatch(r'(.+?)(\d+x)', base)
         if sized and sized.group(1):
