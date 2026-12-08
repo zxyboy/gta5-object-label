@@ -836,6 +836,9 @@ SHORT_WORDS = {
     "carrierhang": "Carrier Hangar", "carrierhangref": "Carrier Hangar Reflection",
     "carrierhang2ref": "Carrier Hangar Reflection", "carrierhang3ref": "Carrier Hangar Reflection",
     "carstair": "Carrier Stair", "hangrear": "Hangar Rear",
+    "grnd": "Ground", "aniem": "Animated", "intube": "Tube",
+    "lollywall": "Lollipop Wall", "mascottes": "Mascots",
+    "licencep": "Licence Plate", "scifi": "Sci-Fi", "ems": "Lights",
     "elburroheight": "El Burro Heights", "elburroheights": "El Burro Heights",
     "downtn": "Downtown", "lsia": "LSIA", "delperro": "Del Perro",
     "paletobay": "Paleto Bay", "cypressflats": "Cypress Flats",
@@ -1146,6 +1149,8 @@ PHRASE_FIXES = (
     ("Trophy Comma Club", "Comma Club Trophy"),
     ("Casino Three Card Poker", "Three Card Poker"),
     ("GTA Plus Floor Round", "GTA Plus Round Floor"),
+    ("Wasteland Pit Stop Animated", "Animated Wasteland Pit Stop"),
+    ("Sci-Fi Lights Set", "Sci-Fi Lights"),
     ("Carrier Reflect", "Carrier Reflection"),
     ("DJ Set West Beach", "West Beach DJ Set"),
     ("Bag Record Crate", "Record Crate Bag"),
@@ -1177,6 +1182,8 @@ def fix_phrases(text: str) -> str:
     if words == ["Swag", "Medical"]:
         return "Medicine"
     if words and words[0] == "Swag":
+        words = words[1:]
+    if len(words) > 1 and words[0] == "Set" and words[1] in {"Dystopian", "Sci-Fi", "Waste"}:
         words = words[1:]
     if len(words) > 1 and words[0] == "Crate":
         words = [*words[1:], "Crate"]
