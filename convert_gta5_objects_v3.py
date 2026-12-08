@@ -760,6 +760,8 @@ SHORT_WORDS = {
     "magnifyingglass": "Magnifying Glass", "fertiliser": "Fertilizer",
     "hcacid": "Hydrochloric Acid", "sacid": "Sulfuric Acid", "papercutter": "Paper Cutter",
     "moneyream": "Ream of Money", "paperream": "Ream of Paper",
+    "wpnwall": "Weapon Wall", "bloodymachete": "Bloody Machete", "chemset": "Chemistry Set",
+    "liftshaft": "Elevator Shaft", "malldoors": "Mall Doors", "penthousedoor": "Penthouse Door",
     "pene": "Penetrator", "dege": "Arcade Cabinet", "degenatron": "Arcade Cabinet",
     "gett": "Getting", "sizz": "Sizzle",
     "brolly": "Umbrella",
@@ -916,6 +918,11 @@ PHRASE_FIXES = (
     ("Ream Of Paper", "Ream of Paper"),
     ("Invade And Persuade", "Invade and Persuade"),
     ("Race And Chase", "Race and Chase"),
+    ("Board Weapon Wall", "Weapon Wall"),
+    ("Hatch Elevator Shaft", "Elevator Shaft Hatch"),
+    ("Mall Doors Left", "Left Mall Doors"),
+    ("Mall Doors Right", "Right Mall Doors"),
+    ("Duffel Bag Gruppe Sechs", "Gruppe Sechs Duffel Bag"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
