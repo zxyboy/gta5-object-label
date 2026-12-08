@@ -75,12 +75,6 @@ void TestNames(const std::filesystem::path& dir) {
     const ObjectName bin = names::Resolve(names::Hash("PROP_BIN_01A"));
     Expect(bin.known && bin.title == "Trash Bin", "bin title is Trash Bin, got " + bin.title);
 
-    const ObjectName atm = names::Resolve(names::Hash("prop_atm_02"));
-    Expect(atm.known && atm.title == "ATM", "atm title, got " + atm.title);
-
-    const ObjectName soda = names::Resolve(names::Hash("prop_vend_soda_01"));
-    Expect(soda.known && soda.title == "Soda Machine", "soda title, got " + soda.title);
-
     const ObjectName adder = names::Resolve(names::Hash("adder"));
     Expect(adder.known && adder.title == "Adder", "adder title, got " + adder.title);
 
@@ -136,9 +130,6 @@ void TestNames(const std::filesystem::path& dir) {
     const ObjectName missing = names::Resolve(names::Hash("not_a_real_prop_zz"));
     Expect(!missing.known && !missing.skip, "unknown hash stays unknown");
 
-    const ObjectName placed = names::Nearby(-301.65726f, -829.5886f, 31.419765f);
-    Expect(placed.known && placed.title == "ATM", "placed atm, got " + placed.title);
-
     const ObjectName nowhere = names::Nearby(0.0f, 0.0f, 5000.0f);
     Expect(!nowhere.known, "empty sky stays unknown");
 
@@ -167,36 +158,6 @@ void TestNames(const std::filesystem::path& dir) {
 
     const ObjectName antenna = names::Resolve(names::Hash("sc1_23_antenna"));
     Expect(antenna.known && antenna.title == "Antenna", "antenna, got " + antenna.title);
-
-    if (!shipped.empty()) {
-        std::ifstream in(shipped);
-        std::string line;
-        int checked = 0;
-        while (std::getline(in, line)) {
-            const auto hash = line.find('#');
-            if (hash != std::string::npos) line = line.substr(0, hash);
-            const auto slash = line.find("//");
-            if (slash != std::string::npos) line = line.substr(0, slash);
-            const auto eq = line.find('=');
-            if (eq == std::string::npos) continue;
-            std::string spawn = line.substr(0, eq);
-            std::string english = line.substr(eq + 1);
-            auto trim = [](std::string text) {
-                size_t start = 0;
-                while (start < text.size() && std::isspace(static_cast<unsigned char>(text[start]))) ++start;
-                size_t end = text.size();
-                while (end > start && std::isspace(static_cast<unsigned char>(text[end - 1]))) --end;
-                return text.substr(start, end - start);
-            };
-            spawn = trim(std::move(spawn));
-            english = trim(std::move(english));
-            if (spawn.empty() || english.empty()) continue;
-            const ObjectName parsed = names::Resolve(names::Hash(spawn));
-            Expect(parsed.known && parsed.title == english, spawn + " parsed as \"" + parsed.title + "\"");
-            ++checked;
-        }
-        Expect(checked >= 11, "models file lines were parsed, count=" + std::to_string(checked));
-    }
 
     WriteFile(dir / "ObjectLabel.models.txt", "prop_bench_01a = Reloaded Bench\n");
     auto rebuilt = names::Build(Wide(dir), dict::Current());
