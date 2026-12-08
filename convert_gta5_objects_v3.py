@@ -892,6 +892,12 @@ SHORT_WORDS = {
     "baracho": "Barracho", "shelfrk": "Shelf Rack", "methsweets": "Sweets Shelf",
     "liqshelfa": "Liquor Shelf", "liqshelfb": "Liquor Shelf",
     "liqshelfc": "Liquor Shelf", "liqshelfd": "Liquor Shelf", "liqshelfe": "Liquor Shelf",
+    "beerpat": "Patriot Beer", "beerpis": "Pisswasser Beer",
+    "beerben": "Benedict Beer", "beerbla": "Blarneys Beer",
+    "beerdus": "Dusche Beer", "beerjak": "Jakey's Beer",
+    "beerlog": "Logger Beer", "beerbar": "Barracho Beer",
+    "beeram": "A.M. Beer", "beerpride": "Pride Beer",
+    "flowerdisp": "Flower Display",
     "skidders": "Skid Marks", "shitter": "Toilet", "officeext": "Office Exterior",
     "elburroheight": "El Burro Heights", "elburroheights": "El Burro Heights",
     "downtn": "Downtown", "lsia": "LSIA", "delperro": "Del Perro",
@@ -1237,6 +1243,7 @@ PHRASE_FIXES = (
     ("Abstract Mansion", "Abstract Man"),
     ("Neon Barracho", "Barracho Neon"),
     ("Neon Blarneys", "Blarneys Neon"),
+    ("Flower Display White", "White Flower Display"),
     ("Carrier Reflect", "Carrier Reflection"),
     ("DJ Set West Beach", "West Beach DJ Set"),
     ("Bag Record Crate", "Record Crate Bag"),
@@ -1560,6 +1567,15 @@ def clean_and_translate(raw_line: str) -> str:
         "xm_prop_agt_cia_door_el_02_r": "Right Elevator Door",
         "xm_prop_agt_door_01": "Bunker Door",
         "v_ret_wind2": "Window",
+        "v_ret_hd_hooks_": "Coat Stand",
+        "v_ret_hd_prod1_": "Hair Product",
+        "v_ret_hd_prod2_": "Hair Product",
+        "v_ret_hd_prod3_": "Hair Product",
+        "v_ret_hd_prod4_": "Hair Product",
+        "v_ret_hd_prod5_": "Hair Product",
+        "v_ret_hd_prod6_": "Hair Product",
+        "v_ret_hd_unit1_": "Display Unit",
+        "v_ret_hd_unit2_": "Display Unit",
     }
     if model_name in exact_overrides:
         return f"{model_name} = {exact_overrides[model_name]}"
@@ -1645,6 +1661,9 @@ def clean_and_translate(raw_line: str) -> str:
             words.append(f"{number}-Thousand-{label}" if kilo else f"{number}-{label}")
             continue
 
+        if tok == "6bottles":
+            words.append("Six Bottles")
+            continue
         if tok in {"1socket", "2socket"}:
             words.append("Single Socket" if tok.startswith("1") else "Double Socket")
             continue
