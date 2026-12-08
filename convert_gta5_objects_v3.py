@@ -760,6 +760,8 @@ SHORT_WORDS = {
     "magnifyingglass": "Magnifying Glass", "fertiliser": "Fertilizer",
     "hcacid": "Hydrochloric Acid", "sacid": "Sulfuric Acid", "papercutter": "Paper Cutter",
     "moneyream": "Ream of Money", "paperream": "Ream of Paper",
+    "pene": "Penetrator", "dege": "Arcade Cabinet", "degenatron": "Arcade Cabinet",
+    "gett": "Getting", "sizz": "Sizzle",
     "brolly": "Umbrella",
     "matress": "Mattress", "gendoor": "Door", "disptray": "Display Tray",
     "newtun": "Tunnel", "lngprop": "Lounge", "off": "Off", "deadlift": "Deadlift",
@@ -912,6 +914,9 @@ PHRASE_FIXES = (
     ("Pen Clip Board", "Pen Clipboard"),
     ("Ream Of Money", "Ream of Money"),
     ("Ream Of Paper", "Ream of Paper"),
+    ("Arc Penetrator", "Penetrator"),
+    ("Arc Arcade Cabinet", "Arcade Cabinet"),
+    ("Arc Love Button", "Love Button"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
@@ -991,6 +996,7 @@ def clean_and_translate(raw_line: str) -> str:
         "ba_prop_battle_champ_01": "Battle Champagne",
         "prop_ic_10": "Icon",
         "bkr_prop_fakeid_cd_01a": "CD",
+        "ch_prop_arc_love_btn_clam": "Love Button Clammy",
     }
     if model_name in exact_overrides:
         return f"{model_name} = {exact_overrides[model_name]}"
