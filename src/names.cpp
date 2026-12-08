@@ -334,6 +334,7 @@ void BuildWords() {
         {"trophy", "Trophy"}, {"vault", "Vault"}, {"mansion", "Mansion"},
         {"meth", "Meth"}, {"coke", "Coke"},
         {"hotdogstand", "Hot Dog Stand"}, {"burgerstand", "Burger Stand"},
+        {"chemcan", "Chemical Can"},
         {"aircon", "Air Conditioner"}, {"byard", "Boatyard"}, {"cuffs", "Handcuffs"},
         {"vinegrapes", "Vine Grapes"}, {"pistolmk", "Pistol Mk II"}, {"smgmk", "SMG Mk II"},
         {"bblock", "Barrier Block"}, {"impexp", "Import Export"}, {"mapmarker", "Map Marker"},
