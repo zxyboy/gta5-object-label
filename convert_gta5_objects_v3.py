@@ -860,6 +860,10 @@ SHORT_WORDS = {
     "tpoff": "Top Office", "bsnt": "Basement", "cdbt": "",
     "mpsecurityfix": "Security Fix", "bitsnbobs": "Bits and Bobs",
     "carwarebitsnbobs": "Bits and Bobs",
+    "carwareoff": "Office", "overs": "Overlays",
+    "pctower": "PC Tower", "avengerchair": "Avenger Chair",
+    "vancrate": "Van Crate", "moderncrate": "Crate", "xplv": "Explosive",
+    "lightbl": "Long Light", "lbth": "Booth", "cyllight": "Cylinder Light",
     "skidders": "Skid Marks", "shitter": "Toilet", "officeext": "Office Exterior",
     "elburroheight": "El Burro Heights", "elburroheights": "El Burro Heights",
     "downtn": "Downtown", "lsia": "LSIA", "delperro": "Del Perro",
@@ -1182,6 +1186,11 @@ PHRASE_FIXES = (
     ("Lift Lights", "Elevator Lights"),
     ("Concrete Decals Basic", "Basic Concrete Decals"),
     ("Bits And Bobs", "Bits and Bobs"),
+    ("Crate Explosive", "Explosive Crate"),
+    ("Strip Long Light", "Long Strip Light"),
+    ("Door Booth Left", "Left Booth Door"),
+    ("Door Booth Right", "Right Booth Door"),
+    ("Residential PC Tower", "PC Tower"),
     ("Carrier Reflect", "Carrier Reflection"),
     ("DJ Set West Beach", "West Beach DJ Set"),
     ("Bag Record Crate", "Record Crate Bag"),
@@ -1558,8 +1567,8 @@ def clean_and_translate(raw_line: str) -> str:
     if len(tokens) > 1 and tokens[-1] in {'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 's', 'm', 'p', 'w', 'x', 'y', 'z'}:
         tokens.pop()
     if len(tokens) > 1 and tokens[-1] in {'l', 'r'}:
-        prev_tok = tokens[-2]
-        if any(k in prev_tok for k in ['door', 'gate', 'window', 'win', 'elev', 'lift', 'shutter', 'blind', 'side', 'wing', 'mirror', 'tyre', 'wall', 'sign', 'chicane', 'pit']):
+        earlier = " ".join(tokens[:-1])
+        if any(k in earlier for k in ['door', 'gate', 'window', 'win', 'elev', 'lift', 'shutter', 'blind', 'side', 'wing', 'mirror', 'tyre', 'wall', 'sign', 'chicane', 'pit']):
             tokens[-1] = 'Left' if tokens[-1] == 'l' else 'Right'
         else:
             tokens.pop()
@@ -1588,7 +1597,7 @@ def clean_and_translate(raw_line: str) -> str:
             words.append('Off' if idx > 0 and idx == len(tokens) - 1 else 'Office')
             continue
         if tok_clean in {'l', 'r'} and idx > 0 and any(
-            k in tokens[idx - 1] for k in ['door', 'gate', 'elev', 'lift', 'side', 'wing', 'wall', 'sign', 'tyre']
+            k in " ".join(tokens[:idx]) for k in ['door', 'gate', 'elev', 'lift', 'side', 'wing', 'wall', 'sign', 'tyre']
         ):
             words.append('Left' if tok_clean == 'l' else 'Right')
             continue
