@@ -875,7 +875,8 @@ def translate_token(token: str, raw: bool = True) -> str:
         return f"{stem} Mk II"
     if low in DICT_WORDS:
         return show_token(token)
-    if len(low) > 4 and low[-1] in "abclm" and low[:-1] in DICT_WORDS:
+    # lampa becomes Lamp. A finished word such as Avisa is left alone.
+    if raw and len(low) > 4 and low[-1] in "abclm" and low[:-1] in DICT_WORDS:
         return low[:-1].capitalize()
     if not raw:
         return show_token(token)
