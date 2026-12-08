@@ -613,6 +613,7 @@ SEGMENT_LABELS = {
     "rack": "Rack", "pipes": "Pipes", "drain": "Drain", "drains": "Drains",
     "signs": "Signs", "hooks": "Hooks", "mats": "Mats", "wheel": "Wheel",
     "produce": "Produce",
+    "ornate": "Ornate", "bronz": "Bronze", "bronze": "Bronze",
     "wndw": "Window", "shad": "Shadow", "shads": "Shadows", "frm": "Frame",
     "bdrm": "Bedroom", "sml": "Small", "lrg": "Large", "corr": "Corridor",
     "flr": "Floor", "ovly": "Overlay", "ovlys": "Overlays", "ovrly": "Overlay",
@@ -732,6 +733,9 @@ EXTRA_WORDS = {
     "mchalkbrd": "Chalkboard", "snsmk": "SNS Mk II", "prplr": "Propeller",
     "blnds": "Blinds", "bckstrs": "Stairs", "strgt": "Straight", "corr": "Corridor",
     "midapt": "Apartment", "debr": "Debris", "stai": "Stairs", "atrgl": "Atrium Glass",
+    "atrcol": "Atrium Column", "exball": "Exercise Ball", "vaubar": "Vault Bars",
+    "fibl": "FIB", "bedtable": "Bedside Table", "armoir": "Armoire",
+    "vasedead": "Dead Flowers", "vasefresh": "Fresh Flowers",
     "abox": "Ammo Box", "tomd": "Tomb", "armk": "Mk II", "micro": "Micro",
     "dest": "Destroyed", "cons": "Console", "scuz": "Dirt", "vfx": "Effect",
     "mnds": "Mound", "plaq": "Plaque", "brdg": "Bridge", "strs": "Stairs",
@@ -1178,6 +1182,144 @@ def show_token(token: str) -> str:
     return token.capitalize()
 
 
+# Stems glued onto "door" / "dr". The value is the word in front of Door.
+DOOR_STEMS = {
+    "back": "Back", "front": "Front", "frnt": "Front", "dine": "Dining",
+    "room": "Room", "slide": "Sliding", "ward": "Wardrobe", "store": "Store",
+    "main": "Main", "screen": "Screen", "glass": "Glass", "metal": "Metal",
+    "wood": "Wooden", "garage": "Garage", "shop": "Shop", "side": "Side",
+    "cell": "Cell", "vault": "Vault", "vaul": "Vault", "bank": "Bank",
+    "office": "Office", "bath": "Bathroom", "bed": "Bedroom", "bedrm": "Bedroom",
+    "closet": "Closet", "patio": "Patio",
+    "btrm": "Bathroom", "sec": "Security", "cntr": "Center", "french": "French",
+    "heist": "Heist", "hospital": "Hospital", "elev": "Elevator",
+    "elevator": "Elevator", "teller": "Teller", "tel": "Teller", "fib": "FIB",
+    "fibl": "FIB",
+}
+
+
+def _in_dict(low: str) -> bool:
+    global DICT_WORDS
+    if DICT_WORDS is None:
+        DICT_WORDS = dictionary_words()
+    return low in DICT_WORDS
+
+
+def tidy_order(phrase: str) -> str:
+    """Bowl Ornate reads as Ornate Bowl. The model puts the adjective last."""
+    words = phrase.split()
+    if len(words) >= 2 and words[-1] in {"Ornate", "Bronze", "Folded"}:
+        words = [words[-1], *words[:-1]]
+    return " ".join(words)
+
+
+def door_phrase(low: str):
+    """backdoor, warddoorl, warddr, teldr → a door name, or nothing."""
+    if not low or ("door" not in low and not low.endswith("dr")):
+        return None
+    side = ""
+    body = low
+    if len(body) > 5 and body[-1] in "lr" and "door" in body[:-1]:
+        side = "Left " if body[-1] == "l" else "Right "
+        body = body[:-1]
+    if body.startswith("door") and body.endswith("short"):
+        return f"{side}Short Door"
+    label = None
+    if body.endswith("door") and len(body) > 4:
+        stem = body[:-4]
+        stem_key = re.sub(r"\d+", "", stem)
+        label = DOOR_STEMS.get(stem) or DOOR_STEMS.get(stem_key)
+    elif body.endswith("dr") and len(body) > 2:
+        label = DOOR_STEMS.get(body[:-2])
+    if not label:
+        return None
+    return f"{side}{label} Door"
+
+
+def _lex_hit(low: str):
+    """English for a piece that is already a word, abbreviation, or glued words."""
+    if not low or len(low) < 3:
+        return None
+    if low in EXTRA_WORDS and EXTRA_WORDS[low]:
+        return EXTRA_WORDS[low]
+    if low in COMPOUND_WORDS:
+        return COMPOUND_WORDS[low]
+    if _in_dict(low):
+        return low.capitalize()
+    door = door_phrase(low)
+    if door:
+        return door
+    seg = segment_known(low)
+    if seg and " " in seg:
+        return tidy_order(seg)
+    return None
+
+
+def _household(low: str):
+    """towelfld is a folded towel. The fld tail is the state, not part of the noun."""
+    if low.endswith("fld") and len(low) > 6:
+        hit = _lex_hit(low[:-3])
+        if hit:
+            return f"Folded {hit}"
+    return _lex_hit(low)
+
+
+def expand_prop_token(low: str):
+    """Split a residential or door token that glues a set code onto a real word.
+
+    v_res_mbowl glues the bathroom set code onto bowl. v_ilev_frnkwarddr glues
+    Franklin, wardrobe, and door. The dictionary never contains those strings,
+    and the short ones are below the length the generic splitter will cut.
+    """
+    if not low or len(low) < 4:
+        return None
+    if low.startswith("frnk"):
+        rest = door_phrase(low[4:])
+        if rest:
+            return f"Franklin {rest}"
+    if low.startswith("eps"):
+        rest = door_phrase(low[3:])
+        if rest:
+            return f"Epsilon {rest}"
+    door = door_phrase(low)
+    if door:
+        return door
+    if _in_dict(low):
+        return None
+    variant = re.fullmatch(r"([a-z]{3,}?)(\d+)([a-z]?)", low)
+    if variant:
+        stem = variant.group(1)
+        if stem in EXTRA_WORDS and EXTRA_WORDS[stem]:
+            return EXTRA_WORDS[stem]
+    # atrglswap and armoirmove. Only a known abbreviation, so cashmove stays.
+    for noise in ("swap", "move"):
+        if low.endswith(noise) and len(low) > len(noise) + 3:
+            stem = low[: -len(noise)]
+            if stem in EXTRA_WORDS and EXTRA_WORDS[stem]:
+                return EXTRA_WORDS[stem]
+    # mbath is m + bath, mbowl is m + bowl, but mbbed is mb + bed. The set
+    # code shares a letter with a noun that starts with b, so keep the peel
+    # whose remainder is the longer real word.
+    if low.startswith("mb") and len(low) > 4:
+        found = []
+        for n in (2, 1):
+            hit = _household(low[n:])
+            if hit:
+                found.append((len(low) - n, hit))
+        if found:
+            found.sort(key=lambda item: item[0], reverse=True)
+            return found[0][1]
+    if low.startswith("wc") and len(low) > 4:
+        hit = _household(low[2:])
+        if hit:
+            return hit
+    if low.startswith("w") and len(low) > 4 and low[1:] in {"bowl", "crate", "chair", "box"}:
+        hit = _lex_hit(low[1:])
+        if hit:
+            return f"Wood {hit}"
+    return None
+
+
 def translate_token(token: str, raw: bool = True) -> str:
     """Turn one model-name piece into English, or return nothing for a code fragment.
 
@@ -1214,6 +1356,10 @@ def translate_token(token: str, raw: bool = True) -> str:
         return "" if expanded.lower() in NOISE_WORDS else expanded
     if low in COMPOUND_WORDS:
         return COMPOUND_WORDS[low]
+    if raw:
+        peeled = expand_prop_token(low)
+        if peeled:
+            return peeled
     # cola, colb, coll are collision pieces, not the words they resemble.
     # Only the raw model token is dropped, so an English word like Cold stays.
     if raw and (low == "test" or re.fullmatch(r"col[a-z]", low)):
@@ -1292,6 +1438,8 @@ PHRASE_FIXES = (
     ("Glove Box Blue", "Blue Glove Box"),
     ("Glove Box Green", "Green Glove Box"),
     ("Glove Box Red", "Red Glove Box"),
+    ("Exercise Ball Blue", "Blue Exercise Ball"),
+    ("Exercise Ball Grey", "Grey Exercise Ball"),
     ("Platform Static", "Static Platform"),
     ("Seams Main", "Main Seams"),
     ("Flag Fire Department", "Fire Department Flag"),
@@ -1455,6 +1603,16 @@ def fix_phrases(text: str) -> str:
         words = [*words[1:], "Crate"]
     if len(words) > 1 and words[-1] == "Damaged":
         words = ["Damaged", *words[:-1]]
+    if len(words) >= 2 and words[-2:] == ["Bed", "Mess"]:
+        words = [*words[:-2], "Messy", "Bed"]
+    if words == ["Vase", "Dead"]:
+        return "Dead Flowers"
+    if words == ["Vase", "Fresh"]:
+        return "Fresh Flowers"
+    if words == ["Rose", "Vase", "Dead"]:
+        return "Dead Roses"
+    if len(words) >= 2 and words[-1] == "Ornate":
+        words = [*words[:-2], "Ornate", words[-2]]
     if words == ["Rubbish", "Pile"]:
         return "Rubbish Pile"
     if words == ["Rubbish", "Truck"]:
@@ -1830,6 +1988,11 @@ def clean_and_translate(raw_line: str) -> str:
     tokens = [t for t in cleaned.split('_') if t]
 
     if len(tokens) > 1 and tokens[-1] in {'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 's', 'm', 'p', 'w', 'x', 'y', 'z'}:
+        tokens.pop()
+    # _move / _replace is the physics copy of a static residential prop.
+    if len(tokens) > 1 and tokens[-1] in {"replace", "replaced"}:
+        tokens.pop()
+    if len(tokens) > 1 and tokens[-1] == "move" and model_name.startswith("v_res_"):
         tokens.pop()
     if len(tokens) > 1 and tokens[-1] in {'l', 'r'}:
         earlier = " ".join(tokens[:-1])
