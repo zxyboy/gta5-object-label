@@ -773,6 +773,8 @@ SHORT_WORDS = {
     "magnethoist": "Magnet Hoist", "magneticlocks": "Magnetic Locks",
     "roostercrate": "Rooster Crate",
     "sminigun": "Minigun", "loadingdoors": "Loading Doors", "lightp": "Light",
+    "secwin": "Security Window", "walldet": "Wall Details", "walldetails": "Wall Details",
+    "casinochips": "Casino Chips", "coff": "Coffee", "striplight": "Strip Light",
     "streamerengine": "Streamer Engine", "streamerfuselage": "Streamer Fuselage",
     "streamerleftwing": "Left Streamer Wing", "streamerrightwing": "Right Streamer Wing",
     "streamertail": "Streamer Tail", "streamertailwing": "Streamer Tail Wing",
@@ -940,6 +942,7 @@ PHRASE_FIXES = (
     ("Mall Doors Right", "Right Mall Doors"),
     ("Duffel Bag Gruppe Sechs", "Gruppe Sechs Duffel Bag"),
     ("MG Minigun", "Minigun"),
+    ("Reflection Emissives", "Glowing Lights"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
