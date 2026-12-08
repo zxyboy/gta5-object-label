@@ -741,7 +741,7 @@ ACRONYMS = {
 SHORT_WORDS = {
     "bth": "Bathroom", "bdr": "Bedroom", "btn": "Button", "ofc": "Office",
     "adj": "Adjustable", "amb": "", "anim": "", "miss": "", "mdm": "Medium", "csr": "Counter",
-    "test": "", "trukwreck": "Truck Wreck", "sunktyre": "Sunken Tyre", "frklft": "Forklift",
+    "trukwreck": "Truck Wreck", "sunktyre": "Sunken Tyre", "frklft": "Forklift",
     "cam": "Camera", "atta": "Mount",
     "cardpile": "Cardboard Pile", "rubweed": "Tumbleweed", "plasbot": "Plastic Bottle",
     "ciggy": "Cigarette", "cigbuts": "Cigarette Butts", "cigends": "Cigarette Butts",
@@ -749,6 +749,11 @@ SHORT_WORDS = {
     "amp": "Amplifier", "ammunation": "Ammunition", "wareshelf": "Warehouse Shelf",
     "bikechock": "Bike Chock", "wlife": "Wildlife", "boxpp": "Box",
     "pbus": "Prison Bus", "policet": "Police Transporter", "secpanel": "Security Panel",
+    "exshort": "Extra Short", "gefangnis": "Prison", "technologie": "Technology",
+    "coke": "Cocaine", "bakingsoda": "Baking Soda", "boxeddoll": "Boxed Doll",
+    "dollboxfolded": "Folded Doll Box", "fullscoop": "Full Scoop", "fullsieve": "Full Sieve",
+    "mould": "Mold", "powderedmilk": "Powdered Milk", "testtubes": "Test Tubes",
+    "mortalpestle": "Mortar and Pestle", "cokebag": "Cocaine Bag", "cokecabinet": "Cocaine Cabinet",
     "brolly": "Umbrella",
     "matress": "Mattress", "gendoor": "Door", "disptray": "Display Tray",
     "newtun": "Tunnel", "lngprop": "Lounge", "off": "Off", "deadlift": "Deadlift",
@@ -835,7 +840,7 @@ def translate_token(token: str, raw: bool = True) -> str:
         return COMPOUND_WORDS[low]
     # cola, colb, coll are collision pieces, not the words they resemble.
     # Only the raw model token is dropped, so an English word like Cold stays.
-    if raw and re.fullmatch(r"col[a-z]", low):
+    if raw and (low == "test" or re.fullmatch(r"col[a-z]", low)):
         return ""
     if low in NOISE_WORDS or re.fullmatch(r"(?:big|med|sml)[a-e]", low):
         return ""
@@ -890,6 +895,12 @@ PHRASE_FIXES = (
     ("Crate Ammunition", "Ammunition Crate"),
     ("Crate Jewellery", "Jewellery Crate"),
     ("Crate Wildlife", "Wildlife Crate"),
+    ("Track Extra Short", "Extra Short Track"),
+    ("Sign Prison", "Prison Sign"),
+    ("Sign Technology", "Technology Sign"),
+    ("Mortar And Pestle", "Mortar and Pestle"),
+    ("Box Cocaine", "Cocaine Box"),
+    ("Bag Cocaine", "Cocaine Bag"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
@@ -1100,7 +1111,7 @@ def main():
             if not res or " = " not in res:
                 continue
             _, english = res.split(" = ", 1)
-            english = polish_english(english)
+            english = fix_phrases(polish_english(english))
             if not english:
                 continue
             if name not in seen:
