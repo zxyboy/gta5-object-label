@@ -211,17 +211,93 @@ std::string SplitPiece(const std::string& token) {
     return split;
 }
 
-std::string EnglishPiece(const std::string& token) {
+std::string TidyFurniture(const std::string& text) {
+    if (text == "Bowl Ornate") return "Ornate Bowl";
+    if (text == "Plate Large") return "Large Plate";
+    if (text == "Plate Small") return "Small Plate";
+    if (text == "Bed Mess") return "Messy Bed";
+    if (text == "Chop Board") return "Chopping Board";
+    if (text == "Bed Lamp") return "Bedside Lamp";
+    if (text == "Bed Table") return "Bedside Table";
+    return text;
+}
+
+// Names left after the v_res set code, when the pieces are not ordinary words.
+const char* FurnitureCode(const std::string& tail) {
+    const std::pair<const char*, const char*> tails[] = {
+        {"chopboard", "Chopping Board"},
+        {"cofcup", "Coffee Cup"},
+        {"cofcupdirt", "Dirty Coffee Cup"},
+        {"consolemod", "Modern Console"},
+        {"consolemove", "Console Move"},
+        {"consoletrad", "Traditional Console"},
+        {"exball", "Exercise Ball"},
+        {"bedlamp", "Bedside Lamp"},
+        {"bedtable", "Bedside Table"},
+        {"platelrg", "Large Plate"},
+        {"platesml", "Small Plate"},
+        {"bowlornate", "Ornate Bowl"},
+        {"bronzvase", "Bronze Vase"},
+        {"bathpot", "Bath Pot"},
+        {"planttongue", "Plant Tongue"},
+        {"sonbed", "Son Bed"},
+        {"soncabinet", "Son Cabinet"},
+        {"towelfld", "Folded Towel"},
+        {"potpouri", "Potpourri"},
+        {"sidetblemod", "Modern Side Table"},
+        {"tblelampmod", "Modern Table Lamp"},
+        {"vasechinese", "Chinese Vase"},
+    };
+    for (const auto& item : tails) {
+        if (tail == item.first) return item.second;
+    }
+    return nullptr;
+}
+
+std::string FurnitureTail(const std::string& tail) {
+    if (const char* coded = FurnitureCode(tail)) return coded;
+    const std::string known = KnownPiece(tail);
+    if (!known.empty()) return known;
+    const std::string split = SplitPiece(tail);
+    if (!split.empty()) return TidyFurniture(split);
+    return {};
+}
+
+// v_res props glue m, md, or mb onto the object. The shortest code that leaves
+// a real name wins, so mbowl is Bowl and mbbed is Bed.
+std::string PeelResidential(const std::string& token) {
+    // milk and mess are real words. Their tails, ilk and ess, are words too.
+    if (t_dict && dict::Lookup(*t_dict, token).found) return {};
+    const std::pair<const char*, size_t> prefixes[] = {{"m", 1}, {"md", 2}, {"mb", 2}};
+    std::string best;
+    size_t bestLen = 99;
+    for (const auto& prefix : prefixes) {
+        if (token.size() <= prefix.second + 2) continue;
+        if (token.compare(0, prefix.second, prefix.first) != 0) continue;
+        const std::string label = FurnitureTail(token.substr(prefix.second));
+        if (label.empty() || prefix.second >= bestLen) continue;
+        best = label;
+        bestLen = prefix.second;
+    }
+    return best;
+}
+
+std::string EnglishPiece(const std::string& token, bool residential) {
     if (NoiseToken(token)) return {};
     const std::string known = KnownPiece(token);
     if (!known.empty()) return known;
     const std::string split = SplitPiece(token);
     if (!split.empty()) return split;
+    if (residential) {
+        const std::string peeled = PeelResidential(token);
+        if (!peeled.empty()) return peeled;
+    }
     if (token.size() <= 3) return {};
     return Capital(token);
 }
 
 std::string Humanize(const std::string& spawn) {
+    const bool residential = spawn.compare(0, 6, "v_res_") == 0;
     std::string body = StripCodePrefix(spawn);
     std::string word;
     std::string result;
@@ -231,7 +307,7 @@ std::string Humanize(const std::string& spawn) {
         size_t digit = 0;
         while (digit < word.size() && std::isdigit(static_cast<unsigned char>(word[digit]))) ++digit;
         if (digit > 0) word.erase(0, digit);
-        const std::string piece = EnglishPiece(word);
+        const std::string piece = EnglishPiece(word, residential);
         if (!piece.empty()) {
             if (!result.empty()) result += ' ';
             result += piece;
@@ -243,6 +319,7 @@ std::string Humanize(const std::string& spawn) {
         else word.push_back(c);
     }
     flush();
+    if (residential) return TidyFurniture(result);
     return result;
 }
 
@@ -365,6 +442,8 @@ void BuildWords() {
         {"rail", "Rail"}, {"ramp", "Ramp"}, {"roof", "Roof"}, {"rope", "Rope"}, {"sand", "Sand"},
         {"ship", "Ship"}, {"shop", "Shop"}, {"sign", "Sign"}, {"tank", "Tank"}, {"tent", "Tent"},
         {"wall", "Wall"}, {"wheel", "Wheel"}, {"wire", "Wire"},
+        {"dresser", "Dresser"}, {"flowers", "Flowers"}, {"ottoman", "Ottoman"},
+        {"plinth", "Plinth"}, {"utensils", "Utensils"}, {"taps", "Taps"},
     };
     for (const auto& word : words) AddWord(word.first, word.second);
 }
@@ -487,7 +566,7 @@ void BuildPrefixes() {
         {"v_res_tre_bed", "Bed"},
         {"v_res_d_bed", "Bed"},
         {"v_res_lestersbed", "Bed"},
-        {"v_res_msonbed", "Bed"},
+        {"v_res_msonbed", "Son Bed"},
         {"v_res_tre_sofa", "Sofa"},
         {"v_res_d_sofa", "Sofa"},
         {"v_res_j_sofa", "Sofa"},

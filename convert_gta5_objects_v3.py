@@ -1568,6 +1568,10 @@ PHRASE_FIXES = (
     ("Carrier Reflect", "Carrier Reflection"),
     ("DJ Set West Beach", "West Beach DJ Set"),
     ("Bag Record Crate", "Record Crate Bag"),
+    ("Bowl Ornate", "Ornate Bowl"),
+    ("Plate Large", "Large Plate"),
+    ("Plate Small", "Small Plate"),
+    ("Bed Mess", "Messy Bed"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
@@ -1843,6 +1847,82 @@ def rubble_english(model: str):
     return f"{size} Rubble"
 
 
+# v_res furniture glues a set code (m, md, mb) onto the object. The tail is the name.
+RES_TAILS = {
+    "chopboard": "Chopping Board",
+    "cofcup": "Coffee Cup",
+    "cofcupdirt": "Dirty Coffee Cup",
+    "consolemod": "Modern Console",
+    "consolemove": "Console Move",
+    "consoletrad": "Traditional Console",
+    "exball": "Exercise Ball",
+    "bedlamp": "Bedside Lamp",
+    "bedtable": "Bedside Table",
+    "platelrg": "Large Plate",
+    "platesml": "Small Plate",
+    "bowlornate": "Ornate Bowl",
+    "bronzvase": "Bronze Vase",
+    "bathpot": "Bath Pot",
+    "planttongue": "Plant Tongue",
+    "sonbed": "Son Bed",
+    "soncabinet": "Son Cabinet",
+    "towelfld": "Folded Towel",
+    "potpouri": "Potpourri",
+    "sidetblemod": "Modern Side Table",
+    "tblelampmod": "Modern Table Lamp",
+    "vasechinese": "Chinese Vase",
+}
+
+
+def residential_tail(tail: str) -> str:
+    """English for a furniture name after its set code is removed, or nothing."""
+    global DICT_WORDS
+    if DICT_WORDS is None:
+        DICT_WORDS = dictionary_words()
+    if tail in RES_TAILS:
+        return RES_TAILS[tail]
+    if tail in EXTRA_WORDS and EXTRA_WORDS[tail]:
+        return EXTRA_WORDS[tail]
+    if tail in COMPOUND_WORDS:
+        return COMPOUND_WORDS[tail]
+    if tail in ABBR_MAP and ABBR_MAP[tail]:
+        return ABBR_MAP[tail]
+    if tail in DICT_WORDS or tail in PROTECTED_WORDS:
+        return show_token(tail)
+    glued = split_glued(tail)
+    if glued:
+        return glued
+    segmented = segment_known(tail)
+    if segmented and " " in segmented:
+        return segmented
+    return ""
+
+
+def peel_residential_set(token: str) -> str:
+    """Drop a glued m / md / mb set code when the rest is a real object name.
+
+    The shortest code wins, so mbowl is Bowl. mb + owl is only used when the
+    single m does not leave a word, as in mbbed. A real word such as milk stays
+    whole: its tail ilk is also a word.
+    """
+    global DICT_WORDS
+    if DICT_WORDS is None:
+        DICT_WORDS = dictionary_words()
+    low = token.lower()
+    if low in DICT_WORDS or low in PROTECTED_WORDS or low in COMPOUND_WORDS or low in EXTRA_WORDS:
+        return ""
+    best = ""
+    best_len = 99
+    for prefix in ("m", "md", "mb"):
+        if not low.startswith(prefix) or len(low) <= len(prefix) + 2:
+            continue
+        label = residential_tail(low[len(prefix):])
+        if label and len(prefix) < best_len:
+            best = label
+            best_len = len(prefix)
+    return best
+
+
 def clean_and_translate(raw_line: str) -> str:
     line = raw_line.strip()
     if not line:
@@ -2064,6 +2144,13 @@ def clean_and_translate(raw_line: str) -> str:
                 words.append(abb)
                 continue
         piece = translate_token(base)
+        # Mchopboard is the set code stuck to the object. A dictionary word
+        # such as Milk matches its token too, and peel_residential_set leaves
+        # those alone.
+        if model_name.startswith("v_res_") and piece and " " not in piece and piece.lower() == base.lower():
+            peeled = peel_residential_set(base)
+            if peeled:
+                piece = peeled
         if piece:
             words.append(piece)
         if size:
