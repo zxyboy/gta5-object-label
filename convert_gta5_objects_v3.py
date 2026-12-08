@@ -590,7 +590,7 @@ NOISE_WORDS = {
 
 LEADING_CODES = re.compile(
     r"^(?:xs|xs3|sum|reh|hei|ba|vw|sf|tr|h4|gr|ex|exc|apa|bkr|imp|sm|xm|xm3|ch|lr|lr2|"
-    r"lts|lux|pil|stt|sr|ar|as|bh1|dt1|id1|kt1|sc1|ss1|vb|hw1|po1|cs\d*|ela|ng|des|db|lf)_"
+    r"lts|lux|pil|stt|sr|ar|as|bh1|dt1|id1|kt1|sc1|ss1|vb|hw1|po1|cs\d*|ela|ng|des|db|lf|exile1)_"
 )
 
 # Glued or abbreviated tokens that the catalog left as one word.
@@ -823,6 +823,8 @@ SHORT_WORDS = {
     "motox": "Motocross", "specops": "Spec Ops",
     "rollerpress": "Roller Press", "commaclub": "Comma Club",
     "aextra": "", "dtest": "",
+    "reflecttrig": "Reflection Trigger", "dfloor": "Dance Floor",
+    "lightproxy": "", "wbeach": "West Beach", "djlp": "Record Crate",
     "elburroheight": "El Burro Heights", "elburroheights": "El Burro Heights",
     "downtn": "Downtown", "lsia": "LSIA", "delperro": "Del Perro",
     "paletobay": "Paleto Bay", "cypressflats": "Cypress Flats",
@@ -1132,6 +1134,8 @@ PHRASE_FIXES = (
     ("Residential Fence Right Gate", "Right Residential Fence Gate"),
     ("Trophy Comma Club", "Comma Club Trophy"),
     ("Casino Three Card Poker", "Three Card Poker"),
+    ("DJ Set West Beach", "West Beach DJ Set"),
+    ("Bag Record Crate", "Record Crate Bag"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
@@ -1432,6 +1436,7 @@ def clean_and_translate(raw_line: str) -> str:
         "m23_2_prop_m32_xmaxtree_l_01a": "Large Christmas Tree",
         "m23_2_prop_m32_xmaxtree_m_01a": "Medium Christmas Tree",
         "m23_2_prop_m32_xmaxtree_s_01a": "Small Christmas Tree",
+        "dt_additions_po1_fiz_hd": "Port Decal",
     }
     if model_name in exact_overrides:
         return f"{model_name} = {exact_overrides[model_name]}"
