@@ -849,7 +849,8 @@ def translate_token(token: str, raw: bool = True) -> str:
         return ""
     if low in NOISE_WORDS or re.fullmatch(r"(?:big|med|sml)[a-e]", low):
         return ""
-    if len(low) <= 2 and low not in KEEP_SHORT:
+    # A finished name may contain a short word such as CD. Only a raw model token is dropped.
+    if raw and len(low) <= 2 and low not in KEEP_SHORT:
         return ""
     if re.fullmatch(r"(?:\d+[a-z]{0,2}|[a-z]\d+[a-z]?)", low):
         return ""
