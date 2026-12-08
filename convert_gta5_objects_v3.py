@@ -750,7 +750,7 @@ ACRONYMS = {
 }
 SHORT_WORDS = {
     "bth": "Bathroom", "bdr": "Bedroom", "btn": "Button", "ofc": "Office",
-    "adj": "Adjustable", "amb": "", "anim": "", "miss": "", "mdm": "Medium", "csr": "Counter",
+    "adj": "Adjustable", "amb": "", "anim": "", "miss": "", "mdm": "Medium", "csr": "Showroom",
     "trukwreck": "Truck Wreck", "sunktyre": "Sunken Tyre", "frklft": "Forklift",
     "cam": "Camera", "atta": "Mount",
     "cardpile": "Cardboard Pile", "rubweed": "Tumbleweed", "plasbot": "Plastic Bottle",
@@ -898,6 +898,19 @@ SHORT_WORDS = {
     "beerlog": "Logger Beer", "beerbar": "Barracho Beer",
     "beeram": "A.M. Beer", "beerpride": "Pride Beer",
     "flowerdisp": "Flower Display",
+    "baglrg": "Large Bag", "bagsml": "Small Bag",
+    "bsbag": "Burger Shot Bag", "bscup": "Burger Shot Cup",
+    "dinetable": "Dining Table", "kitchtable": "Kitchen Table",
+    "displayc": "Display Cabinet", "doorframe": "Door Frame",
+    "doorfrmwide": "Wide Door Frame", "emptybot": "Empty Bottle",
+    "fanltoff": "Ceiling Fan Off", "fanltonbas": "Ceiling Fan Base",
+    "ironbrd": "Ironing Board", "washmach": "Washing Machine",
+    "wickbskt": "Wicker Basket", "walllighton": "Wall Light On",
+    "fhglassfrm": "Glass Frame", "fhglassfrmsml": "Small Glass Frame",
+    "fhglassairfrm": "Glass Pane",
+    "gassweets": "Gas Station Sweets", "gassweetcount": "Gas Station Sweet Counter",
+    "signceiling": "Ceiling Sign", "signtri": "Triangular Sign",
+    "signtrismall": "Small Triangular Sign", "tyresale": "Tyre Sale",
     "bootdisp": "Boot Display", "cashreg": "Cash Register",
     "knifehold": "Knife Case", "calc": "Calculator",
     "shred": "Paper Shredder", "staple": "Stapler", "print": "Printer",
@@ -1583,6 +1596,11 @@ def clean_and_translate(raw_line: str) -> str:
         "v_ret_gc_ear02": "Ear Protection",
         "v_ret_gc_ear03": "Ear Protection",
         "v_ret_gc_mags": "Gun Mags",
+        "v_ret_fh_fry02": "Frying Pan",
+        "v_ret_csr_signa": "Showroom Sign A",
+        "v_ret_csr_signb": "Showroom Sign B",
+        "v_ret_csr_signc": "Showroom Sign C",
+        "v_ret_csr_signd": "Showroom Sign D",
     }
     if model_name in exact_overrides:
         return f"{model_name} = {exact_overrides[model_name]}"
