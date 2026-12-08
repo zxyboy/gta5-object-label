@@ -823,6 +823,84 @@ SHORT_WORDS = {
     "motox": "Motocross", "specops": "Spec Ops",
     "rollerpress": "Roller Press", "commaclub": "Comma Club",
     "aextra": "", "dtest": "",
+    "elburroheight": "El Burro Heights", "elburroheights": "El Burro Heights",
+    "downtn": "Downtown", "lsia": "LSIA", "delperro": "Del Perro",
+    "paletobay": "Paleto Bay", "cypressflats": "Cypress Flats",
+    "elysianisland": "Elysian Island", "lapuerta": "La Puerta",
+    "murrietaheights": "Murrieta Heights",
+    "drugbags": "Drug Bags", "furcoats": "Fur Coats", "furjacket": "Fur Jacket", "furcoats2": "Fur Coats",
+    "furcoats3": "Fur Coats", "officedeskcollision": "Office Desk",
+    "franklinfix": "Franklin", "emissivefix": "",
+    "expl": "Explosive", "minig": "Minigun", "oegg": "Ornate Egg",
+    "shide": "Hide", "xldiam": "Extra Large Diamond", "crashedp": "Crashed",
+    "louvres": "Louvers", "bunkeddoor": "Bunker Door", "carcreeper": "Car Creeper",
+    "gunsmithsupl": "Gunsmith Supplies", "hdsec": "Security Panel",
+    "deactive": "Deactivated", "magspile": "Magazine Pile", "missle": "Missile",
+    "pmine": "Proximity Mine", "vertmill": "Vertical Mill", "carmod": "Car Mod",
+    "doorblocker": "Door Blocker", "gunmod": "Gun Mod",
+    "analoguemixer": "Analogue Mixer", "chakrastones": "Chakra Stones",
+    "rotarymixer": "Rotary Mixer", "cocaplant": "Coca Plant",
+    "casinoclub": "Casino Club", "wiregrass": "Wire Grass",
+    "gascutter": "Gas Cutter", "sluce": "Sluice", "palmeto": "Palmetto",
+    "platfom": "Platform", "groundcover": "Ground Cover",
+    "specialops": "Special Ops", "hillhousedecals": "Hill House Decals",
+    "attache": "Attaché", "gasbogey": "Gas Cart", "liferafts": "Life Rafts",
+    "stape": "Tape", "witsec": "Witness Protection", "keycodes": "Key Codes",
+    "warehousetrolly": "Warehouse Trolley", "apecrate": "Ape Crate",
+    "rolladex": "Rolodex", "safedepdoor": "Safe Deposit Door",
+    "safedeposit": "Safe Deposit Box", "axel": "Axle", "carelev": "Car Elevator",
+    "lappy": "Laptop", "mechbench": "Mechanic Bench", "haybales": "Hay Bales",
+    "cratexpld": "Exploding Crate", "flourbags": "Flour Bags",
+    "greenlight": "Green Light", "redlight": "Red Light",
+    "cadavertray": "Cadaver Tray", "candlelrg": "Large Candle",
+    "morguesign": "Morgue Sign", "outofordersign": "Out of Order Sign",
+    "zombiestaff": "Zombie Staff", "metromap": "Metro Map",
+    "armordrop": "Armor Drop", "constfence": "Construction Fence",
+    "gascylinders": "Gas Cylinders", "loadingcrate": "Loading Crate",
+    "officeblindsclosed": "Closed Office Blinds", "officeblindsopen": "Open Office Blinds",
+    "scubacrate": "Scuba Crate", "shellcrate": "Shell Crate",
+    "slidingdoor": "Sliding Door", "slidingdoorframe": "Sliding Door Frame",
+    "slidingdoorl": "Left Sliding Door", "slidingdoorr": "Right Sliding Door",
+    "sonardevice": "Sonar", "submissile": "Submarine Missile",
+    "upgradecrate": "Upgrade Crate", "waterprfcase": "Waterproof Case",
+    "empcase": "EMP Case", "aple1a": "Apple", "aple2a": "Apple",
+    "nana1a": "Banana", "nana2a": "Banana", "ornge1a": "Orange",
+    "ojbot": "Orange Juice", "sodabot": "Soda Bottle", "syrnige": "Syringe",
+    "balaclavamichael": "Michael's Balaclava", "beefsplitter": "Beef Splitter",
+    "crahsed": "Crashed", "bbbat": "Baseball Bat", "defilied": "Defiled",
+    "whalebones": "Whale Bones", "lifeinv": "Lifeinvader", "lestersbed": "Lester's Bed",
+    "prologe": "Prologue", "contpod": "Container", "cranelg": "Large Crane",
+    "firehose": "Fire Hose", "tiedown": "Tie-Down", "brittlebush": "Brittle Bush",
+    "drygrasses": "Dry Grass", "drygrassfronds": "Dry Grass",
+    "leafybush": "Leafy Bush", "leafyplant": "Leafy Plant",
+    "lizardtail": "Lizard Tail", "meadowpoppy": "Meadow Poppy",
+    "wildquinine": "Wild Quinine", "aiprort": "Airport",
+    "bagloader": "Bag Loader", "cargoloader": "Cargo Loader",
+    "fireexting": "Fire Extinguisher", "luggtrolley": "Luggage Trolley",
+    "terlight": "Terminal Light", "towbar": "Tow Bar", "woodsteps": "Wooden Steps",
+    "aloevera": "Aloe Vera", "beachball": "Beach Ball", "cardbordbox": "Cardboard Box",
+    "cementmixer": "Cement Mixer", "cementbags": "Cement Bags",
+    "construcionlamp": "Construction Lamp", "volball": "Volleyball",
+    "bskball": "Basketball", "binoc": "Binoculars", "hesco": "Hesco Barrier",
+    "fncglass": "Glass Fence", "fncbeach": "Beach Fence",
+    "fncconstruc": "Construction Fence", "entityxf": "Entity XF",
+    "guage": "Gauge", "parknmeter": "Parking Meter", "portaloo": "Portable Toilet",
+    "portacabin": "Portable Cabin", "portasteps": "Portable Steps",
+    "potatodigger": "Potato Digger", "roundbailer": "Round Baler",
+    "scythemower": "Scythe Mower", "sluicegate": "Sluice Gate",
+    "sluicegatel": "Left Sluice Gate", "sluicegater": "Right Sluice Gate",
+    "oldplough": "Old Plow", "wreckedcart": "Wrecked Cart", "yaught": "Yacht",
+    "breezeblocks": "Breeze Blocks", "digiscanner": "Digital Scanner",
+    "harddisk": "Hard Drive", "chophse": "Chop Shop", "imporage": "Impotent Rage",
+    "chefield": "Chesterfield", "surve": "Surveillance", "cranecrab": "Crane",
+    "constraction": "Construction", "windsur": "Windsurfer",
+    "alienhead": "Alien Head", "filmreel": "Film Reel", "mummyhead": "Mummy Head",
+    "hamburgher": "Hamburger", "firedoor": "Fire Door", "firedoow": "Fire Door",
+    "whshelf": "Warehouse Shelf", "pumpshotgunh": "Pump Shotgun",
+    "bullpuprifleh": "Bullpup Rifle", "heavyrifleh": "Heavy Rifle",
+    "singleshoth": "Single Shot", "dble": "Double",
+    "rigb": "Rig", "rigc": "Rig", "rigd": "Rig", "rige": "Rig",
+    "rigf": "Rig", "rigg": "Rig", "righ": "Rig",
     "streamerengine": "Streamer Engine", "streamerfuselage": "Streamer Fuselage",
     "streamerleftwing": "Left Streamer Wing", "streamerrightwing": "Right Streamer Wing",
     "streamertail": "Streamer Tail", "streamertailwing": "Streamer Tail Wing",
@@ -1036,6 +1114,20 @@ PHRASE_FIXES = (
     ("Mask Spec Ops Trip", "Patterned Spec Ops Mask"),
     ("Mask Motocross", "Motocross Mask"),
     ("Mask Spec Ops", "Spec Ops Mask"),
+    ("Bush Monstera Medical", "Medium Monstera"),
+    ("Missile Long", "Long Missile"),
+    ("Missile Short", "Short Missile"),
+    ("Headphones DJ", "DJ Headphones"),
+    ("Microphone DJ", "DJ Microphone"),
+    ("Club Laptop DJ", "DJ Laptop"),
+    ("Laptop DJ", "DJ Laptop"),
+    ("Security Panel Deactivated", "Deactivated Security Panel"),
+    ("Hanger Sprinkler", "Hangar Sprinkler"),
+    ("TV Flat Screen", "Flat TV Screen"),
+    ("TV Flat", "Flat TV"),
+    ("Fence Seg", "Fence Section"),
+    ("Furniture Coats", "Fur Coats"),
+    ("Furniture Jacket", "Fur Jacket"),
     ("Residential Fence Left Gate", "Left Residential Fence Gate"),
     ("Residential Fence Right Gate", "Right Residential Fence Gate"),
     ("Trophy Comma Club", "Comma Club Trophy"),
@@ -1063,6 +1155,14 @@ def fix_phrases(text: str) -> str:
     text = re.sub(r'\b(\d+)-Thousand-', r'\1 Thousand ', text)
     text = re.sub(r'\b(\d+)-(Dollar|Kilogram|Million|Year|Race|Ounce)\b', r'\1 \2', text)
     words = text.split()
+    if words == ["Swag", "Electronic"]:
+        return "Electronics"
+    if words == ["Swag", "Medical"]:
+        return "Medicine"
+    if words and words[0] == "Swag":
+        words = words[1:]
+    if len(words) > 1 and words[0] == "Crate":
+        words = [*words[1:], "Crate"]
     if len(words) > 1 and words[-1] == "Damaged":
         words = ["Damaged", *words[:-1]]
     if words == ["Rubbish", "Pile"]:
@@ -1230,6 +1330,26 @@ def cloud_english(model: str):
     return names.get(kind, "Cloud")
 
 
+def mapmarker_english(model: str):
+    """Neighborhood map pins. The number is only which pin it is."""
+    places = {
+        "elburroheight": "El Burro Heights", "elburroheights": "El Burro Heights",
+        "downtn": "Downtown", "vine": "Vinewood", "vinewood": "Vinewood",
+        "west": "West", "lsia": "LSIA", "del": "Del", "perro": "Perro",
+        "cypressflats": "Cypress Flats", "elysianisland": "Elysian Island",
+        "lapuerta": "La Puerta", "murrietaheights": "Murrieta Heights",
+        "la": "La", "puerta": "Puerta",
+    }
+    for prefix in ("ex_mapmarker_", "imp_mapmarker_"):
+        if not model.startswith(prefix):
+            continue
+        rest = re.sub(r"^\d+_", "", model[len(prefix):])
+        rest = re.sub(r"_\d+[a-z]?$", "", rest)
+        parts = [places.get(token, token.capitalize()) for token in rest.split("_") if token]
+        return " ".join(parts) if parts else None
+    return None
+
+
 def restaurant_english(model: str):
     """Burger Shot and Cluckin' Bell props. bs and cb are the restaurants."""
     brands = (
@@ -1274,6 +1394,7 @@ def clean_and_translate(raw_line: str) -> str:
         or cloud_english(model_name)
         or rubble_english(model_name)
         or restaurant_english(model_name)
+        or mapmarker_english(model_name)
     )
     if named:
         return f"{model_name} = {named}"
@@ -1423,6 +1544,11 @@ def clean_and_translate(raw_line: str) -> str:
                 dedup_words.append(sub_w)
 
     final_english = fix_phrases(polish_english(" ".join(dedup_words)))
+    # mb is the master bedroom only inside those interiors. On props it is a military set.
+    if final_english and "Master Bedroom" in final_english and "master_bedroom" not in model_name:
+        if not re.search(r"int_.*mb", model_name):
+            final_english = re.sub(r"\bMaster Bedroom\b", "", final_english)
+            final_english = re.sub(r" +", " ", final_english).strip()
     if not final_english:
         return ""
     if re.search(r'(^|_)(s?lod)(\d|$|_)', model_name) or model_name.endswith("lod"):
