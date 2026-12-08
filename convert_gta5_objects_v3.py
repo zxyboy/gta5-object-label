@@ -792,6 +792,8 @@ SHORT_WORDS = {
     "yetifootprintr": "Right Yeti Footprint", "yetifur": "Yeti Fur",
     "yrdwallsafe": "Yard Wall Safe", "ceilingllight": "Ceiling Light",
     "soundsheild": "Sound Shield",
+    "notbrd": "Notice Board", "brd": "Board", "deskdressing": "Desk Decorations",
+    "lampmod": "Lamp", "staffup": "Upstairs Staff", "wlpp": "Wall", "decdirt": "Dirt",
     "petersuit": "Peter's Suit",
     "casinochips": "Casino Chips", "coff": "Coffee", "striplight": "Strip Light",
     "streamerengine": "Streamer Engine", "streamerfuselage": "Streamer Fuselage",
@@ -873,6 +875,13 @@ def translate_token(token: str, raw: bool = True) -> str:
         return ACRONYMS[low]
     if low in SHORT_WORDS:
         return SHORT_WORDS[low]
+    if raw and low.endswith("decdirt") and len(low) > len("decdirt"):
+        room = re.sub(r"\d+", "", low[: -len("decdirt")])
+        rooms = {
+            "kitch": "Kitchen", "laun": "Laundry", "stud": "Study", "front": "Front",
+            "dining": "Dining", "living": "Living", "hall": "Hall", "sp": "Room",
+        }
+        return f"{rooms.get(room, room.capitalize())} Dirt"
     if re.fullmatch(r"\d+x", low):
         return low
     if low in EXTRA_WORDS:
@@ -972,6 +981,7 @@ PHRASE_FIXES = (
     ("Trophy Car Meet", "Car Meet Trophy"),
     ("Milk And Cookies", "Milk and Cookies"),
     ("Yeti Furniture", "Yeti Fur"),
+    ("Light Main Upstairs Staff", "Main Upstairs Staff Light"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
