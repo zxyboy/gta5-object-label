@@ -785,6 +785,13 @@ SHORT_WORDS = {
     "xsmall": "Extra Small", "lspd": "Police", "lspdsign": "Police Sign",
     "lscm": "Car Meet", "mazebankcard": "Maze Bank Card",
     "milkncookies": "Milk and Cookies", "peterscap": "Peter's Cap",
+    "seasharktarp": "Jet Ski Tarp", "shaftdoor": "Shaft Door",
+    "shipdoorfrm": "Ship Door Frame", "snowfort": "Snow Fort", "torncloth": "Torn Cloth",
+    "vestcrate": "Vest Crate", "wastedis": "Waste Disposal", "woodshavings": "Wood Shavings",
+    "xmaxtree": "Christmas Tree", "yarduv": "Yard", "yetifootprint": "Yeti Footprint",
+    "yetifootprintr": "Right Yeti Footprint", "yetifur": "Yeti Fur",
+    "yrdwallsafe": "Yard Wall Safe", "ceilingllight": "Ceiling Light",
+    "soundsheild": "Sound Shield",
     "petersuit": "Peter's Suit",
     "casinochips": "Casino Chips", "coff": "Coffee", "striplight": "Strip Light",
     "streamerengine": "Streamer Engine", "streamerfuselage": "Streamer Fuselage",
@@ -1107,6 +1114,9 @@ def clean_and_translate(raw_line: str) -> str:
         "prop_ic_10": "Icon",
         "bkr_prop_fakeid_cd_01a": "CD",
         "ch_prop_arc_love_btn_clam": "Love Button Clammy",
+        "m23_2_prop_m32_xmaxtree_l_01a": "Large Christmas Tree",
+        "m23_2_prop_m32_xmaxtree_m_01a": "Medium Christmas Tree",
+        "m23_2_prop_m32_xmaxtree_s_01a": "Small Christmas Tree",
     }
     if model_name in exact_overrides:
         return f"{model_name} = {exact_overrides[model_name]}"
