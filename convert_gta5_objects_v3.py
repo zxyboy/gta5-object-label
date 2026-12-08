@@ -759,6 +759,7 @@ SHORT_WORDS = {
     "bundlepassports": "Passport Bundle", "foiltipper": "Foil Tipper",
     "magnifyingglass": "Magnifying Glass", "fertiliser": "Fertilizer",
     "hcacid": "Hydrochloric Acid", "sacid": "Sulfuric Acid", "papercutter": "Paper Cutter",
+    "moneyream": "Ream of Money", "paperream": "Ream of Paper",
     "brolly": "Umbrella",
     "matress": "Mattress", "gendoor": "Door", "disptray": "Display Tray",
     "newtun": "Tunnel", "lngprop": "Lounge", "off": "Off", "deadlift": "Deadlift",
@@ -909,6 +910,8 @@ PHRASE_FIXES = (
     ("Bag Cocaine", "Cocaine Bag"),
     ("Box Passport", "Passport Box"),
     ("Pen Clip Board", "Pen Clipboard"),
+    ("Ream Of Money", "Ream of Money"),
+    ("Ream Of Paper", "Ream of Paper"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
