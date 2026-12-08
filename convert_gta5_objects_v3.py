@@ -1282,9 +1282,10 @@ def checkpoint_english(model: str):
     brand, _, tail = rest.partition("_cp_")
     if not tail or brand not in CHECKPOINT_BRANDS:
         return None
+    body = tail.replace("_l2", "").replace("l2", "")
     if "single" in tail:
         shape = "Pylon"
-    elif tail.startswith("b"):
+    elif body in ("", "b"):
         shape = "Gate"
     else:
         shape = ""
