@@ -914,9 +914,8 @@ PHRASE_FIXES = (
     ("Pen Clip Board", "Pen Clipboard"),
     ("Ream Of Money", "Ream of Money"),
     ("Ream Of Paper", "Ream of Paper"),
-    ("Arc Penetrator", "Penetrator"),
-    ("Arc Arcade Cabinet", "Arcade Cabinet"),
-    ("Arc Love Button", "Love Button"),
+    ("Invade And Persuade", "Invade and Persuade"),
+    ("Race And Chase", "Race and Chase"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
@@ -968,11 +967,74 @@ def split_compound_word(word: str) -> str:
     return word.capitalize()
 
 
+# Casino arcade cabinets. The model prefix is only the room, so the label uses the
+# game's name. Degenatron is a made-up brand, and that shell stays Arcade Cabinet.
+ARCADE_GAMES = {
+    "claw": "Claw Machine",
+    "collect": "Collectible",
+    "dege": "Arcade Cabinet",
+    "degenatron": "Arcade Cabinet",
+    "drone": "Drone",
+    "fortune": "Fortune Teller",
+    "gun": "Light Gun",
+    "invade": "Invade and Persuade",
+    "jukebox": "Jukebox",
+    "love": "Love Professor",
+    "monkey": "Space Monkey",
+    "pene": "Penetrator",
+    "penetrator": "Penetrator",
+    "race": "Race and Chase",
+    "space": "Space Shooter",
+    "street": "Street Crimes",
+    "wizard": "Wizard's Ruin",
+    "wpngun": "Light Gun",
+}
+LOVE_BUTTON = {
+    "burn": "Burn", "clam": "Clammy", "cold": "Cold", "flush": "Flush", "gett": "Getting",
+    "hot": "Hot", "ice": "Ice", "sizz": "Sizzle", "thaw": "Thaw", "warm": "Warm",
+}
+
+
+def arcade_english(model: str):
+    if model.startswith("ch_prop_arcade_"):
+        rest = model[len("ch_prop_arcade_"):]
+    elif model.startswith("ch_prop_arc_"):
+        rest = model[len("ch_prop_arc_"):]
+    else:
+        return None
+    tokens = []
+    for token in rest.split("_"):
+        if not token or token == "uv" or re.fullmatch(r"\d+[a-z]*|[a-z]\d+|[a-z]", token):
+            continue
+        tokens.append(token)
+    if not tokens or tokens[0] not in ARCADE_GAMES:
+        return None
+    if "btn" in tokens:
+        state = next((LOVE_BUTTON[token] for token in tokens if token in LOVE_BUTTON), "")
+        return f"Love Button {state}".strip()
+    extras = []
+    for token in tokens[1:]:
+        if token == "plush":
+            return "Plush Toy"
+        if token in ("screen", "scrn"):
+            word = "Screen"
+        elif token in ("wire", "coin", "door", "bird", "bike", "car", "truck", "off"):
+            word = token.capitalize()
+        else:
+            continue
+        if word not in extras:
+            extras.append(word)
+    return " ".join([ARCADE_GAMES[tokens[0]], *extras])
+
+
 def clean_and_translate(raw_line: str) -> str:
     line = raw_line.strip()
     if not line:
         return ""
     model_name = line.split("=")[0].strip() if "=" in line else line
+    named = arcade_english(model_name)
+    if named:
+        return f"{model_name} = {named}"
 
     exact_overrides = {
         "prop_bench_01a": "Park Bench",
