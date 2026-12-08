@@ -781,6 +781,11 @@ SHORT_WORDS = {
     "chickengoop": "Chicken Goop", "clawmark": "Claw Mark", "cratelspd": "Police Crate",
     "deercarcass": "Deer Carcass", "elevdoor": "Elevator Door", "xlar": "Extra Large",
     "goopcrate": "Goop Crate", "hddcase": "Hard Drive Case",
+    "laptoplscm": "Car Meet Laptop", "lgstretcher": "Large Stretcher",
+    "xsmall": "Extra Small", "lspd": "Police", "lspdsign": "Police Sign",
+    "lscm": "Car Meet", "mazebankcard": "Maze Bank Card",
+    "milkncookies": "Milk and Cookies", "peterscap": "Peter's Cap",
+    "petersuit": "Peter's Suit",
     "casinochips": "Casino Chips", "coff": "Coffee", "striplight": "Strip Light",
     "streamerengine": "Streamer Engine", "streamerfuselage": "Streamer Fuselage",
     "streamerleftwing": "Left Streamer Wing", "streamerrightwing": "Right Streamer Wing",
@@ -954,6 +959,11 @@ PHRASE_FIXES = (
     ("Farm Door Front", "Front Farm Door"),
     ("Elevator Door Left", "Left Elevator Door"),
     ("Elevator Door Right", "Right Elevator Door"),
+    ("Lights Extra Large", "Extra Large Lights"),
+    ("Lights Extra Small", "Extra Small Lights"),
+    ("Gift Box Extra Large", "Extra Large Gift Box"),
+    ("Trophy Car Meet", "Car Meet Trophy"),
+    ("Milk And Cookies", "Milk and Cookies"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
