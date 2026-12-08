@@ -825,6 +825,8 @@ SHORT_WORDS = {
     "aextra": "", "dtest": "",
     "reflecttrig": "Reflection Trigger", "dfloor": "Dance Floor",
     "lightproxy": "", "wbeach": "West Beach", "djlp": "Record Crate",
+    "hdoor": "Interior Door", "bobbleheadlightrig": "Bobblehead Light Rig",
+    "supermod": "Lowrider Workshop", "lframe": "Frame",
     "elburroheight": "El Burro Heights", "elburroheights": "El Burro Heights",
     "downtn": "Downtown", "lsia": "LSIA", "delperro": "Del Perro",
     "paletobay": "Paleto Bay", "cypressflats": "Cypress Flats",
@@ -1437,6 +1439,8 @@ def clean_and_translate(raw_line: str) -> str:
         "m23_2_prop_m32_xmaxtree_m_01a": "Medium Christmas Tree",
         "m23_2_prop_m32_xmaxtree_s_01a": "Small Christmas Tree",
         "dt_additions_po1_fiz_hd": "Port Decal",
+        "lr2_prop_ibi_01": "Rugby Ball",
+        "lr2_prop_ibi_02": "Goalpost",
     }
     if model_name in exact_overrides:
         return f"{model_name} = {exact_overrides[model_name]}"
