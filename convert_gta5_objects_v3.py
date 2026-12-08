@@ -32,6 +32,7 @@ PREFIXES = [
     "gr_dlc_gr_yacht_props_", "gr_prop_gr_prop_", "gr_prop_gr_", "gr_prop_",
     "ar_prop_ar_", "ar_prop_", "as_prop_as_", "as_prop_",
     "ba_prop_battle_", "ba_prop_club_", "ba_prop_", "ba_rig_dj_01_", "ba_rig_dj_02_", "ba_rig_dj_03_", "ba_rig_dj_04_", "ba_rig_dj_",
+    "ba_prop_club_dressing_", "ba_prop_int_", "h4_prop_int_", "h4_p_h_acc_",
     "bkr_prop_biker_", "bkr_prop_bkr_", "bkr_prop_clubhouse_", "bkr_prop_",
     "ch_prop_ch_", "ch_prop_casino_", "ch_prop_arcade_", "ch_prop_", "ch_des_heist3_", "ch_p_ch_", "ch_p_",
     "apa_mp_h_acc_", "apa_mp_h_stn_", "apa_mp_h_str_", "apa_mp_h_tab_", "apa_mp_h_din_", "apa_mp_h_lit_", "apa_mp_h_yacht_", "apa_mp_h_",
@@ -45,7 +46,7 @@ PREFIXES = [
     "ng_proc_food_", "ng_proc_", "p_cs_", "p_amb_", "p_ld_", "p_v_", "p_",
     "pil_prop_", "pil_p_", "port_xr_", "proc_", "reh_prop_reh_", "reh_prop_", "reh_p_", "reh_int3_", "reh_int4_",
     "sf_mp_h_acc_", "sf_mp_h_yacht_", "sf_mp_h_", "sf_mp_apa_", "sf_prop_sf_art_", "sf_prop_sf_", "sf_prop_", "sf_p_h_acc_", "sf_p_mp_", "sf_p_sf_", "sf_p_",
-    "sm_prop_smug_", "sm_prop_", "sr_prop_spec_", "sr_prop_stunt_", "sr_prop_sr_", "sr_prop_", "sr_mp_spec_races_",
+    "sm_prop_smug_", "sm_prop_", "s_prop_", "sr_prop_spec_", "sr_prop_stunt_", "sr_prop_sr_", "sr_prop_", "sr_mp_spec_races_",
     "stt_prop_stunt_", "stt_prop_track_", "stt_prop_",
     "sum_mp_h_acc_", "sum_mp_h_yacht_", "sum_mp_h_", "sum_mp_apa_", "sum_prop_ac_", "sum_prop_sum_", "sum_prop_", "sum_p_h_acc_", "sum_p_mp_", "sum_mpapyacht_",
     "tr_prop_tr_", "tr_prop_",
@@ -147,7 +148,7 @@ SKIP_WORDS = {
 
 # 3. 完整保护词表（防止长单词内部被错误切分）
 PROTECTED_WORDS = {
-    "ceramic", "hatch", "hatches", "barge", "logo", "police", "carrier",
+    "arcadius", "lombank", "bullion", "ceramic", "hatch", "hatches", "barge", "logo", "police", "carrier",
     "vice", "garbage", "orifice", "scarab", "canister", "canopy", "candy",
     "candle", "candles", "cannon", "canoe", "analogue", "decanter", "planter",
     "cartridge", "scanner", "channel", "mechanic", "bicycle", "motorcycle",
@@ -726,7 +727,7 @@ EXTRA_WORDS = {
     "metv": "TV", "sprunk": "Sprunk", "emp": "EMP", "vinewood": "Vinewood",
     "flecca": "Fleeca", "gruppe": "Gruppe Sechs", "camhedz": "Camhedz",
     "hotdogstand": "Hot Dog Stand", "gdoor": "Garage Door", "graf": "Graffiti",
-    "pstr": "Poster", "bdgr": "Bridge", "heli": "Helicopter", "batle": "Battle",
+    "pstr": "Poster", "bdgr": "Bridge", "heli": "Helicopter", "batle": "",
     "intwaremed": "Warehouse", "billb": "Billboard", "deton": "Detonator",
     "jugg": "Juggernaut", "mech": "Mechanic", "pharm": "Pharmacy",
     "driser": "Riser", "telegwall": "Telegraph Pole", "hgrdoors": "Hangar Door",
@@ -756,7 +757,7 @@ EXTRA_WORDS = {
     "carwarecarwarestuffzeb": "Warehouse Stuff",
     "carwarewarecardirtovly": "Car Dirt Overlay",
     "propintxmas": "Christmas", "cntrdoor": "Center Door",
-    "mpmidapart": "Apartment", "dwslope": "Downhill Slope", "arcad": "Arcade",
+    "mpmidapart": "Apartment", "dwslope": "Wide Slope", "arcad": "Arcade",
     "sm": "Small", "blueprt": "Blueprint", "waresml": "Small Warehouse",
     "cbcrate": "Crate", "studapart": "Studio Apartment", "mansiontv": "TV",
     "concchips": "Concrete Chip", "crocclips": "Crocodile Clip", "monhut": "Hut",
@@ -770,7 +771,7 @@ EXTRA_WORDS = {
     "framebd": "Frame", "framehl": "Frame", "doorel": "Door",
     "hospseating": "Hospital Seat", "porndvd": "DVD", "tatstuff": "Tattoo Supply",
     "barbchair": "Barber Chair", "serverhub": "Server", "ledstrip": "LED Strip",
-    "abattoirsubshell": "Abattoir", "bmd": "BMD", "tun09junk": "Junk",
+    "abattoirsubshell": "Abattoir", "bmd": "Beast Mode", "tun09junk": "Junk",
     "osphatch": "Hatch", "edgeblends": "Edge Blend", "boodyhand": "Bloody Hand",
     "coastsmalrock": "Small Rock", "coastbigroc": "Big Rock", "coastrok": "Rock",
     "farmshad": "Farm Shadow", "sidebrdlngb": "Sideboard", "cfemlight": "Light",
@@ -779,7 +780,7 @@ EXTRA_WORDS = {
     "strpstgtrm": "Stage Trim", "srvrtwrsfd": "Server", "btrmdr": "Bathroom Door",
     "hndtrk": "Hand Truck", "nxg07b": "Weed", "tun07b": "Tunnel",
     "x17dlc": "Facility", "mpint": "Interior", "smashedtray": "Smashed Tray",
-    "fleeca": "Fleeca", "hwbowl": "Bowl", "rugwooll": "Large Wool Rug",
+    "fleeca": "Fleeca", "hwbowl": "Hollywood Bowl", "rugwooll": "Large Wool Rug",
     "rugwoolm": "Medium Wool Rug", "rugwools": "Small Wool Rug",
     "avunitl": "Large AV Unit", "avunitm": "Medium AV Unit", "avunits": "Small AV Unit",
     "sofa2seat": "2-Seat Sofa", "sofa3seat": "3-Seat Sofa", "lightpendant": "Pendant Light",
@@ -842,8 +843,8 @@ ACRONYMS = {
     "vip": "VIP",
     "av": "AV", "atm": "ATM", "cctv": "Security Camera", "fmj": "FMJ", "cia": "CIA",
     "emp": "EMP", "led": "LED", "dvd": "DVD", "usb": "USB", "gps": "GPS",
-    "lsd": "LSD",
-    "rpg": "RPG", "sns": "SNS", "bmd": "BMD", "fib": "FIB", "mk": "Mk",
+    "lsd": "LSD", "sam": "SAM", "fbi": "FIB",
+    "rpg": "RPG", "sns": "SNS", "fib": "FIB", "mk": "Mk",
 }
 SHORT_WORDS = {
     "bth": "Bathroom", "bdr": "Bedroom", "btn": "Button", "ofc": "Office",
@@ -854,7 +855,92 @@ SHORT_WORDS = {
     "ciggy": "Cigarette", "cigbuts": "Cigarette Butts", "cigends": "Cigarette Butts",
     "ciglight": "Cigarette Lighter", "cigpak": "Cigarette Pack", "methcigs": "Meth Cigarettes",
     "amp": "Amplifier", "ammunation": "Ammunition", "wareshelf": "Warehouse Shelf",
-    "bikechock": "Bike Chock", "wlife": "Wildlife", "boxpp": "Box",
+    "bikechock": "Bike Chock", "wlife": "Wildlife", "boxpp": "Passport Box",
+    "generic": "", "apart": "Apartment", "starb": "Starboard", "sculpt": "Sculpture",
+    "tob": "Tobacco", "bowlpin": "Bowling Pin", "trad": "Traditional",
+    "var": "", "aptblock": "Apartment Block", "shipsink": "Sinking Ship", "wat": "Water",
+    "arcad": "Arcadius", "lowbank": "Lombank", "crashedp": "Crashed Plane", "lar": "Large",
+    "yel": "Yellow", "rughidel": "Large Hide Rug",
+    "lamesa": "La Mesa", "carrack": "Car Rack", "diff": "Differential", "apt": "Apartment",
+    "span": "Spanner", "spanset": "Spanner Set", "planningrmstf": "Planning Room Stuff",
+    "coftable": "Coffee Table", "coftableb": "Coffee Table", "consolemod": "Console",
+    "corkerssafedoor": "Corker's Safe Door", "corkerswallsafe": "Corker's Wall Safe",
+    "emblmtable": "Embalming Table",
+    "loungertable": "Lounger Table", "militarytech": "Military Tech",
+    "cokecabinetbrk": "Broken Cocaine Cabinet", "forsalemzb": "Maze Bank For Sale Sign",
+    "oeggtrophy": "Ornate Egg Trophy", "pulsecrate": "Pulse Crate",
+    "smalldeskobjects": "Small Desk Objects", "titanshell": "Titan Shell",
+    "storelights": "Store Lights", "tempwall": "Temporary Wall",
+    "emwindows": "Glowing Windows", "emwin": "Glowing Window", "overallfld": "Folded Overalls",
+    "livstuff": "Living Room Stuff", "livstuff00k": "Living Room Stuff", "strsdet": "Stairs",
+    "midapartdeta": "Apartment Details", "cwash": "Car Wash", "helitours": "Helicopter Tours",
+    "mlaundry": "Laundry", "quikpharma": "Quik Pharma", "wreckedsquaddie": "Wrecked Squaddie",
+    "wreckedvetir": "Wrecked Vetir", "wreckedwinky": "Wrecked Winky", "ghostjay": "Ghost Jay",
+    "tracklines": "Track Lines", "offshelfclo": "Closed Office Shelf", "zmolding": "Molding",
+    "loshell": "Shell", "multilow": "", "curts": "Curtains", "deca": "Decal", "shel": "Shell",
+    "vehlp": "Vehicle Light", "bday": "Birthday", "liv": "Living Room", "noshad": "",
+    "lbenddec": "Left Bend Narrowing", "lbendinc": "Left Bend Widening",
+    "rbenddec": "Right Bend Narrowing", "rbendinc": "Right Bend Widening",
+    "stnt": "Stunt", "sht": "Short", "dumcol": "", "cabindoor": "Cabin Door",
+    "cratesmug": "Smuggling Crate",
+    "alphasign": "Alpha Sign", "clovergold": "Gold Clover", "clovergreen": "Green Clover",
+    "cockshaker": "Cocktail Shaker", "crashedswift": "Crashed Swift", "doorfib": "FIB Door",
+    "fibroofexit": "FIB Roof Exit", "gympullup": "Gym Pull-Up Bar",
+    "mansioncinescreen": "Cinema Screen", "mansiontvscreen": "TV Screen",
+    "mansiontvscreendam": "Damaged TV Screen", "metrobranding": "Metro Branding",
+    "metrocabin": "Metro Cabin", "orbitalcannontable": "Orbital Cannon Table",
+    "knoway": "No Way", "noentry": "No Entry", "arcademaster": "Arcade Master",
+    "cayoperico": "Cayo Perico", "diamondcasino": "Diamond Casino", "gtav": "GTA V",
+    "heistpro": "Heist Pro", "ninefig": "Nine Figure", "wellliked": "Well Liked",
+    "xmas": "Christmas", "burg": "Burger", "jimmyneck": "Jimmy Necklace",
+    "lamarneck": "Lamar Necklace", "barierbase": "Barrier Base", "ptail": "Ponytail",
+    "csbporndudes": "", "cabl": "Cable", "spdr": "Spreader", "gdoor1colobject": "Garage Door",
+    "gdoortest": "Garage Door", "sax": "Saxophone", "hset": "Headset", "rpulley": "Pulley",
+    "soloffchair": "Office Chair", "tmom": "", "chrg": "Charge", "clth": "Cloth",
+    "lifep": "Life Preserver", "lighthal": "Halogen Light", "railbal": "Rail", "railst": "Rail",
+    "dryplantsgrass": "Dry Plants and Grass", "grassfronds": "Grass Fronds",
+    "meadowmix": "Meadow Mix", "pbrush": "Paintbrush", "afsign": "Sign", "vbike": "Bike",
+    "sechut": "Security Hut",
+    "bahammenu": "Bahama Mamas Menu", "coastbarr": "Coaster", "coastchamp": "Coaster",
+    "coastdusc": "Coaster", "coasterdisp": "Coaster Dispenser", "coastmount": "Coaster",
+    "cockshakropn": "Open Cocktail Shaker", "drinkstraws": "Drinking Straws",
+    "measrjug": "Measuring Jug", "napkindisp": "Napkin Dispenser",
+    "barrachneon": "Barracho Neon", "cherenneon": "Cherenkov Neon", "cockneon": "Cocktail Neon",
+    "bball": "Basketball", "sculp": "Sculpture", "amopen": "Open", "stzopen": "Open",
+    "beerdusche": "Dusche Beer", "bhhotel": "Hotel", "bikerset": "Biker Set",
+    "bodyarmour": "Body Armour", "boogbd": "Boogie Board", "cboard": "Cardboard",
+    "dingy": "Dinghy", "scfhold": "Scaffold", "horz": "Horizontal", "carwash": "Car Wash",
+    "billbrd": "Billboard", "wdfence": "Wooden Fence", "chickencoop": "Chicken Coop",
+    "conschute": "Construction Chute", "consign": "Construction Sign", "contnr": "Container",
+    "cardbox": "Cardboard Box", "diaphram": "Diaphragm", "lidl": "Left Lid", "lidr": "Right Lid",
+    "envolope": "Envelope", "nozle": "Nozzle", "hotdog": "Hot Dog", "sheers": "Shears",
+    "traind": "Train", "tdoor": "Door", "whtwine": "White Wine", "etricmotor": "Electric Motor",
+    "fbibombbin": "FIB Bin", "fbibombcupbrd": "FIB Cupboard", "fbibombfile": "FIB Files",
+    "fbibombplant": "FIB Plant", "fernba": "Fern", "fernbb": "Fern", "morg": "Morgue",
+    "usboat": "US Boat",
+    "nite": "Night", "indus": "Industrial", "ladel": "Ladle", "contain": "Container",
+    "fags": "Cigarettes", "garaged": "Garage Door", "bugstar": "Bugstars", "doorng": "Door",
+    "sechutwin": "Security Hut Window", "maxd": "Maxed", "lighton": "Light On",
+    "orang": "Orang-O-Tang", "wpaper": "Wallpaper", "pallete": "Palette", "graff": "Graffiti",
+    "parapack": "Parachute Pack", "patriotneon": "Patriot Neon", "ragganeon": "Ragga Neon",
+    "phys": "", "wades": "Wade's", "pinacolada": "Pina Colada", "plonk": "Wine",
+    "poolskimmer": "Pool Skimmer", "sigbox": "Signal Box", "rcyl": "Recycling Plant",
+    "runlight": "Runway Light",
+    "wint": "Winter", "xbrace": "Cross Brace", "rubprox": "Rubbish", "sgun": "Shotgun",
+    "pissh": "Pisswasser", "bushyba": "Bush", "bailer": "Baler", "cscene": "Cutscene",
+    "jackleg": "Jack Leg", "spycam": "Spy Camera", "staticmixer": "Static Mixer",
+    "stickbfly": "Stick Butterfly", "stickhbird": "Stick Hummingbird",
+    "ora": "Orange", "oran": "Orange", "purp": "Purple", "tequsunrise": "Tequila Sunrise",
+    "thindesertfiller": "Thin Desert Filler", "adjspanner": "Adjustable Spanner",
+    "bluepnt": "Blueprint", "consaw": "Concrete Saw", "jackham": "Jackhammer",
+    "sledgeham": "Sledgehammer", "eucalip": "Eucalyptus", "jacada": "Jacaranda",
+    "lficus": "Ficus", "mquite": "Mesquite",
+    "screeen": "Screen", "bclock": "Clock", "bmike": "Microphone", "tencrt": "Tennis Court",
+    "veg": "", "vertdrill": "Vertical Drill", "yell": "Yellow", "ztype": "Z-Type",
+    "cabletrays": "Cable Trays", "prefl": "", "chint": "", "comind": "", "pceiling": "Ceiling",
+    "simeonfix": "Simeon Fix", "cabine": "Cabinet", "plague": "Plaque", "cds": "CD",
+    "esp": "Espresso", "equip": "Equipment", "lrig": "Light Rig", "hgrground": "Hangar Ground",
+    "spiritsrow": "Spirits Row",
     "pbus": "Prison Bus", "policet": "Police Transporter", "secpanel": "Security Panel",
     "exshort": "Extra Short", "gefangnis": "Prison", "technologie": "Technology",
     "coke": "Cocaine", "bakingsoda": "Baking Soda", "boxeddoll": "Boxed Doll",
@@ -1332,6 +1418,9 @@ def translate_token(token: str, raw: bool = True) -> str:
     low = token.lower()
     if not low:
         return ""
+    # A finished acronym such as CRT is not an abbreviation to expand again.
+    if not raw and len(token) > 1 and token.isupper():
+        return token
     if low in ROMAN:
         return ROMAN[low]
     if low in ACRONYMS:
@@ -1364,7 +1453,11 @@ def translate_token(token: str, raw: bool = True) -> str:
     # Only the raw model token is dropped, so an English word like Cold stays.
     if raw and (low == "test" or re.fullmatch(r"col[a-z]", low)):
         return ""
-    if low in NOISE_WORDS or re.fullmatch(r"(?:big|med|sml)[a-e]", low):
+    # rvrbldr_biga is the first big boulder. The size is worth keeping.
+    sized = re.fullmatch(r"(big|med|sml)[a-e]", low)
+    if raw and sized:
+        return {"big": "Big", "med": "Medium", "sml": "Small"}[sized.group(1)]
+    if low in NOISE_WORDS or sized:
         return ""
     # A finished name may contain a short word such as CD. Only a raw model token is dropped.
     if raw and len(low) <= 2 and low not in KEEP_SHORT:
@@ -1572,7 +1665,279 @@ PHRASE_FIXES = (
     ("Plate Large", "Large Plate"),
     ("Plate Small", "Small Plate"),
     ("Bed Mess", "Messy Bed"),
+    ("Vase Flowers", "Flower Vase"),
+    ("Decoration Sculpture", "Sculpture"),
+    ("Decoration Plate", "Decorative Plate"),
+    ("Decoration Head", "Decorative Head"),
+    ("Bed Chest Drawer", "Chest of Drawers"),
+    ("Bed With Table", "Bed with Table"),
+    ("Arm Wrestle", "Arm Wrestling Table"),
+    ("Drone Quad", "Quad Drone"),
+    ("Drone Hornet", "Hornet Drone"),
+    ("Vice Pres", "Vice President"),
+    ("Tin Cash", "Cash Tin"),
+    ("Fan Ceiling", "Ceiling Fan"),
+    ("Fan Floor", "Floor Fan"),
+    ("Bag Arm", "Bag"),
+    ("Duffel Bag Stealth", "Stealth Duffel Bag"),
+    ("Podium Casino", "Casino Podium"),
+    ("Hang Lamp", "Hanging Lamp"),
+    ("Crate Monitor", "CRT Monitor"),
+    ("Rock Chair", "Rocking Chair"),
+    ("Screen TV", "TV Screen"),
+    ("Bed Dog", "Dog Bed"),
+    ("Bench Piano", "Piano Bench"),
+    ("Bottle Pills", "Pill Bottle"),
+    ("Shelf Floor", "Floor Shelf"),
+    ("Monitor Police", "Police Monitor"),
+    ("Tool Draw", "Tool Drawer"),
+    ("Bull Crate", "Bullion Crate"),
+    ("Crate Bull", "Crate Bullion"),
+    ("Electric Crate", "Electronics Crate"),
+    ("Crate Electric", "Crate Electronics"),
+    ("Booze Cigarette", "Booze and Cigarettes"),
+    ("Safe Door Office", "Office Safe Door"),
+    ("Chair Pedestrian", "Chair"),
+    ("Mag", "Magazine"),
+    ("Bush Coca Plant", "Coca Plant"),
+    ("Bush Ear", "Elephant Ear Plant"),
+    ("Maze Entrance", "Maze Bank Entrance"),
+    ("Maze Roof", "Maze Bank Roof"),
+    ("Stack Crate", "Crate Stack"),
+    ("Part Drill", "Drill Part"),
+    ("Part Lathe", "Lathe Part"),
+    ("Part Mill", "Mill Part"),
+    ("Lights Riga", "Lights Rig"),
+    ("Wall Brick", "Brick Wall"),
+    ("Hand Dry", "Hand Dryer"),
+    ("Bag Bus", "Bag"),
+    ("Mini Sever", "Mini Server"),
+    ("ID Bank", "Bank ID"),
+    ("ID Bio", "Bio ID"),
+    ("Casino Blackjack", "Blackjack Table"),
+    ("Can Beer", "Beer Can"),
+    ("Case Suppressor", "Suppressor Case"),
+    ("Files Paper", "Paper Files"),
+    ("Keys Jail", "Jail Keys"),
+    ("Pile Letters", "Letter Pile"),
+    ("Plate Wall", "Wall Plate"),
+    ("Neck Display", "Necklace Display"),
+    ("Display Razor", "Razor Display"),
+    ("Submarine Kos", "Kosatka Submarine"),
+    ("Wheel Nimbus", "Nimbus Wheel"),
+    ("Wheel Velum", "Velum Wheel"),
+    ("Off Line", "Offline"),
+    ("Sap", "Sapling"),
+    ("Group Barrel", "Barrel Group"),
+    ("Lamp Ceiling", "Ceiling Lamp"),
+    ("Lighting Ceiling", "Ceiling Lighting"),
+    ("Lighting Walls", "Wall Lighting"),
+    ("Bulk Head", "Bulkhead"),
+    ("Desk Draw", "Desk Drawer"),
+    ("Off Shelf", "Office Shelf"),
+    ("Bucket Mop", "Mop Bucket"),
+    ("Curb Storage", "Straight Curb"),
+    ("Hat Captain", "Captain Hat"),
+    ("Jacket Valet", "Valet Jacket"),
+    ("Prof Crate", "Professionals Crate"),
+    ("Crate Prof", "Crate Professionals"),
+    ("Sleep Bag", "Sleeping Bag"),
+    ("Vending Machine Drink", "Drink Vending Machine"),
+    ("Lights Ceiling", "Ceiling Lights"),
+    ("Lighting Light", "Lighting"),
+    ("Brief Case", "Briefcase"),
+    ("Bio Metric", "Biometric"),
+    ("Curtain Bedroom", "Bedroom Curtain"),
+    ("Curtain Penthouse", "Penthouse Curtain"),
+    ("Duffel Bag Outfit", "Outfit Duffel Bag"),
+    ("Ceiling Lamp Spot", "Ceiling Spotlight"),
+    ("Ornament Plant", "Ornamental Plant"),
+    ("Trolley Half(?! Full)", "Trolley Half Full"),
+    ("Trolley Large Half(?! Full)", "Trolley Large Half Full"),
+    ("Door Staircase", "Staircase Door"),
+    ("Mansion Shut Door", "Mansion Shutter Door"),
+    ("Mansion Shut Wind", "Mansion Shutter Window"),
+    ("Neck$", "Necklace"),
+    ("Fag Packet", "Cigarette Pack"),
+    ("Sunglass", "Sunglasses"),
+    ("Light Spot", "Spotlight"),
+    ("Pro Air Puck", "Air Hockey Puck"),
+    ("Air Paddle", "Air Hockey Paddle"),
+    ("Accessory Guitar", "Acoustic Guitar"),
+    ("Barrel Explosive", "Explosive Barrel"),
+    ("Bottle Brandy", "Brandy Bottle"),
+    ("Bottle Cognac", "Cognac Bottle"),
+    ("Bottle Macbeth", "Macbeth Whisky Bottle"),
+    ("Bottle Richard", "Richard's Whiskey Bottle"),
+    ("Bowl Crisps", "Bowl of Crisps"),
+    ("Box Gun Case", "Gun Case"),
+    ("Buck Spade", "Bucket and Spade"),
+    ("Bush Ornament", "Ornamental Bush"),
+    ("Roller Vert", "Roller Vertical"),
+    ("Champagne Cool", "Champagne Cooler"),
+    ("Coffee Mac", "Coffee Machine"),
+    ("Block Half", "Half Block"),
+    ("Door Mansion Bed", "Mansion Bedroom Door"),
+    ("Bottle Stop", "Bottle Stopper"),
+    ("Cup Saucer", "Cup and Saucer"),
+    ("Direct Chair", "Director's Chair"),
+    ("Dock Moor", "Dock Mooring"),
+    ("Dry Wall", "Drywall"),
+    ("Duck Tape", "Duct Tape"),
+    ("Employee Month", "Employee of the Month"),
+    ("For Sale Large", "Large For Sale Sign"),
+    ("For Sale Lenny", "Lenny For Sale Sign"),
+    ("Dream Catch", "Dream Catcher"),
+    ("Gas Mask Hang", "Hanging Gas Mask"),
+    ("Ghetto Blast", "Ghetto Blaster"),
+    ("Glass Suck Holder", "Glass Suction Holder"),
+    ("Hanger Door", "Hangar Door"),
+    ("Industrial Mechanic", "Industrial Machinery"),
+    ("Inflate", "Inflatable"),
+    ("Pot Fry", "Frying Pot"),
+    ("Makeup Trail", "Makeup Trailer"),
+    ("Mem Candle", "Memorial Candle"),
+    ("Micro Door", "Microwave Door"),
+    ("Out Door", "Outdoor"),
+    ("Pap Camera", "Paparazzi Camera"),
+    ("Pile Dirt", "Dirt Pile"),
+    ("Pool Tri", "Pool Triangle"),
+    ("Pool Ball Cue", "Pool Cue Ball"),
+    ("Pot Plant Inter", "Interior Pot Plant"),
+    ("Rad Waste", "Radioactive Waste"),
+    ("Rock Smash", "Smashed Rock"),
+    ("Sapling Break", "Broken Sapling"),
+    ("Screen Police Torch", "Police Torch"),
+    ("Shamal Crash", "Crashed Shamal"),
+    ("Free Way", "Freeway"),
+    ("Snow Sign Road", "Snow Road Sign"),
+    ("Sol Chair", "Solomon's Chair"),
+    ("Sol Glasses", "Solomon's Glasses"),
+    ("Spot Clamp", "Spotlight Clamp"),
+    ("Sprinkler (Crop|Golf|Park)", r"\1 Sprinkler"),
+    ("Surf Board", "Surfboard"),
+    ("Table Parachute Comb", "Table and Parasol"),
+    ("Table Ten Bat", "Table Tennis Bat"),
+    ("Tooth Cup", "Toothbrush Cup"),
+    ("Tri (Finish|Start|Table|Podium|Cycle|Run|Swim)", r"Triathlon \1"),
+    ("Vending Machine (Condom|Fags|Cigarettes|Fridge|Snacks|Water)", r"\1 Vending Machine"),
+    ("Wait Bench", "Waiting Bench"),
+    ("Weeds Weed", "Weeds"),
+    ("Weld Torch", "Welding Torch"),
+    ("Case Drone", "Drone Case"),
+    ("Desk Comp", "Desk Computer"),
+    ("Door Slide", "Door Sliding"),
+    ("Hat Cowboy", "Cowboy Hat"),
+    ("Pack Can", "Can Pack"),
+    ("Bowl Fruit", "Fruit Bowl"),
+    ("Door Stud", "Studio Door"),
+    ("Glass Stu", "Studio Glass"),
+    ("Monitor Stu", "Studio Monitor"),
+    ("Drum Kitchen", "Drum Kit"),
+    ("Microphone Recording", "Recording Microphone"),
+    ("Lightbox Recording", "Recording Lightbox"),
+    ("Rack Audio", "Audio Rack"),
+    ("Tanker Crash", "Crashed Tanker"),
+    ("TV Studio", "Studio TV"),
+    ("Office Chair Smug", "Office Chair"),
 )
+# The model puts the noun first and the description last: target_small,
+# door_club_glass. English reads the other way round.
+TAIL_ADJECTIVES = {
+    "Small", "Large", "Big", "Medium", "Huge", "Tiny", "Closed", "Open", "Empty",
+    "Full", "Short", "Long", "Wide", "Thin", "Narrow", "Tall", "Low", "High",
+    "Double", "Single", "Triple", "Opaque", "New", "Old", "Broken", "Shut",
+    "Static", "Dirty", "Clean", "Round", "Square", "Flat", "Damaged", "Destroyed",
+    "Folded", "Ornate", "Modern", "Traditional", "Ceramic", "Wooden", "Red",
+    "Blue", "Green", "Yellow", "Black", "White", "Grey", "Gray", "Purple", "Pink",
+    "Brown", "Dead", "Dry", "Wet", "Burnt", "Rusty", "Animated", "Covered",
+    "Wrecked", "Smashed", "Curved", "Straight", "Thick", "Deluxe",
+    "Gold", "Silver", "Bronze", "Plastic", "Metal", "Concrete", "Leather",
+    "Executive", "Luxe", "Bright", "Dim", "Fallen", "Shallow", "Dark", "Crashed",
+    "Loose", "Basic", "Main", "Hanging", "Vertical", "Outer", "Inner", "Lit",
+    "Scattered", "Mid", "Blank", "Neat", "Horizontal", "Patterned", "Orange",
+}
+SIZE_ADJECTIVES = {
+    "Small", "Large", "Big", "Medium", "Huge", "Tiny", "Short", "Long", "Wide",
+    "Thin", "Narrow", "Tall", "Low", "High", "Thick",
+}
+# Extra Small and Half Full move as one piece.
+ADJECTIVE_LEADS = {"Extra", "Half", "Very"}
+# A noun the model names first, with what kind it is after it: Sign Galaxy.
+HEAD_NOUNS = {
+    "Door", "Doors", "Sign", "Signs", "Flag", "Flags", "Trophy", "Poster",
+    "Mask", "Tree", "Bush", "Lamp", "Crates", "Box", "Bag", "Plant", "Fence",
+    "Gate", "Table", "Sofa", "Barrier", "Lights", "Decals", "Conduits", "Details",
+}
+# After a head noun these name a part of it, so Door Frame stays as it is.
+HEAD_PARTS = {
+    "Frame", "Frames", "Handle", "Handles", "Bell", "Mat", "Knob", "Lock", "Way",
+    "Stop", "Blocker", "Hinge", "Panel", "Panels", "Step", "Shadow", "Card",
+    "Buzzer", "Trim", "Arch", "Stand", "Post", "Pole", "Board", "Cabinet", "Case",
+    "Shelf", "Base", "Stump", "Trunk", "House", "Log", "Branch", "Branches",
+    "Root", "Roots", "Line", "Planter", "Pot", "Guard", "Lights", "Shade", "Bulb",
+    "Reflection", "Set", "Pile", "Stack", "Cover", "Light", "Piece", "Pieces",
+    "Part", "Parts", "Debris", "Rubble", "Collision", "Top", "Bottom",
+    "Strap", "Group", "Section", "Sections", "Arches", "Barricade", "Lamp", "Saw",
+    "Microphone", "Tennis", "Football", "Leg", "Legs", "Cloth", "Bed", "Block",
+    "Blocks", "End", "Start", "Magazine", "Truck", "Cutter", "Lid", "Hook",
+    "Holder", "Cap", "Loader", "Tongue", "Rig", "Support", "Rotator", "Mallet", "Chair",
+}
+
+
+def reorder_words(words: list) -> list:
+    """Put the side and the description in front, and a leading head noun last."""
+    plain = [
+        word for word in words
+        if word not in TAIL_ADJECTIVES and word not in ADJECTIVE_LEADS and word not in ("Left", "Right")
+    ]
+    if len(words) < 2 or not plain:
+        return words
+    # Table and Parasol is already a phrase. Its words stay where they are.
+    if any(word.lower() in {"of", "and", "with", "the"} for word in words):
+        return words
+    core = list(words)
+    side = []
+    if core[-1] in ("Left", "Right"):
+        side = [core.pop()]
+    front = []
+    while len(core) > 1 and core[-1] in TAIL_ADJECTIVES:
+        if len(core) > 2 and core[-2] in ADJECTIVE_LEADS:
+            front.append(core[-2:])
+            del core[-2:]
+        else:
+            front.append([core.pop()])
+    # The size comes before the colour or the state: Large Blue Lamp.
+    front.reverse()
+    front.sort(key=lambda group: group[-1] not in SIZE_ADJECTIVES)
+    front = [word for group in front for word in group]
+    # Gate Explosive End is the end state of the gate. The state stays last.
+    # Box Ammo Set is a set of ammo boxes, so Set stays last as well.
+    tail = []
+    if len(core) > 2 and core[-1] in ("End", "Start", "Set", "Pile", "Stack"):
+        tail = [core.pop()]
+    # Door Apartment Door names the door twice.
+    if len(core) > 2 and core[0] == core[-1]:
+        core = core[1:]
+    # A label that already ends in a head noun is left alone, so a second
+    # pass does not turn it back.
+    if (
+        len(core) > 1 and core[0] in HEAD_NOUNS and core[1] not in HEAD_PARTS
+        and core[-1] not in HEAD_NOUNS and core[-1] not in HEAD_PARTS
+    ):
+        core = [*core[1:], core[0]]
+    return [*side, *front, *core, *tail]
+
+
+# A name that is only the game or the room. The object is the machine or table.
+WHOLE_LABELS = {
+    "Slot": "Slot Machine", "Poker": "Poker Table", "Blackjack": "Blackjack Table",
+    "Roulette": "Roulette Table", "Counterfeit": "Counterfeit Cash",
+    "Three Card Poker": "Three Card Poker Table", "Duffel": "Duffel Bag",
+    "For Sale": "For Sale Sign", "Micro": "Microwave", "Parking Pay": "Parking Pay Station",
+    "Spot": "Spotlight", "Traffic": "Traffic Light",
+}
+
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
     "trash", "bag", "wreck", "wreckage", "pile", "garbage", "junk", "debris", "litter",
@@ -1603,8 +1968,15 @@ def fix_phrases(text: str) -> str:
         words = words[1:]
     if len(words) > 1 and words[0] == "Set" and words[1] in {"Dystopian", "Sci-Fi", "Waste"}:
         words = words[1:]
-    if len(words) > 1 and words[0] == "Crate":
+    # Crate Set is a set of crates, so only a kind of crate moves in front.
+    if len(words) > 1 and words[0] == "Crate" and words[1] not in {"Set", "Stack", "Pile", "Lid"}:
         words = [*words[1:], "Crate"]
+    # Crates Rifles reads as Rifle Crates.
+    if (
+        len(words) == 2 and words[0] == "Crates" and len(words[1]) > 4
+        and words[1].endswith("s") and not words[1].endswith("ss")
+    ):
+        words = [words[1][:-1], "Crates"]
     if len(words) > 1 and words[-1] == "Damaged":
         words = ["Damaged", *words[:-1]]
     if len(words) >= 2 and words[-2:] == ["Bed", "Mess"]:
@@ -1617,6 +1989,7 @@ def fix_phrases(text: str) -> str:
         return "Dead Roses"
     if len(words) >= 2 and words[-1] == "Ornate":
         words = [*words[:-2], "Ornate", words[-2]]
+    words = reorder_words(words)
     if words == ["Rubbish", "Pile"]:
         return "Rubbish Pile"
     if words == ["Rubbish", "Truck"]:
@@ -1629,7 +2002,10 @@ def fix_phrases(text: str) -> str:
             words = rest
         else:
             words[0] = "Junk"
-    return " ".join(words)
+    label = " ".join(words)
+    # The second pass capitalises every word. Chest Of Drawers goes back to Chest of Drawers.
+    label = re.sub(r"(?<=\S) (Of|And|With|The)(?= \S)", lambda m: f" {m.group(1).lower()}", label)
+    return WHOLE_LABELS.get(label, label)
 
 
 def split_compound_word(word: str) -> str:
@@ -1727,6 +2103,22 @@ CHECKPOINT_BRANDS = {
     "shark": "Shark",
     "sprunk": "Sprunk",
 }
+
+
+def neon_gate_english(model: str):
+    """Air-race neon rings. 01 to 05 are the shape. 4x and 8x are times the normal gate."""
+    match = re.fullmatch(r"ar_prop_ar_neon_gate(4x|8x)_0([1-5])a", model)
+    if not match:
+        return None
+    shape = {
+        "1": "Pentagon",
+        "2": "Hexagon",
+        "3": "Square",
+        "4": "Round",
+        "5": "Oval",
+    }[match.group(2)]
+    scale = {"4x": "4 Times Size", "8x": "8 Times Size"}[match.group(1)]
+    return f"{scale} {shape} Neon Gate"
 
 
 def checkpoint_english(model: str):
@@ -1836,6 +2228,25 @@ def restaurant_english(model: str):
     return None
 
 
+def yacht_hull_english(model: str):
+    """Galaxy Super Yacht hulls. option 1/2/3 are Orion, Pisces, and Aquarius.
+
+    cola through cole are collision pieces of that hull, not a drink or a paint.
+    """
+    names = {"1": "Orion", "2": "Pisces", "3": "Aquarius"}
+    rail = re.fullmatch(r"apa_mp_apa_yacht_o([123])_rail_[ab]", model)
+    if rail:
+        return f"{names[rail.group(1)]} Yacht Rail"
+    match = re.fullmatch(r"apa_mp_apa_yacht_option([123])(?:_col([a-e]))?", model)
+    if not match:
+        return None
+    name = names[match.group(1)]
+    letter = match.group(2)
+    if letter:
+        return f"{name} Yacht Collision {letter.upper()}"
+    return f"{name} Yacht"
+
+
 def rubble_english(model: str):
     """Cutscene rubble piles. The trailing letter is only a variant."""
     if not model.startswith("cs_x_") or model.endswith("rubweed"):
@@ -1923,6 +2334,13 @@ def peel_residential_set(token: str) -> str:
     return best
 
 
+MANSION_ROOMS = {
+    "cig": "Cigar Lounge", "cigar": "Cigar Lounge", "tro": "Trophy Room", "gal": "Gallery",
+    "cine": "Cinema", "liv": "Living Room", "gb": "Guest Bedroom", "gr": "Guest Room",
+    "off": "Office", "pod": "Podium", "lob": "Lobby", "cor": "Corridor",
+}
+
+
 def clean_and_translate(raw_line: str) -> str:
     line = raw_line.strip()
     if not line:
@@ -1930,8 +2348,10 @@ def clean_and_translate(raw_line: str) -> str:
     model_name = line.split("=")[0].strip() if "=" in line else line
     named = (
         arcade_english(model_name)
+        or neon_gate_english(model_name)
         or checkpoint_english(model_name)
         or cloud_english(model_name)
+        or yacht_hull_english(model_name)
         or rubble_english(model_name)
         or restaurant_english(model_name)
         or mapmarker_english(model_name)
@@ -1941,6 +2361,25 @@ def clean_and_translate(raw_line: str) -> str:
 
     exact_overrides = {
         "prop_bench_01a": "Park Bench",
+        "prop_jb700_covered": "Covered JB 700",
+        "prop_beer_am": "AM Beer",
+        "prop_beer_amopen": "Open AM Beer",
+        "prop_beer_bar": "Barracho Beer",
+        "prop_beer_blr": "Blarneys Beer",
+        "prop_beer_jakey": "Jakey's Beer",
+        "prop_beer_logger": "Logger Beer",
+        "prop_beer_logopen": "Open Logger Beer",
+        "prop_beer_patriot": "Patriot Beer",
+        "prop_beer_pissh": "Pisswasser Beer",
+        "prop_beer_pride": "Pride Beer",
+        "prop_beer_stz": "Stronzo Beer",
+        "prop_beer_stzopen": "Open Stronzo Beer",
+        "prop_sh_beer_pissh_01": "Pisswasser Beer",
+        "prop_sh_mr_rasp_01": "Raspberry",
+        "prop_runlight_b": "Blue Runway Light",
+        "prop_runlight_g": "Green Runway Light",
+        "prop_runlight_r": "Red Runway Light",
+        "prop_runlight_y": "Yellow Runway Light",
         "prop_aircon_s_06a": "Air Conditioner",
         "prop_byard_pipe_01": "Boatyard Pipe",
         "prop_elecbox_17_cr": "Electrical Box",
@@ -2048,6 +2487,21 @@ def clean_and_translate(raw_line: str) -> str:
         if not changed:
             break
 
+    # Stunt and race track pieces. 15d is the angle of a bend, 2x is the scale,
+    # and a last s, m, or l is the size of the piece.
+    is_stunt = bool(re.match(r"(?:ar|as|bkr|stt|sr)_prop_|(?:ch|ba)_prop_track_", model_name))
+    stunt_piece = is_stunt and bool(
+        re.search(r"(?:^|_)(?:tube|checkpoints?|arrow|jump|track|ramp|bend|hoop)", cleaned)
+    )
+    # curb_str_l is the large straight curb and snowwall_l the large snow wall.
+    if re.search(r"(?:^|_)(?:curb_str|snowwall)_(?:s|m|l)(?:_|$)", cleaned):
+        stunt_piece = True
+    degrees = ""
+    if is_stunt:
+        angle = re.search(r"_(\d+)d(?:_|$)", cleaned)
+        if angle:
+            degrees = angle.group(1)
+
     suffix_patterns = [
         r'_(?:slod\d*|lod\d*|dslod|col\d*|colopen|proxy|pxy|dummy|dmy|root\d*|skin\d*|frag|anim|mesh|ref|shad|shadow)$',
         r'_(?:\d+[a-z]{0,2}|[a-z]\d+)$',
@@ -2067,8 +2521,17 @@ def clean_and_translate(raw_line: str) -> str:
     cleaned = cleaned.strip('_')
     tokens = [t for t in cleaned.split('_') if t]
 
+    stunt_sizes = {
+        "s": "small", "m": "medium", "l": "large",
+        "sb": "small", "mb": "medium", "lb": "large",
+    }
+    if stunt_piece and len(tokens) > 1 and tokens[-1] in stunt_sizes:
+        tokens[-1] = stunt_sizes[tokens[-1]]
     if len(tokens) > 1 and tokens[-1] in {'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 's', 'm', 'p', 'w', 'x', 'y', 'z'}:
         tokens.pop()
+    # bend_l_b is the b copy of the large bend.
+    if stunt_piece and len(tokens) > 1 and tokens[-1] in stunt_sizes:
+        tokens[-1] = stunt_sizes[tokens[-1]]
     # _move / _replace is the physics copy of a static residential prop.
     if len(tokens) > 1 and tokens[-1] in {"replace", "replaced"}:
         tokens.pop()
@@ -2076,7 +2539,9 @@ def clean_and_translate(raw_line: str) -> str:
         tokens.pop()
     if len(tokens) > 1 and tokens[-1] in {'l', 'r'}:
         earlier = " ".join(tokens[:-1])
-        if any(k in earlier for k in ['door', 'gate', 'window', 'win', 'elev', 'lift', 'shutter', 'blind', 'side', 'wing', 'mirror', 'tyre', 'wall', 'sign', 'chicane', 'pit']):
+        # lights_wall_l_a is a light on the wall, not the left one. wallart_l is
+        # the art of one mansion style.
+        if "lights" not in tokens and "wallart" not in tokens and any(k in earlier for k in ['door', 'gate', 'window', 'win', 'elev', 'lift', 'shutter', 'blind', 'side', 'wing', 'mirror', 'tyre', 'wall', 'sign', 'chicane', 'pit', 'hatch']):
             tokens[-1] = 'Left' if tokens[-1] == 'l' else 'Right'
         else:
             tokens.pop()
@@ -2087,6 +2552,60 @@ def clean_and_translate(raw_line: str) -> str:
         if len(tok_clean) < 2:
             tok_clean = tok
         if tok_clean.isdigit():
+            continue
+        if is_stunt and re.fullmatch(r"\d+x", tok):
+            words.append(tok)
+            continue
+        # Stunt building blocks: cor is the corner piece, qp the quarter pipe.
+        if "bblock" in model_name:
+            if tok_clean == "cor":
+                words.append("Corner")
+                continue
+            if re.fullmatch(r"qp\d*", tok_clean):
+                words.append("Quarter Pipe")
+                continue
+        # med after a noun is the medium size. In front, or on a crate or a
+        # bag, it is medical.
+        if tok_clean == "med":
+            before = re.sub(r"\d+$", "", tokens[idx - 1]) if idx > 0 else ""
+            after = tokens[idx + 1] if idx + 1 < len(tokens) else ""
+            medium = after == "jet" or (idx > 0 and before not in {"crate", "bag", "lrg"})
+            words.append("Medium" if medium else "Medical")
+            continue
+        # In the record studio set rec is the recording room, not the reception.
+        if tok_clean == "rec" and model_name.startswith("sf_prop_sf_"):
+            words.append("Recording")
+            continue
+        # mask_scuba01_trip is the scuba mask with the trippy pattern.
+        if re.fullmatch(r"trip\d*", tok) and "mask" in tokens:
+            words.append("Patterned")
+            continue
+        # prop_cons_ is the construction set, not a console.
+        if tok_clean == "cons" and model_name.startswith("prop_cons_"):
+            words.append("Construction")
+            continue
+        # rank100 is the trophy for rank 100. The hyphen keeps the number
+        # through the clean-up, and it is taken out at the end.
+        ranked = re.fullmatch(r"rank(\d+)", tok)
+        if ranked:
+            words.append(f"Rank-{ranked.group(1)}")
+            continue
+        # The mansion interior files each piece under a short room code.
+        if model_name.startswith("m25_2_int_01_") and tok_clean in MANSION_ROOMS:
+            words.append(MANSION_ROOMS[tok_clean])
+            continue
+        # A last lng is the long piece: fence_bamboo_lng. Elsewhere it is the lounge.
+        if tok_clean == "lng" and idx > 0 and idx == len(tokens) - 1:
+            words.append("Long")
+            continue
+        # dr_clsd and dr_opn are a closed and an open door, not the right door.
+        if tok_clean == "dr" and idx + 1 < len(tokens) and tokens[idx + 1] in {"clsd", "opn", "closed", "open"}:
+            words.append("Door")
+            continue
+        # disp is a shop display. Only paper, soap and news come out of a dispenser.
+        if tok_clean == "disp":
+            before = re.sub(r"\d+$", "", tokens[idx - 1]) if idx > 0 else ""
+            words.append("Dispenser" if before in {"paper", "soap", "news", "towel", "water"} else "Display")
             continue
         if tok_clean == "3cardpoker":
             words.append("Three Card Poker")
@@ -2122,13 +2641,15 @@ def clean_and_translate(raw_line: str) -> str:
         if tok_clean == 'off':
             words.append('Off' if idx > 0 and idx == len(tokens) - 1 else 'Office')
             continue
-        if tok_clean in {'l', 'r'} and idx > 0 and any(
+        if tok_clean in {'l', 'r'} and idx > 0 and "lights" not in tokens and "wallart" not in tokens and any(
             k in " ".join(tokens[:idx]) for k in ['door', 'gate', 'elev', 'lift', 'side', 'wing', 'wall', 'sign', 'tyre']
         ):
             words.append('Left' if tok_clean == 'l' else 'Right')
             continue
         base = re.sub(r'^\d+', '', tok_clean)
         base = re.sub(r'\d+$', '', base)
+        # bits2a is the 2a copy of the bits. 4x is a scale, and 1l or 1r a side, so they stay.
+        base = re.sub(r'(?<=[a-z]{3})\d[a-km-qs-wyz]$', '', base)
         # On the carrier, hang1 is a hangar. A tunnel hang lamp is a hanging lamp.
         if "mph_hang" in model_name and re.fullmatch(r"hang\d*", base):
             words.append("Hangar")
@@ -2161,6 +2682,8 @@ def clean_and_translate(raw_line: str) -> str:
         for sub_w in w.split():
             if len(sub_w) == 1:
                 continue
+            if sub_w.lower() == "1x":
+                continue
             if re.fullmatch(r'\d+x', sub_w, re.I):
                 pass
             elif re.fullmatch(r'(?:\d+[a-z]{0,2}|[a-z]\d+[a-z]?|0[lr])', sub_w, re.I):
@@ -2178,6 +2701,67 @@ def clean_and_translate(raw_line: str) -> str:
         return ""
     if re.search(r'(^|_)(s?lod)(\d|$|_)', model_name) or model_name.endswith("lod"):
         return ""
+    # The furniture sets file a table under tab and a dining piece under din.
+    # The stripped prefix carried that word, so it goes back on.
+    if re.search(r"_(?:h|heist)_tab_", model_name):
+        kind = re.sub(r"^Table ", "", final_english)
+        if "Table" not in kind:
+            final_english = f"{kind} Table"
+    if re.search(r"_(?:h|heist)_din_", model_name) and "Dining" not in final_english:
+        final_english = f"Dining {final_english}"
+    # lit is the lighting set and stn the seating set. Neither describes the object.
+    if re.search(r"_(?:h|heist)_(?:lit|stn)_", model_name):
+        final_english = re.sub(r"^(?:Lit|Seating) (?=\S)", "", final_english)
+    # lp_office is the light of the office.
+    if (
+        re.search(r"_lp_[a-z]", model_name) and re.fullmatch(r"Light [A-Z].*", final_english)
+        and not final_english.endswith("Light")
+    ):
+        final_english = f"{final_english[6:]} Light"
+    # shell_cine is the shell of the cinema.
+    if re.match(r"m25_2_int_01_[a-z]_shell_[a-z]+$", model_name) and re.fullmatch(r"Shell [A-Z].*", final_english):
+        final_english = f"{final_english[6:]} Shell"
+    final_english = re.sub(r"\bRank-(\d+)\b", r"Rank \1", final_english)
+    # prop_ic_bomb_pk is the pink bomb icon of a power-up pickup.
+    if re.match(r"prop_(?:ic|hx|ex)_", model_name) and final_english and not final_english.endswith("Icon"):
+        icon_colour = re.search(r"_(g|p|pk|wh)(?:_tr)?$", model_name)
+        colour_word = {"g": "Green ", "p": "Purple ", "pk": "Pink ", "wh": "White "}[icon_colour.group(1)] if icon_colour else ""
+        final_english = f"{colour_word}{final_english} Icon"
+    # prop_tool_hammer is a hammer. The tool box and the tool bench keep the word.
+    if model_name.startswith("prop_tool_"):
+        final_english = re.sub(r"^Tool (?!Bench|Box|Chest|Cable)(?=\S)", "", final_english)
+    # weight_2_5k is the 2.5 kilogram weight.
+    weight = re.fullmatch(r"prop_weight_(\d+)(?:_(\d))?k", model_name)
+    if weight and final_english == "Weight":
+        amount = weight.group(1) + (f".{weight.group(2)}" if weight.group(2) else "")
+        final_english = f"{amount} Kilogram Weight"
+    # num_0003 is the number 3.
+    numbered = re.search(r"_num_0*(\d)$", model_name)
+    if numbered and final_english == "Number":
+        final_english = f"Number {numbered.group(1)}"
+    # prop_mk_ is the set of race and pickup markers.
+    if model_name.startswith("prop_mk_") and final_english and not final_english.endswith("Marker"):
+        final_english = f"{final_english} Marker"
+    # door_01l and door_01r are the left and the right door of a pair.
+    numbered_side = re.search(r"(?:door|gate)\w*?_\d+([lr])$", model_name)
+    if numbered_side and not re.search(r"\b(?:Left|Right)\b", final_english):
+        side_word = "Left" if numbered_side.group(1) == "l" else "Right"
+        final_english = f"{side_word} {final_english}"
+    # prop_air_ is the airport set. air_hoc is the air hockey table.
+    if model_name.startswith("prop_air_") and not model_name.startswith("prop_air_hoc_"):
+        final_english = re.sub(r"^Air (?=\S)", "Airport ", final_english)
+    # curb_90 is the curb that turns 90 degrees.
+    curb_turn = re.search(r"_curb_(\d+)_", model_name)
+    if curb_turn and final_english == "Curb":
+        final_english = f"{curb_turn.group(1)}-Degree Curb"
+    if is_stunt:
+        scale = re.search(r"\b(\d+)x\b", final_english)
+        if scale:
+            final_english = re.sub(r"\s*\b\d+x\b", "", final_english).strip()
+        if degrees and final_english:
+            final_english = f"{degrees}-Degree {final_english}"
+        if scale:
+            final_english = f"{scale.group(1)} Times Size {final_english}".strip()
 
     return f"{model_name} = {final_english}"
 
