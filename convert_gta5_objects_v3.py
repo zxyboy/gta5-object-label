@@ -800,6 +800,7 @@ SHORT_WORDS = {
     "striplight": "Strip Light",
     "champset": "Champagne Set", "toulene": "Toluene",
     "maint": "Maintenance", "grapessed": "Grapeseed", "grapeseed": "Grapeseed",
+    "robo": "Robot", "dimaondbox": "Diamond Box",
     "streamerengine": "Streamer Engine", "streamerfuselage": "Streamer Fuselage",
     "streamerleftwing": "Left Streamer Wing", "streamerrightwing": "Right Streamer Wing",
     "streamertail": "Streamer Tail", "streamertailwing": "Streamer Tail Wing",
@@ -996,6 +997,7 @@ PHRASE_FIXES = (
     ("TV Checkpoint", "MeTV Checkpoint"),
     ("Vending Machine Coffee", "Coffee Vending Machine"),
     ("Door Maintenance", "Maintenance Door"),
+    ("Meth Tray", "Meth Drying Tray"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
@@ -1061,8 +1063,8 @@ ARCADE_GAMES = {
     "jukebox": "Jukebox",
     "love": "Love Professor",
     "monkey": "Space Monkey",
-    "pene": "Penetrator",
-    "penetrator": "Penetrator",
+    "pene": "Penetrator Arcade",
+    "penetrator": "Penetrator Arcade",
     "race": "Race and Chase",
     "space": "Space Shooter",
     "street": "Street Crimes",
@@ -1130,12 +1132,73 @@ def checkpoint_english(model: str):
     return f"{CHECKPOINT_BRANDS[brand]} Checkpoint"
 
 
+def cloud_english(model: str):
+    """Sky cloud hats. altitude is the alto layer, and med is its density."""
+    if not model.startswith("cloudhat_"):
+        return None
+    parts = []
+    for token in model[len("cloudhat_"):].split("_"):
+        token = re.sub(r"\d+", "", token)
+        if not token or token == "test" or re.fullmatch(r"[a-f]", token):
+            continue
+        parts.append(token)
+    if not parts:
+        return "Cloud"
+    kind, extra = parts[0], parts[1] if len(parts) > 1 else ""
+    if kind == "altitude":
+        density = {"heavy": "Heavy", "light": "Light", "med": "Medium", "vlight": "Very Light"}.get(extra, "")
+        return f"{density} Alto Cloud".strip()
+    if kind == "altostatus":
+        return "Altostratus Cloud"
+    if kind == "animsoft":
+        return "Soft Animated Cloud"
+    if kind == "anim":
+        return "Animated Cloud"
+    if kind == "fast":
+        return "Fast Cloud"
+    names = {
+        "cirrocumulus": "Cirrocumulus Cloud",
+        "cirrus": "Cirrus Cloud",
+        "clear": "Clear Sky",
+        "cloudy": "Cloud Base" if extra == "base" else "Cloudy Sky",
+        "contrails": "Contrails",
+        "fog": "Fog",
+        "horizon": "Horizon Cloud",
+        "nimbus": "Nimbus Cloud",
+        "puff": "Old Puff Cloud" if extra == "old" else "Puff Cloud",
+        "rain": "Rain Cloud",
+        "shower": "Shower Cloud",
+        "snowy": "Snow Cloud",
+        "stormy": "Storm Cloud",
+        "stratocumulus": "Stratocumulus Cloud",
+        "stripey": "Striped Cloud",
+        "wispy": "Wispy Cloud",
+    }
+    return names.get(kind, "Cloud")
+
+
+def rubble_english(model: str):
+    """Cutscene rubble piles. The trailing letter is only a variant."""
+    if not model.startswith("cs_x_") or model.endswith("rubweed"):
+        return None
+    match = re.fullmatch(r"(?:rub)?(lrg|med|sml|wee)(?:sml)?[a-e]", model[len("cs_x_"):])
+    if not match:
+        return None
+    size = {"lrg": "Large", "med": "Medium", "sml": "Small", "wee": "Tiny"}[match.group(1)]
+    return f"{size} Rubble"
+
+
 def clean_and_translate(raw_line: str) -> str:
     line = raw_line.strip()
     if not line:
         return ""
     model_name = line.split("=")[0].strip() if "=" in line else line
-    named = arcade_english(model_name) or checkpoint_english(model_name)
+    named = (
+        arcade_english(model_name)
+        or checkpoint_english(model_name)
+        or cloud_english(model_name)
+        or rubble_english(model_name)
+    )
     if named:
         return f"{model_name} = {named}"
 
