@@ -880,6 +880,12 @@ SHORT_WORDS = {
     "metroelecpolestation": "Station Metro Pole",
     "elecpole": "Metro Pole", "singlel": "Left", "singler": "Right",
     "statseat": "Station Seat", "infoscreen": "Information Screen",
+    "signroutes": "Route Sign", "signlossantos": "Los Santos Sign",
+    "advertmid": "Advertisement", "flurlgt": "Fluorescent Light",
+    "emrglgt": "Emergency Light", "lgtemg": "Emergency Light",
+    "firbel": "Fire Bell", "crdbox": "Cardboard Box",
+    "shvbrush": "Shaving Brush", "looroll": "Toilet Roll",
+    "cliipbit": "Hair Clip", "aboxes": "Ammo Boxes", "bktmop": "Mop Bucket",
     "skidders": "Skid Marks", "shitter": "Toilet", "officeext": "Office Exterior",
     "elburroheight": "El Burro Heights", "elburroheights": "El Burro Heights",
     "downtn": "Downtown", "lsia": "LSIA", "delperro": "Del Perro",
@@ -1630,6 +1636,15 @@ def clean_and_translate(raw_line: str) -> str:
             words.append(f"{number}-Thousand-{label}" if kilo else f"{number}-{label}")
             continue
 
+        if model_name.startswith("v_serv_bs_"):
+            if tok == "cond":
+                words.append("Hair Conditioner")
+                continue
+            pack = re.fullmatch(r"(foam|gel)(?:x(\d+)|\d*)", tok)
+            if pack:
+                kind = "Shaving Foam" if pack.group(1) == "foam" else "Hair Gel"
+                words.append(f"{kind} {pack.group(2)}-Pack" if pack.group(2) else kind)
+                continue
         if tok_clean == 'off':
             words.append('Off' if idx > 0 and idx == len(tokens) - 1 else 'Office')
             continue
