@@ -971,6 +971,7 @@ PHRASE_FIXES = (
     ("Gift Box Extra Large", "Extra Large Gift Box"),
     ("Trophy Car Meet", "Car Meet Trophy"),
     ("Milk And Cookies", "Milk and Cookies"),
+    ("Yeti Furniture", "Yeti Fur"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
