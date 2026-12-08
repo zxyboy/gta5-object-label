@@ -1273,7 +1273,7 @@ CHECKPOINT_BRANDS = {
 
 
 def checkpoint_english(model: str):
-    """Arena checkpoints wear a sponsor name. cp is the checkpoint, not a copy."""
+    """Air-race checkpoints. single is one pylon, b is the two-pylon gate."""
     if not model.startswith("ar_prop_ig_"):
         return None
     rest = model[len("ar_prop_ig_"):]
@@ -1282,7 +1282,13 @@ def checkpoint_english(model: str):
     brand, _, tail = rest.partition("_cp_")
     if not tail or brand not in CHECKPOINT_BRANDS:
         return None
-    return f"{CHECKPOINT_BRANDS[brand]} Checkpoint"
+    if "single" in tail:
+        shape = "Pylon"
+    elif tail.startswith("b"):
+        shape = "Gate"
+    else:
+        shape = ""
+    return f"{CHECKPOINT_BRANDS[brand]} Checkpoint {shape}".strip()
 
 
 def cloud_english(model: str):
