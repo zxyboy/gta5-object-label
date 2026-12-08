@@ -122,7 +122,7 @@ ABBR_MAP = {
     "avunitl": "Large AV Unit", "avunitm": "Medium AV Unit", "avunits": "Small AV Unit",
     "sideboardl": "Large Sideboard", "sideboardm": "Medium Sideboard", "sideboards": "Small Sideboard",
     "shelffloorm": "Medium Floor Shelf", "shelffreel": "Free Standing Shelf", "shelfwallm": "Medium Wall Shelf",
-    "raygun": "Up-n-Atomizer Raygun", "ammu": "Ammunation",
+    "raygun": "Up-n-Atomizer Raygun", "ammu": "Ammunition",
     "xmastree": "Christmas Tree", "binbag": "Trash Bag",
     "ceramic": "Ceramic", "hatch": "Hatch", "barge": "Barge",
     "logo": "Logo", "police": "Police", "carrier": "Carrier",
@@ -746,7 +746,8 @@ SHORT_WORDS = {
     "cardpile": "Cardboard Pile", "rubweed": "Tumbleweed", "plasbot": "Plastic Bottle",
     "ciggy": "Cigarette", "cigbuts": "Cigarette Butts", "cigends": "Cigarette Butts",
     "ciglight": "Cigarette Lighter", "cigpak": "Cigarette Pack", "methcigs": "Meth Cigarettes",
-    "amp": "Amplifier", "ammunation": "Ammu-Nation", "brolly": "Umbrella",
+    "amp": "Amplifier", "ammunation": "Ammunition", "wareshelf": "Warehouse Shelf",
+    "brolly": "Umbrella",
     "matress": "Mattress", "gendoor": "Door", "disptray": "Display Tray",
     "newtun": "Tunnel", "lngprop": "Lounge", "off": "Off", "deadlift": "Deadlift",
     "hdd": "Hard Drive", "ecg": "ECG Monitor", "cnc": "CNC Machine", "vcr": "VCR",
@@ -830,6 +831,10 @@ def translate_token(token: str, raw: bool = True) -> str:
         return "" if expanded.lower() in NOISE_WORDS else expanded
     if low in COMPOUND_WORDS:
         return COMPOUND_WORDS[low]
+    # cola, colb, coll are collision pieces, not the words they resemble.
+    # Only the raw model token is dropped, so an English word like Cold stays.
+    if raw and re.fullmatch(r"col[a-z]", low):
+        return ""
     if low in NOISE_WORDS or re.fullmatch(r"(?:big|med|sml)[a-e]", low):
         return ""
     if len(low) <= 2 and low not in KEEP_SHORT:
@@ -879,6 +884,8 @@ PHRASE_FIXES = (
     ("Security Camera Camera", "Security Camera"),
     ("Security Camera Small", "Small Security Camera"),
     ("Security Camera Monitor", "Security Monitor"),
+    ("Pot Pouri", "Potpourri"),
+    ("Crate Ammunition", "Ammunition Crate"),
 )
 # Words that already say the thing is trash, so a leading "Rubbish" adds nothing.
 TRASH_WORDS = {
