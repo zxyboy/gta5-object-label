@@ -187,10 +187,8 @@ void World(const WorldLabel& label) {
 
 void Status(const std::string& primary, const std::string& secondary) {
     if (primary.empty() && secondary.empty()) return;
-    const float x = 0.012f;
-    // Below the game's own top-left hint, which sits on the safe-zone margin.
-    const float y = 0.070f;
-    const float maxWidth = 0.40f;
+    // The word card starts 14% down the right edge. Sit this bar just above it.
+    const float maxWidth = 0.36f;
     const float primaryScale = 0.28f;
     const float secondaryScale = 0.24f;
     const float lineGap = 0.016f;
@@ -205,6 +203,18 @@ void Status(const std::string& primary, const std::string& secondary) {
     }
     width = std::min(width, maxWidth);
     const float height = 0.002f + (primaryLines.size() + secondaryLines.size()) * lineGap;
+    float right = 0.990f;
+    float cardTop = 0.140f;
+    float gx0 = 0.0f;
+    float gy0 = 0.0f;
+    float gx1 = 0.0f;
+    float gy1 = 0.0f;
+    if (gloss::Occupies(gx0, gy0, gx1, gy1)) {
+        right = gx1;
+        cardTop = gy0;
+    }
+    const float y = std::max(0.012f, cardTop - 0.008f - height);
+    const float x = right - width - 0.006f;
     nat::Rect(x + width * 0.5f, y + height * 0.5f, width + 0.012f, height, 8, 10, 14, 150);
     float cursor = y;
     for (const std::string& line : primaryLines) {
@@ -215,10 +225,10 @@ void Status(const std::string& primary, const std::string& secondary) {
         DrawLine(line, x, cursor, 4, secondaryScale, 190, 190, 190, 230, false);
         cursor += lineGap;
     }
-    g_status.left = x - 0.004f;
+    g_status.left = x - 0.006f;
     g_status.top = y;
-    g_status.right = x + width + 0.010f;
-    g_status.bottom = y + height + 0.002f;
+    g_status.right = right;
+    g_status.bottom = y + height;
 }
 
 void Corner(const std::string& text) {

@@ -29,4 +29,4 @@ if errorlevel 1 exit /b 1
 echo.
 echo Built: %~dp0build\Release\ObjectLabel.asi
 echo Tests: %~dp0build\Release\objectlabel_tests.exe
-echo Copy ObjectLabel.asi, ObjectLabel.ini, and ObjectLabel.models.txt into the GTA V folder.
+echo Copy ObjectLabel.asi, ObjectLabel.ini, ObjectLabel.models.txt, ObjectLabel.dict.txt, ObjectLabel.levels.txt, and ObjectLabel.hash.txt into the GTA V folder.
