@@ -64,6 +64,9 @@ if(WIN32)
         COMMAND ${CMAKE_COMMAND} -E copy_if_different
             "${CMAKE_SOURCE_DIR}/ObjectLabel.hash.txt"
             "$<TARGET_FILE_DIR:ObjectLabel>/ObjectLabel.hash.txt"
+        COMMAND ${CMAKE_COMMAND} -E copy_if_different
+            "${CMAKE_SOURCE_DIR}/ObjectLabel.places.txt"
+            "$<TARGET_FILE_DIR:ObjectLabel>/ObjectLabel.places.txt"
     )
 endif()
 

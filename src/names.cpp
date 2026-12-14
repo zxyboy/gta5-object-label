@@ -8,6 +8,7 @@
 #include <cctype>
 #include <cstdio>
 #include <cstdlib>
+#include <cstring>
 #include <filesystem>
 #include <fstream>
 #include <memory>
@@ -24,12 +25,20 @@ struct StoredName {
     std::string english;
 };
 
+struct StoredPlace {
+    float x = 0.0f;
+    float y = 0.0f;
+    float z = 0.0f;
+    std::string title;
+};
+
 }  // namespace
 
 namespace names {
 
 struct Table {
     std::unordered_map<unsigned int, StoredName> names;
+    std::vector<StoredPlace> places;
 };
 
 }  // namespace names
@@ -705,6 +714,61 @@ int LoadHashFile(const std::wstring& directory) {
     return added;
 }
 
+bool ParsePlacePoint(const std::string& text, float& x, float& y, float& z) {
+    std::string body = text;
+    for (char& c : body) {
+        if (c == ',') c = ' ';
+    }
+    const char* cursor = body.c_str();
+    char* end = nullptr;
+    x = std::strtof(cursor, &end);
+    if (end == cursor) return false;
+    cursor = end;
+    y = std::strtof(cursor, &end);
+    if (end == cursor) return false;
+    cursor = end;
+    z = std::strtof(cursor, &end);
+    if (end == cursor) return false;
+    while (*end && std::isspace(static_cast<unsigned char>(*end))) ++end;
+    return *end == '\0';
+}
+
+int LoadPlacesFile(const std::wstring& directory) {
+    std::filesystem::path path(directory);
+    path /= L"ObjectLabel.places.txt";
+    std::ifstream in(path);
+    if (!in) return 0;
+    int added = 0;
+    std::string line;
+    bool first = true;
+    while (std::getline(in, line)) {
+        if (first) {
+            first = false;
+            if (line.size() >= 3 && static_cast<unsigned char>(line[0]) == 0xEF &&
+                static_cast<unsigned char>(line[1]) == 0xBB &&
+                static_cast<unsigned char>(line[2]) == 0xBF) {
+                line.erase(0, 3);
+            }
+        }
+        const auto comment = line.find('#');
+        if (comment != std::string::npos) line.resize(comment);
+        line = Trim(line);
+        if (line.empty() || line[0] == ';') continue;
+        const auto eq = line.find('=');
+        if (eq == std::string::npos) continue;
+        float x = 0.0f;
+        float y = 0.0f;
+        float z = 0.0f;
+        if (!ParsePlacePoint(line.substr(0, eq), x, y, z)) continue;
+        std::string title = Trim(line.substr(eq + 1));
+        if (title.empty()) continue;
+        t_build->places.push_back(StoredPlace{x, y, z, std::move(title)});
+        ++added;
+    }
+    if (added > 0) modlog::Write("extra places " + std::to_string(added));
+    return added;
+}
+
 #include "catalog_props.inl"
 #include "catalog_vehicles.inl"
 #include "catalog_peds.inl"
@@ -789,6 +853,33 @@ int GatherPlaces(float x, float y, float z, float radius, PlaceMark* out, int ca
     if (!out || cap <= 0 || !(radius > 0.0f)) return 0;
     const float limit = radius * radius;
     int count = 0;
+    auto consider = [&](float px, float py, float pz, const char* title) {
+        if (!title || !title[0]) return;
+        if (std::strstr(title, "Subway") || std::strstr(title, "Metro")) return;
+        const float dx = px - x;
+        const float dy = py - y;
+        const float dz = pz - z;
+        const float dist2 = dx * dx + dy * dy + dz * dz;
+        if (dist2 > limit) return;
+        if (count < cap) {
+            out[count] = PlaceMark{px, py, pz, title};
+            ++count;
+            return;
+        }
+        int far = 0;
+        float farDist = -1.0f;
+        for (int n = 0; n < count; ++n) {
+            const float ex = out[n].x - x;
+            const float ey = out[n].y - y;
+            const float ez = out[n].z - z;
+            const float ed = ex * ex + ey * ey + ez * ez;
+            if (ed > farDist) {
+                farDist = ed;
+                far = n;
+            }
+        }
+        if (dist2 < farDist) out[far] = PlaceMark{px, py, pz, title};
+    };
     for (int ox = -1; ox <= 1; ++ox) {
         for (int oy = -1; oy <= 1; ++oy) {
             const SpotCell* cell = FindIn(kPlaceCells, kPlaceCells + sizeof(kPlaceCells) / sizeof(kPlaceCells[0]),
@@ -796,33 +887,14 @@ int GatherPlaces(float x, float y, float z, float radius, PlaceMark* out, int ca
             if (!cell) continue;
             const int last = cell->begin + cell->count;
             for (int i = cell->begin; i < last; ++i) {
-                const float dx = kPlaces[i].x - x;
-                const float dy = kPlaces[i].y - y;
-                const float dz = kPlaces[i].z - z;
-                const float dist2 = dx * dx + dy * dy + dz * dz;
-                if (dist2 > limit) continue;
                 if (kPlaces[i].name >= sizeof(kPlaceNames) / sizeof(kPlaceNames[0])) continue;
-                const char* title = kPlaceNames[kPlaces[i].name];
-                if (!title || !title[0]) continue;
-                if (count < cap) {
-                    out[count] = PlaceMark{kPlaces[i].x, kPlaces[i].y, kPlaces[i].z, title};
-                    ++count;
-                    continue;
-                }
-                int far = 0;
-                float farDist = -1.0f;
-                for (int n = 0; n < count; ++n) {
-                    const float ex = out[n].x - x;
-                    const float ey = out[n].y - y;
-                    const float ez = out[n].z - z;
-                    const float ed = ex * ex + ey * ey + ez * ez;
-                    if (ed > farDist) {
-                        farDist = ed;
-                        far = n;
-                    }
-                }
-                if (dist2 < farDist) out[far] = PlaceMark{kPlaces[i].x, kPlaces[i].y, kPlaces[i].z, title};
+                consider(kPlaces[i].x, kPlaces[i].y, kPlaces[i].z, kPlaceNames[kPlaces[i].name]);
             }
+        }
+    }
+    if (g_table) {
+        for (const StoredPlace& place : g_table->places) {
+            consider(place.x, place.y, place.z, place.title.c_str());
         }
     }
     std::sort(out, out + count, [x, y, z](const PlaceMark& a, const PlaceMark& b) {
@@ -888,6 +960,7 @@ std::shared_ptr<const Table> Build(const std::wstring& directory, std::shared_pt
     AddList(kDataObjects, sizeof(kDataObjects) / sizeof(kDataObjects[0]));
     const int extra = LoadExtraFile(directory);
     LoadHashFile(directory);
+    LoadPlacesFile(directory);
     t_build = nullptr;
     t_dict = nullptr;
     modlog::Write("loaded " + std::to_string(table->names.size()) + " names, file entries " +
@@ -946,5 +1019,60 @@ const char* Station(float x, float y, float z, float radius) { return RadioAt(x,
 int CollectPlaces(float x, float y, float z, float radius, PlaceMark* out, int cap) {
     return GatherPlaces(x, y, z, radius, out, cap);
 }
+
+bool HasWord(const char* title, const char* word) {
+    return title && word && std::strstr(title, word) != nullptr;
+}
+
+bool VanillaMapPlace(const char* title) {
+    if (!title || !title[0]) return false;
+    if (HasWord(title, "Michael") || HasWord(title, "Franklin") || HasWord(title, "Trevor")) return true;
+    return std::strcmp(title, "Ammu-Nation") == 0 || std::strcmp(title, "Los Santos Customs") == 0 ||
+           std::strcmp(title, "Barber") == 0 || std::strcmp(title, "Hairdresser") == 0 ||
+           std::strcmp(title, "Tattoo Shop") == 0 || std::strcmp(title, "Ponsonbys") == 0 ||
+           std::strcmp(title, "Suburban") == 0 || std::strcmp(title, "Discount Store") == 0;
+}
+
+bool IsMapPlace(const char* title) {
+    if (!title || !title[0]) return false;
+    if (HasWord(title, "Casino") || HasWord(title, "Garage")) {
+        return true;
+    }
+    return HasWord(title, "Hospital") || HasWord(title, "Medical") || HasWord(title, "Bay Care") ||
+           std::strcmp(title, "Sheriff") == 0 ||
+           std::strcmp(title, "Fire Department") == 0 || std::strcmp(title, "Heist Police") == 0 ||
+           std::strcmp(title, "Police") == 0 || std::strcmp(title, "Police Station") == 0 ||
+           std::strcmp(title, "24/7") == 0 || std::strcmp(title, "Gas Station") == 0 ||
+           std::strcmp(title, "Farmhouse") == 0 || std::strcmp(title, "Ranch") == 0 ||
+           std::strcmp(title, "Apartment") == 0 || std::strcmp(title, "Motel") == 0 ||
+           std::strcmp(title, "Mansion") == 0 || std::strcmp(title, "Warehouse") == 0 ||
+           std::strcmp(title, "Lockup") == 0 || std::strcmp(title, "Car Park") == 0 ||
+           HasWord(title, "Meth");
+}
+
+int GatherMapPlaces(PlaceMark* out, int cap) {
+    if (!out || cap <= 0) return 0;
+    int count = 0;
+    auto add = [&](float x, float y, float z, const char* title, bool user) {
+        if (count >= cap || !title || !title[0] || VanillaMapPlace(title)) return;
+        if (HasWord(title, "Subway") || HasWord(title, "Metro")) return;
+        if (!user && !IsMapPlace(title)) return;
+        out[count] = PlaceMark{x, y, z, title};
+        ++count;
+    };
+    const int spots = static_cast<int>(sizeof(kPlaces) / sizeof(kPlaces[0]));
+    for (int i = 0; i < spots; ++i) {
+        if (kPlaces[i].name >= sizeof(kPlaceNames) / sizeof(kPlaceNames[0])) continue;
+        add(kPlaces[i].x, kPlaces[i].y, kPlaces[i].z, kPlaceNames[kPlaces[i].name], false);
+    }
+    if (g_table) {
+        for (const StoredPlace& place : g_table->places) {
+            add(place.x, place.y, place.z, place.title.c_str(), true);
+        }
+    }
+    return count;
+}
+
+int CollectMapPlaces(PlaceMark* out, int cap) { return GatherMapPlaces(out, cap); }
 
 }  // namespace names

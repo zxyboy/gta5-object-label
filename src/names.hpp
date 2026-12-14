@@ -43,5 +43,7 @@ const char* Zone(float x, float y, float z);
 const char* PlaceNear(float x, float y, float z, float radius);
 const char* Station(float x, float y, float z, float radius);
 int CollectPlaces(float x, float y, float z, float radius, PlaceMark* out, int cap);
+// Public services and shops for the pause map.
+int CollectMapPlaces(PlaceMark* out, int cap);
 
 }  // namespace names

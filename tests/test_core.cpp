@@ -97,10 +97,10 @@ void TestNames(const std::filesystem::path& dir) {
     Expect(chop.known && chop.title == "Chop", "chop title, got " + chop.title);
 
     const ObjectName freemode = names::Resolve(names::Hash("mp_m_freemode_01"));
-    Expect(freemode.known && freemode.title == "Online Male", "freemode title, got " + freemode.title);
+    Expect(freemode.known && freemode.title == "Online Male Character", "freemode title, got " + freemode.title);
 
     const ObjectName michael = names::Resolve(names::Hash("player_zero"));
-    Expect(michael.known && michael.title == "Michael", "michael title, got " + michael.title);
+    Expect(michael.known && michael.title == "Michael De Santa", "michael title, got " + michael.title);
 
     const ObjectName custom = names::Resolve(names::Hash("prop_custom_lamp_01a"));
     Expect(custom.known && custom.title == "Custom Lamp", "custom title, got " + custom.title);

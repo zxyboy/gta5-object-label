@@ -109,6 +109,19 @@ KNOWN_INTERIORS = {
     "h4_dlc_island_store_1": "Cayo Store",
     "h4_dlc_island_store_2": "Cayo Store",
     "h4_dlc_island_store_3": "Cayo Store",
+    "v_sweat": "Garment Factory",
+    "v_sweatempty": "Garment Factory",
+    "v_bahama": "Bahama Mamas",
+    "v_jewel2": "Vangelico",
+    "v_faceoffice": "Lifeinvader",
+    "v_stadium": "Maze Bank Arena",
+    "v_carmod": "Los Santos Customs",
+    "v_carmod3": "Los Santos Customs",
+    "v_epsilonism": "Epsilon",
+    "v_recycle": "Recycling Center",
+    "v_fib01": "FIB",
+    "v_policehub": "Police Station",
+    "v_cia": "IAA",
 }
 
 PLACE_NOISE = {

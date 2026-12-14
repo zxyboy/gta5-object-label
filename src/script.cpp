@@ -30,6 +30,7 @@ std::atomic<int> g_filter{0};
 std::atomic<int> g_model{0};
 std::atomic<int> g_unknown{0};
 std::atomic<int> g_sightToggle{0};
+std::atomic<int> g_mapToggle{0};
 
 struct HoldKey {
     int vk;
@@ -461,36 +462,12 @@ void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg
     out.push_back(std::move(cand));
 }
 
-int PlaceKey(float x, float y, float z) {
-    const int ix = static_cast<int>(std::floor(x * 2.0f));
-    const int iy = static_cast<int>(std::floor(y * 2.0f));
-    const int iz = static_cast<int>(std::floor(z * 2.0f));
-    const unsigned int hash = static_cast<unsigned int>(ix) * 73856093u ^
-                              static_cast<unsigned int>(iy) * 19349663u ^
-                              static_cast<unsigned int>(iz) * 83492791u;
-    int key = static_cast<int>(hash & 0x7fffffffu);
-    if (key == 0) key = 1;
-    return -key;
-}
-
-bool PlaceInSight(int key, int player, float x, float y, float z) {
-    const ULONGLONG now = GetTickCount64();
-    const auto it = g_sight.find(key);
-    if (it != g_sight.end() && now - it->second.at < kSightFresh) return it->second.clear;
-    if (g_probesLeft <= 0) return it != g_sight.end() && it->second.clear;
-    --g_probesLeft;
-    const float tx = x;
-    const float ty = y;
-    const float tz = z + 0.6f;
-    const bool clear = Reaches(nat::Probe(g_cam.x, g_cam.y, g_cam.z, tx, ty, tz, player), 0, tx, ty, tz, 2.0f);
-    g_sight[key] = Sight{clear, now};
-    return clear;
-}
-
-void AddPlaces(int player, const Settings& cfg, float px, float py, float pz, std::vector<Cand>& out) {
+void AddPlaces(const Settings& cfg, float px, float py, float pz, std::vector<Cand>& out) {
     if (!Want(cfg.filter, 4)) return;
-    PlaceMark marks[24];
-    const int count = names::CollectPlaces(px, py, pz, cfg.distance, marks, 24);
+    // Places are interior points. A wall between the street and that point is normal,
+    // so these names stay visible from outside.
+    PlaceMark marks[48];
+    const int count = names::CollectPlaces(px, py, pz, cfg.placeDistance, marks, 48);
     for (int i = 0; i < count; ++i) {
         const PlaceMark& mark = marks[i];
         if (!mark.title || !mark.title[0]) continue;
@@ -499,14 +476,33 @@ void AddPlaces(int player, const Settings& cfg, float px, float py, float pz, st
         const float dz = mark.z - pz;
         const float dist2 = dx * dx + dy * dy + dz * dz;
         const float gap = std::sqrt(dist2);
-        if (gap > cfg.distance) continue;
+        if (gap > cfg.placeDistance) continue;
+        bool same = false;
+        for (const Cand& other : out) {
+            if (other.title != mark.title) continue;
+            const float ex = other.wx - mark.x;
+            const float ey = other.wy - mark.y;
+            const float ez = other.wz - mark.z;
+            if (ex * ex + ey * ey + ez * ez < 144.0f) {
+                same = true;
+                break;
+            }
+        }
+        if (same) continue;
         float sx = 0.0f;
         float sy = 0.0f;
-        if (!nat::WorldToScreen(mark.x, mark.y, mark.z + 1.2f, &sx, &sy)) continue;
+        if (!nat::WorldToScreen(mark.x, mark.y, mark.z + 2.4f, &sx, &sy)) continue;
         if (sx < -0.02f || sx > 1.02f || sy < -0.02f || sy > 1.02f) continue;
-        if (cfg.lineOfSight && !PlaceInSight(PlaceKey(mark.x, mark.y, mark.z), player, mark.x, mark.y, mark.z)) {
-            continue;
+        bool stacked = false;
+        for (const Cand& other : out) {
+            const float ox = sx - other.x;
+            const float oy = sy - other.y;
+            if (ox * ox + oy * oy < 0.0004f) {
+                stacked = true;
+                break;
+            }
         }
+        if (stacked) continue;
         Cand cand;
         cand.x = sx;
         cand.y = sy;
@@ -526,6 +522,7 @@ void AddPlaces(int player, const Settings& cfg, float px, float py, float pz, st
         name.known = true;
         cand.note = NoteFor(0, name, mark.x, mark.y, mark.z);
         out.push_back(std::move(cand));
+        if (static_cast<int>(out.size()) >= cfg.maxPlaces) break;
     }
 }
 
@@ -555,7 +552,8 @@ void DrawStatus(bool enabled) {
     primary += std::to_string(cfg.maxLabels);
     if (!cfg.showUnknown) primary += "   named only";
     if (!cfg.lineOfSight) primary += "   through walls";
-    const char* keys = "F3 walls  F7 hide  F8 filter  F9 model  F10 unk  F11 reload  -/= range  [/] count  E word  F6 save";
+    if (!cfg.mapBlips) primary += "   map off";
+    const char* keys = "F3 walls  F4 map  F7 hide  F8 filter  F9 model  F10 unk  F11 reload  -/= range  [/] count  E word  F6 save";
     if (!notice.empty()) draw::Status(primary, notice);
     else draw::Status(primary, showKeys ? keys : "");
 }
@@ -566,7 +564,159 @@ int CurrentPlayerPed() {
     return nat::PlayerPedId();
 }
 
+std::vector<int> g_blips;
+const names::Table* g_blipsTable = nullptr;
+std::unordered_map<int, int> g_heliBlips;
+
+void RefreshHelicopters(int ignore, int* vehicles, int count) {
+    if (!config::Get().mapBlips) {
+        for (auto& item : g_heliBlips) nat::RemoveBlip(item.second);
+        g_heliBlips.clear();
+        return;
+    }
+    std::unordered_set<int> live;
+    for (int i = 0; i < count; ++i) {
+        const int veh = vehicles[i];
+        if (veh == 0 || veh == ignore || !nat::Exists(veh)) continue;
+        if (nat::VehicleClass(veh) != 15) continue;
+        live.insert(veh);
+        if (g_heliBlips.find(veh) != g_heliBlips.end()) continue;
+        const int blip = nat::AddBlipForEntity(veh);
+        if (blip == 0) continue;
+        nat::BlipSprite(blip, 64);
+        nat::BlipColour(blip, 0);
+        nat::BlipScale(blip, 0.85f);
+        nat::BlipOnMap(blip);
+        nat::BlipName(blip, "Helicopter");
+        g_heliBlips[veh] = blip;
+    }
+    for (auto it = g_heliBlips.begin(); it != g_heliBlips.end();) {
+        if (live.find(it->first) == live.end()) {
+            nat::RemoveBlip(it->second);
+            it = g_heliBlips.erase(it);
+        } else {
+            ++it;
+        }
+    }
+}
+
+void ClearMapBlips() {
+    for (int& blip : g_blips) nat::RemoveBlip(blip);
+    g_blips.clear();
+}
+
+bool HasWord(const char* title, const char* word) {
+    return title && word && std::strstr(title, word) != nullptr;
+}
+
+bool NearPoint(const PlaceMark& a, const PlaceMark& b, float metres) {
+    const float dx = a.x - b.x;
+    const float dy = a.y - b.y;
+    return dx * dx + dy * dy < metres * metres;
+}
+
+bool SamePlace(const PlaceMark& a, const PlaceMark& b) {
+    if (HasWord(a.title, "Casino") && HasWord(b.title, "Casino")) return NearPoint(a, b, 80.0f);
+    if (!SameText(a.title, b.title)) return false;
+    return NearPoint(a, b, 80.0f);
+}
+
+void BlipIcon(const char* title, int& sprite, int& colour) {
+    sprite = 1;
+    colour = 0;
+    if (HasWord(title, "Hospital") || HasWord(title, "Medical") || HasWord(title, "Bay Care")) {
+        sprite = 61;
+        colour = 1;
+    } else if (SameText(title, "Fire Department")) {
+        sprite = 436;
+        colour = 1;
+    } else if (SameText(title, "24/7")) {
+        sprite = 52;
+        colour = 2;
+    } else if (SameText(title, "Gas Station")) {
+        sprite = 361;
+        colour = 5;
+    } else if (HasWord(title, "Casino")) {
+        sprite = 679;
+        colour = 4;
+    } else if (HasWord(title, "Garage") || SameText(title, "Car Park")) {
+        sprite = 357;
+        colour = 3;
+    } else if (SameText(title, "Warehouse") || SameText(title, "Lockup")) {
+        sprite = 473;
+        colour = 5;
+    } else if (HasWord(title, "Meth")) {
+        sprite = 140;
+        colour = 2;
+    } else if (SameText(title, "Farmhouse") || SameText(title, "Ranch") || SameText(title, "Apartment") ||
+               SameText(title, "Motel") || SameText(title, "Mansion")) {
+        sprite = 40;
+        colour = 4;
+    } else if (SameText(title, "Sheriff")) {
+        colour = 5;
+    }
+}
+
+void RefreshMapBlips() {
+    const Settings& cfg = config::Get();
+    const names::Table* table = names::Current().get();
+    if (!cfg.mapBlips || table == nullptr) {
+        if (!g_blips.empty()) ClearMapBlips();
+        g_blipsTable = nullptr;
+        return;
+    }
+    if (g_blipsTable == table) return;
+    ClearMapBlips();
+    g_blipsTable = table;
+
+    PlaceMark marks[512];
+    const int count = names::CollectMapPlaces(marks, 512);
+    PlaceMark kept[400];
+    int keptCount = 0;
+    for (int i = 0; i < count; ++i) {
+        bool already = false;
+        for (int j = 0; j < keptCount; ++j) {
+            if (SamePlace(marks[i], kept[j])) {
+                already = true;
+                break;
+            }
+        }
+        if (already || keptCount >= 400) continue;
+        kept[keptCount] = marks[i];
+        ++keptCount;
+    }
+    for (int i = 0; i < keptCount; ++i) {
+        const int blip = nat::AddBlip(kept[i].x, kept[i].y, kept[i].z);
+        if (blip == 0) continue;
+        int sprite = 60;
+        int colour = 3;
+        BlipIcon(kept[i].title, sprite, colour);
+        nat::BlipSprite(blip, sprite);
+        nat::BlipColour(blip, colour);
+        nat::BlipScale(blip, 0.85f);
+        nat::BlipOnMap(blip);
+        nat::BlipName(blip, kept[i].title);
+        g_blips.push_back(blip);
+    }
+}
+
+void ApplyMapToggle() {
+    if (!g_mapToggle.exchange(0)) return;
+    Settings& cfg = config::Get();
+    cfg.mapBlips = !cfg.mapBlips;
+    g_hint = GetTickCount64();
+    if (!cfg.mapBlips) {
+        for (auto& item : g_heliBlips) nat::RemoveBlip(item.second);
+        g_heliBlips.clear();
+    }
+    config::Save();
+    g_dirty = false;
+    g_savedAt = GetTickCount64();
+}
+
 void Tick() {
+    ApplyMapToggle();
+    RefreshMapBlips();
     if (nat::PlayerSwitchInProgress()) {
         ClearInput();
         g_focusTitle.clear();
@@ -625,8 +775,8 @@ void Tick() {
     ScanPool(g_objects, objects, 3, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
     ScanPool(g_pickups, pickups, 3, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
     ScanPool(g_vehicles, vehicles, 2, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
+    RefreshHelicopters(vehicle, g_vehicles, vehicles);
     ScanPool(g_peds, peds, 1, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
-    AddPlaces(player, cfg, origin.x, origin.y, origin.z, found);
 
     std::sort(found.begin(), found.end(), [](const Cand& a, const Cand& b) { return a.dist < b.dist; });
     if (found.size() > 40) found.resize(40);
@@ -660,43 +810,45 @@ void Tick() {
         if (static_cast<int>(shown.size()) >= cfg.maxLabels) break;
     }
 
-    int focus = -1;
-    float best = 0.05f;
-    for (int i = 0; i < static_cast<int>(shown.size()); ++i) {
-        if (shown[i].screen < best) {
-            best = shown[i].screen;
-            focus = i;
-        }
-    }
+    std::vector<Cand> places;
+    AddPlaces(cfg, origin.x, origin.y, origin.z, places);
 
-    for (int i = 0; i < static_cast<int>(shown.size()); ++i) {
-        if (i == focus) continue;
+    const Cand* focus = nullptr;
+    float best = 0.05f;
+    float focusRange = cfg.distance;
+    auto nearer = [&](const Cand& cand, float range) {
+        if (cand.screen < best) {
+            best = cand.screen;
+            focus = &cand;
+            focusRange = range;
+        }
+    };
+    for (const Cand& cand : shown) nearer(cand, cfg.distance);
+    for (const Cand& cand : places) nearer(cand, cfg.placeDistance);
+
+    auto paint = [&](const Cand& cand, bool focused, float range) {
         WorldLabel label;
-        label.x = shown[i].x;
-        label.y = shown[i].y;
-        label.dist = shown[i].dist;
-        label.maxDist = cfg.distance;
-        label.kind = shown[i].kind;
-        label.focused = false;
-        label.known = shown[i].known;
-        label.title = shown[i].title;
-        label.detail = DetailOf(shown[i], cfg);
+        label.x = cand.x;
+        label.y = cand.y;
+        label.dist = cand.dist;
+        label.maxDist = range;
+        label.kind = cand.kind;
+        label.focused = focused;
+        label.known = cand.known;
+        label.title = cand.title;
+        label.detail = DetailOf(cand, cfg);
         draw::World(label);
+    };
+    for (const Cand& cand : shown) {
+        if (focus == &cand) continue;
+        paint(cand, false, cfg.distance);
     }
-    if (focus >= 0) {
-        WorldLabel label;
-        label.x = shown[focus].x;
-        label.y = shown[focus].y;
-        label.dist = shown[focus].dist;
-        label.maxDist = cfg.distance;
-        label.kind = shown[focus].kind;
-        label.focused = true;
-        label.known = shown[focus].known;
-        label.title = shown[focus].title;
-        label.detail = DetailOf(shown[focus], cfg);
-        draw::World(label);
+    for (const Cand& cand : places) {
+        if (focus == &cand) continue;
+        paint(cand, false, cfg.placeDistance);
     }
-    g_focusTitle = focus >= 0 ? shown[focus].title : std::string();
+    if (focus) paint(*focus, true, focusRange);
+    g_focusTitle = focus ? focus->title : std::string();
     DrawStatus(true);
     const char* zone = names::Zone(origin.x, origin.y, origin.z);
     if (zone && zone[0]) draw::Corner(zone);
@@ -719,6 +871,7 @@ void OnKeyboard(DWORD key, WORD repeats, BYTE scanCode, BOOL isExtended, BOOL is
     else if (key == VK_F10) g_unknown.store(1);
     else if (key == VK_F11) reload::Request();
     else if (key == VK_F3) g_sightToggle.store(1);
+    else if (key == VK_F4) g_mapToggle.store(1);
 }
 
 void ScriptMain() {

@@ -62,6 +62,17 @@ constexpr unsigned long long kGetFinalRenderedCamCoord = 0xA200EB1EE790F448;
 constexpr unsigned long long kGetOffsetInWorld = 0x1899F328B0E12848;
 constexpr unsigned long long kStartExpensiveLosProbe = 0x377906D8A31E5586;
 constexpr unsigned long long kGetShapeTestResult = 0x3D87450E15D98694;
+constexpr unsigned long long kGetVehicleClass = 0x29439776AAA00A62;
+constexpr unsigned long long kAddBlipForCoord = 0x5A039BB0BCA604B6;
+constexpr unsigned long long kAddBlipForEntity = 0x5CDE92C702A8FCE7;
+constexpr unsigned long long kSetBlipSprite = 0xDF735600A4696DAF;
+constexpr unsigned long long kSetBlipColour = 0x03D7FB09E75D6B7E;
+constexpr unsigned long long kSetBlipDisplay = 0x9029B2F3DA924928;
+constexpr unsigned long long kSetBlipShortRange = 0xBE8BE4FE60E27B72;
+constexpr unsigned long long kSetBlipScale = 0xD38744167B2FA257;
+constexpr unsigned long long kBeginBlipName = 0xF9113A30DE5C6670;
+constexpr unsigned long long kEndBlipName = 0xBC38B49BCB83BC9B;
+constexpr unsigned long long kRemoveBlip = 0x86A652570E5F25DD;
 
 // Shape test flags: 1 map, 16 objects. Options 7 let glass, see-through and
 // non-colliding surfaces pass.
@@ -291,6 +302,37 @@ inline ProbeHit Probe(float x1, float y1, float z1, float x2, float y2, float z2
     out.z = end.z;
     out.entity = entity;
     return out;
+}
+
+inline int VehicleClass(int vehicle) { return Invoke<int>(kGetVehicleClass, vehicle); }
+
+inline int AddBlip(float x, float y, float z) {
+    return Invoke<int>(kAddBlipForCoord, x, y, z);
+}
+
+inline int AddBlipForEntity(int entity) { return Invoke<int>(kAddBlipForEntity, entity); }
+
+inline void BlipSprite(int blip, int sprite) { Invoke<int>(kSetBlipSprite, blip, sprite); }
+
+inline void BlipColour(int blip, int colour) { Invoke<int>(kSetBlipColour, blip, colour); }
+
+// 3 is the pause map only. The bottom-left minimap stays clear.
+inline void BlipOnMap(int blip) {
+    Invoke<int>(kSetBlipDisplay, blip, 3);
+    Invoke<int>(kSetBlipShortRange, blip, 0);
+}
+
+inline void BlipScale(int blip, float scale) { Invoke<int>(kSetBlipScale, blip, scale); }
+
+inline void BlipName(int blip, const char* name) {
+    Invoke<int>(kBeginBlipName, "CELL_EMAIL_BCON");
+    Invoke<int>(kAddTextLiteral, name);
+    Invoke<int>(kEndBlipName, blip);
+}
+
+inline void RemoveBlip(int& blip) {
+    if (blip == 0) return;
+    Invoke<int>(kRemoveBlip, &blip);
 }
 
 }  // namespace nat

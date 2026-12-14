@@ -40,6 +40,10 @@ void Clamp(Settings& settings) {
     if (settings.distance > 40.0f) settings.distance = 40.0f;
     if (settings.maxLabels < 1) settings.maxLabels = 1;
     if (settings.maxLabels > 30) settings.maxLabels = 30;
+    if (settings.placeDistance < 10.0f) settings.placeDistance = 10.0f;
+    if (settings.placeDistance > 150.0f) settings.placeDistance = 150.0f;
+    if (settings.maxPlaces < 1) settings.maxPlaces = 1;
+    if (settings.maxPlaces > 12) settings.maxPlaces = 12;
     if (settings.filter < 0 || settings.filter > 3) settings.filter = 0;
 }
 
@@ -47,11 +51,14 @@ void Apply(Settings& settings, const std::string& key, const std::string& value)
     if (key == "enabled") settings.enabled = ParseBool(value, settings.enabled);
     else if (key == "distance") settings.distance = std::strtof(value.c_str(), nullptr);
     else if (key == "max_labels") settings.maxLabels = std::atoi(value.c_str());
+    else if (key == "place_distance") settings.placeDistance = std::strtof(value.c_str(), nullptr);
+    else if (key == "max_places") settings.maxPlaces = std::atoi(value.c_str());
     else if (key == "filter") settings.filter = std::atoi(value.c_str());
     else if (key == "show_model_id") settings.showModelId = ParseBool(value, settings.showModelId);
     else if (key == "show_distance") settings.showDistance = ParseBool(value, settings.showDistance);
     else if (key == "show_unknown") settings.showUnknown = ParseBool(value, settings.showUnknown);
     else if (key == "line_of_sight") settings.lineOfSight = ParseBool(value, settings.lineOfSight);
+    else if (key == "map_blips") settings.mapBlips = ParseBool(value, settings.mapBlips);
 }
 
 }  // namespace
@@ -92,19 +99,25 @@ void Save() {
     std::ofstream out(path, std::ios::out | std::ios::trunc);
     if (!out) return;
     out << "# ObjectLabel\n";
-    out << "# F7 toggle   F8 filter   F9 model id   F10 unknown   F3 line of sight   F11 reload\n";
+    out << "# F7 toggle   F8 filter   F9 model id   F10 unknown   F3 line of sight   F4 map icons   F11 reload\n";
     out << "# -/= distance   [/] count   E word   F5 close   F6 save\n";
     out << "# filter: 0 props, 1 props+vehicles, 2 everything, 3 vehicles\n";
     out << "# line_of_sight: 1 only what the camera can see, 0 also through walls\n";
     out << "# ObjectLabel.hash.txt: 0xHASH = English name, used before Unknown object\n";
+    out << "# ObjectLabel.places.txt: x, y, z = English name, for buildings the catalog misses\n";
+    out << "# place_distance: how far shop, factory, and building names show\n";
+    out << "# map_blips: 1 shows custom map icons. F4 toggles this and saves it.\n";
     out << "enabled=" << (g_settings.enabled ? 1 : 0) << "\n";
     out << "distance=" << g_settings.distance << "\n";
     out << "max_labels=" << g_settings.maxLabels << "\n";
+    out << "place_distance=" << g_settings.placeDistance << "\n";
+    out << "max_places=" << g_settings.maxPlaces << "\n";
     out << "filter=" << g_settings.filter << "\n";
     out << "show_model_id=" << (g_settings.showModelId ? 1 : 0) << "\n";
     out << "show_distance=" << (g_settings.showDistance ? 1 : 0) << "\n";
     out << "show_unknown=" << (g_settings.showUnknown ? 1 : 0) << "\n";
     out << "line_of_sight=" << (g_settings.lineOfSight ? 1 : 0) << "\n";
+    out << "map_blips=" << (g_settings.mapBlips ? 1 : 0) << "\n";
 }
 
 }  // namespace config
