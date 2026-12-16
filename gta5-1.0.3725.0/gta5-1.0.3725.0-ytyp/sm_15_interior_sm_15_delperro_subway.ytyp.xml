@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.144464" y="-7.333051" z="-3.885478" />
+   <bbMax x="6.313071" y="5.345984" z="2.966487" />
+   <bsCentre x="-0.915696144" y="-0.9935336" z="-0.459495544" />
+   <bsRadius value="10.20695" />
+   <hdTextureDist value="5" />
+   <name>sm_15_delperro_extras</name>
+   <textureDictionary>sm_15_grnd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_15_delperro_extras</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.993253" y="-6.289978" z="-0.515015" />
+   <bbMax x="7.017294" y="6.289944" z="0.515014" />
+   <bsCentre x="0.0120205879" y="-1.71661377E-05" z="-4.76837158E-07" />
+   <bsRadius value="9.428823" />
+   <hdTextureDist value="5" />
+   <name>sm_15_delperro_rim</name>
+   <textureDictionary>sm_15_grnd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_15_delperro_rim</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.217746" y="-8.185597" z="-4.200351" />
+   <bbMax x="22.8962059" y="18.4799538" z="2.985833" />
+   <bsCentre x="6.83923054" y="5.1471777" z="-0.6072593" />
+   <bsRadius value="21.17781" />
+   <hdTextureDist value="30" />
+   <name>sm_15_delperro_shell</name>
+   <textureDictionary>sm_15_grnd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_15_delperro_shell</assetName>
+   <extensions />
+  </Item>
+  <Item type="CMloArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="0" y="0" z="0" />
+   <bbMax x="0" y="0" z="0" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0" />
+   <hdTextureDist value="5" />
+   <name>sm_15_delperro_subway</name>
+   <textureDictionary />
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>sm_15_delperro_subway</physicsDictionary>
+   <assetType>ASSET_TYPE_ASSETLESS</assetType>
+   <assetName>sm_15_delperro_subway</assetName>
+   <extensions />
+   <mloFlags value="0" />
+   <entities>
+    <Item type="CEntityDef">
+     <archetypeName>sm_15_delperro_extras</archetypeName>
+     <flags value="1572864" />
+     <guid value="3624422237" />
+     <position x="-0.334228516" y="0.1541748" z="0.261299133" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="50" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_serv_metro_tubelight</archetypeName>
+     <flags value="1572864" />
+     <guid value="2915568379" />
+     <position x="6.690796" y="1.62750244" z="1.32963943" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_serv_metro_tubelight</archetypeName>
+     <flags value="1572864" />
+     <guid value="237031462" />
+     <position x="4.095703" y="5.71923828" z="1.32963943" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_serv_metro_signmap</archetypeName>
+     <flags value="1572864" />
+     <guid value="249726902" />
+     <position x="3.39904785" y="6.305725" z="-1.22916794" />
+     <rotation x="0" y="0" z="-0.305116981" w="0.952314854" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_serv_metro_signlossantos</archetypeName>
+     <flags value="1572864" />
+     <guid value="415951648" />
+     <position x="2.31982422" y="5.5300293" z="-1.197094" />
+     <rotation x="0" y="0" z="-0.301297128" w="0.9535303" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_serv_metro_signtravel</archetypeName>
+     <flags value="1572864" />
+     <guid value="2166143900" />
+     <position x="7.0736084" y="0.8665161" z="-1.22916794" />
+     <rotation x="0" y="0" z="0.9567614" w="0.290873826" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_serv_metro_signconnect</archetypeName>
+     <flags value="1572864" />
+     <guid value="4101064689" />
+     <position x="5.97644043" y="0.132751465" z="-1.197094" />
+     <rotation x="0" y="0" z="0.9579198" w="0.287035942" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>sm_15_delperro_rim</archetypeName>
+     <flags value="1572864" />
+     <guid value="225317623" />
+     <position x="-2.37231445" y="-1.62658691" z="2.70936966" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="100" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>sm_15_delperro_shell</archetypeName>
+     <flags value="1572864" />
+     <guid value="825622987" />
+     <position x="-0.334228516" y="0.1541748" z="0.261299133" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="100" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+   </entities>
+   <rooms itemType="CMloRoomDef">
+    <Item>
+     <name>limbo</name>
+     <bbMin x="-9.551974" y="-8.031423" z="-3.939052" />
+     <bbMax x="22.5619774" y="18.6341286" z="3.247132" />
+     <blend value="1" />
+     <timecycleName />
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="2" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects>7 8</attachedObjects>
+    </Item>
+    <Item>
+     <name>GtaMloRoom001</name>
+     <bbMin x="-8.433526" y="-7.21391058" z="-3.624179" />
+     <bbMax x="8.506153" y="6.684204" z="3.32963943" />
+     <blend value="1" />
+     <timecycleName>hash_14F1D0EF</timecycleName>
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="2" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects>0 1 2 3 4 5 6</attachedObjects>
+    </Item>
+   </rooms>
+   <portals itemType="CMloPortalDef">
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="64" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>4.90087461, -1.24389589, 3.22740936, NaN</Item>
+      <Item>0.40530926, 5.176433, 3.22740936, NaN</Item>
+      <Item>-9.902096, -2.04089427, 3.22740936, NaN</Item>
+      <Item>-5.40653, -8.461223, 3.22740936, NaN</Item>
+     </corners>
+     <attachedObjects />
+    </Item>
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="66" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>5.45282364, 8.594259, 0.305840731, NaN</Item>
+      <Item>9.789608, 1.05222535, 0.305840731, NaN</Item>
+      <Item>9.789608, 1.05222535, -3.8941586, NaN</Item>
+      <Item>5.452823, 8.594259, -3.8941586, NaN</Item>
+     </corners>
+     <attachedObjects />
+    </Item>
+   </portals>
+   <entitySets itemType="CMloEntitySet" />
+   <timeCycleModifiers itemType="CMloTimeCycleModifier" />
+  </Item>
+ </archetypes>
+ <name>sm_15_interior_sm_15_delperro_subway</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

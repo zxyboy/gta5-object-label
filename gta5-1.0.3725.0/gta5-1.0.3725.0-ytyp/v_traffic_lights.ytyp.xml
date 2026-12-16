@@ -1,0 +1,4640 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.050039" y="-0.076688" z="0.6326471" />
+   <bbMax x="0.050039" y="0.02339" z="0.863206" />
+   <bsCentre x="0" y="-0.0266489983" z="0.7479266" />
+   <bsRadius value="0.135267" />
+   <hdTextureDist value="5" />
+   <name>prop_barebulb_01</name>
+   <textureDictionary>prop_barebulb_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_barebulb_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_barebulb_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="51748" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="805306368" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.196862" y="-1.196862" z="-1.02642" />
+   <bbMax x="1.198617" y="1.198616" z="1.026401" />
+   <bsCentre x="0.0008774996" y="0.000877022743" z="-9.417534E-06" />
+   <bsRadius value="1.980575" />
+   <hdTextureDist value="5" />
+   <name>prop_chall_lamp_01</name>
+   <textureDictionary>prop_cityhlights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_66880A6D</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_chall_lamp_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="120" />
+   <flags value="805437472" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.196862" y="-1.196862" z="-1.02642" />
+   <bbMax x="1.198617" y="1.198616" z="1.026401" />
+   <bsCentre x="0.0008774996" y="0.000877022743" z="-9.417534E-06" />
+   <bsRadius value="1.980575" />
+   <hdTextureDist value="5" />
+   <name>prop_chall_lamp_01n</name>
+   <textureDictionary>prop_cityhlights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_66880A6D</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_chall_lamp_01n</assetName>
+   <extensions />
+   <timeFlags value="31457535" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="805445664" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.335945" y="-0.142836" z="-0.670669" />
+   <bbMax x="0.335953" y="0.142867" z="0.670666" />
+   <bsCentre x="3.993511E-06" y="1.54972076E-05" z="-1.49011612E-06" />
+   <bsRadius value="0.7635857" />
+   <hdTextureDist value="5" />
+   <name>prop_chall_lamp_02</name>
+   <textureDictionary>prop_cityhlights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_66880A6D</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_chall_lamp_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.131934" y="-0.114844" z="0" />
+   <bbMax x="0.133085" y="0.132432" z="0.566106" />
+   <bsCentre x="0.000575497746" y="0.008794002" z="0.283053" />
+   <bsRadius value="0.3361014" />
+   <hdTextureDist value="5" />
+   <name>prop_construcionlamp_01</name>
+   <textureDictionary>prop_const_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_construcionlamp_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_construcionlamp_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.05" y="-0.05" z="0" />
+   <bbMax x="0.05" y="0.05" z="0" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.07071068" />
+   <hdTextureDist value="65.85" />
+   <name>prop_dt1_13_groundlight</name>
+   <textureDictionary>dt1_13_groundlight</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_dt1_13_groundlight</assetName>
+   <extensions />
+   <timeFlags value="32505983" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="30" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.1E-05" y="-0.099981" z="-0.1" />
+   <bbMax x="5.1E-05" y="0.100019" z="0.1" />
+   <bsCentre x="0" y="1.899898E-05" z="0" />
+   <bsRadius value="0.1414214" />
+   <hdTextureDist value="65.85" />
+   <name>prop_dt1_13_walllightsource</name>
+   <textureDictionary>dt1_13_groundlight</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_dt1_13_walllightsource</assetName>
+   <extensions />
+   <timeFlags value="32505983" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="180" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.323014" y="-2.094657" z="0" />
+   <bbMax x="2.094657" y="2.094657" z="27.7183247" />
+   <bsCentre x="-0.114178419" y="0" z="13.8591623" />
+   <bsRadius value="14.18954" />
+   <hdTextureDist value="10" />
+   <name>prop_ind_light_01a</name>
+   <textureDictionary>prop_indlights_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_indlights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_ind_light_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="180" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.094657" y="-2.094657" z="0" />
+   <bbMax x="2.094657" y="2.094657" z="27.7183247" />
+   <bsCentre x="0" y="0" z="13.8591623" />
+   <bsRadius value="14.17221" />
+   <hdTextureDist value="10" />
+   <name>prop_ind_light_01b</name>
+   <textureDictionary>prop_indlights_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_indlights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_ind_light_01b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="180" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.094657" y="-2.094657" z="0" />
+   <bbMax x="2.094657" y="2.094657" z="27.7183247" />
+   <bsCentre x="0" y="0" z="13.8591623" />
+   <bsRadius value="14.17221" />
+   <hdTextureDist value="10" />
+   <name>prop_ind_light_01c</name>
+   <textureDictionary>prop_indlights_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_indlights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_ind_light_01c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.348525" y="-1.556662" z="0.00193" />
+   <bbMax x="1.348526" y="1.556666" z="15.4083309" />
+   <bsCentre x="4.76837158E-07" y="2.026558E-06" z="7.70513058" />
+   <bsRadius value="7.973771" />
+   <hdTextureDist value="5" />
+   <name>prop_ind_light_02a</name>
+   <textureDictionary>prop_indlight_02</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_ind_light_02a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_02a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="-0.38268292" w="0.923879743" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="64251" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_02a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0.923879743" w="-0.38268292" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="64250" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_02a</name>
+     <offsetPosition x="0" y="0" z="1.90734863E-06" />
+     <offsetRotation x="0" y="0" z="0.923879743" w="-0.38268292" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="64249" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_02a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0.923879743" w="-0.38268292" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="64248" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.603012" y="-0.605363" z="-0.0046" />
+   <bbMax x="0.608261" y="0.603017" z="15.4083319" />
+   <bsCentre x="0.002624452" y="-0.00117301941" z="7.70186567" />
+   <bsRadius value="7.753803" />
+   <hdTextureDist value="5" />
+   <name>prop_ind_light_02b</name>
+   <textureDictionary>prop_indlight_02</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_ind_light_02b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_02b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0.923879743" w="-0.38268292" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="11110" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_02b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0.923879743" w="-0.38268292" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_02b</name>
+     <offsetPosition x="0" y="0" z="1.90734863E-06" />
+     <offsetRotation x="0" y="0" z="0.923879743" w="-0.38268292" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="64457" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_02b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0.923879743" w="-0.38268292" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="64456" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_02b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="-0.38268292" w="0.923879743" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="64459" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_02b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0.923879743" w="-0.38268292" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="64458" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.603012" y="-0.605363" z="-0.0046" />
+   <bbMax x="0.608261" y="0.603017" z="15.4083319" />
+   <bsCentre x="0.002624452" y="-0.00117301941" z="7.70186567" />
+   <bsRadius value="7.753803" />
+   <hdTextureDist value="5" />
+   <name>prop_ind_light_02c</name>
+   <textureDictionary>prop_indlight_02</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_ind_light_02c</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_02c</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0.923879743" w="-0.38268292" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="10887" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_02c</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0.923879743" w="-0.38268292" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_02c</name>
+     <offsetPosition x="7.62939453E-06" y="0" z="1.90734863E-06" />
+     <offsetRotation x="0" y="0" z="0.923879743" w="-0.38268292" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="64474" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_02c</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0.923879743" w="-0.38268292" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="64472" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_02c</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0.923879743" w="-0.38268292" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="64475" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_02c</name>
+     <offsetPosition x="-7.62939453E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="-0.38268292" w="0.923879743" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="64473" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_ind_light_02c</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_1571BF46</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.607589" y="-0.463461" z="-0.158571" />
+   <bbMax x="0.621437" y="0.463706" z="12.6793423" />
+   <bsCentre x="0.006924033" y="0.000122487545" z="6.26038551" />
+   <bsRadius value="6.464947" />
+   <hdTextureDist value="5" />
+   <name>prop_ind_light_03a</name>
+   <textureDictionary>prop_indlights_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_ind_light_03a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_03a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="62669" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_03a</name>
+     <offsetPosition x="0" y="0" z="0.0301509947" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_03a</name>
+     <offsetPosition x="-0.1539383" y="0.001587" z="0.0206632614" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="19625" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_03a</name>
+     <offsetPosition x="0.0490646362" y="0" z="0.0206632614" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="19624" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.607589" y="-0.463461" z="-0.158571" />
+   <bbMax x="0.464284" y="0.463706" z="12.6793423" />
+   <bsCentre x="-0.07165253" y="0.000122487545" z="6.26038551" />
+   <bsRadius value="6.457952" />
+   <hdTextureDist value="5" />
+   <name>prop_ind_light_03b</name>
+   <textureDictionary>prop_indlights_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_ind_light_03b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_03b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="21687" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_03b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_03b</name>
+     <offsetPosition x="7.62939453E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="19624" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.720078" y="-0.674231" z="-0.158571" />
+   <bbMax x="0.725461" y="0.463706" z="12.6793423" />
+   <bsCentre x="0.00269150734" y="-0.105262518" z="6.26038551" />
+   <bsRadius value="6.48453" />
+   <hdTextureDist value="5" />
+   <name>prop_ind_light_03c</name>
+   <textureDictionary>prop_indlights_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_ind_light_03c</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_03c</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="27591" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_03c</name>
+     <offsetPosition x="0" y="0" z="0.0301509947" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_03c</name>
+     <offsetPosition x="-0.116897583" y="0.100160122" z="0.0206632614" />
+     <offsetRotation x="0" y="0" z="-0.342019945" w="0.9396927" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="62729" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_03c</name>
+     <offsetPosition x="0.109970093" y="0.107722759" z="0.0206632614" />
+     <offsetRotation x="0" y="0" z="0.923879743" w="-0.38268292" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="62728" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.454519" y="-0.216442" z="0" />
+   <bbMax x="0.449759" y="0.17135" z="4.889297" />
+   <bsCentre x="-0.00237998366" y="-0.0225460082" z="2.4446485" />
+   <bsRadius value="2.493658" />
+   <hdTextureDist value="5" />
+   <name>prop_ind_light_04</name>
+   <textureDictionary>props_indlight_04</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_ind_light_04</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_04</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_04</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="8400" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_04</name>
+     <offsetPosition x="7.62939453E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="8401" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.623608" y="-0.41972" z="-0.000118" />
+   <bbMax x="0.638795" y="0.41972" z="6.690042" />
+   <bsCentre x="0.00759351254" y="0" z="3.344962" />
+   <bsRadius value="3.429889" />
+   <hdTextureDist value="5" />
+   <name>prop_ind_light_05</name>
+   <textureDictionary>props_indlight_04</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_ind_light_05</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_05</name>
+     <offsetPosition x="0" y="0" z="-3.225342" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_05</name>
+     <offsetPosition x="7.62939453E-06" y="9.983778E-07" z="0" />
+     <offsetRotation x="0" y="0" z="0.17346096" w="0.984840751" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="63750" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_ind_light_05</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="63749" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.077204" y="-0.228384" z="8.4E-05" />
+   <bbMax x="0.6799047" y="0.228840008" z="4.304987" />
+   <bsCentre x="0.301350355" y="0.000228002667" z="2.15253544" />
+   <bsRadius value="2.197411" />
+   <hdTextureDist value="5" />
+   <name>prop_oldlight_01a</name>
+   <textureDictionary>prop_oldlights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_oldlight_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_oldlight_01a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="15409" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_oldlight_01a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_6220526A</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="65" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.000288" y="-0.326293" z="-0.456686" />
+   <bbMax x="0.871383" y="0.326293" z="0.270226" />
+   <bsCentre x="0.4355475" y="0" z="-0.09322998" />
+   <bsRadius value="0.6546144" />
+   <hdTextureDist value="5" />
+   <name>prop_oldlight_01b</name>
+   <textureDictionary>prop_oldlights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_oldlight_01b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_oldlight_01b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="14472" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="65" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.327732" y="-0.326293" z="-0.456686" />
+   <bbMax x="0.324875" y="0.326293" z="0.029713" />
+   <bsCentre x="-0.00142851472" y="0" z="-0.2134865" />
+   <bsRadius value="0.5216197" />
+   <hdTextureDist value="5" />
+   <name>prop_oldlight_01c</name>
+   <textureDictionary>prop_oldlights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_oldlight_01c</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_oldlight_01c</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="50119" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="616693760" />
+   <specialAttribute value="12" />
+   <bbMin x="-0.484772" y="-0.455989" z="-0.803807" />
+   <bbMax x="0.168779" y="0.438843" z="4.61253929" />
+   <bsCentre x="-0.1579965" y="-0.008572996" z="1.90436625" />
+   <bsRadius value="2.764266" />
+   <hdTextureDist value="15" />
+   <name>prop_railway_barrier_01</name>
+   <textureDictionary>prop_traffic_rail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_railway_barrier_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="616693760" />
+   <specialAttribute value="12" />
+   <bbMin x="-0.484772" y="-0.455989" z="-0.803807" />
+   <bbMax x="0.168779" y="0.438843" z="8.420676" />
+   <bsCentre x="-0.1579965" y="-0.008572996" z="3.80843472" />
+   <bsRadius value="4.6454" />
+   <hdTextureDist value="15" />
+   <name>prop_railway_barrier_02</name>
+   <textureDictionary>prop_traffic_rail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_railway_barrier_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.327732" y="-0.326293" z="-0.478137" />
+   <bbMax x="0.324875" y="0.326293" z="0.029713" />
+   <bsCentre x="-0.00142851472" y="0" z="-0.224211991" />
+   <bsRadius value="0.5267058" />
+   <hdTextureDist value="5" />
+   <name>prop_recycle_light</name>
+   <textureDictionary>prop_recycle_light</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_recycle_light</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_recycle_light</name>
+     <offsetPosition x="0" y="0" z="-0.690917969" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_moths_nighttime</fxName>
+     <fxType value="0" />
+     <boneTag value="31826" />
+     <scale value="0.6" />
+     <probability value="30" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549593088" />
+   <specialAttribute value="3" />
+   <bbMin x="-0.25" y="-0.25" z="0" />
+   <bbMax x="0.25" y="0.25" z="0.5" />
+   <bsCentre x="0" y="0" z="0.25" />
+   <bsRadius value="0.4330127" />
+   <hdTextureDist value="5" />
+   <name>prop_securityvan_lightrig</name>
+   <textureDictionary>prop_traffic_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_securityvan_lightrig</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.395151" y="-2.41752386" z="-0.07121199" />
+   <bbMax x="0.395151" y="0.463913" z="9.31886" />
+   <bsCentre x="0" y="-0.976805449" z="4.623824" />
+   <bsRadius value="4.926984" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_01</name>
+   <textureDictionary>prop_streetlight_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>prop_streetlight_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <effectHash value="295646851" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_01</name>
+     <offsetPosition x="-0.0154588223" y="1.165062" z="0.0483980179" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_01</name>
+     <offsetPosition x="0" y="0" z="-0.270625" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="53661" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_01</name>
+     <offsetPosition x="0.06115818" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_streetlight_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_79AE5E25</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.296921" y="-2.506864" z="0.003064" />
+   <bbMax x="0.296921" y="0.29692" z="9.330257" />
+   <bsCentre x="0" y="-1.104972" z="4.666661" />
+   <bsRadius value="4.87879" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_01b</name>
+   <textureDictionary>prop_streetlight_01b</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_01b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_01b</name>
+     <offsetPosition x="0.0020660162" y="1.20419192" z="0.0427513123" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="12600" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_01b</name>
+     <offsetPosition x="0" y="0" z="0.056885004" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="39834" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_01b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_01b</name>
+     <offsetPosition x="0" y="0" z="9.536743E-07" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="12600" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_streetlight_01b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_008DA2EA</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549593088" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.881278" y="-0.395151" z="-0.071212" />
+   <bbMax x="0.877221" y="0.395151" z="9.620382" />
+   <bsCentre x="-0.00202852488" y="0" z="4.77458525" />
+   <bsRadius value="4.940746" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_02</name>
+   <textureDictionary>prop_streetlight_02</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="53661" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_02</name>
+     <offsetPosition x="0.00764465332" y="0" z="-0.178247" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_02</name>
+     <offsetPosition x="0.0001540184" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="24260" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="24261" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_streetlight_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_EB78417F</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="110" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.377356" y="-2.506865" z="-0.270968" />
+   <bbMax x="0.377356" y="0.377356" z="8.869673" />
+   <bsCentre x="0" y="-1.06475449" z="4.29935265" />
+   <bsRadius value="4.807277" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_03</name>
+   <textureDictionary>prop_streetlight_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03</name>
+     <offsetPosition x="0.00371074677" y="1.153372" z="0.142491341" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03</name>
+     <offsetPosition x="0" y="0" z="0.124267" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="53661" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_streetlight_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_01A16DD1</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.377356" y="-5.254053" z="-0.270968" />
+   <bbMax x="0.377356" y="0.377356" z="8.869673" />
+   <bsCentre x="0" y="-2.43834853" z="4.29935265" />
+   <bsRadius value="5.381303" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_03b</name>
+   <textureDictionary>prop_streetlight_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_03b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03b</name>
+     <offsetPosition x="-0.01301384" y="1.62458789" z="0.06501675" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03b</name>
+     <offsetPosition x="-0.01301384" y="3.76399183" z="-0.171555519" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="53661" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03b</name>
+     <offsetPosition x="0" y="0" z="0.103516" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03b</name>
+     <offsetPosition x="19.4898071" y="-3.89086914" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.355197" y="-5.25405359" z="-1.007506" />
+   <bbMax x="0.348185" y="0.433547" z="8.869673" />
+   <bsCentre x="-0.00350600481" y="-2.41025329" z="3.93108368" />
+   <bsRadius value="5.70969" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_03c</name>
+   <textureDictionary>prop_streetlight_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_03c</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03c</name>
+     <offsetPosition x="-0.0228443146" y="1.46444607" z="0.08455467" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03c</name>
+     <offsetPosition x="-0.0228443146" y="3.32101345" z="-0.0913791656" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03c</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="53661" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03c</name>
+     <offsetPosition x="0" y="0" z="0.103516012" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03c</name>
+     <offsetPosition x="0" y="9.536743E-07" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.461863" y="-5.255038" z="-1.20526" />
+   <bbMax x="0.455577" y="5.26118326" z="8.869672" />
+   <bsCentre x="-0.00314301252" y="0.00307273865" z="3.832206" />
+   <bsRadius value="7.296178" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_03d</name>
+   <textureDictionary>prop_streetlight_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_03d</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03d</name>
+     <offsetPosition x="0.0148038864" y="1.49797821" z="0.0712842941" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="14078" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03d</name>
+     <offsetPosition x="0.0148038864" y="3.63283539" z="-0.148258209" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="14078" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03d</name>
+     <offsetPosition x="0.00190830231" y="-3.59169388" z="-0.159123421" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="14079" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03d</name>
+     <offsetPosition x="0.00190830231" y="-1.486927" z="0.02483654" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="14079" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03d</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="39833" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03d</name>
+     <offsetPosition x="0" y="0" z="0.103516" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03d</name>
+     <offsetPosition x="0" y="-1.90734863E-06" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="14078" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03d</name>
+     <offsetPosition x="4.76837158E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="14079" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.21526" y="-2.449258" z="-0.09251301" />
+   <bbMax x="0.21526" y="0.21526" z="8.863781" />
+   <bsCentre x="0" y="-1.116999" z="4.385634" />
+   <bsRadius value="4.677077" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_03e</name>
+   <textureDictionary>prop_streetlight_03e</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_03e</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03e</name>
+     <offsetPosition x="-0.00549411774" y="1.08107" z="-0.196684837" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03e</name>
+     <offsetPosition x="0" y="0" z="0.108398005" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="53661" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03e</name>
+     <offsetPosition x="0" y="0" z="0.108398005" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_03e</name>
+     <offsetPosition x="9.536743E-07" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.377356" y="-2.460319" z="-0.270968" />
+   <bbMax x="0.377356" y="2.449573" z="8.643965" />
+   <bsCentre x="0" y="-0.005373001" z="4.18649864" />
+   <bsRadius value="5.102761" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_04</name>
+   <textureDictionary>prop_streetlight_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_04</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_04</name>
+     <offsetPosition x="0.007851601" y="1.10682607" z="0.126255989" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="41230" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_04</name>
+     <offsetPosition x="0.00771427155" y="-1.28438187" z="0.126255989" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="41231" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_04</name>
+     <offsetPosition x="-0.00193119049" y="-0.007274002" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="1317" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_04</name>
+     <offsetPosition x="-0.00193119049" y="-0.007274002" z="0.297608018" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_04</name>
+     <offsetPosition x="-0.0010137558" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="41230" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_04</name>
+     <offsetPosition x="-0.0010137558" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="41231" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_streetlight_04</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_99C31E16</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.28511572" y="-1.304275" z="0" />
+   <bbMax x="1.30680168" y="0.395151" z="9.473762" />
+   <bsCentre x="0.0108430386" y="-0.454562" z="4.736881" />
+   <bsRadius value="4.98393" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_05</name>
+   <textureDictionary>prop_streetlight_05</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_05</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_05</name>
+     <offsetPosition x="0" y="0" z="0.101684004" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="23722" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_05</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_05</name>
+     <offsetPosition x="9.536743E-07" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="24261" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_05</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="14078" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="541196288" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.76946914" y="-0.554070234" z="0" />
+   <bbMax x="1.76617825" y="0.5535568" z="10.0210476" />
+   <bsCentre x="-0.00164544582" y="-0.0002567172" z="5.010524" />
+   <bsRadius value="5.342028" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_05_b</name>
+   <textureDictionary>prop_streetlight05b</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_05_b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_05_b</name>
+     <offsetPosition x="-9.536743E-07" y="0" z="0.174439073" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="50364" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_05_b</name>
+     <offsetPosition x="-9.536743E-07" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_05_b</name>
+     <offsetPosition x="0.00138759613" y="0.000256061554" z="0.07278633" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="24261" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_05_b</name>
+     <offsetPosition x="0.000677108765" y="0" z="0.113834381" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="24260" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="2697068544" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.485685885" y="-0.290607" z="-0.106705" />
+   <bbMax x="0.4880777" y="0.290607" z="5.526002" />
+   <bsCentre x="0.00119590759" y="0" z="2.70964861" />
+   <bsRadius value="2.872865" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_06</name>
+   <textureDictionary>prop_streetlight_06</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_06</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_06</name>
+     <offsetPosition x="0" y="0" z="0.081666" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="53661" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_06</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_06</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="24261" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_06</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="24260" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="2697068544" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.233486" y="-0.674788" z="-0.0458" />
+   <bbMax x="0.233124" y="0.233305" z="4.040093" />
+   <bsCentre x="-0.0001809895" y="-0.22074151" z="1.99714661" />
+   <bsRadius value="2.105759" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_07a</name>
+   <textureDictionary>prop_streetlight_07</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_07a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_07a</name>
+     <offsetPosition x="0" y="0" z="0.052185" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="44171" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_07a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="44171" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_07a</name>
+     <offsetPosition x="-1.90734863E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="2697068544" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.470039" y="-0.674788" z="-0.045807" />
+   <bbMax x="0.390463" y="0.667517" z="4.040087" />
+   <bsCentre x="-0.0397880077" y="-0.0036355257" z="1.99714" />
+   <bsRadius value="2.192987" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_07b</name>
+   <textureDictionary>prop_streetlight_07</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_07b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_07b</name>
+     <offsetPosition x="0" y="0" z="0.0521850027" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="35959" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_07b</name>
+     <offsetPosition x="0" y="0" z="-0.479309022" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_07b</name>
+     <offsetPosition x="1.90734863E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="24260" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_07b</name>
+     <offsetPosition x="1.90734863E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="24261" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="2697068544" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.263622" y="-0.263622" z="-4E-06" />
+   <bbMax x="0.263622" y="0.263622" z="4.152094" />
+   <bsCentre x="0" y="0" z="2.0760448" />
+   <bsRadius value="2.109259" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_08</name>
+   <textureDictionary>prop_streetlight_08</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_08</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_08</name>
+     <offsetPosition x="0" y="0" z="0.732179" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="5785" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_08</name>
+     <offsetPosition x="0" y="0" z="0.732179" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_08</name>
+     <offsetPosition x="1.90734863E-06" y="0" z="0.0947260857" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="30079" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="2697068544" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.222721" y="-0.223373" z="0" />
+   <bbMax x="0.222721" y="0.223369" z="4.665641" />
+   <bsCentre x="0" y="-1.9967556E-06" z="2.33282042" />
+   <bsRadius value="2.35405" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_09</name>
+   <textureDictionary>prop_streetlight_09</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_09</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_09</name>
+     <offsetPosition x="0" y="0" z="0.176025" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_09</name>
+     <offsetPosition x="3.81469727E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lampost_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="21200" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_09</name>
+     <offsetPosition x="-3.81469727E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lampost_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="21199" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_09</name>
+     <offsetPosition x="3.81469727E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lampost_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="21201" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_09</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lampost_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="55707" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_09</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="55243" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_09</name>
+     <offsetPosition x="3.81469727E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_lampost_concrete</fxName>
+     <fxType value="4" />
+     <boneTag value="21200" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_09</name>
+     <offsetPosition x="-3.81469727E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_lampost_concrete</fxName>
+     <fxType value="4" />
+     <boneTag value="21199" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_09</name>
+     <offsetPosition x="3.81469727E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_lampost_concrete</fxName>
+     <fxType value="4" />
+     <boneTag value="21201" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_09</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_lampost_concrete</fxName>
+     <fxType value="4" />
+     <boneTag value="55707" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_streetlight_09</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_6511B4B0</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="140" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.651497" y="-0.236289" z="-0.078407" />
+   <bbMax x="0.650082" y="0.236289" z="5.743324" />
+   <bsCentre x="-0.000707507133" y="0" z="2.83245826" />
+   <bsRadius value="2.992072" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_10</name>
+   <textureDictionary>prop_streetlight_10</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_10</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_10</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_10</name>
+     <offsetPosition x="0" y="0" z="0.137574" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_10</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="15785" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_10</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="15784" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.643635869" y="-0.2" z="-0.0173170567" />
+   <bbMax x="0.15" y="0.2" z="3.770251" />
+   <bsCentre x="-0.246817946" y="0" z="1.876467" />
+   <bsRadius value="1.94522" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_11a</name>
+   <textureDictionary>prop_streetlights_11</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_11a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_11a</name>
+     <offsetPosition x="0.003376007" y="0" z="-1.774477" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="4829" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_11a</name>
+     <offsetPosition x="0.003376007" y="0" z="-1.774477" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_11a</name>
+     <offsetPosition x="-0.06724167" y="0" z="-0.0580279827" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="4803" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.6437274" y="-0.2" z="-0.0173170567" />
+   <bbMax x="0.15" y="0.2" z="6" />
+   <bsCentre x="-0.246863723" y="0" z="2.99134135" />
+   <bsRadius value="3.041303" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_11b</name>
+   <textureDictionary>prop_streetlights_11</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_11b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_11b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="64092" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_11b</name>
+     <offsetPosition x="0" y="0" z="0.03222704" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_11b</name>
+     <offsetPosition x="0" y="0" z="-9.536743E-07" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="64066" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.6437274" y="-0.2" z="-0.0173170567" />
+   <bbMax x="0.6299071" y="0.2" z="6" />
+   <bsCentre x="-0.006910205" y="0" z="2.99134135" />
+   <bsRadius value="3.081811" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_11c</name>
+   <textureDictionary>prop_streetlights_11</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_11c</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_11c</name>
+     <offsetPosition x="0" y="0.00408887863" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="34572" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_11c</name>
+     <offsetPosition x="0" y="0.00408887863" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_11c</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="28101" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_11c</name>
+     <offsetPosition x="0.0136222839" y="0" z="0.008637905" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="28102" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="2697068544" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.412785" y="-0.15" z="-0.103806" />
+   <bbMax x="0.15" y="0.15" z="3.05842" />
+   <bsCentre x="-0.131392479" y="0" z="1.477307" />
+   <bsRadius value="1.612948" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_12a</name>
+   <textureDictionary>prop_streetlights_12</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_12a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_12a</name>
+     <offsetPosition x="-0.0391235352" y="0" z="0.129395" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="19377" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_12a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_12a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="45585" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="2697068544" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.6117159" y="-0.15" z="-0.103806" />
+   <bbMax x="0.15" y="0.15" z="3.411291" />
+   <bsCentre x="-0.230857968" y="0" z="1.65374243" />
+   <bsRadius value="1.804586" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_12b</name>
+   <textureDictionary>prop_streetlights_12</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_12b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_12b</name>
+     <offsetPosition x="-0.0391235352" y="0" z="0.129395008" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="28222" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_12b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_12b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="12139" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.377356" y="-0.988529" z="-0.270968" />
+   <bbMax x="0.377356" y="0.993041" z="8.881349" />
+   <bsCentre x="0" y="0.0022559762" z="4.30519056" />
+   <bsRadius value="4.69737" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_14a</name>
+   <textureDictionary>prop_streetlight_14a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_14a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_14a</name>
+     <offsetPosition x="0" y="0" z="0.094971" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="53661" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_14a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_14a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="12713" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_14a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="12712" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_streetlight_14a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_37FE3530</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.239283" y="-0.638646" z="-0.116827" />
+   <bbMax x="0.236613" y="0.632968" z="4.036646" />
+   <bsCentre x="-0.001334995" y="-0.00283896923" z="1.95990944" />
+   <bsRadius value="2.184881" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_15a</name>
+   <textureDictionary>prop_streetlights_15</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_15a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_15a</name>
+     <offsetPosition x="0.00298309326" y="-0.009318" z="0.0553430021" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="37089" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_15a</name>
+     <offsetPosition x="0.00298309326" y="-0.009318" z="-0.0772260055" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_15a</name>
+     <offsetPosition x="0" y="0" z="-9.536743E-07" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="36834" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_15a</name>
+     <offsetPosition x="0" y="0" z="-9.536743E-07" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="36835" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.030063" y="-0.265223" z="0.002729" />
+   <bbMax x="2.02294" y="0.265129" z="5.506301" />
+   <bsCentre x="-0.00356149673" y="-4.69982624E-05" z="2.754515" />
+   <bsRadius value="3.427733" />
+   <hdTextureDist value="5" />
+   <name>prop_streetlight_16a</name>
+   <textureDictionary>prop_streetlights_16</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_streetlight_16a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_16a</name>
+     <offsetPosition x="0" y="0" z="-0.0381349921" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="42993" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_16a</name>
+     <offsetPosition x="0" y="0" z="0.0601319969" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_16a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="36786" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_streetlight_16a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="36787" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="140" />
+   <flags value="549584896" />
+   <specialAttribute value="3" />
+   <bbMin x="-5.028001" y="-0.696712" z="-0.0548650026" />
+   <bbMax x="0.448091567" y="0.297" z="9.465383" />
+   <bsCentre x="-2.28995466" y="-0.199856013" z="4.705259" />
+   <bsRadius value="5.51385" />
+   <hdTextureDist value="10" />
+   <name>prop_traffic_01a</name>
+   <textureDictionary>prop_trafficlight</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_traffic_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01a</name>
+     <offsetPosition x="-4.121933" y="0" z="6.04858446" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="53661" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01a</name>
+     <offsetPosition x="-2.37520981" y="0.00012499094" z="0.298519135" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="48451" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01a</name>
+     <offsetPosition x="-0.8683777" y="0" z="5.317993" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="53661" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01a</name>
+     <offsetPosition x="-2.44282532" y="0" z="5.795166" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="53661" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="53661" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01a</name>
+     <offsetPosition x="-2.37153244" y="7.498264E-05" z="0.360780716" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="48451" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_traffic_01a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_76563BC4</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="140" />
+   <flags value="549584896" />
+   <specialAttribute value="3" />
+   <bbMin x="-9.790463" y="-0.696712136" z="-0.0548650026" />
+   <bbMax x="0.448091567" y="0.297" z="9.465383" />
+   <bsCentre x="-4.671186" y="-0.199856073" z="4.705259" />
+   <bsRadius value="7.008041" />
+   <hdTextureDist value="10" />
+   <name>prop_traffic_01b</name>
+   <textureDictionary>prop_trafficlight</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_traffic_01b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01b</name>
+     <offsetPosition x="0.129760742" y="0.0065202713" z="-0.06226349" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="29567" />
+     <scale value="0.4" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01b</name>
+     <offsetPosition x="-8.521503" y="-0.009205818" z="1.23965406" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="48665" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01b</name>
+     <offsetPosition x="-3.85639572" y="-0.009205818" z="0.910080433" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="48665" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01b</name>
+     <offsetPosition x="-1.73165512" y="-0.009205818" z="0.381347179" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="48665" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01b</name>
+     <offsetPosition x="3.81469727E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="53661" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01b</name>
+     <offsetPosition x="3.81469727E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_traffic_01b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_84155742</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="140" />
+   <flags value="549584896" />
+   <specialAttribute value="3" />
+   <bbMin x="-10.23982" y="-0.6967117" z="-0.0548650026" />
+   <bbMax x="0.448091567" y="0.297" z="9.465383" />
+   <bsCentre x="-4.895864" y="-0.199855864" z="4.705259" />
+   <bsRadius value="7.173807" />
+   <hdTextureDist value="10" />
+   <name>prop_traffic_01d</name>
+   <textureDictionary>prop_trafficlight</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_traffic_01d</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01d</name>
+     <offsetPosition x="-8.521503" y="0.0205039978" z="1.23965406" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="48665" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01d</name>
+     <offsetPosition x="0.10760498" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="29567" />
+     <scale value="0.4" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01d</name>
+     <offsetPosition x="-6.661152" y="0.0205039978" z="1.23965406" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="48665" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01d</name>
+     <offsetPosition x="-1.73165512" y="0.0205039978" z="0.381347179" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="48665" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01d</name>
+     <offsetPosition x="-3.74322128" y="0.0205039978" z="0.8447113" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="48665" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01d</name>
+     <offsetPosition x="3.81469727E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="53661" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01d</name>
+     <offsetPosition x="3.81469727E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_01d</name>
+     <offsetPosition x="3.81469727E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_traffic_01d</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_817451FC</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="140" />
+   <flags value="549584896" />
+   <specialAttribute value="3" />
+   <bbMin x="-5.028007" y="-0.679856" z="-0.071212" />
+   <bbMax x="0.877248" y="0.395151" z="9.620382" />
+   <bsCentre x="-2.07537961" y="-0.142352521" z="4.77458525" />
+   <bsRadius value="5.699883" />
+   <hdTextureDist value="5" />
+   <name>prop_traffic_02a</name>
+   <textureDictionary>prop_traffic_02a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_traffic_02a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_02a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="53661" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_02a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_02a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="24260" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_02a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="24261" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="140" />
+   <flags value="549584896" />
+   <specialAttribute value="3" />
+   <bbMin x="-9.729602" y="-0.65718" z="-0.071212" />
+   <bbMax x="0.874735" y="0.395151" z="9.620382" />
+   <bsCentre x="-4.42743349" y="-0.131014526" z="4.77458525" />
+   <bsRadius value="7.202193" />
+   <hdTextureDist value="5" />
+   <name>prop_traffic_02b</name>
+   <textureDictionary>prop_traffic_02a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_traffic_02b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_02b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="53661" />
+     <scale value="3" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_02b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="3" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_02b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="24260" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_02b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="24261" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549584896" />
+   <specialAttribute value="3" />
+   <bbMin x="-0.596783757" y="-0.27471596" z="-0.017012" />
+   <bbMax x="0.230416313" y="0.58110404" z="4.027153" />
+   <bsCentre x="-0.18318373" y="0.15319404" z="2.00507069" />
+   <bsRadius value="2.10784" />
+   <hdTextureDist value="12" />
+   <name>prop_traffic_03a</name>
+   <textureDictionary>prop_trafficlight</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_traffic_03a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_03a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="57408" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_03a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_traffic_03a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_B21334B1</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549584896" />
+   <specialAttribute value="3" />
+   <bbMin x="-0.2329646" y="-0.354420066" z="-0.017012" />
+   <bbMax x="0.2454244" y="0.12283" z="3.268337" />
+   <bsCentre x="0.00622990727" y="-0.115795031" z="1.62566245" />
+   <bsRadius value="1.677061" />
+   <hdTextureDist value="12" />
+   <name>prop_traffic_03b</name>
+   <textureDictionary>prop_trafficlight</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_traffic_03b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_03b</name>
+     <offsetPosition x="-3.81469727E-06" y="0" z="-0.103944" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="15044" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_03b</name>
+     <offsetPosition x="-3.81469727E-06" y="0" z="-0.103944" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_traffic_03b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_CBC1680D</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.518176" y="-0.518176" z="-1.417316" />
+   <bbMax x="0.518176" y="0.518176" z="0.042824" />
+   <bsCentre x="0" y="0" z="-0.687245965" />
+   <bsRadius value="1.034415" />
+   <hdTextureDist value="5" />
+   <name>prop_traffic_lightset_01</name>
+   <textureDictionary>testcrap1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_traffic_lightset_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549584896" />
+   <specialAttribute value="17" />
+   <bbMin x="-0.6968475" y="-0.732283" z="-0.069319" />
+   <bbMax x="0.68975234" y="0.735913038" z="5.696666" />
+   <bsCentre x="-0.00354760885" y="0.001815021" z="2.81367326" />
+   <bsRadius value="3.054703" />
+   <hdTextureDist value="19.9" />
+   <name>prop_traffic_rail_1a</name>
+   <textureDictionary>prop_traffic_rail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_traffic_rail_1a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.255333" y="-0.367598" z="-0.069319" />
+   <bbMax x="0.411605" y="0.31577" z="2.371132" />
+   <bsCentre x="0.078136" y="-0.0259140134" z="1.15090644" />
+   <bsRadius value="1.310305" />
+   <hdTextureDist value="15" />
+   <name>prop_traffic_rail_1c</name>
+   <textureDictionary>prop_traffic_rail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_traffic_rail</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_traffic_rail_1c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549584896" />
+   <specialAttribute value="17" />
+   <bbMin x="-7.248926" y="-1.054155" z="-0.069319" />
+   <bbMax x="0.7271601" y="0.439063" z="7.122898" />
+   <bsCentre x="-3.260883" y="-0.30754602" z="3.52678943" />
+   <bsRadius value="5.421615" />
+   <hdTextureDist value="20" />
+   <name>prop_traffic_rail_2</name>
+   <textureDictionary>prop_traffic_rail_2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_traffic_rail_2</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_rail_2</name>
+     <offsetPosition x="-1.13368225" y="-0.366714" z="5.949791" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_rail_2</name>
+     <offsetPosition x="-5.67794037" y="-0.366714" z="5.949791" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_rail_2</name>
+     <offsetPosition x="-3.89131927" y="-0.366714" z="5.949791" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_rail_2</name>
+     <offsetPosition x="-1.9506073" y="0.378398" z="5.949791" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_traffic_rail_2</name>
+     <offsetPosition x="-4.9076767" y="0.378398" z="5.949791" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_water_roof_drips</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.5104701" y="-0.046859" z="0" />
+   <bbMax x="0.5368879" y="0.052839" z="3.31901383" />
+   <bsCentre x="0.0132089257" y="0.00299" z="1.65950692" />
+   <bsRadius value="1.740887" />
+   <hdTextureDist value="15" />
+   <name>prop_traffic_rail_3</name>
+   <textureDictionary>prop_traffic_rail_3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_traffic_rail_3</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_traffic_rail_3</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_13EF3491</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549585920" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.050053" y="-0.38598" z="-3.8E-05" />
+   <bbMax x="1.06278" y="2.143672" z="3.259914" />
+   <bsCentre x="0.006363511" y="0.878846049" z="1.62993789" />
+   <bsRadius value="2.317892" />
+   <hdTextureDist value="15" />
+   <name>prop_trafficdiv_01</name>
+   <textureDictionary>prop_trafficdiv_01</textureDictionary>
+   <clipDictionary>v_traffic_lights</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_trafficdiv_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549585920" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.050053" y="-0.38598" z="-3.8E-05" />
+   <bbMax x="1.06278" y="2.143672" z="3.259914" />
+   <bsCentre x="0.006363511" y="0.878846049" z="1.62993789" />
+   <bsRadius value="2.317892" />
+   <hdTextureDist value="15" />
+   <name>prop_trafficdiv_02</name>
+   <textureDictionary>prop_trafficdiv_01</textureDictionary>
+   <clipDictionary>v_traffic_lights</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_trafficdiv_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.180401" y="-0.145259" z="-0.079854" />
+   <bbMax x="0.180401" y="0" z="0.079854" />
+   <bsCentre x="0" y="-0.0726295" z="0" />
+   <bsRadius value="0.210229" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_01a</name>
+   <textureDictionary>prop_walllight_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_01a</name>
+     <offsetPosition x="0" y="-0.080835" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="65" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.200751" y="-0.28857" z="-0.091364" />
+   <bbMax x="0.20539" y="0.00037" z="0.233688" />
+   <bsCentre x="0.00231949985" y="-0.1441" z="0.07116199" />
+   <bsRadius value="0.2975297" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_02a</name>
+   <textureDictionary>prop_walllight_02</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_02a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_02a</name>
+     <offsetPosition x="0" y="-0.173684" z="0.08960295" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_moths_nighttime</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.3" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_02a</name>
+     <offsetPosition x="0" y="-0.173684" z="0.053347826" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.196885" y="-0.160073" z="-0.092815" />
+   <bbMax x="0.196885" y="0" z="0.092815" />
+   <bsCentre x="0" y="-0.0800365" z="0" />
+   <bsRadius value="0.2319141" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_03a</name>
+   <textureDictionary>prop_walllight_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_03a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_03a</name>
+     <offsetPosition x="0" y="-0.153898" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.196885" y="-0.160073" z="-0.092815" />
+   <bbMax x="0.196885" y="0" z="0.092815" />
+   <bsCentre x="0" y="-0.0800365" z="0" />
+   <bsRadius value="0.2319141" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_03b</name>
+   <textureDictionary>prop_walllight_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_03b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.144679" y="-0.197557" z="-0.036299" />
+   <bbMax x="0.146623" y="9.5E-05" z="0.380188" />
+   <bsCentre x="0.000972002745" y="-0.098731" z="0.171944484" />
+   <bsRadius value="0.2726649" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_04a</name>
+   <textureDictionary>prop_walllight_04</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_04a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_04a</name>
+     <offsetPosition x="-0.0156555176" y="-0.071777" z="0.09277415" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_wall_light_04a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_120A6B48</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.425183" y="-0.283587" z="-0.1411069" />
+   <bbMax x="0.425175" y="0.283315" z="-0.000545" />
+   <bsCentre x="-3.993511E-06" y="-0.000135988" z="-0.07082595" />
+   <bsRadius value="0.5158111" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_05a</name>
+   <textureDictionary>prop_walllight_05</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_05a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_05a</name>
+     <offsetPosition x="-0.117416382" y="0.000136" z="-0.0526061058" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="41580" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.626912" y="0.004846" z="-0.140562" />
+   <bbMax x="0.639805" y="0.217338" z="0" />
+   <bsCentre x="0.00644648075" y="0.111091994" z="-0.070281" />
+   <bsRadius value="0.6460422" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_05c</name>
+   <textureDictionary>prop_walllight_05</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_05c</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_05c</name>
+     <offsetPosition x="0" y="0.126221" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="818028544" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.227628" y="-0.227628" z="-0.2605" />
+   <bbMax x="0.227628" y="0.227628" z="0" />
+   <bsCentre x="0" y="0" z="-0.13025" />
+   <bsRadius value="0.3472666" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_06a</name>
+   <textureDictionary>prop_walllight_06</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_06a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_06a</name>
+     <offsetPosition x="0" y="0" z="-0.145509" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="2965504000" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.260655" y="-0.515269" z="-0.144781" />
+   <bbMax x="0.260655" y="0.002744" z="0.693364" />
+   <bsCentre x="0" y="-0.256262481" z="0.274291515" />
+   <bsRadius value="0.5573573" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_07a</name>
+   <textureDictionary>prop_walllight_07</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_07a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_07a</name>
+     <offsetPosition x="-0.00119018555" y="0" z="0.0104000568" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="1453" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="817889280" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.1" y="-0.11761" z="-0.1" />
+   <bbMax x="0.1" y="0.021166" z="0.1" />
+   <bsCentre x="0" y="-0.0482219979" z="0" />
+   <bsRadius value="0.1575268" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_08a</name>
+   <textureDictionary>prop_walllight_08</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_walllight_08</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_wall_light_08a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.183823" y="-2.486395" z="-0.51423" />
+   <bbMax x="0.18381" y="0.000416" z="0.688992" />
+   <bsCentre x="-6.51180744E-06" y="-1.24298942" z="0.0873810053" />
+   <bsRadius value="1.393478" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_09a</name>
+   <textureDictionary>prop_walllight_09</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_09a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_09a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="24447" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.390565" y="-5.459838" z="-0.565682" />
+   <bbMax x="0.390565" y="0.153708" z="0.762787" />
+   <bsCentre x="0" y="-2.653065" z="0.098552525" />
+   <bsRadius value="2.910622" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_09b</name>
+   <textureDictionary>prop_walllight_09</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_09b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_09b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_lamppost_base</fxName>
+     <fxType value="3" />
+     <boneTag value="41517" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_09b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_09b</name>
+     <offsetPosition x="-9.15527344E-05" y="0.125478745" z="0.0761628151" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="9090" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.180647" y="-0.792431" z="-0.124009" />
+   <bbMax x="0.18064" y="0.005502" z="0.424594" />
+   <bsCentre x="-3.50177288E-06" y="-0.3934645" z="0.1502925" />
+   <bsRadius value="0.5167665" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_09c</name>
+   <textureDictionary>prop_walllight_09</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_09c</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_09c</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="12597" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.180647" y="-2.471803" z="-0.51423" />
+   <bbMax x="0.18064" y="0.000416" z="0.691433" />
+   <bsCentre x="-3.50177288E-06" y="-1.23569345" z="0.08860147" />
+   <bsRadius value="1.387085" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_09d</name>
+   <textureDictionary>prop_walllight_09</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_09d</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_09d</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="817889792" />
+   <specialAttribute value="0" />
+   <bbMin x="-15" y="-15" z="-12" />
+   <bbMax x="15" y="15" z="1.200004" />
+   <bsCentre x="0" y="0" z="-5.399998" />
+   <bsRadius value="22.21621" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_10a</name>
+   <textureDictionary>prop_walllight_10</textureDictionary>
+   <clipDictionary>v_traffic_lights</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_walllight_10</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_wall_light_10a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="817889792" />
+   <specialAttribute value="0" />
+   <bbMin x="-15" y="-15" z="-12" />
+   <bbMax x="15" y="15" z="1.2" />
+   <bsCentre x="0" y="0" z="-5.4" />
+   <bsRadius value="22.21621" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_10b</name>
+   <textureDictionary>prop_walllight_10</textureDictionary>
+   <clipDictionary>v_traffic_lights</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_walllight_10</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_wall_light_10b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="817889792" />
+   <specialAttribute value="0" />
+   <bbMin x="-15" y="-15" z="-12" />
+   <bbMax x="15" y="15" z="1.2" />
+   <bsCentre x="0" y="0" z="-5.4" />
+   <bsRadius value="22.21621" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_10c</name>
+   <textureDictionary>prop_walllight_10</textureDictionary>
+   <clipDictionary>v_traffic_lights</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_walllight_10</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_wall_light_10c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="817889280" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.647813" y="-3.100734" z="-0.685896" />
+   <bbMax x="0.639695" y="0.133171" z="0.359104" />
+   <bsCentre x="-0.0040590167" y="-1.48378146" z="-0.163396" />
+   <bsRadius value="1.81713" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_11</name>
+   <textureDictionary>prop_walllight_11</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_walllight_11</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_wall_light_11</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="817889280" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.152861" y="-0.155797" z="-0.504137" />
+   <bbMax x="0.152861" y="0.155797" z="1.708502" />
+   <bsCentre x="0" y="0" z="0.602182567" />
+   <bsRadius value="1.127645" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_12</name>
+   <textureDictionary>prop_walllight_12</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_walllight_12</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_wall_light_12</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="65" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.249609" y="-0.219817" z="-0.026006" />
+   <bbMax x="0.261514" y="0.146793" z="0.66596" />
+   <bsCentre x="0.00595250726" y="-0.0365120023" z="0.319977" />
+   <bsRadius value="0.4675646" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_12a</name>
+   <textureDictionary>prop_wall_light_12a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_12a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_12a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="18675" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.183797" y="-0.168134" z="-0.016999" />
+   <bbMax x="0.183028" y="0.064212" z="0.449882" />
+   <bsCentre x="-0.000384509563" y="-0.0519610047" z="0.2164415" />
+   <bsRadius value="0.3187958" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_13_snw</name>
+   <textureDictionary>prop_walllight_13</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_13_snw</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_13_snw</name>
+     <offsetPosition x="0" y="0" z="0.0021982193" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="35016" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.183797" y="-0.168134" z="-0.016999" />
+   <bbMax x="0.183028" y="0.064212" z="0.413355" />
+   <bsCentre x="-0.000384509563" y="-0.0519610047" z="0.198178" />
+   <bsRadius value="0.3056754" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_13a</name>
+   <textureDictionary>prop_walllight_13</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_13a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_13a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="41932" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.1578" y="-0.421518" z="-0.4271189" />
+   <bbMax x="0.1578" y="0.009282" z="0.11161" />
+   <bsCentre x="0" y="-0.206118" z="-0.157754451" />
+   <bsRadius value="0.3792825" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_14a</name>
+   <textureDictionary>prop_walllight_14</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_14a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_14a</name>
+     <offsetPosition x="-7.62939453E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="-0.342019945" w="0.9396927" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="1979" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.195549" y="-0.195549" z="-0.00551104546" />
+   <bbMax x="0.195549" y="0.244496" z="0.522891" />
+   <bsCentre x="0" y="0.0244735032" z="0.25868997" />
+   <bsRadius value="0.3955395" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_14b</name>
+   <textureDictionary>prop_walllight_14</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_14b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_14b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="-0.342019945" w="0.9396927" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="30079" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.269949" y="-0.357424" z="0" />
+   <bbMax x="1.287284" y="0.20933" z="1.066121" />
+   <bsCentre x="0.008667469" y="-0.074047" z="0.5330605" />
+   <bsRadius value="1.413972" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_15a</name>
+   <textureDictionary>prop_wall_light_15a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_15a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_15a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="19626" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_15a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="19625" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_15a</name>
+     <offsetPosition x="7.62939453E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="19624" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="65" />
+   <flags value="2965504000" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.172495" y="-0.172258" z="0" />
+   <bbMax x="0.172022" y="0.172258" z="0.706173" />
+   <bsCentre x="-0.000236496329" y="0" z="0.3530865" />
+   <bsRadius value="0.4289707" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_16a</name>
+   <textureDictionary>prop_wall_light_16a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_16a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_16a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="2011" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="65" />
+   <flags value="2965504000" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.172258" y="-0.564933" z="-0.115086" />
+   <bbMax x="0.172258" y="-1E-06" z="0.818108" />
+   <bsCentre x="0" y="-0.282467" z="0.351511031" />
+   <bsRadius value="0.5719901" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_16b</name>
+   <textureDictionary>prop_wall_light_16a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_16b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_16b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="37881" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="65" />
+   <flags value="2965504000" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.172258" y="-0.564933" z="-0.115086" />
+   <bbMax x="0.172258" y="-1E-06" z="0.859469" />
+   <bsCentre x="0" y="-0.282467" z="0.372191519" />
+   <bsRadius value="0.5889815" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_16c</name>
+   <textureDictionary>prop_wall_light_16a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_16c</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_16c</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="34876" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_wall_light_16c</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_B2E91B86</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="65" />
+   <flags value="2965504000" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.167376" y="-0.564933" z="-0.539676" />
+   <bbMax x="0.177141" y="-1E-06" z="0.113028" />
+   <bsCentre x="0.00488249958" y="-0.282467" z="-0.21332401" />
+   <bsRadius value="0.4647211" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_16d</name>
+   <textureDictionary>prop_wall_light_16a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_16d</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_16d</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="5579" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="65" />
+   <flags value="2965504000" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.172258" y="-0.172263" z="-0.982531" />
+   <bbMax x="0.172258" y="0.172254" z="0.019836" />
+   <bsCentre x="0" y="-4.50015068E-06" z="-0.4813475" />
+   <bsRadius value="0.5572528" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_16e</name>
+   <textureDictionary>prop_wall_light_16a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_16e</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_16e</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="41449" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_wall_light_16e</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_75D92163</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.825502" y="-0.070331" z="0.007322" />
+   <bbMax x="0.825505" y="0.070326" z="0.10331" />
+   <bsCentre x="1.49011612E-06" y="-2.4959445E-06" z="0.0553159975" />
+   <bsRadius value="0.8298828" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_17a</name>
+   <textureDictionary>prop_wall_light_17</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_17a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_17a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="29567" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="817889280" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.825502" y="-0.070331" z="0.004721" />
+   <bbMax x="0.825505" y="0.070326" z="0.10331" />
+   <bsCentre x="1.49011612E-06" y="-2.4959445E-06" z="0.0540155" />
+   <bsRadius value="0.829959" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_17b</name>
+   <textureDictionary>prop_wall_light_17</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_wall_light_17</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_wall_light_17b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.159985" y="-0.223426" z="-0.167803" />
+   <bbMax x="0.159985" y="-0.001405" z="0.152167" />
+   <bsCentre x="0" y="-0.1124155" z="-0.00781799853" />
+   <bsRadius value="0.2520193" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_18a</name>
+   <textureDictionary>prop_wall_light_18a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_traffic_lights</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_wall_light_18a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.102305" y="-0.243428" z="-0.1361249" />
+   <bbMax x="0.102305" y="0.000277" z="0.164853" />
+   <bsCentre x="0" y="-0.121575505" z="0.0143640488" />
+   <bsRadius value="0.2190006" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_19a</name>
+   <textureDictionary>prop_wall_light_19</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_19a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_19a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="15010" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.305655" y="-0.202811" z="-0.196926" />
+   <bbMax x="0.305651" y="-0.000226" z="0.196925" />
+   <bsCentre x="-1.9967556E-06" y="-0.101518504" z="-5.066395E-07" />
+   <bsRadius value="0.3774435" />
+   <hdTextureDist value="5" />
+   <name>prop_wall_light_20a</name>
+   <textureDictionary>prop_wall_light_20</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_wall_light_20a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_wall_light_20a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="42172" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.017385" y="-0.135993" z="-0.136013" />
+   <bbMax x="0.006887" y="0.136032" z="0.136012" />
+   <bsCentre x="-0.005249" y="1.94907188E-05" z="-5.066395E-07" />
+   <bsRadius value="0.1927332" />
+   <hdTextureDist value="65.85" />
+   <name>prop_wall_light_21</name>
+   <textureDictionary>prop_wall_light_21</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_traffic_lights</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_wall_light_21</assetName>
+   <extensions />
+   <timeFlags value="32505983" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.183797" y="-0.168134" z="0.130652" />
+   <bbMax x="0.183028" y="0.092978" z="0.413355" />
+   <bsCentre x="-0.000384509563" y="-0.037578" z="0.272003472" />
+   <bsRadius value="0.2658294" />
+   <hdTextureDist value="5" />
+   <name>prop_walllight_ld_01</name>
+   <textureDictionary>prop_walllight_13</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_walllight_ld_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="818020384" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.183797" y="-0.168134" z="0.130652" />
+   <bbMax x="0.183028" y="0.092978" z="0.413355" />
+   <bsCentre x="-0.000384509563" y="-0.037578" z="0.272003472" />
+   <bsRadius value="0.2658294" />
+   <hdTextureDist value="5" />
+   <name>prop_walllight_ld_01b</name>
+   <textureDictionary>prop_walllight_13</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_walllight_ld_01b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.066715" y="-0.057777" z="-0.040081" />
+   <bbMax x="0.066714" y="0.057777" z="0.149418" />
+   <bsCentre x="-4.991889E-07" y="0" z="0.0546684936" />
+   <bsRadius value="0.1294854" />
+   <hdTextureDist value="12.5" />
+   <name>prop_warninglight_01</name>
+   <textureDictionary>prop_warninglight</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_warninglight_01</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>v_traffic_lights</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

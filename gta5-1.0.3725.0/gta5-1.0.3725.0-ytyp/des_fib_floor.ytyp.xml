@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.974635" y="-10" z="-2.3" />
+   <bbMax x="16.6355171" y="4.55991" z="6" />
+   <bsCentre x="4.83044147" y="-2.720045" z="1.85000014" />
+   <bsRadius value="14.47688" />
+   <hdTextureDist value="5" />
+   <name>des_floor_end</name>
+   <textureDictionary>des_floor_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_fib_floor</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_floor_end</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537002496" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.257264" y="-8.620111" z="-1.2" />
+   <bbMax x="16.1355171" y="5.344819" z="5.58544" />
+   <bsCentre x="4.939126" y="-1.6376462" z="2.19272017" />
+   <bsRadius value="13.62441" />
+   <hdTextureDist value="5" />
+   <name>des_floor_root</name>
+   <textureDictionary>des_floor_txd</textureDictionary>
+   <clipDictionary>des_fib_floor</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_floor_root</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_floor_root</name>
+     <offsetPosition x="1.27470708" y="0" z="-1.303743" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fbi5a_ramp_dust_imp</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_floor_root</name>
+     <offsetPosition x="2.145874" y="0.013748005" z="5.181121" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fbi5a_ramp_explosion</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_floor_root</name>
+     <offsetPosition x="0.09097839" y="-0.0568980239" z="0.101866893" />
+     <offsetRotation x="0.07490729" y="0.08805013" z="0.728509843" w="0.6752107" />
+     <fxName>ray_fbi5a_ramp_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="10733" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_floor_root</name>
+     <offsetPosition x="4.292313" y="-0.201934" z="1.891452" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>ray_fbi5a_ramp_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.074635" y="-10" z="-2.129051" />
+   <bbMax x="16.636" y="4.55991" z="6" />
+   <bsCentre x="5.780682" y="-2.720045" z="1.93547463" />
+   <bsRadius value="13.68781" />
+   <hdTextureDist value="5" />
+   <name>des_floor_start</name>
+   <textureDictionary>des_floor_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_fib_floor</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_floor_start</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_fib_floor</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_fib_floor</Name>
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.974635" y="-10" z="-2.3" />
+   <bbMax x="16.636" y="5.344819" z="6" />
+   <bsCentre x="4.830682" y="-2.32759047" z="1.85000014" />
+   <bsRadius value="14.67835" />
+   <StartModel>DES_Floor_START</StartModel>
+   <EndModel>DES_Floor_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName>des_fib_floor</PtFxAssetName>
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_fib_floor</AnimDict>
+     <AnimName>DES_Floor_ROOT</AnimName>
+     <AnimatedModel>DES_Floor_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.1219965" y="-0.05689792" z="0.06140681" />
+       <fxOffsetRot x="0.07490729" y="0.08805013" z="0.7285098" w="0.6752107" />
+       <boneTag value="10733" />
+       <startPhase value="0.7142857" />
+       <endPhase value="0.7142857" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_ramp_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="0.648" y="0.648" z="0.648" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="2.145874" y="0.01374801" z="5.181121" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_ramp_explosion</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.274707" y="0" z="-1.303743" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0.5428572" />
+       <endPhase value="0.5428572" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_ramp_dust_imp</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="4.292313" y="-0.201934" z="1.891452" />
+       <fxOffsetRot x="0" y="0" z="0.7071068" w="0.7071068" />
+       <boneTag value="0" />
+       <startPhase value="0.4285714" />
+       <endPhase value="0.4285714" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_ramp_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="0.661" y="0.661" z="0.661" />
+      </Item>
+     </effectsData>
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

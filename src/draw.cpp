@@ -40,34 +40,44 @@ void DrawLine(const std::string& text, float x, float y, int font, float scale, 
 }
 
 struct Band {
-    float left = 0.012f;
-    float top = 0.012f;
-    float right = 0.42f;
-    float bottom = 0.07f;
+    float left = 0.0f;
+    float top = 0.0f;
+    float right = 0.0f;
+    float bottom = 0.0f;
 };
 
 Band g_status;
+Band g_help;
 
-std::vector<std::string> Wrap(const std::string& text, int font, float scale, float maxWidth) {
+std::vector<std::string> Wrap(const std::string& text, int font, float scale, float maxWidth, int maxLines) {
     std::vector<std::string> lines;
     std::string line;
     std::string word;
+    auto push = [&]() {
+        if (line.empty() || static_cast<int>(lines.size()) >= maxLines) return;
+        lines.push_back(line);
+        line.clear();
+    };
     auto take = [&](const std::string& piece) {
-        if (piece.empty()) return;
+        if (piece.empty() || static_cast<int>(lines.size()) >= maxLines) return;
         if (line.empty()) {
             line = piece;
             return;
         }
         const std::string trial = line + " " + piece;
         if (nat::TextWidth(trial.c_str(), font, scale) > maxWidth) {
-            lines.push_back(line);
-            line = piece;
+            push();
+            if (static_cast<int>(lines.size()) < maxLines) line = piece;
         } else {
             line = trial;
         }
     };
     for (char c : text) {
-        if (c == ' ') {
+        if (c == '\n') {
+            take(word);
+            word.clear();
+            push();
+        } else if (c == ' ') {
             take(word);
             word.clear();
         } else {
@@ -75,12 +85,12 @@ std::vector<std::string> Wrap(const std::string& text, int font, float scale, fl
         }
     }
     take(word);
-    if (!line.empty()) lines.push_back(line);
-    if (lines.size() > 4) lines.resize(4);
+    push();
     return lines;
 }
 
 bool Hits(float x, float top, float width, float height, const Band& band) {
+    if (band.right <= band.left) return false;
     const float left = x - width * 0.5f;
     const float right = x + width * 0.5f;
     const float bottom = top + height;
@@ -153,9 +163,9 @@ void World(const WorldLabel& label) {
     const float pad = 0.006f;
     const float height = pad + titleHeight + detailHeight + pad * 0.35f;
 
-    float x = label.x;
     const float half = width * 0.5f;
-    float top = label.y - height - 0.006f;
+    float x = std::clamp(label.x, half + 0.004f, 1.0f - half - 0.004f);
+    float top = std::clamp(label.y - height - 0.006f, 0.008f, 0.90f);
     Avoid(x, top, width, height, g_status, true);
     float gx0 = 0.0f, gy0 = 0.0f, gx1 = 0.0f, gy1 = 0.0f;
     if (gloss::Occupies(gx0, gy0, gx1, gy1)) {
@@ -166,8 +176,8 @@ void World(const WorldLabel& label) {
         glossBand.bottom = gy1;
         Avoid(x, top, width, height, glossBand, false);
     }
-    x = std::clamp(x, half + 0.004f, 1.0f - half - 0.004f);
-    top = std::clamp(top, 0.008f, 0.90f);
+    // The word card can push a label left into the expanded help panel.
+    Avoid(x, top, width, height, g_help, true);
 
     float fade = 1.0f;
     if (label.maxDist > 0.1f) {
@@ -185,50 +195,53 @@ void World(const WorldLabel& label) {
     }
 }
 
-void Status(const std::string& primary, const std::string& secondary) {
-    if (primary.empty() && secondary.empty()) return;
-    // The word card starts 14% down the right edge. Sit this bar just above it.
-    const float maxWidth = 0.36f;
-    const float primaryScale = 0.28f;
-    const float secondaryScale = 0.24f;
-    const float lineGap = 0.016f;
-    const std::vector<std::string> primaryLines = Wrap(primary, 4, primaryScale, maxWidth);
-    const std::vector<std::string> secondaryLines = Wrap(secondary, 4, secondaryScale, maxWidth);
+namespace {
+
+// place 0: right edge, grow up. place 1: left edge, grow up from a bottom anchor.
+Band Panel(const std::string& text, float edge, float anchorY, int place) {
+    if (text.empty()) return {};
+    const bool help = place == 1;
+    const float scale = help ? 0.22f : 0.28f;
+    const float lineGap = help ? 0.017f : 0.020f;
+    const float maxWidth = help ? 0.30f : 0.36f;
+    const auto lines = Wrap(text, 4, scale, maxWidth, help ? 18 : 4);
     float width = 0.0f;
-    for (const std::string& line : primaryLines) {
-        width = std::max(width, nat::TextWidth(Clean(line).c_str(), 4, primaryScale));
+    for (const std::string& line : lines) {
+        width = std::max(width, nat::TextWidth(Clean(line).c_str(), 4, scale));
     }
-    for (const std::string& line : secondaryLines) {
-        width = std::max(width, nat::TextWidth(Clean(line).c_str(), 4, secondaryScale));
-    }
-    width = std::min(width, maxWidth);
-    const float height = 0.002f + (primaryLines.size() + secondaryLines.size()) * lineGap;
-    float right = 0.990f;
-    float cardTop = 0.140f;
-    float gx0 = 0.0f;
-    float gy0 = 0.0f;
-    float gx1 = 0.0f;
-    float gy1 = 0.0f;
-    if (gloss::Occupies(gx0, gy0, gx1, gy1)) {
-        right = gx1;
-        cardTop = gy0;
-    }
-    const float y = std::max(0.012f, cardTop - 0.008f - height);
-    const float x = right - width - 0.006f;
-    nat::Rect(x + width * 0.5f, y + height * 0.5f, width + 0.012f, height, 8, 10, 14, 150);
-    float cursor = y;
-    for (const std::string& line : primaryLines) {
-        DrawLine(line, x, cursor, 4, primaryScale, 255, 244, 220, 240, false);
+    width = std::min(width, maxWidth) + 0.012f;
+    const float height = 0.005f + static_cast<float>(lines.size()) * lineGap;
+    const float top = anchorY - height;
+    const float left = help ? edge : edge - width;
+    const float right = help ? edge + width : edge;
+    const Band rect{left, top, right, anchorY};
+    nat::Rect((left + right) * 0.5f, top + height * 0.5f, width, height, 8, 10, 14, 160);
+    float cursor = top + 0.001f;
+    for (const std::string& line : lines) {
+        DrawLine(line, left + 0.006f, cursor, 4, scale, help ? 210 : 255, help ? 214 : 244, 220, 240, false);
         cursor += lineGap;
     }
-    for (const std::string& line : secondaryLines) {
-        DrawLine(line, x, cursor, 4, secondaryScale, 190, 190, 190, 230, false);
-        cursor += lineGap;
+    return rect;
+}
+
+}  // namespace
+
+void Status(const std::string& status, const std::string& help, const std::string& notice) {
+    // Keep the same anchor even when the definition window is closed.
+    constexpr float right = 0.985f;
+    constexpr float bottom = 0.132f; // The word card begins at 14% of screen height.
+    g_status = Panel(status, right, bottom, 0);
+    const float statusTop = g_status.top;
+    if (!notice.empty()) {
+        const Band message = Panel(notice, right, statusTop - 0.003f, 0);
+        g_status.left = std::min(g_status.left, message.left);
+        g_status.top = message.top;
     }
-    g_status.left = x - 0.006f;
-    g_status.top = y;
-    g_status.right = right;
-    g_status.bottom = y + height;
+    g_help = {};
+    if (!help.empty()) {
+        // Above the minimap, clear of the street the player is looking at.
+        g_help = Panel(help, 0.016f, 0.745f, 1);
+    }
 }
 
 void Corner(const std::string& text) {

@@ -1,0 +1,1350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.16411" y="-25.9990387" z="-10.0324059" />
+   <bbMax x="21.8228378" y="26.2844868" z="10.0324059" />
+   <bsCentre x="-0.170637131" y="0.142723083" z="0" />
+   <bsRadius value="35.60553" />
+   <hdTextureDist value="60" />
+   <name>kt1_11_apt_01</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_apt_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_apt_01</name>
+     <offsetPosition x="19.1098022" y="25.175415" z="-2.04271317" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_apt_01</name>
+     <offsetPosition x="21.6288452" y="25.1470337" z="-6.19652" />
+     <offsetRotation x="-0.00861199852" y="-0.0060279984" z="-5.19999921E-05" w="0.999944746" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.1" />
+     <probability value="98" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-23.1452484" y="-18.360302" z="-16.0901" />
+   <bbMax x="23.14522" y="18.3657551" z="16.0901031" />
+   <bsCentre x="-1.52587891E-05" y="0.00272750854" z="1.90734863E-06" />
+   <bsRadius value="33.64215" />
+   <hdTextureDist value="42.5" />
+   <name>kt1_11_apt_02</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_apt_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>kt1_11_apt_02</name>
+     <offsetPosition x="-5.225891" y="6.104431" z="-5.18928528" />
+     <bottom x="-5.225891" y="6.104431" z="-10.6892853" />
+     <top x="-5.225891" y="6.104431" z="-5.18928528" />
+     <normal x="0" y="-1" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_apt_02</name>
+     <offsetPosition x="-1.01507568" y="7.4519043" z="11.1966743" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_STEAM_VENT_ROUND</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.3" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_apt_02</name>
+     <offsetPosition x="-1.01507568" y="8.846863" z="11.2537537" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_STEAM_VENT_ROUND</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.9" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_apt_02</name>
+     <offsetPosition x="22.1341553" y="-5.533203" z="-9.997345" />
+     <offsetRotation x="0" y="0" z="0.9999929" w="-0.00378699973" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefWindDisturbance">
+     <name>kt1_11_apt_02</name>
+     <offsetPosition x="16.2626343" y="-16.83545" z="-9.499435" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <disturbanceType value="0" />
+     <boneTag value="0" />
+     <size x="1" y="0" z="0" w="0" />
+     <strength value="6" />
+     <flags value="0" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.318005" y="-0.421948" z="-3.048913" />
+   <bbMax x="0.313108" y="0.421898" z="3.048913" />
+   <bsCentre x="-0.0024484992" y="-2.50041485E-05" z="0" />
+   <bsRadius value="3.094102" />
+   <hdTextureDist value="42.5" />
+   <name>kt1_11_aptladder_01</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_aptladder_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.660917" y="-8.247322" z="-2.34657" />
+   <bbMax x="2.660976" y="8.247327" z="2.346569" />
+   <bsCentre x="2.93254852E-05" y="1.90734863E-06" z="-4.76837158E-07" />
+   <bsRadius value="8.97805" />
+   <hdTextureDist value="57.77" />
+   <name>kt1_11_carwash_details_01</name>
+   <textureDictionary>kt1_11_decal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_carwash_details_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.007938" y="-0.398468" z="-1.571664" />
+   <bbMax x="2.007959" y="0.398367" z="1.571661" />
+   <bsCentre x="1.04904175E-05" y="-5.05149364E-05" z="-1.54972076E-06" />
+   <bsRadius value="2.580836" />
+   <hdTextureDist value="50" />
+   <name>kt1_11_cloth_05a</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>kt1_11_cloth_05a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.218725" y="-0.360174" z="-1.023248" />
+   <bbMax x="2.218746" y="0.33271" z="1.023245" />
+   <bsCentre x="1.04904175E-05" y="-0.0137320161" z="-1.43051147E-06" />
+   <bsRadius value="2.467761" />
+   <hdTextureDist value="50" />
+   <name>kt1_11_cloth_06a</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>kt1_11_cloth_06a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.068584" y="-0.963318" z="-3.180711" />
+   <bbMax x="7.068657" y="0.986174" z="3.014512" />
+   <bsCentre x="3.671646E-05" y="0.0114279985" z="-0.0830996" />
+   <bsRadius value="7.778864" />
+   <hdTextureDist value="50" />
+   <name>kt1_11_cloth_07a</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>kt1_11_cloth_07a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.62001" y="-2.201248" z="-0.507669" />
+   <bbMax x="0.62001" y="2.201172" z="0.413908" />
+   <bsCentre x="0" y="-3.79085541E-05" z="-0.0468804836" />
+   <bsRadius value="2.332823" />
+   <hdTextureDist value="50" />
+   <name>kt1_11_cloth_08a</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>kt1_11_cloth_08a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.832968" y="-3.085925" z="-0.438743" />
+   <bbMax x="0.833027" y="3.085934" z="0.390756" />
+   <bsCentre x="2.95043E-05" y="4.29153442E-06" z="-0.0239934921" />
+   <bsRadius value="3.223176" />
+   <hdTextureDist value="50" />
+   <name>kt1_11_cloth_09a</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>kt1_11_cloth_09a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.288872" y="-0.62001" z="-0.450533" />
+   <bbMax x="2.288868" y="0.62001" z="0.404581" />
+   <bsCentre x="-2.14576721E-06" y="0" z="-0.022976011" />
+   <bsRadius value="2.409594" />
+   <hdTextureDist value="50" />
+   <name>kt1_11_cloth_11a</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>kt1_11_cloth_11a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.830097" y="-3.140984" z="-0.34217" />
+   <bbMax x="2.830168" y="3.140938" z="0.231266" />
+   <bsCentre x="3.552437E-05" y="-2.28881836E-05" z="-0.05545199" />
+   <bsRadius value="4.237628" />
+   <hdTextureDist value="50" />
+   <name>kt1_11_cloth_12a</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>kt1_11_cloth_12a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.075107" y="-1.921333" z="-0.663417" />
+   <bbMax x="-0.073337" y="1.921337" z="0.601204" />
+   <bsCentre x="-0.074222" y="2.026558E-06" z="-0.031106472" />
+   <bsRadius value="2.022707" />
+   <hdTextureDist value="50" />
+   <name>kt1_11_cloth01</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>kt1_11_cloth01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.62001" y="-5.115108" z="-0.496775" />
+   <bbMax x="0.62001" y="5.115105" z="0.496778" />
+   <bsCentre x="0" y="-1.43051147E-06" z="1.51991844E-06" />
+   <bsRadius value="5.176438" />
+   <hdTextureDist value="50" />
+   <name>kt1_11_cloth15</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>kt1_11_cloth15</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.08744" y="-0.800346" z="-2.003516" />
+   <bbMax x="4.087477" y="0.800293" z="1.902267" />
+   <bsCentre x="1.859665E-05" y="-2.64644623E-05" z="-0.05062449" />
+   <bsRadius value="4.600175" />
+   <hdTextureDist value="50" />
+   <name>kt1_11_clothedit_003</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>kt1_11_clothedit_003</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.68771" y="-2.850641" z="-1.869532" />
+   <bbMax x="0.687668" y="2.85062" z="1.869533" />
+   <bsCentre x="-2.0980835E-05" y="-1.04904175E-05" z="4.76837158E-07" />
+   <bsRadius value="3.477666" />
+   <hdTextureDist value="50" />
+   <name>kt1_11_clothedit_004</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>kt1_11_clothedit_004</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.721372" y="-0.410088" z="-0.997706" />
+   <bbMax x="3.722165" y="0.410126" z="0.997707" />
+   <bsCentre x="0.0003964901" y="1.90138817E-05" z="5.364418E-07" />
+   <bsRadius value="3.874941" />
+   <hdTextureDist value="50" />
+   <name>kt1_11_clothedit_02</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>kt1_11_clothedit_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.31274" y="-2.722797" z="-2.333642" />
+   <bbMax x="2.28705" y="2.85173" z="2.333644" />
+   <bsCentre x="-0.0128450394" y="0.06446648" z="9.536743E-07" />
+   <bsRadius value="4.301656" />
+   <hdTextureDist value="5000" />
+   <name>kt1_11_cwash_d</name>
+   <textureDictionary>kt1_11_carwash</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_cwash_d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.161404" y="-2.724014" z="-2.333642" />
+   <bbMax x="2.161379" y="2.851608" z="2.333644" />
+   <bsCentre x="-1.23977661E-05" y="0.063797" z="9.536743E-07" />
+   <bsRadius value="4.229586" />
+   <hdTextureDist value="5000" />
+   <name>kt1_11_cwash_d_no_spinners</name>
+   <textureDictionary>kt1_11_carwash</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_cwash_d_no_spinners</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.1858864" y="-25.9165115" z="-9.688179" />
+   <bbMax x="23.0230083" y="25.9165077" z="9.688179" />
+   <bsCentre x="0.91856" y="-1.90734863E-06" z="0" />
+   <bsRadius value="35.41374" />
+   <hdTextureDist value="43.5" />
+   <name>kt1_11_decal01</name>
+   <textureDictionary>kt1_11_decal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_decal01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="55" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.1521" y="-9.624691" z="-0.010127" />
+   <bbMax x="12.1520538" y="9.624731" z="0.010124" />
+   <bsCentre x="-2.28881836E-05" y="2.002716E-05" z="-1.50036067E-06" />
+   <bsRadius value="15.50187" />
+   <hdTextureDist value="57.77" />
+   <name>kt1_11_decal010</name>
+   <textureDictionary>kt1_11_decal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_decal010</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-23.9115677" y="-22.0410919" z="-3.095042" />
+   <bbMax x="55.5728149" y="73.48302" z="3.455784" />
+   <bsCentre x="15.8306236" y="25.7209625" z="0.180371046" />
+   <bsRadius value="62.22045" />
+   <hdTextureDist value="57.77" />
+   <name>kt1_11_decal02</name>
+   <textureDictionary>kt1_11_decal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_decal02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.3305244" y="-28.1321182" z="-12.8967848" />
+   <bbMax x="20.8662357" y="0.771385" z="15.5210438" />
+   <bsCentre x="-2.2321434" y="-13.6803665" z="1.312129" />
+   <bsRadius value="30.72916" />
+   <hdTextureDist value="35" />
+   <name>kt1_11_decal03</name>
+   <textureDictionary>kt1_11_decal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_decal03</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_decal03</name>
+     <offsetPosition x="-6.85180664" y="-28.5705566" z="-4.610485" />
+     <offsetRotation x="0" y="0.7071068" z="-0.707106769" w="0" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_decal03</name>
+     <offsetPosition x="8.128845" y="-28.6401367" z="-6.187784" />
+     <offsetRotation x="0" y="0.7071068" z="-0.707106769" w="0" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_decal03</name>
+     <offsetPosition x="16.3519287" y="-27.4324951" z="-7.407606" />
+     <offsetRotation x="0" y="0.7260519" z="-0.687639952" w="0" />
+     <fxName>AMB_STEAM_VENT_ROUND</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_decal03</name>
+     <offsetPosition x="20.87262" y="-17.894043" z="-6.2220974" />
+     <offsetRotation x="-0.5" y="0.5" z="-0.5" w="0.5" />
+     <fxName>AMB_STEAM_VENT_ROUND</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.010225" y="-14.1884508" z="-12.1673126" />
+   <bbMax x="18.3418579" y="21.5893555" z="12.4701061" />
+   <bsCentre x="7.66581631" y="3.70045185" z="0.151396751" />
+   <bsRadius value="24.20209" />
+   <hdTextureDist value="30" />
+   <name>kt1_11_decal04</name>
+   <textureDictionary>kt1_11_decal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_decal04</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_decal04</name>
+     <offsetPosition x="18.1921387" y="-1.49847412" z="-6.10438347" />
+     <offsetRotation x="-0.5" y="0.5" z="-0.5" w="0.5" />
+     <fxName>AMB_STEAM_VENT_RND_HVY</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_decal04</name>
+     <offsetPosition x="18.06604" y="4.704529" z="-6.19683075" />
+     <offsetRotation x="-0.5" y="0.5" z="-0.5" w="0.5" />
+     <fxName>AMB_STEAM_VENT_ROUND</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.2976952" y="-6.977505" z="-12.7032166" />
+   <bbMax x="20.71001" y="28.8688736" z="7.614667" />
+   <bsCentre x="-0.293842316" y="10.9456844" z="-2.54427528" />
+   <bsRadius value="29.42119" />
+   <hdTextureDist value="35" />
+   <name>kt1_11_decal05</name>
+   <textureDictionary>kt1_11_decal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_decal05</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_decal05</name>
+     <offsetPosition x="-8.947266" y="21.75415" z="-4.81134033" />
+     <offsetRotation x="0.7071068" y="0" z="0" w="-0.707106769" />
+     <fxName>AMB_STEAM_VENT_ROUND</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_decal05</name>
+     <offsetPosition x="-10.189209" y="21.760437" z="-5.431717" />
+     <offsetRotation x="0.7071068" y="0" z="0" w="-0.707106769" />
+     <fxName>AMB_STEAM_VENT_ROUND</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_decal05</name>
+     <offsetPosition x="5.16363525" y="21.8065186" z="-5.290447" />
+     <offsetRotation x="0.7071068" y="0" z="0" w="-0.707106769" />
+     <fxName>AMB_STEAM_VENT_ROUND</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_decal05</name>
+     <offsetPosition x="9.597534" y="23.19519" z="-0.3038597" />
+     <offsetRotation x="-0.5" y="0.5" z="-0.5" w="0.5" />
+     <fxName>AMB_STEAM_VENT_ROUND</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_decal05</name>
+     <offsetPosition x="16.68042" y="28.440918" z="-1.88313866" />
+     <offsetRotation x="0" y="0.7071068" z="-0.707106769" w="0" />
+     <fxName>AMB_STEAM_VENT_ROUND</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefWindDisturbance">
+     <name>kt1_11_decal05</name>
+     <offsetPosition x="-8.938965" y="21.4660645" z="-4.81133652" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <disturbanceType value="0" />
+     <boneTag value="0" />
+     <size x="1" y="0" z="0" w="0" />
+     <strength value="6" />
+     <flags value="0" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.6968384" y="-21.5186081" z="-12.5998306" />
+   <bbMax x="17.7964764" y="20.89404" z="12.7001238" />
+   <bsCentre x="-0.950180054" y="-0.31228447" z="0.0501461029" />
+   <bsRadius value="31.0027" />
+   <hdTextureDist value="30" />
+   <name>kt1_11_decal06</name>
+   <textureDictionary>kt1_11_decal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_decal06</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_decal06</name>
+     <offsetPosition x="-6.50616455" y="-1.48297119" z="-7.364731" />
+     <offsetRotation x="0" y="0.7071068" z="-0.707106769" w="0" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_decal06</name>
+     <offsetPosition x="-12.3776245" y="-27.760376" z="-2.622139" />
+     <offsetRotation x="-0.5" y="-0.5" z="0.5" w="0.5" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_decal06</name>
+     <offsetPosition x="-20.2913818" y="-62.53607" z="-12.9982719" />
+     <offsetRotation x="-0.5" y="-0.5" z="0.5" w="0.5" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_decal06</name>
+     <offsetPosition x="-42.7568359" y="5.24707031" z="-8.488895" />
+     <offsetRotation x="-0.5" y="-0.5" z="0.5" w="0.5" />
+     <fxName>AMB_STEAM_VENT_ROUND</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_decal06</name>
+     <offsetPosition x="-42.5810547" y="-2.40429688" z="-9.202858" />
+     <offsetRotation x="-0.5" y="-0.5" z="0.5" w="0.5" />
+     <fxName>AMB_STEAM_VENT_ROUND</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="55" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.288132" y="-8.31411" z="-0.014999" />
+   <bbMax x="7.288095" y="8.314068" z="0.015001" />
+   <bsCentre x="-1.859665E-05" y="-2.0980835E-05" z="1.00024045E-06" />
+   <bsRadius value="11.05626" />
+   <hdTextureDist value="57.77" />
+   <name>kt1_11_decal15</name>
+   <textureDictionary>kt1_11_decal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_decal15</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.104851" y="-3.393913" z="-0.117702" />
+   <bbMax x="6.104866" y="3.393858" z="0.117702" />
+   <bsCentre x="7.62939453E-06" y="-2.74181366E-05" z="0" />
+   <bsRadius value="6.985815" />
+   <hdTextureDist value="57.77" />
+   <name>kt1_11_decal16</name>
+   <textureDictionary>kt1_11_decal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_decal16</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="125" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-20.78373" y="-38.6615829" z="-10.4291992" />
+   <bbMax x="22.1640625" y="25.0526848" z="6.206289" />
+   <bsCentre x="0.6901665" y="-6.804449" z="-2.111455" />
+   <bsRadius value="39.30891" />
+   <hdTextureDist value="55" />
+   <name>kt1_11_detail_01</name>
+   <textureDictionary>kt1_11_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_detail_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>kt1_11_detail_01</name>
+     <offsetPosition x="21.9891357" y="-14.5264282" z="0.867466" />
+     <bottom x="21.9891357" y="-14.5264282" z="-5.382534" />
+     <top x="21.9891357" y="-14.5264282" z="0.867466" />
+     <normal x="1" y="1.1920929E-07" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="64" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.3227" y="-35.2737427" z="-10.5227356" />
+   <bbMax x="14.4148312" y="35.061512" z="6.903122" />
+   <bsCentre x="-3.95393372" y="-0.106117249" z="-1.80980682" />
+   <bsRadius value="40.62128" />
+   <hdTextureDist value="45.07" />
+   <name>kt1_11_detail_02</name>
+   <textureDictionary>kt1_11_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_detail_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="77" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.190742" y="-39.43384" z="-10.1433582" />
+   <bbMax x="24.08709" y="24.125164" z="7.363394" />
+   <bsCentre x="9.44817352" y="-7.654339" z="-1.38998222" />
+   <bsRadius value="36.06739" />
+   <hdTextureDist value="55" />
+   <name>kt1_11_detail_fizz</name>
+   <textureDictionary>kt1_11_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_detail_fizz</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.017473" y="-26.912117" z="-12.8119373" />
+   <bbMax x="11.7679863" y="6.238941" z="-5.513469" />
+   <bsCentre x="1.37525654" y="-10.3365879" z="-9.16270351" />
+   <bsRadius value="19.90161" />
+   <hdTextureDist value="37.5" />
+   <name>kt1_11_emm01_a</name>
+   <textureDictionary>kt1_11_ground</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_emm01_a</assetName>
+   <extensions />
+   <timeFlags value="32505983" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="65" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.5483818" y="-9.604549" z="-1.936377" />
+   <bbMax x="19.5412884" y="9.604519" z="1.922766" />
+   <bsCentre x="-0.00354766846" y="-1.52587891E-05" z="-0.006805539" />
+   <bsRadius value="21.86255" />
+   <hdTextureDist value="37.5" />
+   <name>kt1_11_fence_c_01</name>
+   <textureDictionary>kt1_11_ground</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_fence_c_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.780224" y="-0.096055" z="-1.816922" />
+   <bbMax x="8.031675" y="1.702155" z="0.985831" />
+   <bsCentre x="2.12572551" y="0.803050041" z="-0.415545464" />
+   <bsRadius value="6.136162" />
+   <hdTextureDist value="37.5" />
+   <name>kt1_11_fencenew_01</name>
+   <textureDictionary>kt1_11_ground</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_fencenew_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.206935" y="-0.214518" z="-0.625979" />
+   <bbMax x="0.204747" y="0.180176" z="0.62264" />
+   <bsCentre x="-0.00109399855" y="-0.0171709955" z="-0.0016694665" />
+   <bsRadius value="0.6863518" />
+   <hdTextureDist value="10" />
+   <name>kt1_11_flyers</name>
+   <textureDictionary>kt1_11_flyers</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_flyers</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="72" />
+   <flags value="512" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.64457" y="-22.18487" z="-6.744357" />
+   <bbMax x="22.7803783" y="20.90802" z="5.845422" />
+   <bsCentre x="-0.9320946" y="-0.6384258" z="-0.449467659" />
+   <bsRadius value="32.65205" />
+   <hdTextureDist value="45" />
+   <name>kt1_11_gas</name>
+   <textureDictionary>kt1_11_gas</textureDictionary>
+   <clipDictionary>kt1_11</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_gas</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_gas</name>
+     <offsetPosition x="21.0708" y="-13.5437622" z="-1.63768387" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_gas</name>
+     <offsetPosition x="17.7637329" y="1.147522" z="-1.498394" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_gas</name>
+     <offsetPosition x="26.27826" y="-7.37255859" z="2.102623" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_gas</name>
+     <offsetPosition x="5.392212" y="-13.4957886" z="-0.737005234" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_gas</name>
+     <offsetPosition x="-6.18487549" y="-13.4957886" z="-0.737005234" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_gas</name>
+     <offsetPosition x="-14.7142944" y="-13.4957886" z="-0.737005234" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="72" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.15048" y="-21.241539" z="-0.852721" />
+   <bbMax x="21.0899181" y="21.2415581" z="0.852721" />
+   <bsCentre x="-0.0302810669" y="9.536743E-06" z="0" />
+   <bsRadius value="29.96654" />
+   <hdTextureDist value="36" />
+   <name>kt1_11_gasgnd</name>
+   <textureDictionary>kt1_11_gas</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_gasgnd</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.605484" y="-21.1619835" z="-0.366818" />
+   <bbMax x="11.605484" y="21.161911" z="0.366817" />
+   <bsCentre x="0" y="-3.6239624E-05" z="-5.066395E-07" />
+   <bsRadius value="24.13814" />
+   <hdTextureDist value="36" />
+   <name>kt1_11_grassfur_01</name>
+   <textureDictionary>hash_45E4EC62</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_grassfur_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="83" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.939777" y="-33.2260437" z="-2.067299" />
+   <bbMax x="37.7211342" y="18.0584812" z="2.000341" />
+   <bsCentre x="18.3906784" y="-7.583782" z="-0.0334789753" />
+   <bsRadius value="32.17652" />
+   <hdTextureDist value="41.5" />
+   <name>kt1_11_ground_01</name>
+   <textureDictionary>kt1_11_ground</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_ground_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_ground_01</name>
+     <offsetPosition x="14.6843262" y="-8.543152" z="1.62095833" />
+     <offsetRotation x="-0.0197300073" y="0" z="0" w="0.999805331" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.1" />
+     <probability value="98" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_ground_01</name>
+     <offsetPosition x="67.573" y="16.8788452" z="2.90871239" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.1" />
+     <probability value="98" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-20.86829" y="-24.6335354" z="-3.871873" />
+   <bbMax x="20.9027023" y="24.6335735" z="4.127516" />
+   <bsCentre x="0.017206192" y="1.90734863E-05" z="0.127821445" />
+   <bsRadius value="32.54249" />
+   <hdTextureDist value="37.5" />
+   <name>kt1_11_ground_03</name>
+   <textureDictionary>kt1_11_ground</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_ground_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefWindDisturbance">
+     <name>kt1_11_ground_03</name>
+     <offsetPosition x="-9.7578125" y="24.6414185" z="3.92821121" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <disturbanceType value="0" />
+     <boneTag value="0" />
+     <size x="1" y="0" z="0" w="0" />
+     <strength value="5" />
+     <flags value="0" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="63" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.2772369" y="-11.494586" z="-0.163978" />
+   <bbMax x="18.3273983" y="11.32576" z="0.163976" />
+   <bsCentre x="0.0250816345" y="-0.0844125748" z="-9.983778E-07" />
+   <bsRadius value="21.56835" />
+   <hdTextureDist value="31.5" />
+   <name>kt1_11_ground_04</name>
+   <textureDictionary>kt1_11_ground</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_ground_04</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_ground_04</name>
+     <offsetPosition x="-2.51281738" y="4.53924561" z="0.4028721" />
+     <offsetRotation x="0" y="0" z="0.710076034" w="0.704125047" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.1" />
+     <probability value="98" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-20.9791565" y="-25.8465385" z="-5.886511" />
+   <bbMax x="13.6847229" y="25.2472878" z="3.296644" />
+   <bsCentre x="-3.6472168" y="-0.2996254" z="-1.29493332" />
+   <bsRadius value="31.21095" />
+   <hdTextureDist value="100" />
+   <name>kt1_11_kt1_emissive_kt1_11a</name>
+   <textureDictionary>hash_A4E591A6</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_kt1_emissive_kt1_11a</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="85" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.2172546" y="-16.6840057" z="-11.7278051" />
+   <bbMax x="20.5911579" y="17.8380432" z="8.461248" />
+   <bsCentre x="2.68695068" y="0.577018738" z="-1.63327885" />
+   <bsRadius value="26.84032" />
+   <hdTextureDist value="42.5" />
+   <name>kt1_11_kt1_emissive_kt1_11b</name>
+   <textureDictionary>hash_A4E591A6</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_kt1_emissive_kt1_11b</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="90" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.5895844" y="-27.11777" z="-5.879029" />
+   <bbMax x="17.9491425" y="28.15481" z="8.109994" />
+   <bsCentre x="-0.320220947" y="0.518520355" z="1.11548281" />
+   <bsRadius value="33.85938" />
+   <hdTextureDist value="45" />
+   <name>kt1_11_kt1_emissive_kt1_11c</name>
+   <textureDictionary>hash_A4E591A6</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_kt1_emissive_kt1_11c</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="0.676586" y="-7.084845" z="-5.893708" />
+   <bbMax x="16.9175358" y="25.1194649" z="0.377252" />
+   <bsCentre x="8.797061" y="9.017311" z="-2.758228" />
+   <bsRadius value="18.30445" />
+   <hdTextureDist value="45" />
+   <name>kt1_11_night01</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_night01</assetName>
+   <extensions />
+   <timeFlags value="32505983" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="85" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.712451" y="-11.5375032" z="-15.1221209" />
+   <bbMax x="22.5162315" y="16.693758" z="-5.361352" />
+   <bsCentre x="8.901891" y="2.57812786" z="-10.2417364" />
+   <bsRadius value="20.20939" />
+   <hdTextureDist value="45" />
+   <name>kt1_11_night01b</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_night01b</assetName>
+   <extensions />
+   <timeFlags value="32505983" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.9824524" y="-29.51059" z="-13.78841" />
+   <bbMax x="19.9823856" y="29.523962" z="13.788414" />
+   <bsCentre x="-3.43322754E-05" y="0.00668716431" z="1.90734863E-06" />
+   <bsRadius value="38.21894" />
+   <hdTextureDist value="47" />
+   <name>kt1_11_shop</name>
+   <textureDictionary>kt1_11_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_11_shop</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>kt1_11_shop</name>
+     <offsetPosition x="-2.84521484" y="22.1695557" z="5.67694855" />
+     <bottom x="-2.84521484" y="22.1695557" z="-8.823051" />
+     <top x="-2.84521484" y="22.1695557" z="5.67694855" />
+     <normal x="0" y="1" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_shop</name>
+     <offsetPosition x="-6.39837646" y="12.2901611" z="7.60347" />
+     <offsetRotation x="0.7071068" y="0" z="0" w="-0.707106769" />
+     <fxName>AMB_VENT_HAZE_SM</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.7" />
+     <probability value="97" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_shop</name>
+     <offsetPosition x="5.06781" y="-28.50586" z="-7.56876" />
+     <offsetRotation x="0" y="0" z="0.71901536" w="0.69499433" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_shop</name>
+     <offsetPosition x="-2.25067139" y="-28.39032" z="-7.96710968" />
+     <offsetRotation x="0" y="0" z="-0.69499445" w="0.719015241" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_shop</name>
+     <offsetPosition x="-10.14801" y="-28.39032" z="-6.68054962" />
+     <offsetRotation x="0" y="0" z="-0.69499445" w="0.719015241" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_shop</name>
+     <offsetPosition x="13.85376" y="-28.4307861" z="-9.251286" />
+     <offsetRotation x="0" y="0" z="0.999935448" w="-0.011366006" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_11_shop</name>
+     <offsetPosition x="9.561829" y="-28.4182739" z="-9.251286" />
+     <offsetRotation x="0" y="0" z="0.999935448" w="-0.011366006" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>koreatown_metadata_005_strm</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

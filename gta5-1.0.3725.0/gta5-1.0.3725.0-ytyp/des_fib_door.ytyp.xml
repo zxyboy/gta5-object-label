@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537133088" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.169706" y="-4.357662" z="0.036412" />
+   <bbMax x="2.604774" y="4.189198" z="3.663399" />
+   <bsCentre x="0.217533827" y="-0.08423233" z="1.84990549" />
+   <bsRadius value="5.220141" />
+   <hdTextureDist value="5" />
+   <name>des_door_end</name>
+   <textureDictionary>v_des_door_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_fib_door</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_door_end</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.760303" y="-3.684776" z="-0.023614" />
+   <bbMax x="2.040193" y="2.618462" z="3.663399" />
+   <bsCentre x="-0.36005497" y="-0.5331571" z="1.81989241" />
+   <bsRadius value="4.369486" />
+   <hdTextureDist value="5" />
+   <name>des_door_root</name>
+   <textureDictionary>v_des_door_txd</textureDictionary>
+   <clipDictionary>des_fib_door</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_door_root</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_door_root</name>
+     <offsetPosition x="2.540197" y="0.060344696" z="1.205856" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>ray_fbi5a_door_exp</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.974526" y="-3.684813" z="0.063165" />
+   <bbMax x="2.039869" y="2.618471" z="3.663057" />
+   <bsCentre x="0.03267157" y="-0.5331712" z="1.863111" />
+   <bsRadius value="4.147469" />
+   <hdTextureDist value="5" />
+   <name>des_door_start</name>
+   <textureDictionary>v_des_door_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_fib_door</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_door_start</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_fib_door</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_fib_door</Name>
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.760303" y="-4.357662" z="-0.023614" />
+   <bbMax x="2.604774" y="4.189198" z="3.663399" />
+   <bsCentre x="-0.07776451" y="-0.08423233" z="1.81989241" />
+   <bsRadius value="5.371846" />
+   <StartModel>DES_Door_START</StartModel>
+   <EndModel>DES_Door_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName>des_fib_door</PtFxAssetName>
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_fib_door</AnimDict>
+     <AnimName>DES_Door_ROOT</AnimName>
+     <AnimatedModel>DES_Door_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="2.540197" y="0.0603447" z="1.205856" />
+       <fxOffsetRot x="0" y="0" z="1" w="0" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_door_exp</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="0.282" y="0.282" z="0.282" />
+      </Item>
+     </effectsData>
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

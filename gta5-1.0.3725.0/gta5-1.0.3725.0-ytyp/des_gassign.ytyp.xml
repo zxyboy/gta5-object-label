@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.9916248" y="-1.893433" z="-1.404572" />
+   <bbMax x="1.610639" y="10.0546885" z="11.5941086" />
+   <bsCentre x="-4.690493" y="4.08062744" z="5.094768" />
+   <bsRadius value="10.84597" />
+   <hdTextureDist value="5" />
+   <name>des_gassign_root</name>
+   <textureDictionary>hash_8F19E157</textureDictionary>
+   <clipDictionary>des_gassign</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_gassign</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>DES_gassign</Name>
+   <lodDist value="-1" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.9916248" y="-1.893433" z="-1.404572" />
+   <bbMax x="1.610639" y="10.0546885" z="11.5941086" />
+   <bsCentre x="-4.690493" y="4.08062744" z="5.094768" />
+   <bsRadius value="10.84597" />
+   <StartModel></StartModel>
+   <EndModel></EndModel>
+   <StartImapFile>hash_135FCC1C</StartImapFile>
+   <EndImapFile>hash_C74733E4</EndImapFile>
+   <PtFxAssetName />
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_gassign</AnimDict>
+     <AnimName>DES_gassign_ROOT</AnimName>
+     <AnimatedModel>DES_gassign_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

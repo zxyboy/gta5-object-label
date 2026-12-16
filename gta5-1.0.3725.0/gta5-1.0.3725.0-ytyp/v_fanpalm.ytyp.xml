@@ -1,0 +1,780 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="536936448" />
+   <specialAttribute value="31" />
+   <bbMin x="-3.404873" y="-3.562661" z="-0.30557" />
+   <bbMax x="4.029702" y="3.480079" z="14.43984" />
+   <bsCentre x="0.312414646" y="-0.041291" z="7.067135" />
+   <bsRadius value="8.97636" />
+   <hdTextureDist value="15" />
+   <name>prop_fan_palm_01a</name>
+   <textureDictionary>hash_01197FA8</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_fan_palm_01a</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_fan_palm_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_fan_palm_01a</name>
+     <offsetPosition x="0.06304932" y="-0.243741989" z="10.6109076" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_palm</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="40" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_fan_palm_01a</name>
+     <offsetPosition x="0" y="0" z="10.5031748" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_palm</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="60" />
+     <flags value="1" />
+     <color value="0xFF828568" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_fan_palm_01a</name>
+     <offsetPosition x="-1.01672363" y="0" z="6.39343262" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_gen_tree_dust</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="536936448" />
+   <specialAttribute value="31" />
+   <bbMin x="-2.173225" y="-2.531414" z="0.014869" />
+   <bbMax x="2.48898387" y="2.12422" z="6.920206" />
+   <bsCentre x="0.157879353" y="-0.203597069" z="3.4675374" />
+   <bsRadius value="4.77218" />
+   <hdTextureDist value="15" />
+   <name>prop_palm_fan_02_a</name>
+   <textureDictionary>prop_veg_palmfan_1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_palm_fan_02_a</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_palm_fan_02_a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_02_a</name>
+     <offsetPosition x="0.00494384766" y="0" z="4.369629" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_palm</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="60" />
+     <flags value="1" />
+     <color value="0xFF31280D" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="536936448" />
+   <specialAttribute value="31" />
+   <bbMin x="-3.106895" y="-2.750787" z="-0.000894" />
+   <bbMax x="3.174712" y="3.163493" z="13.4611244" />
+   <bsCentre x="0.0339083672" y="0.206352949" z="6.730115" />
+   <bsRadius value="7.994736" />
+   <hdTextureDist value="15" />
+   <name>prop_palm_fan_02_b</name>
+   <textureDictionary>prop_veg_palmfan_1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_palm_fan_02_b</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_palm_fan_02_b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_02_b</name>
+     <offsetPosition x="0" y="0" z="10.6390381" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_palm</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="60" />
+     <flags value="1" />
+     <color value="0xFF8E9575" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_02_b</name>
+     <offsetPosition x="-0.08081055" y="0.07931697" z="8.21658" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_s</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.3" />
+     <probability value="40" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_02_b</name>
+     <offsetPosition x="-1.03271484" y="0" z="7.357787" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_gen_tree_dust</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="536936448" />
+   <specialAttribute value="31" />
+   <bbMin x="-2.205118" y="-2.317951" z="-0.019013" />
+   <bbMax x="2.494971" y="2.344966" z="10.9667606" />
+   <bsCentre x="0.144926548" y="0.0135076046" z="5.473874" />
+   <bsRadius value="6.413284" />
+   <hdTextureDist value="20" />
+   <name>prop_palm_fan_03_a</name>
+   <textureDictionary>prop_veg_palmfan_3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_palm_fan_03_a</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_palm_fan_03_a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_a</name>
+     <offsetPosition x="-0.108764648" y="-0.345932" z="7.764432" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_s</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.3" />
+     <probability value="40" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_a</name>
+     <offsetPosition x="0.9585571" y="0" z="5.424988" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_gen_tree_dust</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_a</name>
+     <offsetPosition x="0" y="0" z="6.495117" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_palm_leaves</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="60" />
+     <flags value="1" />
+     <color value="0xFF869676" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="536936448" />
+   <specialAttribute value="31" />
+   <bbMin x="-2.226981" y="-2.227451" z="0.00885" />
+   <bbMax x="2.472267" y="2.556796" z="13.7769175" />
+   <bsCentre x="0.122642994" y="0.164672613" z="6.892884" />
+   <bsRadius value="7.657213" />
+   <hdTextureDist value="25" />
+   <name>prop_palm_fan_03_b</name>
+   <textureDictionary>prop_veg_palmfan_3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_palm_fan_03_b</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_palm_fan_03_b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_b</name>
+     <offsetPosition x="0" y="0" z="11.3227549" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_palm</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="60" />
+     <flags value="1" />
+     <color value="0xFF57744B" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_b</name>
+     <offsetPosition x="-0.03503418" y="-0.196131021" z="10.4068909" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_s</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.3" />
+     <probability value="40" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_b</name>
+     <offsetPosition x="0.673584" y="0" z="8.512818" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_gen_tree_dust</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="280" />
+   <flags value="536936448" />
+   <specialAttribute value="31" />
+   <bbMin x="-3.395053" y="-3.019298" z="-0.03753" />
+   <bbMax x="3.266201" y="3.290841" z="21.4395123" />
+   <bsCentre x="-0.0644259453" y="0.135771513" z="10.7009916" />
+   <bsRadius value="11.67747" />
+   <hdTextureDist value="15" />
+   <name>prop_palm_fan_03_c</name>
+   <textureDictionary>prop_veg_palmfan_3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_palm_fan_03_c</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_palm_fan_03_c</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_c</name>
+     <offsetPosition x="0.2581482" y="0.482381821" z="16.2743359" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_palm</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="40" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_c</name>
+     <offsetPosition x="1.30883789" y="-9.536743E-07" z="11.6481934" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_gen_tree_dust</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_c</name>
+     <offsetPosition x="0" y="0" z="12.5853271" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_palm_leaves</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="60" />
+     <flags value="1" />
+     <color value="0xFF887C5E" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="280" />
+   <flags value="536936448" />
+   <specialAttribute value="31" />
+   <bbMin x="-3.395051" y="-3.019296" z="-0.03753" />
+   <bbMax x="3.266199" y="3.290839" z="21.4394951" />
+   <bsCentre x="-0.0644259453" y="0.135771513" z="10.700983" />
+   <bsRadius value="11.67746" />
+   <hdTextureDist value="15" />
+   <name>prop_palm_fan_03_c_graff</name>
+   <textureDictionary>prop_veg_palmfan_3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_palm_fan_03_c</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_palm_fan_03_c_graff</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_c_graff</name>
+     <offsetPosition x="-0.8088074" y="-0.029510498" z="17.68001" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_palm</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="60" />
+     <flags value="1" />
+     <color value="0xFF887C5E" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_c_graff</name>
+     <offsetPosition x="-0.5506897" y="0.452880859" z="14.2753906" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_s</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="40" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_c_graff</name>
+     <offsetPosition x="0.5000305" y="-0.029510498" z="11.6497364" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_gen_tree_dust</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="536936448" />
+   <specialAttribute value="31" />
+   <bbMin x="-2.969109" y="-2.795457" z="-0.008758" />
+   <bbMax x="3.195377" y="3.180838" z="26.9368" />
+   <bsCentre x="0.113133907" y="0.192690611" z="13.4640217" />
+   <bsRadius value="14.14019" />
+   <hdTextureDist value="15" />
+   <name>prop_palm_fan_03_d</name>
+   <textureDictionary>prop_veg_palmfan_3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_palm_fan_03_d</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_palm_fan_03_d</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_d</name>
+     <offsetPosition x="-0.0500793457" y="-0.09037018" z="20.1938457" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_palm</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="40" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_d</name>
+     <offsetPosition x="0.520721436" y="0" z="15.2249756" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_gen_tree_dust</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_d</name>
+     <offsetPosition x="0" y="0" z="19.0240459" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_palm_leaves</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="60" />
+     <flags value="1" />
+     <color value="0xFF686545" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="280" />
+   <flags value="536936448" />
+   <specialAttribute value="31" />
+   <bbMin x="-2.96911" y="-2.795459" z="-0.008758" />
+   <bbMax x="3.195379" y="3.18084" z="26.93682" />
+   <bsCentre x="0.113134384" y="0.192690611" z="13.4640312" />
+   <bsRadius value="14.1402" />
+   <hdTextureDist value="15" />
+   <name>prop_palm_fan_03_d_graff</name>
+   <textureDictionary>prop_veg_palmfan_3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_palm_fan_03_d</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_palm_fan_03_d_graff</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_d_graff</name>
+     <offsetPosition x="-0.255462646" y="-0.1656723" z="20.95398" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_palm</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="60" />
+     <flags value="1" />
+     <color value="0xFF686545" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_03_d_graff</name>
+     <offsetPosition x="0.2652588" y="-0.1656723" z="15.2249765" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_gen_tree_dust</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="536936448" />
+   <specialAttribute value="31" />
+   <bbMin x="-1.809134" y="-1.942072" z="-0.017845" />
+   <bbMax x="2.15921" y="1.994778" z="9.036736" />
+   <bsCentre x="0.17503798" y="0.0263530016" z="4.509445" />
+   <bsRadius value="5.320526" />
+   <hdTextureDist value="15" />
+   <name>prop_palm_fan_04_a</name>
+   <textureDictionary>prop_veg_palmfan_2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_palm_fan_04_a</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_palm_fan_04_a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_04_a</name>
+     <offsetPosition x="0.0599365234" y="0.110075" z="5.281438" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_palm</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.3" />
+     <probability value="40" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_04_a</name>
+     <offsetPosition x="0.110076904" y="0.146118164" z="5.18615675" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_gen_tree_dust</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="536936448" />
+   <specialAttribute value="31" />
+   <bbMin x="-2.648195" y="-2.933068" z="-0.033608" />
+   <bbMax x="2.960474" y="2.935381" z="12.1836567" />
+   <bsCentre x="0.156139612" y="0.00115656853" z="6.0750246" />
+   <bsRadius value="7.334123" />
+   <hdTextureDist value="15" />
+   <name>prop_palm_fan_04_b</name>
+   <textureDictionary>prop_veg_palmfan_2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_palm_fan_04_b</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_palm_fan_04_b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_04_b</name>
+     <offsetPosition x="0.158935547" y="0" z="8.234925" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_palm</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="40" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_04_b</name>
+     <offsetPosition x="-0.9177246" y="0" z="5.409302" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_gen_tree_dust</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_04_b</name>
+     <offsetPosition x="0" y="0" z="8.34118748" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_palm_leaves</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="60" />
+     <flags value="1" />
+     <color value="0xFF87AF80" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="536936448" />
+   <specialAttribute value="31" />
+   <bbMin x="-2.705025" y="-2.738357" z="-0.022916" />
+   <bbMax x="3.022804" y="2.972844" z="19.4850311" />
+   <bsCentre x="0.158889532" y="0.11724329" z="9.731058" />
+   <bsRadius value="10.55919" />
+   <hdTextureDist value="15" />
+   <name>prop_palm_fan_04_c</name>
+   <textureDictionary>prop_veg_palmfan_2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_palm_fan_04_c</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_palm_fan_04_c</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_04_c</name>
+     <offsetPosition x="0" y="0" z="14.2733154" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_palm</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="40" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_04_c</name>
+     <offsetPosition x="0.311340332" y="0" z="7.647217" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_gen_tree_dust</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_04_c</name>
+     <offsetPosition x="0" y="0" z="14.3088369" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_palm_leaves</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="0.6" />
+     <probability value="60" />
+     <flags value="1" />
+     <color value="0xFF7A7148" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="536936448" />
+   <specialAttribute value="31" />
+   <bbMin x="-2.981409" y="-2.673759" z="-0.067768" />
+   <bbMax x="3.226967" y="3.302541" z="25.0676174" />
+   <bsCentre x="0.122778893" y="0.314391136" z="12.4999247" />
+   <bsRadius value="13.28578" />
+   <hdTextureDist value="15" />
+   <name>prop_palm_fan_04_d</name>
+   <textureDictionary>prop_veg_palmfan_2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_palm_fan_04_d</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_palm_fan_04_d</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_04_d</name>
+     <offsetPosition x="0" y="0" z="19.2678223" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_palm</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.6" />
+     <probability value="40" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_04_d</name>
+     <offsetPosition x="-0.265686035" y="3.81469727E-06" z="11.0352783" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_gen_tree_dust</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_fan_04_d</name>
+     <offsetPosition x="0" y="0" z="16.3406372" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_palm_leaves</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="60" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="536936448" />
+   <specialAttribute value="31" />
+   <bbMin x="-5.842745" y="-3.508674" z="-0.460888" />
+   <bbMax x="1.662044" y="3.917072" z="47.6110153" />
+   <bsCentre x="-2.09035039" y="0.204199076" z="23.5750637" />
+   <bsRadius value="24.6088" />
+   <hdTextureDist value="15" />
+   <name>prop_palm_huge_01a</name>
+   <textureDictionary>prop_veg_palmfan_1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_palm_huge_01a</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_palm_huge_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_huge_01a</name>
+     <offsetPosition x="-1.91461182" y="0.05340624" z="41.0582123" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_palm</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="40" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_huge_01a</name>
+     <offsetPosition x="-1.89666748" y="0.216248035" z="41.7519073" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_palm_leaves</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="60" />
+     <flags value="1" />
+     <color value="0xFF9BAA8A" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="536936448" />
+   <specialAttribute value="31" />
+   <bbMin x="-1.692235" y="-3.710522" z="0.000963" />
+   <bbMax x="5.090714" y="3.000958" z="54.5697556" />
+   <bsCentre x="1.69923949" y="-0.354781866" z="27.28536" />
+   <bsRadius value="27.6984" />
+   <hdTextureDist value="15" />
+   <name>prop_palm_huge_01b</name>
+   <textureDictionary>prop_veg_palmfan_1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_palm_huge_01b</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_palm_huge_01b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_huge_01b</name>
+     <offsetPosition x="1.58081055" y="0" z="48.61322" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_palm</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="40" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_palm_huge_01b</name>
+     <offsetPosition x="1.354248" y="0" z="47.0923462" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_palm_leaves</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFA6C7A3" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="536936448" />
+   <specialAttribute value="31" />
+   <bbMin x="-1.051508" y="-1.043819" z="0.234734" />
+   <bbMax x="1.051496" y="1.043819" z="20.8776779" />
+   <bsCentre x="-5.96046448E-06" y="0" z="10.5562057" />
+   <bsRadius value="10.42727" />
+   <hdTextureDist value="15" />
+   <name>sd_palm10_low_uv</name>
+   <textureDictionary>prop_veg_palmfan_2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sd_palm10_low_uv</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>v_fanpalm</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

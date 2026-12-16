@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.180588" y="-0.223651" z="0.001994" />
+   <bbMax x="0.17759" y="0.104647" z="0.25584" />
+   <bsCentre x="-0.00149899721" y="-0.0595020056" z="0.128917" />
+   <bsRadius value="0.2740934" />
+   <hdTextureDist value="5" />
+   <name>as_prop_as_laptop_01a</name>
+   <textureDictionary>hash_2286EFE9</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_as_accs</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>as_prop_as_laptop_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.161037" y="-0.070482" z="-0.138411" />
+   <bbMax x="0.161037" y="0.070482" z="0.123844" />
+   <bsCentre x="0" y="0" z="-0.007283494" />
+   <bsRadius value="0.2193058" />
+   <hdTextureDist value="5" />
+   <name>as_prop_as_speakerdock</name>
+   <textureDictionary>hash_367B53ED</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_as_accs</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>as_prop_as_speakerdock</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>hash_26A05784</name>
+     <offsetPosition x="0.007023" y="0.000684" z="-0.071161" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <effectHash value="1133430269" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>as_prop_as_accs</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

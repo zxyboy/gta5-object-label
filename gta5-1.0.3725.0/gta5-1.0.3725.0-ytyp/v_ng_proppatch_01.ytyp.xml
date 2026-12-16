@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.965958" y="-2.934914" z="-1.414091" />
+   <bbMax x="2.966945" y="2.566448" z="1.409047" />
+   <bsCentre x="0.000493526459" y="-0.184233189" z="-0.00252199173" />
+   <bsRadius value="4.284695" />
+   <hdTextureDist value="5" />
+   <name>prop_bush_lrg_01e_cr2</name>
+   <textureDictionary>prop_bush_lrg_01e_cr2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_ng_proppatch_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_bush_lrg_01e_cr2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.410438" y="-1.338373" z="-0.595547" />
+   <bbMax x="1.673633" y="1.311081" z="1.860605" />
+   <bsCentre x="0.131597519" y="-0.0136458874" z="0.632528961" />
+   <bsRadius value="2.375067" />
+   <hdTextureDist value="5" />
+   <name>prop_bush_med_03_cr2</name>
+   <textureDictionary>prop_bush_med_03_cr2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_ng_proppatch_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_bush_med_03_cr2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="549847040" />
+   <specialAttribute value="0" />
+   <bbMin x="-2" y="-2" z="-0.13" />
+   <bbMax x="2" y="2" z="2" />
+   <bsCentre x="0" y="0" z="0.935000062" />
+   <bsRadius value="3.022288" />
+   <hdTextureDist value="5" />
+   <name>prop_pot_plant_03b_cr2</name>
+   <textureDictionary>prop_pot_plant_03b_cr2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_pot_plant_03b_cr2</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_pot_plant_03b_cr2</name>
+     <offsetPosition x="0" y="0" z="0.729069" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_plant_leaves</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="350" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.414078" y="-2.823909" z="-0.003063" />
+   <bbMax x="8.415653" y="2.852001" z="9.168112" />
+   <bsCentre x="0.000787735" y="0.0140459538" z="4.5825243" />
+   <bsRadius value="9.994576" />
+   <hdTextureDist value="5" />
+   <name>prop_start_gate_01b</name>
+   <textureDictionary>prop_start_gate_01b</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_start_gate_01b</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_start_gate_01b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="537067552" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.059901" y="-8.304376" z="-0.261071" />
+   <bbMax x="7.858169" y="8.944675" z="17.20179" />
+   <bsCentre x="-0.100866318" y="0.320149422" z="8.470359" />
+   <bsRadius value="14.62759" />
+   <hdTextureDist value="5" />
+   <name>prop_tree_eng_oak_cr2</name>
+   <textureDictionary>prop_tree_eng_oak_cr2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_ng_proppatch_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tree_eng_oak_cr2</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_tree_eng_oak_cr2</name>
+     <offsetPosition x="2.54418945" y="0" z="4.092225" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_s</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="20" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_tree_eng_oak_cr2</name>
+     <offsetPosition x="0" y="0" z="6.207459" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_leaves</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.740317" y="-10.4082928" z="-0.178551" />
+   <bbMax x="9.068008" y="8.527559" z="17.05586" />
+   <bsCentre x="0.163846016" y="-0.940366745" z="8.438655" />
+   <bsRadius value="15.59429" />
+   <hdTextureDist value="5" />
+   <name>prop_tree_olive_cr2</name>
+   <textureDictionary>prop_tree_olive_cr2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_ng_proppatch_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tree_olive_cr2</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_tree_olive_cr2</name>
+     <offsetPosition x="3.81921387" y="0" z="3.533631" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_falling_leaves_l</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="40" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_tree_olive_cr2</name>
+     <offsetPosition x="0.0880126953" y="-0.541626" z="6.14045763" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>col_leaves</fxName>
+     <fxType value="1" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="290" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.678384" y="-0.489359" z="0.001667" />
+   <bbMax x="1.676741" y="0.499583" z="1.91878" />
+   <bsCentre x="-0.0008214712" y="0.005112022" z="0.9602235" />
+   <bsRadius value="1.994379" />
+   <hdTextureDist value="5" />
+   <name>prop_tyre_wall_01b</name>
+   <textureDictionary>prop_tyre_wall_tu</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_tyre_wall_tu</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tyre_wall_01b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="290" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.683356" y="-0.473602" z="0.001667" />
+   <bbMax x="1.681733" y="0.478968" z="1.596964" />
+   <bsCentre x="-0.000811576843" y="0.00268298388" z="0.7993155" />
+   <bsRadius value="1.92199" />
+   <hdTextureDist value="5" />
+   <name>prop_tyre_wall_01c</name>
+   <textureDictionary>prop_tyre_wall_tu</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_tyre_wall_tu</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tyre_wall_01c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="290" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.352617" y="-0.584739" z="-0.003349" />
+   <bbMax x="3.319501" y="0.602362" z="1.767346" />
+   <bsCentre x="-0.0165579319" y="0.008811474" z="0.8819985" />
+   <bsRadius value="3.502204" />
+   <hdTextureDist value="5" />
+   <name>prop_tyre_wall_02b</name>
+   <textureDictionary>prop_tyre_wall_tu</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_tyre_wall_tu</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tyre_wall_02b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="290" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.325982" y="-0.473711" z="-0.003694" />
+   <bbMax x="3.319501" y="0.49586" z="1.767476" />
+   <bsCentre x="-0.00324058533" y="0.0110744834" z="0.881891" />
+   <bsRadius value="3.472735" />
+   <hdTextureDist value="5" />
+   <name>prop_tyre_wall_02c</name>
+   <textureDictionary>prop_tyre_wall_tu</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_tyre_wall_tu</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tyre_wall_02c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="290" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.600692" y="-0.54026" z="-0.000312" />
+   <bbMax x="6.610486" y="0.534246" z="1.787996" />
+   <bsCentre x="0.00489711761" y="-0.00300699472" z="0.893842041" />
+   <bsRadius value="6.687448" />
+   <hdTextureDist value="5" />
+   <name>prop_tyre_wall_03b</name>
+   <textureDictionary>prop_tyre_wall_tu</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_tyre_wall_tu</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tyre_wall_03b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="290" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.60567" y="-0.568823" z="-0.018468" />
+   <bbMax x="6.588574" y="0.552549" z="1.714967" />
+   <bsCentre x="-0.008547783" y="-0.008136988" z="0.8482495" />
+   <bsRadius value="6.677394" />
+   <hdTextureDist value="5" />
+   <name>prop_tyre_wall_03c</name>
+   <textureDictionary>prop_tyre_wall_tu</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_tyre_wall_tu</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tyre_wall_03c</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>v_ng_proppatch_01</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

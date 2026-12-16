@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.18018" y="-1.096327" z="-1.815691" />
+   <bbMax x="3.391614" y="1.115397" z="1.025204" />
+   <bsCentre x="1.60571706" y="0.009534955" z="-0.395243526" />
+   <bsRadius value="2.53575" />
+   <hdTextureDist value="5" />
+   <name>des_tvsmash_end</name>
+   <textureDictionary>des_tvsmash_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_tvsmash</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_tvsmash_end</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.302411" y="-1.104213" z="-0.781036" />
+   <bbMax x="0.118523955" y="1.104052" z="1.026999" />
+   <bsCentre x="-0.09194352" y="-8.058548E-05" z="0.122981489" />
+   <bsRadius value="1.442447" />
+   <hdTextureDist value="5" />
+   <name>des_tvsmash_root</name>
+   <textureDictionary>des_tvsmash_txd</textureDictionary>
+   <clipDictionary>des_tvsmash</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_tvsmash_root</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_tvsmash_root</name>
+     <offsetPosition x="0.120616913" y="-0.275099277" z="0.329618931" />
+     <offsetRotation x="-0.0160480011" y="-0.0124140019" z="0.707443058" w="0.7064791" />
+     <fxName>ray_fam2_tv_sparks</fxName>
+     <fxType value="6" />
+     <boneTag value="11015" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.114034" y="-1.104061" z="-0.771423" />
+   <bbMax x="0.114067" y="1.104061" z="1.023964" />
+   <bsCentre x="1.6503036E-05" y="0" z="0.126270533" />
+   <bsRadius value="1.42752" />
+   <hdTextureDist value="5" />
+   <name>des_tvsmash_start</name>
+   <textureDictionary>des_tvsmash_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_tvsmash</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_tvsmash_start</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_tvsmash</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_tvsmash</Name>
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.302411" y="-1.104213" z="-1.815691" />
+   <bbMax x="3.391614" y="1.115397" z="1.026999" />
+   <bsCentre x="1.54460156" y="0.00559198856" z="-0.394346" />
+   <bsRadius value="2.581345" />
+   <StartModel>DES_TVsmash_START</StartModel>
+   <EndModel>DES_TVsmash_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName>des_tv_smash</PtFxAssetName>
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_tvsmash</AnimDict>
+     <AnimName>DES_TVsmash_ROOT</AnimName>
+     <AnimatedModel>DES_TVsmash_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.1206169" y="-0.2750993" z="0.3296189" />
+       <fxOffsetRot x="-0.016048" y="-0.012414" z="0.7074431" w="0.7064791" />
+       <boneTag value="11015" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam2_tv_sparks</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

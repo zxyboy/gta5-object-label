@@ -1,0 +1,2464 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.418515" y="-6.811485" z="-3.373202" />
+   <bbMax x="2.418509" y="6.811599" z="3.373205" />
+   <bsCentre x="-3.09944153E-06" y="5.67436218E-05" z="1.43051147E-06" />
+   <bsRadius value="7.976516" />
+   <hdTextureDist value="25" />
+   <name>sc1_01_bb_empty</name>
+   <textureDictionary>sc1_01_oldbill</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_bb_empty</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.43051" y="-6.815744" z="-3.373202" />
+   <bbMax x="2.406514" y="6.80734" z="3.373205" />
+   <bsCentre x="-0.0119981766" y="-0.004201889" z="1.43051147E-06" />
+   <bsRadius value="7.976516" />
+   <hdTextureDist value="25" />
+   <name>sc1_01_bb_meltdown</name>
+   <textureDictionary>sc1_01_newbill</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_bb_meltdown</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-30.6110153" y="-38.49391" z="-6.933122" />
+   <bbMax x="32.4765854" y="44.8822632" z="13.7666082" />
+   <bsCentre x="0.932785034" y="3.19417572" z="3.4167428" />
+   <bsRadius value="53.29191" />
+   <hdTextureDist value="46" />
+   <name>sc1_01_build1</name>
+   <textureDictionary>sc1_01_build01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_build1</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="23.6223755" y="-37.24292" z="4.36162567" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="26.82428" y="-38.4494629" z="4.368553" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="15.3447876" y="-34.41919" z="2.46775818" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="4.98150635" y="-21.10669" z="-1.1795578" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-3.821106" y="-11.47583" z="-1.1795578" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-2.59466553" y="-7.77514648" z="-1.048027" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="2.744629" y="4.84790039" z="-0.89151" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="7.0335083" y="9.575684" z="-0.89151" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="23.6419067" y="9.575684" z="-0.89151" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="30.0849" y="4.8112793" z="-0.89151" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="31.09906" y="18.9709473" z="-1.50263214" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="32.43982" y="30.4179688" z="-2.72421265" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="32.43982" y="37.104248" z="-2.72421265" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="28.1941528" y="42.6052246" z="-2.78897858" />
+     <offsetRotation x="9.999997E-07" y="0" z="0.916185737" w="0.400753915" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="20.3804321" y="43.1748047" z="-2.738762" />
+     <offsetRotation x="0.0123240026" y="0" z="0.9999241" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="1.30175781" y="22.534668" z="-2.08524323" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-18.4685669" y="-18.5339355" z="-0.3544464" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-18.4685669" y="-22.3681641" z="-0.3544464" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-19.2855225" y="-12.63916" z="-0.372360229" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-30.0099487" y="-12.63916" z="-0.372360229" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-27.0369873" y="-22.9472656" z="-0.372360229" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-20.8222046" y="-22.9472656" z="-0.372360229" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-30.5686646" y="-20.654541" z="-0.3544464" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-30.5686646" y="-15.2927246" z="-0.3544464" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-25.3122559" y="43.364502" z="-0.370002747" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-13.770874" y="37.46997" z="-0.352088928" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-13.770874" y="33.635498" z="-0.352088928" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-25.87091" y="35.3493652" z="-0.352088928" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-25.87091" y="40.7109375" z="-0.352088928" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-22.3392944" y="33.0563965" z="-0.370002747" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-16.1245117" y="33.0563965" z="-0.370002747" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_build1</name>
+     <offsetPosition x="-14.58783" y="43.364502" z="-0.370002747" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="65" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.2249489" y="-33.6601219" z="-8.151782" />
+   <bbMax x="15.3065481" y="36.31076" z="8.151782" />
+   <bsCentre x="-3.4592" y="1.3253212" z="0" />
+   <bsRadius value="40.52883" />
+   <hdTextureDist value="5000" />
+   <name>sc1_01_det__02a</name>
+   <textureDictionary>sc1_01_det_02</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_det__02a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-31.3190575" y="-41.64943" z="-8.64862" />
+   <bbMax x="31.3190422" y="39.9459076" z="8.648619" />
+   <bsCentre x="-7.62939453E-06" y="-0.851760864" z="-9.536743E-07" />
+   <bsRadius value="52.15488" />
+   <hdTextureDist value="5000" />
+   <name>sc1_01_det_02</name>
+   <textureDictionary>sc1_01_det_02</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_det_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-29.45773" y="-39.66078" z="-0.115047" />
+   <bbMax x="32.2925568" y="43.6185" z="2.772753" />
+   <bsCentre x="1.41741371" y="1.978859" z="1.328853" />
+   <bsRadius value="51.85768" />
+   <hdTextureDist value="50" />
+   <name>sc1_01_grnd01</name>
+   <textureDictionary>sc1_01_grnd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_grnd01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_grnd01</name>
+     <offsetPosition x="-1.82788086" y="-15.67749" z="1.46642685" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_grnd01</name>
+     <offsetPosition x="3.51596069" y="11.0450439" z="1.99813271" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.9357815" y="-41.0804634" z="-1.476055" />
+   <bbMax x="28.11718" y="41.12169" z="1.34637" />
+   <bsCentre x="-0.40929985" y="0.02061081" z="-0.06484258" />
+   <bsRadius value="50.05048" />
+   <hdTextureDist value="50" />
+   <name>sc1_01_grnd02</name>
+   <textureDictionary>sc1_01_grnd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_grnd02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_grnd02</name>
+     <offsetPosition x="-10.64856" y="-25.95813" z="1.368496" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.571552" y="-0.328946" z="-8.885691" />
+   <bbMax x="0.199154" y="0.328883" z="3.160924" />
+   <bsCentre x="-0.18619898" y="-3.15010548E-05" z="-2.86238337" />
+   <bsRadius value="6.044577" />
+   <hdTextureDist value="75" />
+   <name>sc1_01_ladder_01</name>
+   <textureDictionary>sc1_01_build02</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_ladder_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>sc1_01_ladder_01</name>
+     <offsetPosition x="0.543456852" y="-0.003819974" z="2.952137" />
+     <bottom x="-0.5434983" y="0.006362521" z="-8.047863" />
+     <top x="-0.5434983" y="0.006362521" z="2.952137" />
+     <normal x="-0.999871254" y="0.0160466451" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.3174353" y="-3.265546" z="-3.135476" />
+   <bbMax x="1.84894" y="7.155286" z="3.950283" />
+   <bsCentre x="-4.23424768" y="1.94486976" z="0.407403469" />
+   <bsRadius value="8.758173" />
+   <hdTextureDist value="75" />
+   <name>sc1_01_ladder_02</name>
+   <textureDictionary>sc1_01_build02</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_ladder_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>sc1_01_ladder_02</name>
+     <offsetPosition x="0.5171509" y="-0.00415039063" z="2.92710114" />
+     <bottom x="0.5171509" y="-0.00415039063" z="-2.82289886" />
+     <top x="0.5171509" y="-0.00415039063" z="2.92710114" />
+     <normal x="0.9999972" y="-0.0023487804" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.3789072" y="-3.314101" z="-3.135476" />
+   <bbMax x="1.787467" y="7.106731" z="3.953621" />
+   <bsCentre x="-4.29572" y="1.89631486" z="0.4090724" />
+   <bsRadius value="8.758848" />
+   <hdTextureDist value="75" />
+   <name>sc1_01_ladder_03</name>
+   <textureDictionary>sc1_01_build02</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_ladder_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>sc1_01_ladder_03</name>
+     <offsetPosition x="0.517303467" y="-0.004272461" z="2.935978" />
+     <bottom x="0.517303467" y="-0.004272461" z="-2.814022" />
+     <top x="0.517303467" y="-0.004272461" z="2.935978" />
+     <normal x="0.9999972" y="-0.0023487804" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="262144" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.304511" y="-0.300454" z="-5.183713" />
+   <bbMax x="0.304535" y="0.30047" z="5.183713" />
+   <bsCentre x="1.19805336E-05" y="8.016825E-06" z="0" />
+   <bsRadius value="5.201335" />
+   <hdTextureDist value="30" />
+   <name>sc1_01_ladders_00</name>
+   <textureDictionary>sc1_01_build01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_ladders_00</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>sc1_01_ladders_00</name>
+     <offsetPosition x="-0.276886" y="0.0234375" z="4.891758" />
+     <bottom x="-0.276886" y="0.0234375" z="-3.858242" />
+     <top x="-0.276886" y="0.0234375" z="4.891758" />
+     <normal x="-1" y="1.1920929E-07" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="110" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.3440228" y="17.1461487" z="-5.267623" />
+   <bbMax x="27.791563" y="87.56974" z="18.3604927" />
+   <bsCentre x="7.72377" y="52.3579445" z="6.54643536" />
+   <bsRadius value="42.21562" />
+   <hdTextureDist value="75" />
+   <name>sc1_01_leanprk_build2</name>
+   <textureDictionary>sc1_01_build02</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_leanprk_build2</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="-4.546936" y="27.7160645" z="6.16346741" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="-4.51837158" y="32.00708" z="1.84403992" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="-8.396912" y="40.067627" z="2.768341" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="-8.396912" y="54.3535156" z="2.768341" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="-8.396912" y="59.05005" z="2.768341" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="-8.396912" y="73.6843262" z="2.768341" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="27.616272" y="73.6843262" z="2.768341" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="27.616272" y="58.54956" z="2.768341" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="27.616272" y="54.4436035" z="2.768341" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="27.616272" y="42.51001" z="2.768341" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="25.7023315" y="34.4509277" z="6.16424561" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="25.7023315" y="30.70044" z="1.80804443" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="25.7023315" y="23.9208984" z="1.82926941" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="25.7023315" y="19.9753418" z="6.167053" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="10.8807373" y="17.223877" z="6.16194153" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="17.8069458" y="17.223877" z="6.16194153" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="14.1469116" y="17.223877" z="1.83332062" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="0.13104248" y="17.223877" z="6.221054" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_01_leanprk_build2</name>
+     <offsetPosition x="4.56427" y="17.223877" z="1.88768" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="92" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.1060982" y="-19.9621277" z="-2.839929" />
+   <bbMax x="15.0966" y="19.9757729" z="2.80761" />
+   <bsCentre x="-0.004749298" y="0.006822586" z="-0.0161595345" />
+   <bsRadius value="25.19491" />
+   <hdTextureDist value="46" />
+   <name>sc1_01_railings</name>
+   <textureDictionary>sc1_01_build01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_railings</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="120" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.720247" y="-31.91137" z="-5.587571" />
+   <bbMax x="30.5696564" y="40.8170547" z="2.579813" />
+   <bsCentre x="14.4247036" y="4.45284271" z="-1.50387907" />
+   <bsRadius value="39.99615" />
+   <hdTextureDist value="46" />
+   <name>sc1_01_sc1_emissive_sc1_01a</name>
+   <textureDictionary>hash_B0453332</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_sc1_emissive_sc1_01a</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="110" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.073013" y="18.5354347" z="1.523678" />
+   <bbMax x="24.4933357" y="73.88387" z="7.484154" />
+   <bsCentre x="9.710161" y="46.2096558" z="4.50391626" />
+   <bsRadius value="31.51645" />
+   <hdTextureDist value="55" />
+   <name>sc1_01_sc1_emissive_sc1_01b</name>
+   <textureDictionary>hash_B0453332</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_sc1_emissive_sc1_01b</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.785461" y="-6.577148" z="-0.563793" />
+   <bbMax x="5.645264" y="6.73584" z="0.594135" />
+   <bsCentre x="-0.0700984" y="0.07934618" z="0.0151709914" />
+   <bsRadius value="8.792582" />
+   <hdTextureDist value="50" />
+   <name>sc1_01_wires00</name>
+   <textureDictionary>hash_3920D587</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_wires00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.00824" y="-4.06604" z="-0.775635" />
+   <bbMax x="4.00824" y="4.065918" z="0.775635" />
+   <bsCentre x="0" y="-6.10351563E-05" z="0" />
+   <bsRadius value="5.761925" />
+   <hdTextureDist value="50" />
+   <name>sc1_01_wires01</name>
+   <textureDictionary>hash_3920D587</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_wires01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.7098389" y="-4.466797" z="-0.419136" />
+   <bbMax x="11.9081116" y="4.535034" z="0.426582" />
+   <bsCentre x="0.09913635" y="0.0341186523" z="0.00372302532" />
+   <bsRadius value="12.64472" />
+   <hdTextureDist value="50" />
+   <name>sc1_01_wires02</name>
+   <textureDictionary>hash_3920D587</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_wires02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.759949" y="-13.7070313" z="-0.599972" />
+   <bbMax x="2.759949" y="13.7069092" z="0.599968" />
+   <bsCentre x="0" y="-6.10351563E-05" z="-2.026558E-06" />
+   <bsRadius value="13.99494" />
+   <hdTextureDist value="50" />
+   <name>sc1_01_wires03</name>
+   <textureDictionary>hash_3920D587</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_wires03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.980286" y="-13.574707" z="-0.576374" />
+   <bbMax x="2.980255" y="13.5748291" z="0.576374" />
+   <bsCentre x="-1.54972076E-05" y="6.10351563E-05" z="0" />
+   <bsRadius value="13.91002" />
+   <hdTextureDist value="50" />
+   <name>sc1_01_wires04</name>
+   <textureDictionary>hash_3920D587</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_wires04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.40625" y="-21.24121" z="-1.346016" />
+   <bbMax x="0.381958" y="21.0838623" z="1.360027" />
+   <bsCentre x="-0.0121459961" y="-0.07867432" z="0.007005453" />
+   <bsRadius value="21.20941" />
+   <hdTextureDist value="50" />
+   <name>sc1_01_wires05</name>
+   <textureDictionary>hash_3920D587</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_wires05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.047638" y="-20.93982" z="-1.330692" />
+   <bbMax x="-0.011169" y="21.206543" z="1.345646" />
+   <bsCentre x="-0.0294035" y="0.133361816" z="0.007477045" />
+   <bsRadius value="21.11563" />
+   <hdTextureDist value="50" />
+   <name>sc1_01_wires06</name>
+   <textureDictionary>hash_3920D587</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_wires06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.399506" y="-21.1010742" z="-1.007679" />
+   <bbMax x="0.357544" y="21.0266113" z="0.990303" />
+   <bsCentre x="-0.020980984" y="-0.0372314453" z="-0.008687973" />
+   <bsRadius value="21.09092" />
+   <hdTextureDist value="50" />
+   <name>sc1_01_wires07</name>
+   <textureDictionary>hash_3920D587</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_wires07</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.713989" y="-12.8775635" z="-0.436646" />
+   <bbMax x="0.713989" y="12.8775635" z="0.436646" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="12.90473" />
+   <hdTextureDist value="50" />
+   <name>sc1_01_wires08</name>
+   <textureDictionary>hash_3920D587</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_wires08</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.167114" y="-1.58667" z="-2.801666" />
+   <bbMax x="7.167114" y="1.586792" z="2.801666" />
+   <bsCentre x="0" y="6.0915947E-05" z="0" />
+   <bsRadius value="7.857135" />
+   <hdTextureDist value="50" />
+   <name>sc1_01_wires09</name>
+   <textureDictionary>hash_3920D587</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_wires09</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.98468" y="-2.8573" z="-3.161049" />
+   <bbMax x="9.819946" y="2.907349" z="3.131023" />
+   <bsCentre x="-0.08236694" y="0.0250246525" z="-0.0150129795" />
+   <bsRadius value="10.78245" />
+   <hdTextureDist value="50" />
+   <name>sc1_01_wires10</name>
+   <textureDictionary>hash_3920D587</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_wires10</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.482544" y="-2.851685" z="-2.593513" />
+   <bbMax x="9.626282" y="2.856323" z="2.654434" />
+   <bsCentre x="0.0718689" y="0.002318859" z="0.0304603577" />
+   <bsRadius value="10.31103" />
+   <hdTextureDist value="50" />
+   <name>sc1_01_wires11</name>
+   <textureDictionary>hash_3920D587</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_01_wires11</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.6722946" y="-9.565542" z="-2.386732" />
+   <bbMax x="10.6722965" y="9.565426" z="2.386734" />
+   <bsCentre x="9.536743E-07" y="-5.81741333E-05" z="9.536743E-07" />
+   <bsRadius value="14.52904" />
+   <hdTextureDist value="20" />
+   <name>sc1_24_bd07_d01</name>
+   <textureDictionary>sc1_24_build1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_bd07_d01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.703761" y="-6.324389" z="-2.089113" />
+   <bbMax x="5.703749" y="6.324321" z="2.08911" />
+   <bsCentre x="-5.722046E-06" y="-3.385544E-05" z="-1.66893E-06" />
+   <bsRadius value="8.768961" />
+   <hdTextureDist value="20" />
+   <name>sc1_24_bd07_d02</name>
+   <textureDictionary>sc1_24_build1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_bd07_d02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.3038521" y="-17.5371323" z="-8.452232" />
+   <bbMax x="18.30383" y="17.53703" z="8.452229" />
+   <bsCentre x="-1.14440918E-05" y="-5.14984131E-05" z="-1.90734863E-06" />
+   <bsRadius value="26.72115" />
+   <hdTextureDist value="32" />
+   <name>sc1_24_build05</name>
+   <textureDictionary>sc1_24_build1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_build05</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_build05</name>
+     <offsetPosition x="-0.5217285" y="-17.17517" z="-4.88386154" />
+     <offsetRotation x="0" y="0" z="0.754255354" w="-0.6565813" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="76" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-32.5809479" y="-25.3396263" z="-5.394143" />
+   <bbMax x="32.5913" y="25.33946" z="5.812933" />
+   <bsCentre x="0.005176544" y="-8.392334E-05" z="0.209394932" />
+   <bsRadius value="41.6575" />
+   <hdTextureDist value="38" />
+   <name>sc1_24_build07</name>
+   <textureDictionary>sc1_24_build1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_build07</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_build07</name>
+     <offsetPosition x="-31.6719513" y="4.24353027" z="-1.71742058" />
+     <offsetRotation x="0" y="0" z="-0.675589859" w="0.7372777" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_build07</name>
+     <offsetPosition x="-21.5864716" y="-5.244873" z="-1.768301" />
+     <offsetRotation x="0" y="0" z="-0.342019945" w="0.9396927" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_build07</name>
+     <offsetPosition x="0.0289917" y="-24.1813965" z="-1.11606407" />
+     <offsetRotation x="0" y="0" z="-0.342019945" w="0.9396927" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_build07</name>
+     <offsetPosition x="-23.02481" y="-4.038086" z="-1.768301" />
+     <offsetRotation x="0" y="0" z="-0.342019945" w="0.9396927" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="76" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.888064" y="-1.588355" z="-0.393756" />
+   <bbMax x="1.888049" y="1.588494" z="0.393753" />
+   <bsCentre x="-7.51018524E-06" y="6.94990158E-05" z="-1.51991844E-06" />
+   <bsRadius value="2.498578" />
+   <hdTextureDist value="38" />
+   <name>sc1_24_clothbanners</name>
+   <textureDictionary>sc1_24_build1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>sc1_24_clothbanners</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="35" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.5207558" y="-35.9486847" z="-3.655191" />
+   <bbMax x="25.2807846" y="35.9486542" z="3.480695" />
+   <bsCentre x="-0.11998558" y="-1.52587891E-05" z="-0.08724785" />
+   <bsRadius value="44.16148" />
+   <hdTextureDist value="75" />
+   <name>sc1_24_det01</name>
+   <textureDictionary>sc1_24_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_det01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_det01</name>
+     <offsetPosition x="13.0956421" y="4.015747" z="0.8195801" />
+     <offsetRotation x="0" y="0" z="0.9065457" w="-0.422107875" />
+     <fxName>AMB_VENT_HAZE_SM</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.7" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="35" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-38.18712" y="-27.58937" z="-3.62638" />
+   <bbMax x="38.27345" y="27.5892029" z="3.62638" />
+   <bsCentre x="0.0431671143" y="-8.392334E-05" z="0" />
+   <bsRadius value="47.28503" />
+   <hdTextureDist value="75" />
+   <name>sc1_24_det02</name>
+   <textureDictionary>sc1_24_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_det02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_det02</name>
+     <offsetPosition x="32.49185" y="12.7879639" z="0.779109955" />
+     <offsetRotation x="0" y="0" z="0.9065457" w="-0.422107875" />
+     <fxName>AMB_VENT_HAZE_SM</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.7" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="35" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.2029724" y="-28.7119446" z="-2.919718" />
+   <bbMax x="28.2029572" y="28.9674072" z="3.118218" />
+   <bsCentre x="-7.62939453E-06" y="0.127731323" z="0.09925008" />
+   <bsRadius value="40.45057" />
+   <hdTextureDist value="75" />
+   <name>sc1_24_det03</name>
+   <textureDictionary>sc1_24_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_det03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="35" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.9712944" y="-25.9892578" z="-4.466125" />
+   <bbMax x="22.9713364" y="25.9892731" z="4.466125" />
+   <bsCentre x="2.0980835E-05" y="7.62939453E-06" z="0" />
+   <bsRadius value="34.97241" />
+   <hdTextureDist value="75" />
+   <name>sc1_24_det04</name>
+   <textureDictionary>sc1_24_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_det04</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_det04</name>
+     <offsetPosition x="-7.14678955" y="1.88916016" z="0.483768463" />
+     <offsetRotation x="0" y="0" z="0.9065451" w="-0.422109067" />
+     <fxName>AMB_VENT_HAZE_SM</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.7" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="35" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.3611641" y="-21.6821213" z="-3.319018" />
+   <bbMax x="21.36116" y="21.6821747" z="3.319016" />
+   <bsCentre x="-1.90734863E-06" y="2.670288E-05" z="-9.536743E-07" />
+   <bsRadius value="30.61749" />
+   <hdTextureDist value="75" />
+   <name>sc1_24_det04_b</name>
+   <textureDictionary>sc1_24_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_det04_b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-46.011528" y="-41.0316" z="-3.299803" />
+   <bbMax x="46.0115623" y="41.0315247" z="3.299805" />
+   <bsCentre x="1.52587891E-05" y="-3.81469727E-05" z="9.536743E-07" />
+   <bsRadius value="61.73767" />
+   <hdTextureDist value="75" />
+   <name>sc1_24_det05</name>
+   <textureDictionary>sc1_24_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_det05</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_det05</name>
+     <offsetPosition x="-40.31479" y="9.00647" z="1.7810173" />
+     <offsetRotation x="0" y="0" z="0.9065457" w="-0.422107875" />
+     <fxName>AMB_VENT_HAZE_SM</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.7" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_det05</name>
+     <offsetPosition x="-5.701996" y="-33.5233154" z="-0.2274971" />
+     <offsetRotation x="0" y="0" z="0.9065457" w="-0.422107875" />
+     <fxName>AMB_VENT_HAZE_SM</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.7" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.8690414" y="-25.6975842" z="-2.047739" />
+   <bbMax x="22.6166515" y="21.8267136" z="-0.054255" />
+   <bsCentre x="-0.126194" y="-1.93543434" z="-1.050997" />
+   <bsRadius value="32.907" />
+   <hdTextureDist value="41.5" />
+   <name>sc1_24_emissive_a</name>
+   <textureDictionary>hash_AA2284FA</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_emissive_a</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="90" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.31057" y="-28.2643127" z="-2.308558" />
+   <bbMax x="36.25616" y="29.2067871" z="0.973266" />
+   <bsCentre x="11.4727955" y="0.471237183" z="-0.667645931" />
+   <bsRadius value="37.9821" />
+   <hdTextureDist value="32" />
+   <name>sc1_24_emissive_ab</name>
+   <textureDictionary>hash_AA2284FA</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_emissive_ab</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="64" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.5796013" y="-16.3171082" z="-6.62449" />
+   <bbMax x="15.7792292" y="3.359169" z="-5.55433" />
+   <bsCentre x="0.09981346" y="-6.47896957" z="-6.08941" />
+   <bsRadius value="18.51808" />
+   <hdTextureDist value="32" />
+   <name>sc1_24_emissive_b</name>
+   <textureDictionary>hash_AA2284FA</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_emissive_b</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="76" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.306366" y="-13.4708672" z="-3.665936" />
+   <bbMax x="7.449036" y="18.4435959" z="-2.271407" />
+   <bsCentre x="-5.428665" y="2.48636436" z="-2.96867132" />
+   <bsRadius value="20.51718" />
+   <hdTextureDist value="38" />
+   <name>sc1_24_emissive_c</name>
+   <textureDictionary>hash_AA2284FA</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_emissive_c</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.8340635" y="-15.3002548" z="-1.665748" />
+   <bbMax x="11.8340759" y="15.3002987" z="1.665747" />
+   <bsCentre x="6.67572E-06" y="2.193451E-05" z="-4.76837158E-07" />
+   <bsRadius value="19.41439" />
+   <hdTextureDist value="38" />
+   <name>sc1_24_fence</name>
+   <textureDictionary>sc1_24_build1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_fence</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="52" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.2778969" y="-29.0202637" z="-0.406082" />
+   <bbMax x="25.2779331" y="29.0202751" z="0.406082" />
+   <bsCentre x="1.90734863E-05" y="5.722046E-06" z="0" />
+   <bsRadius value="38.48784" />
+   <hdTextureDist value="26" />
+   <name>sc1_24_fur_00</name>
+   <textureDictionary>sc1_24_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_fur_00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="41" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.7107887" y="-16.4342957" z="-0.363342" />
+   <bbMax x="19.7108" y="16.4344711" z="0.363342" />
+   <bsCentre x="5.722046E-06" y="8.773804E-05" z="0" />
+   <bsRadius value="25.66586" />
+   <hdTextureDist value="20.5" />
+   <name>sc1_24_fur_01</name>
+   <textureDictionary>sc1_24_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_fur_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="46" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-26.3461857" y="-25.2355919" z="-0.479454" />
+   <bbMax x="26.3461838" y="25.23547" z="0.479454" />
+   <bsCentre x="-1.90734863E-06" y="-6.10351563E-05" z="0" />
+   <bsRadius value="36.48539" />
+   <hdTextureDist value="23" />
+   <name>sc1_24_fur_02</name>
+   <textureDictionary>sc1_24_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_fur_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.07024" y="-30.237278" z="-0.967651" />
+   <bbMax x="28.0702515" y="30.2373619" z="0.967651" />
+   <bsCentre x="5.722046E-06" y="4.196167E-05" z="0" />
+   <bsRadius value="41.26949" />
+   <hdTextureDist value="25" />
+   <name>sc1_24_fur_03</name>
+   <textureDictionary>sc1_24_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_fur_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.8228016" y="-26.12572" z="-5.83168" />
+   <bbMax x="24.822813" y="26.1255569" z="5.831676" />
+   <bsCentre x="5.722046E-06" y="-8.201599E-05" z="-1.90734863E-06" />
+   <bsRadius value="36.50656" />
+   <hdTextureDist value="50" />
+   <name>sc1_24_garage</name>
+   <textureDictionary>sc1_24_garage</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_garage</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>sc1_24_garage</name>
+     <offsetPosition x="-10.64978" y="-12.6169434" z="1.1760788" />
+     <bottom x="-10.64978" y="-12.6169434" z="-4.573921" />
+     <top x="-10.64978" y="-12.6169434" z="1.1760788" />
+     <normal x="0.7721" y="-0.6355011" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_garage</name>
+     <offsetPosition x="3.83978271" y="19.04248" z="-0.6608658" />
+     <offsetRotation x="0" y="0" z="0.9065457" w="-0.422107875" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_garage</name>
+     <offsetPosition x="-6.458679" y="6.797119" z="-0.6608658" />
+     <offsetRotation x="0" y="0" z="0.9065457" w="-0.422107875" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_garage</name>
+     <offsetPosition x="-2.53540039" y="-1.78857422" z="-0.6608658" />
+     <offsetRotation x="0" y="0" z="0.9065457" w="-0.422107875" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_garage</name>
+     <offsetPosition x="13.16156" y="4.51001" z="-0.6523819" />
+     <offsetRotation x="0" y="0" z="0.9065457" w="-0.422107875" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_garage</name>
+     <offsetPosition x="-6.232605" y="-3.80615234" z="0.4851532" />
+     <offsetRotation x="0" y="0" z="-0.342549" w="0.9395" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_garage</name>
+     <offsetPosition x="-4.76532" y="-4.416504" z="-0.653663635" />
+     <offsetRotation x="0" y="0" z="0.422108263" w="0.90654546" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_garage</name>
+     <offsetPosition x="-0.1161499" y="2.04248047" z="0.3445816" />
+     <offsetRotation x="0" y="0" z="0.9065457" w="-0.422107875" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.75" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_garage</name>
+     <offsetPosition x="0.3616333" y="1.68212891" z="-0.65574646" />
+     <offsetRotation x="0" y="0" z="0.9065457" w="-0.422107875" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_garage</name>
+     <offsetPosition x="5.3480835" y="2.64355469" z="-2.00914764" />
+     <offsetRotation x="0" y="0" z="0.9065457" w="-0.422107875" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_garage</name>
+     <offsetPosition x="16.5308228" y="8.515869" z="-0.6523819" />
+     <offsetRotation x="0" y="0" z="0.9065457" w="-0.422107875" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="158" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-70.96771" y="-70.01642" z="-2.601517" />
+   <bbMax x="70.9677048" y="70.01692" z="2.601532" />
+   <bsCentre x="0" y="0.00025177002" z="7.390976E-06" />
+   <bsRadius value="99.72722" />
+   <hdTextureDist value="80" />
+   <name>sc1_24_ground</name>
+   <textureDictionary>sc1_24_ground</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_ground</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_ground</name>
+     <offsetPosition x="-32.6281128" y="10.385498" z="1.12342453" />
+     <offsetRotation x="0" y="0" z="-0.542126834" w="0.8402967" />
+     <fxName>AMB_WIND_LEAVES</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_ground</name>
+     <offsetPosition x="-8.550781" y="45.99536" z="1.658947" />
+     <offsetRotation x="0" y="0" z="0.9765885" w="-0.2151161" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_ground</name>
+     <offsetPosition x="-63.8574066" y="-6.154663" z="1.34406281" />
+     <offsetRotation x="0" y="0" z="-0.336219" w="0.941783845" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_ground</name>
+     <offsetPosition x="-52.54608" y="-15.7352295" z="1.20330811" />
+     <offsetRotation x="0" y="0" z="-0.336219" w="0.941783845" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_ground</name>
+     <offsetPosition x="29.86029" y="27.0388184" z="1.19451523" />
+     <offsetRotation x="0" y="0" z="0.926877141" w="-0.375365049" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_ground</name>
+     <offsetPosition x="-44.83354" y="-1.0480957" z="0.6636162" />
+     <offsetRotation x="0" y="0" z="-0.542126834" w="0.8402967" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_ground</name>
+     <offsetPosition x="-23.369751" y="6.444092" z="0.7574272" />
+     <offsetRotation x="0" y="0" z="0.919673" w="0.392685" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_ground</name>
+     <offsetPosition x="9.402893" y="10.2980957" z="0.989666" />
+     <offsetRotation x="0" y="0" z="0.926877141" w="-0.375365049" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_ground</name>
+     <offsetPosition x="-2.38995361" y="56.0227051" z="1.47719955" />
+     <offsetRotation x="0" y="0" z="0.9765885" w="-0.2151161" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.46105" y="-0.460152" z="-4.050314" />
+   <bbMax x="0.461054" y="0.460045" z="4.05031" />
+   <bsCentre x="1.9967556E-06" y="-5.349517E-05" z="-1.90734863E-06" />
+   <bsRadius value="4.102351" />
+   <hdTextureDist value="7.5" />
+   <name>sc1_24_ladder</name>
+   <textureDictionary>sc1_24_garage</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_ladder</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.326481" y="-0.570157" z="-2.121834" />
+   <bbMax x="0.328209" y="0.197876" z="3.160924" />
+   <bsCentre x="0.0008639991" y="-0.186140478" z="0.51954484" />
+   <bsRadius value="2.689146" />
+   <hdTextureDist value="15" />
+   <name>sc1_24_ladder_002</name>
+   <textureDictionary>sc1_24_ladder</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_ladder_002</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>sc1_24_ladder_002</name>
+     <offsetPosition x="-0.5274134" y="-0.08872382" z="3.08377075" />
+     <bottom x="-0.00415115757" y="-0.5347921" z="-0.916229248" />
+     <top x="-0.00415115757" y="-0.5347921" z="3.08377075" />
+     <normal x="-0.00372600881" y="-0.9999931" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.326481" y="-0.570157" z="-2.121834" />
+   <bbMax x="0.328208" y="0.197876" z="3.160924" />
+   <bsCentre x="0.0008634925" y="-0.186140478" z="0.51954484" />
+   <bsRadius value="2.689146" />
+   <hdTextureDist value="15" />
+   <name>sc1_24_ladder_01</name>
+   <textureDictionary>sc1_24_ladder</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_ladder_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>sc1_24_ladder_01</name>
+     <offsetPosition x="0.5273484" y="0.08878996" z="3.08377075" />
+     <bottom x="-0.004081967" y="-0.5347647" z="-1.66622925" />
+     <top x="-0.004081967" y="-0.5347647" z="3.08377075" />
+     <normal x="-0.00372307934" y="-0.9999931" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.503317" y="-6.960789" z="-0.31974" />
+   <bbMax x="9.503816" y="6.979363" z="0.323" />
+   <bsCentre x="0.000249862671" y="0.00928688049" z="0.00163000822" />
+   <bsRadius value="11.78995" />
+   <hdTextureDist value="35" />
+   <name>sc1_24_pipe02_l1</name>
+   <textureDictionary>sc1_24_garage</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_pipe02_l1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.795927" y="-6.340721" z="-0.028137" />
+   <bbMax x="5.795914" y="6.340809" z="0.028137" />
+   <bsCentre x="-6.67572E-06" y="4.386902E-05" z="0" />
+   <bsRadius value="8.590622" />
+   <hdTextureDist value="50" />
+   <name>sc1_24_railfizz1</name>
+   <textureDictionary>sc1_24_garage</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_railfizz1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.286424" y="-4.136393" z="-0.02598" />
+   <bbMax x="4.286407" y="4.136353" z="0.025982" />
+   <bsCentre x="-8.583069E-06" y="-2.002716E-05" z="1.00024045E-06" />
+   <bsRadius value="5.956812" />
+   <hdTextureDist value="50" />
+   <name>sc1_24_railfizz2</name>
+   <textureDictionary>sc1_24_garage</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_railfizz2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.9589348" y="-22.4071655" z="-2.242065" />
+   <bbMax x="19.958889" y="22.71701" z="2.242066" />
+   <bsCentre x="-2.28881836E-05" y="0.154922485" z="4.76837158E-07" />
+   <bsRadius value="30.2065" />
+   <hdTextureDist value="75" />
+   <name>sc1_24_res_det01</name>
+   <textureDictionary>sc1_24_res</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_res_det01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="37" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-26.4508438" y="-16.5498047" z="-2.320354" />
+   <bbMax x="26.4508629" y="16.54979" z="2.320353" />
+   <bsCentre x="9.536743E-06" y="-7.62939453E-06" z="-4.76837158E-07" />
+   <bsRadius value="31.28782" />
+   <hdTextureDist value="75" />
+   <name>sc1_24_res_det02</name>
+   <textureDictionary>sc1_24_res</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_res_det02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.08921" y="-27.68016" z="-1.956618" />
+   <bbMax x="16.0891418" y="27.6801453" z="1.956619" />
+   <bsCentre x="-3.43322754E-05" y="-7.62939453E-06" z="5.96046448E-07" />
+   <bsRadius value="32.07617" />
+   <hdTextureDist value="75" />
+   <name>sc1_24_res_det03</name>
+   <textureDictionary>sc1_24_res</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_res_det03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="28" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.6592855" y="-12.363327" z="-1.794191" />
+   <bbMax x="11.6592941" y="12.3635035" z="1.794194" />
+   <bsCentre x="4.76837158E-06" y="8.773804E-05" z="1.54972076E-06" />
+   <bsRadius value="17.08836" />
+   <hdTextureDist value="75" />
+   <name>sc1_24_res_det04</name>
+   <textureDictionary>sc1_24_res</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_res_det04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="28" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.3206444" y="-16.2977142" z="-1.948496" />
+   <bbMax x="13.3206577" y="16.2977524" z="1.948495" />
+   <bsCentre x="6.67572E-06" y="1.90734863E-05" z="-4.76837158E-07" />
+   <bsRadius value="21.13889" />
+   <hdTextureDist value="75" />
+   <name>sc1_24_res_det05</name>
+   <textureDictionary>sc1_24_res</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_res_det05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="83" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-38.9069862" y="-42.85788" z="-4.49658" />
+   <bbMax x="38.90699" y="42.85785" z="4.496579" />
+   <bsCentre x="3.81469727E-06" y="-1.52587891E-05" z="-4.76837158E-07" />
+   <bsRadius value="58.05833" />
+   <hdTextureDist value="66.03" />
+   <name>sc1_24_res1</name>
+   <textureDictionary>sc1_24_res</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_res1</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1</name>
+     <offsetPosition x="31.391449" y="14.7489014" z="2.20496178" />
+     <offsetRotation x="0" y="0" z="0.9065451" w="-0.422109067" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1</name>
+     <offsetPosition x="18.941803" y="-10.9570313" z="0.6896343" />
+     <offsetRotation x="0" y="0" z="0.9065451" w="-0.422109067" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1</name>
+     <offsetPosition x="5.48965454" y="-17.7646484" z="0.219350815" />
+     <offsetRotation x="0" y="0" z="0.9273944" w="-0.3740852" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1</name>
+     <offsetPosition x="-10.0319824" y="-27.9875488" z="0.1614666" />
+     <offsetRotation x="0" y="0" z="-0.336219" w="0.941783845" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1</name>
+     <offsetPosition x="-14.7320557" y="-24.1416016" z="0.1614666" />
+     <offsetRotation x="0" y="0" z="-0.336219" w="0.941783845" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1</name>
+     <offsetPosition x="-10.3231812" y="-32.05078" z="-0.4873562" />
+     <offsetRotation x="0" y="0" z="-0.336219" w="0.941783845" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1</name>
+     <offsetPosition x="-17.71344" y="-32.2119141" z="0.150014877" />
+     <offsetRotation x="0" y="0" z="-0.336219" w="0.941783845" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1</name>
+     <offsetPosition x="10.0896912" y="10.73645" z="0.9298973" />
+     <offsetRotation x="0" y="0" z="0.9065451" w="-0.422109067" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1</name>
+     <offsetPosition x="21.9845276" y="0.283447266" z="1.009037" />
+     <offsetRotation x="0" y="0" z="0.9065451" w="-0.422109067" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1</name>
+     <offsetPosition x="36.47397" y="20.77478" z="1.47719383" />
+     <offsetRotation x="0" y="0" z="0.939500332" w="0.3425481" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1</name>
+     <offsetPosition x="3.60107422" y="-21.9949951" z="0.183786392" />
+     <offsetRotation x="0" y="0" z="-0.345887125" w="0.9382762" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="83" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-23.79322" y="-26.7879181" z="-4.101717" />
+   <bbMax x="23.7932243" y="26.7880249" z="4.101717" />
+   <bsCentre x="1.90734863E-06" y="5.340576E-05" z="0" />
+   <bsRadius value="36.06296" />
+   <hdTextureDist value="66.03" />
+   <name>sc1_24_res1b</name>
+   <textureDictionary>sc1_24_res</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sc1_24_res1b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1b</name>
+     <offsetPosition x="-16.1933136" y="-7.87231445" z="1.1795845" />
+     <offsetRotation x="0" y="0" z="0.417573124" w="0.9086433" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1b</name>
+     <offsetPosition x="-6.265869" y="-7.24584961" z="0.8427849" />
+     <offsetRotation x="0" y="0" z="0.940985858" w="0.338445932" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1b</name>
+     <offsetPosition x="1.88238525" y="-4.281006" z="0.8294182" />
+     <offsetRotation x="0" y="0" z="0.940985858" w="0.338445932" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1b</name>
+     <offsetPosition x="-0.6281128" y="-1.67285156" z="0.8107567" />
+     <offsetRotation x="0" y="0" z="0.940985858" w="0.338445932" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1b</name>
+     <offsetPosition x="-1.53839111" y="3.33813477" z="0.143390656" />
+     <offsetRotation x="0" y="0" z="0.940985858" w="0.338445932" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1b</name>
+     <offsetPosition x="5.48822" y="3.854248" z="0.8195152" />
+     <offsetRotation x="0" y="0" z="0.940985858" w="0.338445932" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1b</name>
+     <offsetPosition x="10.7428589" y="24.1906738" z="-0.164081573" />
+     <offsetRotation x="0" y="0" z="0.904695" w="-0.426059961" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1b</name>
+     <offsetPosition x="-21.5143127" y="-14.1191406" z="0.103467941" />
+     <offsetRotation x="0" y="0" z="0.403050035" w="0.915177941" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.75" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sc1_24_res1b</name>
+     <offsetPosition x="-9.9800415" y="-24.9343262" z="0.0207748413" />
+     <offsetRotation x="0" y="0" z="0.405644059" w="0.914031148" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>scentral_metadata_020_strm</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

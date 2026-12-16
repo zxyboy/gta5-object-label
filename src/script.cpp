@@ -3,6 +3,7 @@
 #include "config.hpp"
 #include "draw.hpp"
 #include "fav.hpp"
+#include "garage.hpp"
 #include "gap.hpp"
 #include "gloss.hpp"
 #include "log.hpp"
@@ -31,6 +32,7 @@ std::atomic<int> g_model{0};
 std::atomic<int> g_unknown{0};
 std::atomic<int> g_sightToggle{0};
 std::atomic<int> g_mapToggle{0};
+std::atomic<int> g_helpToggle{0};
 
 struct HoldKey {
     int vk;
@@ -73,8 +75,6 @@ bool Pressed(HoldKey& key) {
     return edge;
 }
 
-ULONGLONG g_boot = 0;
-ULONGLONG g_hint = 0;
 ULONGLONG g_savedAt = 0;
 bool g_dirty = false;
 
@@ -203,6 +203,7 @@ void ClearInput() {
     g_model.store(0);
     g_unknown.store(0);
     g_sightToggle.store(0);
+    garage::Clear();
 }
 
 void ApplyInput() {
@@ -211,37 +212,31 @@ void ApplyInput() {
     if (g_toggle.exchange(0)) {
         cfg.enabled = !cfg.enabled;
         changed = true;
-        g_hint = GetTickCount64();
     }
     if (g_filter.exchange(0)) {
         cfg.filter = (cfg.filter + 1) % 4;
         changed = true;
-        g_hint = GetTickCount64();
     }
     if (g_model.exchange(0)) {
         cfg.showModelId = !cfg.showModelId;
         changed = true;
-        g_hint = GetTickCount64();
     }
     if (g_unknown.exchange(0)) {
         cfg.showUnknown = !cfg.showUnknown;
         changed = true;
-        g_hint = GetTickCount64();
     }
     if (g_sightToggle.exchange(0)) {
         cfg.lineOfSight = !cfg.lineOfSight;
         g_sight.clear();
         changed = true;
-        g_hint = GetTickCount64();
     }
     const int distanceDelta = HeldStep(g_keyPlus) + HeldStep(g_keyNumPlus) - HeldStep(g_keyMinus) -
                               HeldStep(g_keyNumMinus);
     if (distanceDelta != 0) {
         cfg.distance += static_cast<float>(distanceDelta);
         if (cfg.distance < 1.0f) cfg.distance = 1.0f;
-        if (cfg.distance > 40.0f) cfg.distance = 40.0f;
+        if (cfg.maxDistance >= 1.0f && cfg.distance > cfg.maxDistance) cfg.distance = cfg.maxDistance;
         changed = true;
-        g_hint = GetTickCount64();
     }
     // Control 20 is INPUT_MULTIPLAYER_INFO: Xbox View/Back, PlayStation Share or the touchpad.
     // The same control is Z on a keyboard, so only honor it while a pad is the active input.
@@ -261,9 +256,8 @@ void ApplyInput() {
     if (countDelta != 0) {
         cfg.maxLabels += countDelta;
         if (cfg.maxLabels < 1) cfg.maxLabels = 1;
-        if (cfg.maxLabels > 30) cfg.maxLabels = 30;
+        if (cfg.maxLabelsLimit >= 1 && cfg.maxLabels > cfg.maxLabelsLimit) cfg.maxLabels = cfg.maxLabelsLimit;
         changed = true;
-        g_hint = GetTickCount64();
     }
     if (changed) g_dirty = true;
     const ULONGLONG now = GetTickCount64();
@@ -535,17 +529,25 @@ void ScanPool(int* handles, int count, int kind, int player, int vehicle, const 
 }
 
 void DrawStatus(bool enabled) {
-    const ULONGLONG now = GetTickCount64();
-    const bool showKeys = (g_boot != 0 && now - g_boot < 7000) || (g_hint != 0 && now - g_hint < 7000);
-    const std::string notice = reload::Notice();
-    if (!enabled) {
-        if (!notice.empty()) draw::Status(notice, "");
-        else if (showKeys) draw::Status("F7    show English names on nearby objects", "");
-        return;
-    }
+    const std::string reloadNote = reload::Notice();
+    const std::string garageNote = garage::Notice();
+    const std::string notice = !reloadNote.empty() ? reloadNote : garageNote;
+    const char* keys =
+        "F2 only what you can see, or through walls\n"
+        "F3 icons on the pause map\n"
+        "F7 show or hide names\n"
+        "F8 objects, vehicles, everything, or vehicles only\n"
+        "F9 show or hide the model name\n"
+        "F10 show or hide unknown objects\n"
+        "F11 reload names and settings\n"
+        "F12 save the car, aircraft, or boat you are driving\n"
+        "- = distance    [ ] how many\n"
+        "E look up the yellow name\n"
+        "Page Up car    Page Down aircraft    Home boat";
     const Settings& cfg = config::Get();
     std::string primary = "Labels   ";
-    primary += FilterName(cfg.filter);
+    if (!enabled) primary += "off";
+    else primary += FilterName(cfg.filter);
     primary += "   ";
     primary += Meters(cfg.distance);
     primary += "   show ";
@@ -553,9 +555,8 @@ void DrawStatus(bool enabled) {
     if (!cfg.showUnknown) primary += "   named only";
     if (!cfg.lineOfSight) primary += "   through walls";
     if (!cfg.mapBlips) primary += "   map off";
-    const char* keys = "F3 walls  F4 map  F7 hide  F8 filter  F9 model  F10 unk  F11 reload  -/= range  [/] count  E word  F6 save";
-    if (!notice.empty()) draw::Status(primary, notice);
-    else draw::Status(primary, showKeys ? keys : "");
+    primary += "   Insert help";
+    draw::Status(primary, cfg.showHelp ? keys : "", notice);
 }
 
 int CurrentPlayerPed() {
@@ -700,11 +701,18 @@ void RefreshMapBlips() {
     }
 }
 
+void ApplyHelpToggle() {
+    if (!g_helpToggle.exchange(0)) return;
+    config::Get().showHelp = !config::Get().showHelp;
+    config::Save();
+    g_dirty = false;
+    g_savedAt = GetTickCount64();
+}
+
 void ApplyMapToggle() {
     if (!g_mapToggle.exchange(0)) return;
     Settings& cfg = config::Get();
     cfg.mapBlips = !cfg.mapBlips;
-    g_hint = GetTickCount64();
     if (!cfg.mapBlips) {
         for (auto& item : g_heliBlips) nat::RemoveBlip(item.second);
         g_heliBlips.clear();
@@ -716,6 +724,7 @@ void ApplyMapToggle() {
 
 void Tick() {
     ApplyMapToggle();
+    ApplyHelpToggle();
     RefreshMapBlips();
     if (nat::PlayerSwitchInProgress()) {
         ClearInput();
@@ -730,6 +739,7 @@ void Tick() {
         return;
     }
     ApplyInput();
+    if (player != 0) garage::Tick(player);
     const Settings& cfg = config::Get();
     if (!cfg.enabled) {
         g_focusTitle.clear();
@@ -779,10 +789,9 @@ void Tick() {
     ScanPool(g_peds, peds, 1, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
 
     std::sort(found.begin(), found.end(), [](const Cand& a, const Cand& b) { return a.dist < b.dist; });
-    if (found.size() > 40) found.resize(40);
 
     std::vector<Cand> shown;
-    shown.reserve(static_cast<size_t>(cfg.maxLabels));
+    shown.reserve(std::min(found.size(), static_cast<size_t>(cfg.maxLabels)));
     for (const Cand& cand : found) {
         bool crowded = false;
         for (const Cand& other : shown) {
@@ -826,6 +835,8 @@ void Tick() {
     for (const Cand& cand : shown) nearer(cand, cfg.distance);
     for (const Cand& cand : places) nearer(cand, cfg.placeDistance);
 
+    // World labels need the current frame's panel bounds when Insert is pressed.
+    DrawStatus(true);
     auto paint = [&](const Cand& cand, bool focused, float range) {
         WorldLabel label;
         label.x = cand.x;
@@ -849,7 +860,6 @@ void Tick() {
     }
     if (focus) paint(*focus, true, focusRange);
     g_focusTitle = focus ? focus->title : std::string();
-    DrawStatus(true);
     const char* zone = names::Zone(origin.x, origin.y, origin.z);
     if (zone && zone[0]) draw::Corner(zone);
 }
@@ -870,8 +880,13 @@ void OnKeyboard(DWORD key, WORD repeats, BYTE scanCode, BOOL isExtended, BOOL is
     else if (key == VK_F9) g_model.store(1);
     else if (key == VK_F10) g_unknown.store(1);
     else if (key == VK_F11) reload::Request();
-    else if (key == VK_F3) g_sightToggle.store(1);
-    else if (key == VK_F4) g_mapToggle.store(1);
+    else if (key == VK_F12) garage::RequestSave();
+    else if (key == VK_PRIOR) garage::RequestCall(0);
+    else if (key == VK_NEXT) garage::RequestCall(1);
+    else if (key == VK_HOME) garage::RequestCall(2);
+    else if (key == VK_F2) g_sightToggle.store(1);
+    else if (key == VK_F3) g_mapToggle.store(1);
+    else if (key == VK_INSERT) g_helpToggle.store(1);
 }
 
 void ScriptMain() {
@@ -884,11 +899,10 @@ void ScriptMain() {
     config::Load(directory);
     dict::Load(directory);
     fav::Load(directory);
+    garage::Load(directory);
     const int count = names::Load(directory);
     modlog::Write("ready, " + std::to_string(count) + " english names");
     reload::Start(directory);
-    g_boot = GetTickCount64();
-    g_hint = g_boot;
     while (true) {
         reload::Poll();
         Tick();

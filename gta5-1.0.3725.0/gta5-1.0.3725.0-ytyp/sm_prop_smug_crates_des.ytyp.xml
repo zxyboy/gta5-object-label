@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537001984" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.903587" y="-0.648394" z="0.000148" />
+   <bbMax x="0.946756959" y="0.647554" z="1.40925" />
+   <bsCentre x="0.0215849876" y="-0.000419974327" z="0.704699" />
+   <bsRadius value="1.331242" />
+   <hdTextureDist value="15" />
+   <name>sm_prop_smug_crate_01a</name>
+   <textureDictionary>sm_prop_smug_crate_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>sm_prop_smug_crate_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_82EFB8A2</name>
+     <offsetPosition x="0.0213620011" y="0" z="0.35083" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_structures</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF8E7766" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>sm_prop_smug_crates_des</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

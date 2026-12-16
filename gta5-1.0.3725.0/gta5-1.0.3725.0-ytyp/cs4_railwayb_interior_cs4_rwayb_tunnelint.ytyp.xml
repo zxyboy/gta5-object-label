@@ -1,0 +1,1094 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-53.2499847" y="-15.9259071" z="-1.356177" />
+   <bbMax x="53.2497673" y="15.9259977" z="1.356177" />
+   <bsCentre x="-0.000106811523" y="4.57763672E-05" z="0" />
+   <bsRadius value="55.59698" />
+   <hdTextureDist value="5000" />
+   <name>cs4_railwayb_int_trk013</name>
+   <textureDictionary>cs4_railwayb</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs4_railwayb_int_trk013</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-43.6024551" y="-14.0707645" z="-4.058487" />
+   <bbMax x="43.60269" y="14.070756" z="4.058489" />
+   <bsCentre x="0.000118255615" y="-3.81469727E-06" z="9.536743E-07" />
+   <bsRadius value="45.99611" />
+   <hdTextureDist value="50" />
+   <name>cs4_railwayb_tunnel_dec</name>
+   <textureDictionary>cs4_railwayb_tunnel</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs4_railwayb_tunnel_dec</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="111" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-54.0786133" y="-19.5259628" z="-5.966382" />
+   <bbMax x="53.41455" y="21.48232" z="5.438805" />
+   <bsCentre x="-0.33203125" y="0.978179932" z="-0.263788223" />
+   <bsRadius value="57.80687" />
+   <hdTextureDist value="5000" />
+   <name>cs4_railwayb_tunnel_details</name>
+   <textureDictionary>cs4_railwayb_tunnel</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs4_railwayb_tunnel_details</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-53.47917" y="-20.503746" z="-5.791534" />
+   <bbMax x="53.2618332" y="20.5036926" z="5.668449" />
+   <bsCentre x="-0.108669281" y="-2.670288E-05" z="-0.06154251" />
+   <bsRadius value="57.45995" />
+   <hdTextureDist value="100" />
+   <name>cs4_railwayb_tunnel_int</name>
+   <textureDictionary>cs4_railwayb_tunnel</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs4_railwayb_tunnel_int</assetName>
+   <extensions />
+  </Item>
+  <Item type="CMloArchetypeDef">
+   <lodDist value="160" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="0" y="0" z="0" />
+   <bbMax x="0" y="0" z="0" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0" />
+   <hdTextureDist value="5" />
+   <name>cs4_rwayb_tunnelint</name>
+   <textureDictionary />
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>cs4_rwayb_tunnelint</physicsDictionary>
+   <assetType>ASSET_TYPE_ASSETLESS</assetType>
+   <assetName>cs4_rwayb_tunnelint</assetName>
+   <extensions />
+   <mloFlags value="0" />
+   <entities>
+    <Item type="CEntityDef">
+     <archetypeName>cs4_railwayb_tunnel_int</archetypeName>
+     <flags value="1572864" />
+     <guid value="1723306924" />
+     <position x="-3.36181641" y="-4.79638672" z="0.920196533" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="150" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>cs4_railwayb_tunnel_details</archetypeName>
+     <flags value="1572864" />
+     <guid value="1373024924" />
+     <position x="-3.272461" y="-5.776367" z="1.19971466" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="111" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>cs4_railwayb_tunnel_dec</archetypeName>
+     <flags value="1572866" />
+     <guid value="4164386471" />
+     <position x="-3.63867188" y="-3.56445313" z="1.27683258" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="70" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572864" />
+     <guid value="2877482481" />
+     <position x="2.61669922" y="-4.62890625" z="-0.234375" />
+     <rotation x="0" y="0" z="0.994290233" w="0.106710024" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>0.007605176 -0.03750313 0.01599503</posn>
+         <colour>226 216 200</colour>
+         <flashiness value="0" />
+         <intensity value="8" />
+         <flags value="268452224" />
+         <boneTag value="0" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="15728703" />
+         <falloff value="12" />
+         <falloffExponent value="23" />
+         <cullingPlane>-1.876558E-06 1 -2.384186E-07 12</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="28" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0.3" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="20" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="0.1" />
+         <coronaZBias value="0.1" />
+         <direction>1.876558E-06 -1 2.384186E-07</direction>
+         <tangent>-1 -1.838614E-06 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="87.5" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="2840223893" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572864" />
+     <guid value="1785911325" />
+     <position x="34.84497" y="0.8989258" z="0.507568359" />
+     <rotation x="0" y="0" z="0.999133348" w="0.0416240133" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>0.008018431 -0.03778969 0.01599503</posn>
+         <colour>226 216 200</colour>
+         <flashiness value="0" />
+         <intensity value="8" />
+         <flags value="268452224" />
+         <boneTag value="0" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="15728703" />
+         <falloff value="12" />
+         <falloffExponent value="23" />
+         <cullingPlane>-1.866643E-06 -1.196243E-07 -1 12</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="28" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0.3" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="20" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="0.1" />
+         <coronaZBias value="0.1" />
+         <direction>1.064208E-06 -1 1.192093E-07</direction>
+         <tangent>-1 -1.059251E-06 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="87.5" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="2840223893" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572864" />
+     <guid value="3785213763" />
+     <position x="34.3476563" y="10.1162109" z="1.56775665" />
+     <rotation x="0" y="0" z="-0.03624001" w="0.9993431" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>0.007885385 -0.03723082 0.01599503</posn>
+         <colour>255 255 255</colour>
+         <flashiness value="0" />
+         <intensity value="8" />
+         <flags value="384" />
+         <boneTag value="0" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="15728703" />
+         <falloff value="7" />
+         <falloffExponent value="64" />
+         <cullingPlane>-3.413497E-06 -1 1.196243E-07 7</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="28" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0.3" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="20" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="0.1" />
+         <coronaZBias value="0.1" />
+         <direction>-1.546854E-06 -1 0</direction>
+         <tangent>-1 1.546854E-06 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="87.5" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="2840223893" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572864" />
+     <guid value="2355290378" />
+     <position x="27.4638672" y="0.132324219" z="1.56165314" />
+     <rotation x="0" y="0" z="0.99699223" w="0.07750201" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>0.007952503 -0.03739898 0.01599503</posn>
+         <colour>255 255 255</colour>
+         <flashiness value="0" />
+         <intensity value="8" />
+         <flags value="384" />
+         <boneTag value="0" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="15728703" />
+         <falloff value="7" />
+         <falloffExponent value="64" />
+         <cullingPlane>-3.431919E-06 1.849121E-09 1 7</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="28" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0.3" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="20" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="0.1" />
+         <coronaZBias value="0.1" />
+         <direction>-5.503091E-07 -0.9999999 1.192093E-07</direction>
+         <tangent>-1 5.779426E-07 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="87.5" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="2840223893" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572864" />
+     <guid value="1580461555" />
+     <position x="12.6755371" y="-2.43847656" z="1.36759949" />
+     <rotation x="0" y="0" z="0.9962226" w="0.08683597" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>0.00765804 -0.03750293 0.01599503</posn>
+         <colour>255 255 255</colour>
+         <flashiness value="0" />
+         <intensity value="8" />
+         <flags value="384" />
+         <boneTag value="0" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="15728703" />
+         <falloff value="7" />
+         <falloffExponent value="64" />
+         <cullingPlane>-2.505719E-06 1 -1.210584E-07 7</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="28" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0.3" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="20" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="0.1" />
+         <coronaZBias value="0.1" />
+         <direction>-9.262004E-07 -1 1.192093E-07</direction>
+         <tangent>-1 9.365129E-07 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="87.5" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="2840223893" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572864" />
+     <guid value="1249347663" />
+     <position x="18.9111328" y="7.91552734" z="1.39656067" />
+     <rotation x="0" y="0" z="-0.09474804" w="0.9955013" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>0.008006001 -0.03777466 0.01599503</posn>
+         <colour>255 255 255</colour>
+         <flashiness value="0" />
+         <intensity value="8" />
+         <flags value="384" />
+         <boneTag value="0" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="15728703" />
+         <falloff value="7" />
+         <falloffExponent value="64" />
+         <cullingPlane>-2.483232E-06 -3.989266E-09 -1 7</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="28" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0.3" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="20" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="0.1" />
+         <coronaZBias value="0.1" />
+         <direction>-3.9436E-08 -1 -1.192093E-07</direction>
+         <tangent>-1 6.192407E-08 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="87.5" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="2840223893" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572864" />
+     <guid value="1128305920" />
+     <position x="-27.0749512" y="-2.68359375" z="0.6744461" />
+     <rotation x="0" y="0" z="-0.134520963" w="0.990910769" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>0.007923742 -0.03750968 0.01599644</posn>
+         <colour>255 255 255</colour>
+         <flashiness value="0" />
+         <intensity value="8" />
+         <flags value="384" />
+         <boneTag value="0" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="15728703" />
+         <falloff value="7" />
+         <falloffExponent value="64" />
+         <cullingPlane>-1.730301E-06 -1 -5.561539E-08 7</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="28" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0.3" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="20" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="0.1" />
+         <coronaZBias value="0.1" />
+         <direction>7.529309E-07 -1 -5.960465E-08</direction>
+         <tangent>-1 -7.529309E-07 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="87.5" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="2840223893" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572864" />
+     <guid value="1837763359" />
+     <position x="-12.1557617" y="1.3671875" z="0.927024841" />
+     <rotation x="0" y="0" z="-0.123517059" w="0.9923425" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>0.007872422 -0.03726887 0.01599503</posn>
+         <colour>255 255 255</colour>
+         <flashiness value="0" />
+         <intensity value="8" />
+         <flags value="384" />
+         <boneTag value="0" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="15728703" />
+         <falloff value="7" />
+         <falloffExponent value="64" />
+         <cullingPlane>-1.730301E-06 -5.561664E-08 1 7</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="28" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0.3" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="20" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="0.1" />
+         <coronaZBias value="0.1" />
+         <direction>7.228196E-07 -1 0</direction>
+         <tangent>-1 -7.228196E-07 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="87.5" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="2840223893" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572864" />
+     <guid value="1391063472" />
+     <position x="-17.77417" y="-9.5078125" z="0.851600647" />
+     <rotation x="0" y="0" z="0.9922025" w="0.124635942" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>0.007941893 -0.03728771 0.01599503</posn>
+         <colour>255 255 255</colour>
+         <flashiness value="0" />
+         <intensity value="8" />
+         <flags value="384" />
+         <boneTag value="0" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="15728703" />
+         <falloff value="7" />
+         <falloffExponent value="64" />
+         <cullingPlane>-2.005234E-06 1 -6.359263E-08 7</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="28" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0.3" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="20" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="0.1" />
+         <coronaZBias value="0.1" />
+         <direction>2.749334E-07 -1 1.192093E-07</direction>
+         <tangent>-1 -2.749334E-07 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="87.5" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="2840223893" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572864" />
+     <guid value="3635822686" />
+     <position x="-32.4338379" y="-13.7412109" z="0.5895004" />
+     <rotation x="0" y="0" z="0.9889775" w="0.148066074" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>0.007755255 -0.03753025 0.01599362</posn>
+         <colour>255 255 255</colour>
+         <flashiness value="0" />
+         <intensity value="8" />
+         <flags value="384" />
+         <boneTag value="0" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="15728703" />
+         <falloff value="7" />
+         <falloffExponent value="64" />
+         <cullingPlane>-2.005234E-06 -6.359506E-08 -1 7</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="28" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0.3" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="20" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="0.1" />
+         <coronaZBias value="0.1" />
+         <direction>1.209648E-06 -0.9999999 0</direction>
+         <tangent>-0.9999999 -1.209648E-06 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="87.5" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="2840223893" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572864" />
+     <guid value="2833510271" />
+     <position x="-41.89087" y="-7.18359375" z="0.456077576" />
+     <rotation x="0" y="0" z="-0.140679032" w="0.990055263" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>0.00729437 -0.03805589 0.01599503</posn>
+         <colour>255 255 255</colour>
+         <flashiness value="0" />
+         <intensity value="8" />
+         <flags value="384" />
+         <boneTag value="0" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="15728703" />
+         <falloff value="7" />
+         <falloffExponent value="64" />
+         <cullingPlane>-2.36531E-06 -1 3.990412E-09 7</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="28" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0.3" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="20" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="0.1" />
+         <coronaZBias value="0.1" />
+         <direction>-3.60076E-07 -0.9999999 -5.960464E-08</direction>
+         <tangent>-1 3.766795E-07 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="87.5" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="2840223893" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572864" />
+     <guid value="3884996586" />
+     <position x="3.68823242" y="5.026367" z="1.18498993" />
+     <rotation x="0" y="0" z="-0.08948503" w="0.9959882" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>0.007725924 -0.03774258 0.01599503</posn>
+         <colour>255 255 255</colour>
+         <flashiness value="0" />
+         <intensity value="8" />
+         <flags value="384" />
+         <boneTag value="0" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="15728703" />
+         <falloff value="7" />
+         <falloffExponent value="64" />
+         <cullingPlane>-2.344061E-06 1.212936E-07 1 7</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="28" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0.3" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="20" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="0.1" />
+         <coronaZBias value="0.1" />
+         <direction>-1.3141E-06 -1 1.192093E-07</direction>
+         <tangent>-1 1.29285E-06 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="87.5" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="2840223893" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572864" />
+     <guid value="2851426176" />
+     <position x="-3.17480469" y="-5.80078125" z="1.1138382" />
+     <rotation x="0" y="0" z="0.9935778" w="0.113150977" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>0.007917406 -0.03759417 0.01599503</posn>
+         <colour>255 255 255</colour>
+         <flashiness value="0" />
+         <intensity value="8" />
+         <flags value="384" />
+         <boneTag value="0" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="15728703" />
+         <falloff value="7" />
+         <falloffExponent value="64" />
+         <cullingPlane>-2.703699E-06 1 -1.212936E-07 7</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="28" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0.3" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="20" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="0.1" />
+         <coronaZBias value="0.1" />
+         <direction>3.596373E-07 -1 0</direction>
+         <tangent>-1 -3.462353E-07 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="87.5" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="2840223893" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572864" />
+     <guid value="4124537764" />
+     <position x="-37.1328125" y="-15.3188477" z="-1.00009918" />
+     <rotation x="0" y="0" z="0.989679456" w="0.143299073" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>cs4_railwayb_int_trk013</archetypeName>
+     <flags value="1572864" />
+     <guid value="4063663649" />
+     <position x="-3.53369141" y="-4.70410156" z="-3.32849884" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="150" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+   </entities>
+   <rooms itemType="CMloRoomDef">
+    <Item>
+     <name>limbo</name>
+     <bbMin x="-56.84099" y="-25.3001328" z="-4.87133741" />
+     <bbMax x="49.9000168" y="15.7073059" z="6.58864546" />
+     <blend value="1" />
+     <timecycleName />
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="2" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects>0 17</attachedObjects>
+    </Item>
+    <Item>
+     <name>GtaMloRoom001</name>
+     <bbMin x="-57.19043" y="-24.986412" z="-4.76666737" />
+     <bbMax x="50.3027344" y="16.0218716" z="6.63852" />
+     <blend value="1" />
+     <timecycleName>hash_120D2A19</timecycleName>
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="2" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects>
+      1 2 3 4 5 6 7 8 9 10
+      11 12 13 14 15 16
+     </attachedObjects>
+    </Item>
+   </rooms>
+   <portals itemType="CMloPortalDef">
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="64" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>49.26446, 13.7291651, -3.26780033, NaN</Item>
+      <Item>49.26446, 13.7291651, 6.15146732, NaN</Item>
+      <Item>49.7872963, -0.302406877, 6.15146732, NaN</Item>
+      <Item>49.7872963, -0.302406877, -3.26780033, NaN</Item>
+     </corners>
+     <attachedObjects />
+    </Item>
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="64" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>-53.0591, -22.9035435, -5.01430655, NaN</Item>
+      <Item>-53.0591, -22.9035435, 4.18569326, NaN</Item>
+      <Item>-57.5805473, -9.610128, 4.18569326, NaN</Item>
+      <Item>-57.5805473, -9.610128, -5.01430655, NaN</Item>
+     </corners>
+     <attachedObjects />
+    </Item>
+   </portals>
+   <entitySets itemType="CMloEntitySet" />
+   <timeCycleModifiers itemType="CMloTimeCycleModifier" />
+  </Item>
+ </archetypes>
+ <name>cs4_railwayb_interior_cs4_rwayb_tunnelint</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

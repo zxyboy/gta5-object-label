@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.07986712" y="-0.862133" z="-0.03231" />
+   <bbMax x="1.13056386" y="0.894055" z="1.382821" />
+   <bsCentre x="0.0253484249" y="0.0159609914" z="0.6752555" />
+   <bsRadius value="1.578987" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_aircon_02a</name>
+   <textureDictionary>sum_prop_ac_aircon_02a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>sum_prop_ac_aircon_02a</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>hash_CF0DFE95</name>
+     <offsetPosition x="-0.00276947021" y="0" z="0.469757" />
+     <offsetRotation x="0" y="0.7071068" z="0.707106769" w="0" />
+     <effectHash value="0" />
+    </Item>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_CF0DFE95</name>
+     <offsetPosition x="0.04026413" y="0" z="0.61116" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <explosionName>exp_tag_propane</explosionName>
+     <boneTag value="-1" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="4" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.152093" y="-0.169732" z="-0.089643" />
+   <bbMax x="0.152093" y="0.169732" z="0.089643" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.2449022" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_sum_power_cell</name>
+   <textureDictionary>sum_prop_ac_power_cell</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_accs_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_sum_power_cell</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>hash_B0097A66</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <effectHash value="820976180" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>sum_prop_sum_accs_01</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

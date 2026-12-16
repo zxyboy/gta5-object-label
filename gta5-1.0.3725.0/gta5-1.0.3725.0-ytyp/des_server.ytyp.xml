@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.115605" y="-6.726981" z="0.038109" />
+   <bbMax x="6.371144" y="0.615961" z="3.079787" />
+   <bsCentre x="0.6277695" y="-3.05551" z="1.55894792" />
+   <bsRadius value="6.984196" />
+   <hdTextureDist value="5" />
+   <name>des_server_end</name>
+   <textureDictionary>des_server</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_server</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_server_end</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537002496" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.08525038" y="-6.719601" z="-0.032571435" />
+   <bbMax x="5.599152" y="0.0608585477" z="3.07699013" />
+   <bsCentre x="0.256950855" y="-3.32937121" z="1.52220929" />
+   <bsRadius value="6.515375" />
+   <hdTextureDist value="5" />
+   <name>des_server_root</name>
+   <textureDictionary>des_server</textureDictionary>
+   <clipDictionary>des_server</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_server_root</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.08525" y="-6.7196" z="-0.032571" />
+   <bbMax x="5.599153" y="0.060861" z="3.07699" />
+   <bsCentre x="0.256951332" y="-3.32936954" z="1.52220953" />
+   <bsRadius value="6.515376" />
+   <hdTextureDist value="5" />
+   <name>des_server_start</name>
+   <textureDictionary>des_server</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_server</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_server_start</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_server</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_server</Name>
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.115605" y="-6.726981" z="-0.032571435" />
+   <bbMax x="6.371144" y="0.615961" z="3.079787" />
+   <bsCentre x="0.6277695" y="-3.05551" z="1.52360785" />
+   <bsRadius value="6.991977" />
+   <StartModel>DES_Server_START</StartModel>
+   <EndModel>DES_Server_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName />
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_server</AnimDict>
+     <AnimName>DES_Server_ROOT</AnimName>
+     <AnimatedModel>DES_Server_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

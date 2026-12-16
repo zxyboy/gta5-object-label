@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1500" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-393.759583" y="-368.2022" z="-43.1235352" />
+   <bbMax x="469.729156" y="372.233978" z="26.4334564" />
+   <bsCentre x="37.9848022" y="2.01586914" z="-8.345039" />
+   <bsRadius value="569.8019" />
+   <hdTextureDist value="750" />
+   <name>hei_ap1_lod_01_c</name>
+   <textureDictionary>hei_ap1_lod_slod4_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>hei_ap1_lod_slod4_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hei_ap1_lod_01_c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1500" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.5" y="-0.5" z="0" />
+   <bbMax x="0.5" y="0.5" z="0" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.7071068" />
+   <hdTextureDist value="750" />
+   <name>hei_ap1_lod_dummyobject</name>
+   <textureDictionary>ap1_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ap1_lod_dummyobject</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>hei_ap1_lod</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

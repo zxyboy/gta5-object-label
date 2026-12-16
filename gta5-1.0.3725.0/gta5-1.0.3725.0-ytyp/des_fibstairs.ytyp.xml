@@ -1,0 +1,697 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="262176" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.640393" y="-2.924" z="-8.133516" />
+   <bbMax x="4.450637" y="2.703189" z="5.25882" />
+   <bsCentre x="-0.09487772" y="-0.110405684" z="-1.43734837" />
+   <bsRadius value="8.568354" />
+   <hdTextureDist value="5" />
+   <name>des_fibstair_end</name>
+   <textureDictionary>des_fibstairs_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_fibstairs</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_fibstair_end</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="131584" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.650004" y="-2.000131" z="-2.737542" />
+   <bbMax x="3.65000415" y="2.003564" z="5.258819" />
+   <bsCentre x="0" y="0.00171637535" z="1.26063848" />
+   <bsRadius value="5.771946" />
+   <hdTextureDist value="5" />
+   <name>des_fibstair_root</name>
+   <textureDictionary>des_fibstairs_txd</textureDictionary>
+   <clipDictionary>des_fibstairs</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>des_fibstairs</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_fibstair_root</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="0" y="-0.096954" z="-4.533517" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fbi5a_stairs_dust_fill</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="-0.708754" y="0.118734956" z="0.183187008" />
+     <offsetRotation x="0.155838087" y="0.310635179" z="-0.009402006" w="0.937620342" />
+     <fxName>ray_fbi5a_stairs_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="36763" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="0.172683" y="-0.744039" z="0.165417016" />
+     <offsetRotation x="0.0454409942" y="0.027359996" z="0.7028349" w="0.709372759" />
+     <fxName>ray_fbi5a_stairs_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="45374" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="-2.66782" y="0.873443" z="-0.547833" />
+     <offsetRotation x="-0.0491269939" y="-0.258021981" z="0.187687963" w="0.9464589" />
+     <fxName>ray_fbi5a_stairs_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="40861" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="1.46422" y="0.018982" z="-0.452604" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>ray_fbi5a_stairs_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="-1.369912" y="-1.181061" z="1.567136" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>ray_fbi5a_stairs_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="0.143707991" y="0.648392" z="0.214077026" />
+     <offsetRotation x="0.0428839922" y="0.0312169939" z="0.6383339" w="0.767929852" />
+     <fxName>ray_fbi5a_stairs_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="45374" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="-0.0112610161" y="0.28736496" z="-0.283550978" />
+     <offsetRotation x="0.155838087" y="0.310635179" z="-0.009402006" w="0.937620342" />
+     <fxName>ray_fbi5a_stairs_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="36763" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="0.09773499" y="0.760821939" z="-0.08515799" />
+     <offsetRotation x="0.008921998" y="0.31317988" z="-0.02704099" w="0.949266851" />
+     <fxName>ray_fbi5a_stairs_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="36763" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="-0.755772" y="0.795241" z="0.50030303" />
+     <offsetRotation x="0.2164131" y="0.226554081" z="0.615804255" w="0.7229272" />
+     <fxName>ray_fbi5a_stairs_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="36763" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="-2.112247" y="-0.60815" z="1.610593" />
+     <offsetRotation x="0" y="0" z="0.7777378" w="-0.6285888" />
+     <fxName>ray_fbi5a_stairs_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="-3.121615" y="1.155644" z="1.610593" />
+     <offsetRotation x="0" y="0" z="0.8750752" w="-0.4839871" />
+     <fxName>ray_fbi5a_stairs_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="-2.761386" y="-0.044147" z="1.610593" />
+     <offsetRotation x="0" y="0" z="0.913927734" w="-0.4058769" />
+     <fxName>ray_fbi5a_stairs_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="-2.074557" y="0.487728" z="1.610593" />
+     <offsetRotation x="0" y="0" z="0.8044162" w="-0.594066143" />
+     <fxName>ray_fbi5a_stairs_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="-2.739379" y="1.278251" z="5.250198" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fbi5a_stairs_silt_fall</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="2.604214" y="-1.566284" z="9.280382" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fbi5a_stairs_silt_fall</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="0.875184" y="1.021548" z="9.280382" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fbi5a_stairs_silt_fall</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="-2.739379" y="-0.436592" z="5.250198" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fbi5a_stairs_silt_fall</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="2.560059" y="-0.470093" z="3.243862" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fbi5a_stairs_silt_fall</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fibstair_root</name>
+     <offsetPosition x="-0.260765" y="-1.04065" z="4.404605" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fbi5a_stairs_silt_fall</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.650002" y="-2.000077" z="-6.409925" />
+   <bbMax x="3.650003" y="2.000072" z="2.736457" />
+   <bsCentre x="4.76837158E-07" y="-2.62260437E-06" z="-1.83673382" />
+   <bsRadius value="6.183599" />
+   <hdTextureDist value="5" />
+   <name>des_fibstair_start</name>
+   <textureDictionary>des_fibstairs_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_fibstairs</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_fibstair_start</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="512" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.736485" y="-1.99995" z="-6.409925" />
+   <bbMax x="3.711847" y="1.916994" z="5.73646" />
+   <bsCentre x="-0.012319088" y="-0.0414780378" z="-0.3367324" />
+   <bsRadius value="7.388416" />
+   <hdTextureDist value="5" />
+   <name>des_railing_root</name>
+   <textureDictionary>des_fibstairs_txd</textureDictionary>
+   <clipDictionary>des_fibstairs</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_railing_root</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_fibstairs</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_fibstair</Name>
+   <lodDist value="100" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.640393" y="-2.924" z="-8.133516" />
+   <bbMax x="4.450637" y="2.703189" z="5.73646" />
+   <bsCentre x="-0.09487772" y="-0.110405684" z="-1.19852829" />
+   <bsRadius value="8.756259" />
+   <StartModel>DES_FIBstair_START</StartModel>
+   <EndModel>DES_FIBstair_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName>des_fibstairs</PtFxAssetName>
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_fibstairs</AnimDict>
+     <AnimName>DES_FIBstair_ROOT</AnimName>
+     <AnimatedModel>DES_FIBstair_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.172683" y="-0.744039" z="0.165417" />
+       <fxOffsetRot x="0.04544099" y="0.02736" z="0.7028349" w="0.7093728" />
+       <boneTag value="45374" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.143708" y="0.648392" z="0.214077" />
+       <fxOffsetRot x="0.04288399" y="0.03121699" z="0.6383339" w="0.7679299" />
+       <boneTag value="45374" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-2.66782" y="0.873443" z="-0.547833" />
+       <fxOffsetRot x="-0.04912699" y="-0.258022" z="0.187688" w="0.9464589" />
+       <boneTag value="40861" />
+       <startPhase value="0.5352941" />
+       <endPhase value="0.5352941" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.708754" y="0.118735" z="0.183187" />
+       <fxOffsetRot x="0.1558381" y="0.3106352" z="-0.009402006" w="0.9376203" />
+       <boneTag value="36763" />
+       <startPhase value="0.3647059" />
+       <endPhase value="0.3647059" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.01126102" y="0.287365" z="-0.283551" />
+       <fxOffsetRot x="0.1558381" y="0.3106352" z="-0.009402006" w="0.9376203" />
+       <boneTag value="36763" />
+       <startPhase value="0.3647059" />
+       <endPhase value="0.3647059" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.09773499" y="0.7608219" z="-0.08515799" />
+       <fxOffsetRot x="0.008921998" y="0.3131799" z="-0.02704099" w="0.9492669" />
+       <boneTag value="36763" />
+       <startPhase value="0.01176471" />
+       <endPhase value="0.01176471" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.755772" y="0.795241" z="0.500303" />
+       <fxOffsetRot x="0.2164131" y="0.2265541" z="0.6158043" w="0.7229272" />
+       <boneTag value="36763" />
+       <startPhase value="0.3529412" />
+       <endPhase value="0.3529412" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="-0.096954" z="-4.533517" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>ray_fbi5a_stairs_dust_fill</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-2.739379" y="1.278251" z="5.250198" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_silt_fall</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="2.604214" y="-1.566284" z="9.280382" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0.1529412" />
+       <endPhase value="0.1529412" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_silt_fall</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.875184" y="1.021548" z="9.280382" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0.04117647" />
+       <endPhase value="0.04117647" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_silt_fall</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-2.739379" y="-0.436592" z="5.250198" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_silt_fall</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="2.560059" y="-0.470093" z="3.243862" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_silt_fall</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.260765" y="-1.04065" z="4.404605" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_silt_fall</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-1.369912" y="-1.181061" z="1.567136" />
+       <fxOffsetRot x="0" y="0" z="0.7071068" w="-0.7071068" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.46422" y="0.018982" z="-0.452604" />
+       <fxOffsetRot x="0" y="0" z="0.7071068" w="-0.7071068" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-2.112247" y="-0.60815" z="1.610593" />
+       <fxOffsetRot x="0" y="0" z="0.7777378" w="-0.6285888" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-3.121615" y="1.155644" z="1.610593" />
+       <fxOffsetRot x="0" y="0" z="0.8750752" w="-0.4839871" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-2.761386" y="-0.044147" z="1.610593" />
+       <fxOffsetRot x="0" y="0" z="0.9139277" w="-0.4058769" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-2.074557" y="0.487728" z="1.610593" />
+       <fxOffsetRot x="0" y="0" z="0.8044162" w="-0.5940661" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_stairs_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_fibstairs</AnimDict>
+     <AnimName>DES_Railing_ROOT</AnimName>
+     <AnimatedModel>DES_Railing_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

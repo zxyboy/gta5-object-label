@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="450" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.820806" y="-5.341361" z="-0.003119" />
+   <bbMax x="4.820794" y="5.341361" z="6.694894" />
+   <bsCentre x="-6.198883E-06" y="0" z="3.34588742" />
+   <bsRadius value="7.936378" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_ar_tunnel_01a</name>
+   <textureDictionary>xs_prop_arena_3bay_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_fences</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_ar_tunnel_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="450" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.005941" y="-8.307148" z="-0.063325" />
+   <bbMax x="11.6807547" y="8.307139" z="9.165155" />
+   <bsCentre x="5.837407" y="-3.81469727E-06" z="4.55091524" />
+   <bsRadius value="11.15547" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_1bay_01a</name>
+   <textureDictionary>xs_prop_arena_3bay_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_fences</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_1bay_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="450" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.052185" y="-8.458949" z="-0.117469" />
+   <bbMax x="23.0188255" y="8.722977" z="9.165155" />
+   <bsCentre x="11.48332" y="0.132014275" z="4.52384329" />
+   <bsRadius value="15.11338" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_2bay_01a</name>
+   <textureDictionary>xs_prop_arena_3bay_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_fences</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_2bay_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="450" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.010453" y="-8.678057" z="-0.097432" />
+   <bbMax x="34.3009338" y="9.210411" z="9.165155" />
+   <bsCentre x="17.14524" y="0.266177177" z="4.53386164" />
+   <bsRadius value="19.89387" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_3bay_01a</name>
+   <textureDictionary>xs_prop_arena_3bay_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_fences</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_3bay_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="450" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.55370903" y="-0.359696" z="-0.149391" />
+   <bbMax x="8.171201" y="0.448643" z="2.822603" />
+   <bsCentre x="3.80874586" y="0.0444735" z="1.336606" />
+   <bsRadius value="4.626289" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_fence_01a</name>
+   <textureDictionary>xs_prop_arena_fence_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>xs_prop_arena_fence_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_78718E26</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_metal_frag</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF7E613E" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>xs_prop_arena_fences</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

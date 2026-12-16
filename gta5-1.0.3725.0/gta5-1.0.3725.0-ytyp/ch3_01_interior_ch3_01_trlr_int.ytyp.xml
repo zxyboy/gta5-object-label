@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.646038" y="-5.067028" z="-1.431646" />
+   <bbMax x="3.504686" y="6.140262" z="1.691501" />
+   <bsCentre x="0.42932415" y="0.5366173" z="0.129927516" />
+   <bsRadius value="6.580061" />
+   <hdTextureDist value="50" />
+   <name>ch3_01_garage</name>
+   <textureDictionary>hash_113E2CCD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_01_garage</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.869467" y="-6.65937" z="-2.021606" />
+   <bbMax x="5.039198" y="6.479753" z="1.852852" />
+   <bsCentre x="0.08486557" y="-0.0898084641" z="-0.08437705" />
+   <bsRadius value="8.453248" />
+   <hdTextureDist value="50" />
+   <name>ch3_01_trlrinner_int</name>
+   <textureDictionary>hash_113E2CCD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_01_trlrinner_int</assetName>
+   <extensions />
+  </Item>
+  <Item type="CMloArchetypeDef">
+   <lodDist value="20" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="0" y="0" z="0" />
+   <bbMax x="0" y="0" z="0" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0" />
+   <hdTextureDist value="5" />
+   <name>ch3_01_trlr_int</name>
+   <textureDictionary />
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>ch3_01_trlr_int</physicsDictionary>
+   <assetType>ASSET_TYPE_ASSETLESS</assetType>
+   <assetName>ch3_01_trlr_int</assetName>
+   <extensions />
+   <mloFlags value="0" />
+   <entities>
+    <Item type="CEntityDef">
+     <archetypeName>prop_rub_litter_03</archetypeName>
+     <flags value="1572864" />
+     <guid value="3858638623" />
+     <position x="-0.3017578" y="-3.24267578" z="0.008781433" />
+     <rotation x="0" y="0" z="0.999986351" w="-0.00523500238" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_rub_litter_03</archetypeName>
+     <flags value="1572864" />
+     <guid value="1368173338" />
+     <position x="-1.62792969" y="0.0161132813" z="0.01952362" />
+     <rotation x="0" y="0" z="0.999986351" w="-0.00523500238" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_17a</archetypeName>
+     <flags value="1572864" />
+     <guid value="1353674705" />
+     <position x="1.66333008" y="-1.48071289" z="2.62276459" />
+     <rotation x="0.371038884" y="-0.582414865" z="0.610001862" w="0.3886139" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>-2.700077E-05 2.024559E-05 0.04204819</posn>
+         <colour>255 251 201</colour>
+         <flashiness value="0" />
+         <intensity value="5" />
+         <flags value="528768" />
+         <boneTag value="29567" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="15728703" />
+         <falloff value="5" />
+         <falloffExponent value="45" />
+         <cullingPlane>9.234562E-09 -1.112955E-09 1 5</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="3" />
+         <volSizeScale value="0.7" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="11" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="30" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="1" />
+         <coronaZBias value="0.1" />
+         <direction>-9.234562E-09 1.112955E-09 -1</direction>
+         <tangent>-1 -3.494059E-10 1.349939E-08</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="90" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="0" />
+        </Item>
+        <Item>
+         <posn>-0.0004145736 4.719263E-06 -0.07220157</posn>
+         <colour>255 251 201</colour>
+         <flashiness value="0" />
+         <intensity value="8" />
+         <flags value="0" />
+         <boneTag value="29567" />
+         <lightType value="4" />
+         <groupId value="0" />
+         <timeFlags value="15728703" />
+         <falloff value="1" />
+         <falloffExponent value="89" />
+         <cullingPlane>-1 7.48134E-07 -5.472832E-07 1</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="99" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="20" />
+         <shadowFadeDistance value="0" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="1" />
+         <coronaZBias value="0.1" />
+         <direction>0.9999999 -7.492469E-07 5.565177E-07</direction>
+         <tangent>5.488766E-07 -3.927957E-07 -1</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="90" />
+         <extents>1.399999 0 0</extents>
+         <projectedTextureKey value="0" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_barebulb_01</archetypeName>
+     <flags value="1572864" />
+     <guid value="3986655390" />
+     <position x="-0.5788574" y="-0.492919922" z="2.44315338" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>0 -0.02661133 0.6798096</posn>
+         <colour>255 248 203</colour>
+         <flashiness value="0" />
+         <intensity value="5" />
+         <flags value="528768" />
+         <boneTag value="-13788" />
+         <lightType value="1" />
+         <groupId value="0" />
+         <timeFlags value="16777215" />
+         <falloff value="4" />
+         <falloffExponent value="64" />
+         <cullingPlane>-1 5.472832E-07 7.481342E-07 4</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="2" />
+         <volSizeScale value="0.3" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="21" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0.5" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="20" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="1" />
+         <coronaZBias value="0.1" />
+         <direction>0 1 1.192093E-07</direction>
+         <tangent>-1 0 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="25" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="0" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>ch3_01_garage</archetypeName>
+     <flags value="1572864" />
+     <guid value="2170151905" />
+     <position x="-1.3828125" y="-2.699707" z="1.412117" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="40" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_ch3_01_trlrdoor_r</archetypeName>
+     <flags value="1572864" />
+     <guid value="1999197884" />
+     <position x="-0.7253418" y="4.111084" z="1.352768" />
+     <rotation x="0" y="0" z="0.9762959" w="-0.216439977" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="110" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_ch3_01_trlrdoor_l</archetypeName>
+     <flags value="1572864" />
+     <guid value="3866021811" />
+     <position x="2.854248" y="2.44213867" z="1.352768" />
+     <rotation x="0" y="0" z="0.9762959" w="-0.216439977" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="110" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>ch3_01_trlrinner_int</archetypeName>
+     <flags value="1572864" />
+     <guid value="2452907360" />
+     <position x="-1.45996094" y="-2.20166016" z="2.010971" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="40" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+   </entities>
+   <rooms itemType="CMloRoomDef">
+    <Item>
+     <name>limbo</name>
+     <bbMin x="-6.32942772" y="-8.861031" z="-0.0106348991" />
+     <bbMax x="3.579237" y="4.278093" z="3.863823" />
+     <blend value="1" />
+     <timecycleName />
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="1" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects>7</attachedObjects>
+    </Item>
+    <Item>
+     <name>Omega2TrailerRm</name>
+     <bbMin x="-4.02885056" y="-7.766735" z="-0.951131463" />
+     <bbMax x="2.12187362" y="3.440555" z="2.41361141" />
+     <blend value="1" />
+     <timecycleName>hash_57DDF92C</timecycleName>
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="1" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects>0 1 2 3 4</attachedObjects>
+    </Item>
+   </rooms>
+   <portals itemType="CMloPortalDef">
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="0" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>-0.8416658, 4.174968, -0.119779348, NaN</Item>
+      <Item>-0.8416658, 4.174968, 2.87917876, NaN</Item>
+      <Item>2.98522043, 2.390462, 2.87917876, NaN</Item>
+      <Item>2.98522043, 2.390462, -0.119779348, NaN</Item>
+     </corners>
+     <attachedObjects>6 5</attachedObjects>
+    </Item>
+   </portals>
+   <entitySets itemType="CMloEntitySet" />
+   <timeCycleModifiers itemType="CMloTimeCycleModifier" />
+  </Item>
+ </archetypes>
+ <name>ch3_01_interior_ch3_01_trlr_int</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

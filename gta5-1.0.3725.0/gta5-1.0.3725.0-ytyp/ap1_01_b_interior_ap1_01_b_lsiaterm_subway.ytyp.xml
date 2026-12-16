@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.742628" y="-8.449211" z="-4.70723" />
+   <bbMax x="6.720841" y="8.435818" z="4.70723" />
+   <bsCentre x="-0.0108938217" y="-0.006696701" z="0" />
+   <bsRadius value="11.77923" />
+   <hdTextureDist value="5" />
+   <name>ap1_01_b_lsiaterm_bits</name>
+   <textureDictionary>ap1_01_b_termgrun</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ap1_01_b_lsiaterm_bits</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.749124" y="-10.1982775" z="-5.28222" />
+   <bbMax x="7.801738" y="10.2529831" z="5.148653" />
+   <bsCentre x="0.02630663" y="0.0273523331" z="-0.06678343" />
+   <bsRadius value="13.8644" />
+   <hdTextureDist value="5" />
+   <name>ap1_01_b_lsiaterm_reflect</name>
+   <textureDictionary>ap1_01_b_termgrun</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ap1_01_b_lsiaterm_reflect</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.746469" y="-10.1982775" z="-5.28222" />
+   <bbMax x="7.796798" y="10.2529831" z="5.163227" />
+   <bsCentre x="0.0251646042" y="0.0273523331" z="-0.0594964027" />
+   <bsRadius value="13.86502" />
+   <hdTextureDist value="5" />
+   <name>ap1_01_b_lsiaterm_shell</name>
+   <textureDictionary>ap1_01_b_termgrun</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ap1_01_b_lsiaterm_shell</assetName>
+   <extensions />
+  </Item>
+  <Item type="CMloArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="0" y="0" z="0" />
+   <bbMax x="0" y="0" z="0" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0" />
+   <hdTextureDist value="5" />
+   <name>ap1_01_b_lsiaterm_subway</name>
+   <textureDictionary />
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>ap1_01_b_lsiaterm_subway</physicsDictionary>
+   <assetType>ASSET_TYPE_ASSETLESS</assetType>
+   <assetName>ap1_01_b_lsiaterm_subway</assetName>
+   <extensions />
+   <mloFlags value="0" />
+   <entities>
+    <Item type="CEntityDef">
+     <archetypeName>ap1_01_b_lsiaterm_bits</archetypeName>
+     <flags value="18350080" />
+     <guid value="3024462018" />
+     <position x="0.0107421875" y="-0.4169922" z="-0.14692688" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="100" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_serv_ct_striplight</archetypeName>
+     <flags value="1572864" />
+     <guid value="982622964" />
+     <position x="-2.663086" y="-4.754883" z="-0.307683945" />
+     <rotation x="0" y="0" z="0.965697467" w="-0.2596701" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_serv_ct_striplight</archetypeName>
+     <flags value="1572864" />
+     <guid value="1782645690" />
+     <position x="-0.7813721" y="-1.49560547" z="1.93743229" />
+     <rotation x="0" y="0" z="0.965697467" w="-0.2596701" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_serv_ct_striplight</archetypeName>
+     <flags value="1572864" />
+     <guid value="371481568" />
+     <position x="0.961914063" y="1.52392578" z="4.011199" />
+     <rotation x="0" y="0" z="0.965697467" w="-0.2596701" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_cfemlight</archetypeName>
+     <flags value="1572864" />
+     <guid value="346374754" />
+     <position x="-1.38977051" y="3.493164" z="3.271617" />
+     <rotation x="0" y="0" z="-0.499236941" w="0.866465569" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_ind_cfemlight</archetypeName>
+     <flags value="1572864" />
+     <guid value="758494888" />
+     <position x="-5.67651367" y="-3.93286133" z="-1.28576422" />
+     <rotation x="0" y="0" z="-0.499236941" w="0.866465569" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_serv_securitycam_03</archetypeName>
+     <flags value="1572864" />
+     <guid value="368960974" />
+     <position x="-0.8618164" y="-7.779785" z="-1.418292" />
+     <rotation x="0" y="0" z="0.574298143" w="0.8186462" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_serv_securitycam_03</archetypeName>
+     <flags value="1572864" />
+     <guid value="3751696814" />
+     <position x="-5.926758" y="-4.855713" z="-1.418292" />
+     <rotation x="0" y="0" z="0.8186462" w="-0.574298143" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>v_serv_1socket</archetypeName>
+     <flags value="1572864" />
+     <guid value="196965364" />
+     <position x="-1.42822266" y="-9.804932" z="-4.632023" />
+     <rotation x="0" y="0" z="0.965697467" w="-0.2596701" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_03a</archetypeName>
+     <flags value="1572864" />
+     <guid value="851444763" />
+     <position x="0.151977539" y="6.33935547" z="4.20961571" />
+     <rotation x="0" y="0" z="-0.5000003" w="0.866025269" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_03a</archetypeName>
+     <flags value="1572864" />
+     <guid value="2090632813" />
+     <position x="5.8013916" y="3.083252" z="4.20961571" />
+     <rotation x="0" y="0" z="0.8660254" w="0.500000238" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>ap1_01_b_lsiaterm_shell</archetypeName>
+     <flags value="18350080" />
+     <guid value="3391172599" />
+     <position x="-0.05908203" y="-0.5300293" z="-0.719295" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="100" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>ap1_01_b_lsiaterm_reflect</archetypeName>
+     <flags value="35127296" />
+     <guid value="2680843038" />
+     <position x="-0.05908203" y="-0.5300293" z="-0.727962" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="100" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+   </entities>
+   <rooms itemType="CMloRoomDef">
+    <Item>
+     <name>limbo</name>
+     <bbMin x="-7.808206" y="-10.7283068" z="-6.010182" />
+     <bbMax x="7.74265575" y="9.722954" z="4.443932" />
+     <blend value="1" />
+     <timecycleName />
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="2" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects>11 12</attachedObjects>
+    </Item>
+    <Item>
+     <name>GtaMloRoom001</name>
+     <bbMin x="-6.60127068" y="-10.5063858" z="-5.81379557" />
+     <bbMax x="6.86219835" y="7.38845444" z="3.60066462" />
+     <blend value="1" />
+     <timecycleName>hash_CDE50982</timecycleName>
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="2" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects>
+      0 1 2 3 4 5 6 7 8 9
+      10
+     </attachedObjects>
+    </Item>
+   </rooms>
+   <portals itemType="CMloPortalDef">
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="64" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>4.54419661, 0.1799914, 4.429535, NaN</Item>
+      <Item>7.750335, 5.73318768, 4.429535, NaN</Item>
+      <Item>1.614739, 9.275575, 4.429535, NaN</Item>
+      <Item>-1.59139967, 3.72237849, 4.429535, NaN</Item>
+     </corners>
+     <attachedObjects />
+    </Item>
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="66" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>-2.24020267, -10.624464, -4.91363144, NaN</Item>
+      <Item>-2.24020267, -10.624465, -0.7136307, NaN</Item>
+      <Item>-7.17654562, -7.77446175, -0.7136307, NaN</Item>
+      <Item>-7.17654562, -7.774461, -4.91363144, NaN</Item>
+     </corners>
+     <attachedObjects />
+    </Item>
+   </portals>
+   <entitySets itemType="CMloEntitySet" />
+   <timeCycleModifiers itemType="CMloTimeCycleModifier" />
+  </Item>
+ </archetypes>
+ <name>ap1_01_b_interior_ap1_01_b_lsiaterm_subway</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

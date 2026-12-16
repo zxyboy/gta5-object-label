@@ -1,0 +1,1031 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="148" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-53.6806259" y="-60.01831" z="-41.0396156" />
+   <bbMax x="75.352" y="60.0185127" z="-23.62473" />
+   <bsCentre x="10.8356857" y="9.918213E-05" z="-32.3321724" />
+   <bsRadius value="88.54594" />
+   <hdTextureDist value="160" />
+   <name>hei_dt1_03_build1_ns</name>
+   <textureDictionary>dt1_03_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_03_build1_ns</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="145" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-75.67699" y="-55.6228867" z="-41.2284" />
+   <bbMax x="75.67699" y="50.97565" z="81.87736" />
+   <bsCentre x="0" y="-2.323616" z="20.3244781" />
+   <bsRadius value="111.1601" />
+   <hdTextureDist value="5000" />
+   <name>hei_dt1_03_build1x</name>
+   <textureDictionary>hei_dt1_03_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_03_build1x</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="126" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-34.48082" y="-43.32175" z="-2.886067" />
+   <bbMax x="34.4808273" y="43.321785" z="2.333424" />
+   <bsCentre x="3.81469727E-06" y="1.90734863E-05" z="-0.2763214" />
+   <bsRadius value="55.43026" />
+   <hdTextureDist value="101.04" />
+   <name>hei_dt1_03_detail5</name>
+   <textureDictionary>dt1_03_details</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_03_detail5</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="62" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-46.3923035" y="-15.6557388" z="-2.557629" />
+   <bbMax x="12.1753311" y="31.3268738" z="2.557629" />
+   <bsCentre x="-17.1084862" y="7.83556747" z="0" />
+   <bsRadius value="37.62878" />
+   <hdTextureDist value="31" />
+   <name>hei_dt1_03_detailz00</name>
+   <textureDictionary>dt1_03_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_03_detailz00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.542145" y="-3.19191" z="0" />
+   <bbMax x="3.542141" y="3.191928" z="0" />
+   <bsCentre x="-2.14576721E-06" y="8.821487E-06" z="0" />
+   <bsRadius value="4.768136" />
+   <hdTextureDist value="5000" />
+   <name>hei_dt1_03_dummy</name>
+   <textureDictionary>dt1_03_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_03_dummy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-106.007889" y="-118.630417" z="-6.435814" />
+   <bbMax x="103.455933" y="82.20818" z="4.472176" />
+   <bsCentre x="-1.27597809" y="-18.21112" z="-0.981819153" />
+   <bsRadius value="145.1983" />
+   <hdTextureDist value="5000" />
+   <name>hei_dt1_08_ground2</name>
+   <textureDictionary>dt1_08_grnd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_08_ground2</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_08_ground2</name>
+     <offsetPosition x="47.6893921" y="67.13605" z="-4.65551758" />
+     <offsetRotation x="0" y="0" z="0.8550796" w="-0.518496752" />
+     <fxName>AMB_WIND_DUST</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_08_ground2</name>
+     <offsetPosition x="-60.7063" y="-40.19281" z="-4.65551758" />
+     <offsetRotation x="0" y="0" z="0.8550796" w="-0.518496752" />
+     <fxName>AMB_WIND_DUST</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_08_ground2</name>
+     <offsetPosition x="-12.5854492" y="20.3825378" z="-4.648548" />
+     <offsetRotation x="0" y="0" z="0.264612973" w="0.9643547" />
+     <fxName>AMB_WIND_DUST_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_08_ground2</name>
+     <offsetPosition x="21.7279053" y="-50.2466736" z="-4.648548" />
+     <offsetRotation x="0" y="0" z="0.6599014" w="0.7513523" />
+     <fxName>AMB_WIND_DUST_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.269561" y="-33.1568947" z="-6.626701" />
+   <bbMax x="10.4512472" y="27.8971024" z="4.910933" />
+   <bsCentre x="1.0908432" y="-2.62989616" z="-0.85788393" />
+   <bsRadius value="32.44679" />
+   <hdTextureDist value="90" />
+   <name>hei_dt1_08_i400</name>
+   <textureDictionary>hei_dt1_08_build_2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_08_i400</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.170489" y="-33.1567879" z="-6.522894" />
+   <bbMax x="8.672816" y="21.4820461" z="1.160936" />
+   <bsCentre x="0.251163483" y="-5.837372" z="-2.680979" />
+   <bsRadius value="28.84502" />
+   <hdTextureDist value="90" />
+   <name>hei_dt1_08_i401</name>
+   <textureDictionary>hash_F5A68D49</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_08_i401</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-23.7896633" y="-37.855423" z="-6.641599" />
+   <bbMax x="20.19913" y="37.85542" z="7.157065" />
+   <bsCentre x="-1.79526711" y="0" z="0.257732868" />
+   <bsRadius value="44.32141" />
+   <hdTextureDist value="90" />
+   <name>hei_dt1_08_indust4</name>
+   <textureDictionary>hei_dt1_08_build_2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_08_indust4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.142693" y="-16.9929123" z="-3.064783" />
+   <bbMax x="5.142654" y="16.9929047" z="3.064781" />
+   <bsCentre x="-1.95503235E-05" y="-3.81469727E-06" z="-9.536743E-07" />
+   <bsRadius value="18.01663" />
+   <hdTextureDist value="90" />
+   <name>hei_dt1_08_indust4_dt1</name>
+   <textureDictionary>hash_F5A68D49</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_08_indust4_dt1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="144" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-40.7214966" y="-61.8899231" z="-4.052262" />
+   <bbMax x="40.7214355" y="61.8899841" z="4.052262" />
+   <bsCentre x="-3.05175781E-05" y="3.05175781E-05" z="0" />
+   <bsRadius value="74.19585" />
+   <hdTextureDist value="144" />
+   <name>hei_dt1_08_ov03</name>
+   <textureDictionary>hash_A3D57F1D</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_08_ov03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="144" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-96.60602" y="-90.40031" z="-6.509945" />
+   <bbMax x="96.606" y="90.40033" z="6.509947" />
+   <bsCentre x="-7.62939453E-06" y="7.62939453E-06" z="9.536743E-07" />
+   <bsRadius value="132.4663" />
+   <hdTextureDist value="164.87" />
+   <name>hei_dt1_08_ovb</name>
+   <textureDictionary>dt1_08_grnd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_08_ovb</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.120181" y="-0.108045" z="0" />
+   <bbMax x="0.120181" y="0.108045" z="0.240865" />
+   <bsCentre x="0" y="0" z="0.1204325" />
+   <bsRadius value="0.201547" />
+   <hdTextureDist value="5000" />
+   <name>hei_dt1_08_reflectproxy</name>
+   <textureDictionary>hei_dt1_08_grnd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_08_reflectproxy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="89" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-32.5990143" y="-30.5171146" z="-10.7040138" />
+   <bbMax x="32.7038231" y="29.28449" z="9.602013" />
+   <bsCentre x="0.05240631" y="-0.616312" z="-0.5510006" />
+   <bsRadius value="45.42309" />
+   <hdTextureDist value="44.5" />
+   <name>hei_dt1_19_lspd02</name>
+   <textureDictionary>dt1_19</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_19_lspd02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="-27.11267" y="-9.85083" z="-5.84461" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="-30.9838257" y="-5.659912" z="-1.71009064" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="-12.9838867" y="-5.659912" z="-1.71009064" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="0.7860718" y="-5.659912" z="-1.71009064" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="-8.371216" y="25.4356689" z="-1.71009064" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="32.42041" y="2.60351563" z="-4.393753" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="32.42041" y="16.0401611" z="-4.393753" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="1.31890869" y="-25.612915" z="-4.39376068" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="-21.6133423" y="-9.85083" z="-5.84461" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="-9.261414" y="-9.85083" z="-5.84461" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="-2.9152832" y="-9.85083" z="-5.84461" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="-8.304626" y="-5.659912" z="-1.71009064" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="1.16210938" y="25.4356689" z="-1.71009064" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="32.42041" y="-20.24878" z="-4.393753" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="31.1778564" y="22.855835" z="-4.39328766" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="-33.8235474" y="29.54602" z="-1.86899567" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>dt1_19_lspd02</name>
+     <offsetPosition x="-32.36383" y="7.05310059" z="-1.71009064" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="140" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.0860939" y="-24.035965" z="-56.7747345" />
+   <bbMax x="25.5481071" y="23.4403152" z="56.69889" />
+   <bsCentre x="0.231006622" y="-0.29782486" z="-0.0379219055" />
+   <bsRadius value="66.50955" />
+   <hdTextureDist value="90" />
+   <name>hei_dt1_20_build2</name>
+   <textureDictionary>hei_dt1_20_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_build2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="220" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-40.38452" y="-49.4945374" z="-6.560357" />
+   <bbMax x="40.38452" y="41.8440552" z="5.47888" />
+   <bsCentre x="0" y="-3.825241" z="-0.5407386" />
+   <bsRadius value="61.26035" />
+   <hdTextureDist value="5000" />
+   <name>hei_dt1_20_decal_1</name>
+   <textureDictionary>dt1_20_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_decal_1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="101" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-34.7976227" y="-28.6793861" z="-15.5394049" />
+   <bbMax x="34.76818" y="28.67939" z="15.5039234" />
+   <bsCentre x="-0.0147209167" y="1.90734863E-06" z="-0.0177412033" />
+   <bsRadius value="47.67892" />
+   <hdTextureDist value="5000" />
+   <name>hei_dt1_20_decal_2</name>
+   <textureDictionary>dt1_20_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_decal_2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="227" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-77.88809" y="-54.9536667" z="-1.808113" />
+   <bbMax x="17.2685356" y="76.4412842" z="2.104221" />
+   <bsCentre x="-30.3097763" y="10.7438126" z="0.148054" />
+   <bsRadius value="81.13988" />
+   <hdTextureDist value="5000" />
+   <name>hei_dt1_20_decal_3</name>
+   <textureDictionary>dt1_20_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_decal_3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="122" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-46.05889" y="-19.8680267" z="14.9456673" />
+   <bbMax x="32.6392365" y="20.0362453" z="29.3770256" />
+   <bsCentre x="-6.70982742" y="0.08411026" z="22.1613464" />
+   <bsRadius value="44.70462" />
+   <hdTextureDist value="5000" />
+   <name>hei_dt1_20_detail01_b</name>
+   <textureDictionary>dt1_20_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_detail01_b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="220" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-49.7045631" y="-32.05462" z="-3.615284" />
+   <bbMax x="49.70456" y="32.0545921" z="3.615282" />
+   <bsCentre x="-3.81469727E-06" y="-1.52587891E-05" z="-9.536743E-07" />
+   <bsRadius value="59.25463" />
+   <hdTextureDist value="5000" />
+   <name>hei_dt1_20_detail01c</name>
+   <textureDictionary>dt1_20_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_detail01c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="108" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-41.8434" y="-26.7444687" z="-3.619062" />
+   <bbMax x="41.8433838" y="26.7443848" z="3.619061" />
+   <bsCentre x="-7.62939453E-06" y="-4.196167E-05" z="-4.76837158E-07" />
+   <bsRadius value="49.79188" />
+   <hdTextureDist value="5000" />
+   <name>hei_dt1_20_detail01d</name>
+   <textureDictionary>dt1_20_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_detail01d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="220" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-51.1385727" y="-50.1702881" z="-4.033595" />
+   <bbMax x="51.1385956" y="50.1702271" z="4.033593" />
+   <bsCentre x="1.14440918E-05" y="-3.05175781E-05" z="-9.536743E-07" />
+   <bsRadius value="71.75291" />
+   <hdTextureDist value="5000" />
+   <name>hei_dt1_20_detail01e</name>
+   <textureDictionary>dt1_20_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_detail01e</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="220" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-41.4900551" y="-35.50035" z="-4.078772" />
+   <bbMax x="41.4900322" y="35.5002441" z="4.078773" />
+   <bsCentre x="-1.14440918E-05" y="-5.340576E-05" z="4.76837158E-07" />
+   <bsRadius value="54.75702" />
+   <hdTextureDist value="5000" />
+   <name>hei_dt1_20_detail05</name>
+   <textureDictionary>dt1_20_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_detail05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="39" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.6408615" y="-22.873764" z="-8.530159" />
+   <bbMax x="24.6408615" y="22.8737335" z="8.530159" />
+   <bsCentre x="0" y="-1.52587891E-05" z="0" />
+   <bsRadius value="34.68637" />
+   <hdTextureDist value="3464" />
+   <name>hei_dt1_20_detail2b</name>
+   <textureDictionary>dt1_20_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_detail2b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-88.402565" y="-73.82671" z="-6.774061" />
+   <bbMax x="80.02813" y="76.90755" z="25.6944313" />
+   <bsCentre x="-4.18721771" y="1.5404129" z="9.460184" />
+   <bsRadius value="114.1752" />
+   <hdTextureDist value="87.5" />
+   <name>hei_dt1_20_ground2</name>
+   <textureDictionary>hei_dt1_20_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_ground2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.015602" y="-2.428014" z="-0.002348" />
+   <bbMax x="4.01759" y="2.428017" z="0.002332" />
+   <bsCentre x="0.0009937286" y="1.43051147E-06" z="-7.999828E-06" />
+   <bsRadius value="4.693432" />
+   <hdTextureDist value="65" />
+   <name>hei_dt1_20_heist_plane</name>
+   <textureDictionary>hash_2C979CEF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_heist_plane</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="102" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.9180069" y="-39.7902069" z="-3.651366" />
+   <bbMax x="16.91803" y="39.79015" z="3.677964" />
+   <bsCentre x="1.14440918E-05" y="-3.05175781E-05" z="0.0132989883" />
+   <bsRadius value="43.39248" />
+   <hdTextureDist value="51" />
+   <name>hei_dt1_20_jump_01</name>
+   <textureDictionary>dt1_20_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_jump_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.154251" y="-5.754256" z="-4.12719" />
+   <bbMax x="2.154217" y="5.754332" z="4.12719" />
+   <bsCentre x="-1.71661377E-05" y="3.81469727E-05" z="0" />
+   <bsRadius value="7.401778" />
+   <hdTextureDist value="3464" />
+   <name>hei_dt1_20_logo_1</name>
+   <textureDictionary>dt1_20_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_logo_1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.172028" y="-5.754265" z="-4.12719" />
+   <bbMax x="2.172009" y="5.754324" z="4.12719" />
+   <bsCentre x="-9.536743E-06" y="2.95639038E-05" z="0" />
+   <bsRadius value="7.406974" />
+   <hdTextureDist value="50" />
+   <name>hei_dt1_20_logo_2</name>
+   <textureDictionary>dt1_20_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_logo_2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.309753" y="-4.697063" z="-1.741333" />
+   <bbMax x="6.31333" y="0.391829" z="3.659081" />
+   <bsCentre x="-0.498211384" y="-2.152617" z="0.958874" />
+   <bsRadius value="7.756444" />
+   <hdTextureDist value="50" />
+   <name>hei_dt1_20_logo_3</name>
+   <textureDictionary>dt1_20_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_logo_3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.621342" y="-1.792007" z="-2.212546" />
+   <bbMax x="3.617714" y="0.933445" z="2.98058" />
+   <bsCentre x="-0.001814127" y="-0.429281" z="0.384017" />
+   <bsRadius value="4.658341" />
+   <hdTextureDist value="50" />
+   <name>hei_dt1_20_logo_4</name>
+   <textureDictionary>dt1_20_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_logo_4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.618168" y="-0.938472" z="-2.214011" />
+   <bbMax x="3.622817" y="1.781422" z="2.979115" />
+   <bsCentre x="0.00232434273" y="0.421475" z="0.3825519" />
+   <bsRadius value="4.658278" />
+   <hdTextureDist value="50" />
+   <name>hei_dt1_20_logo_5</name>
+   <textureDictionary>dt1_20_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_20_logo_5</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="92" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.1643143" y="-24.32344" z="-27.6975384" />
+   <bbMax x="22.1643219" y="24.3235569" z="27.6369781" />
+   <bsCentre x="3.81469727E-06" y="5.722046E-05" z="-0.03027916" />
+   <bsRadius value="42.99264" />
+   <hdTextureDist value="46" />
+   <name>hei_dt1_22_bldg1b</name>
+   <textureDictionary>dt1_22_bld1x</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_22_bldg1b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="220" />
+   <flags value="8196" />
+   <specialAttribute value="0" />
+   <bbMin x="-29.8086357" y="-21.3701172" z="-6.02424" />
+   <bbMax x="28.0684376" y="22.4530563" z="1.786963" />
+   <bsCentre x="-0.8700981" y="0.5414696" z="-2.11863852" />
+   <bsRadius value="36.50768" />
+   <hdTextureDist value="97.04" />
+   <name>hei_dt1_22_gd_detail10</name>
+   <textureDictionary>dt1_22_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_22_gd_detail10</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="86" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.5102482" y="-19.8280449" z="-4.696476" />
+   <bbMax x="26.56844" y="20.7528458" z="5.33054" />
+   <bsCentre x="0.5290966" y="0.462400436" z="0.31703186" />
+   <bsRadius value="33.38989" />
+   <hdTextureDist value="43" />
+   <name>hei_dt1_22_showroom</name>
+   <textureDictionary>hash_3831F951</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_22_showroom</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.8119469" y="-23.7522926" z="-24.6923943" />
+   <bbMax x="21.8119583" y="24.787344" z="24.6892624" />
+   <bsCentre x="5.722046E-06" y="0.5175247" z="-0.00156593323" />
+   <bsRadius value="40.9197" />
+   <hdTextureDist value="46" />
+   <name>hei_dt1_23_build1</name>
+   <textureDictionary>dt1_23_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_23_build1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-53.1281281" y="-18.456356" z="-20.234436" />
+   <bbMax x="53.12812" y="18.4562626" z="19.1866531" />
+   <bsCentre x="-3.81469727E-06" y="-4.57763672E-05" z="-0.523891449" />
+   <bsRadius value="59.59647" />
+   <hdTextureDist value="90" />
+   <name>hei_dt1_23_build4</name>
+   <textureDictionary>dt1_23_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_23_build4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-23.3388252" y="-17.7813568" z="-19.6894665" />
+   <bbMax x="32.2545624" y="17.7813148" z="19.6894684" />
+   <bsCentre x="4.45786858" y="-2.0980835E-05" z="1.90734863E-06" />
+   <bsRadius value="38.42535" />
+   <hdTextureDist value="5000" />
+   <name>hei_dt1_23_build4_decalsb</name>
+   <textureDictionary>dt1_23_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_23_build4_decalsb</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-56.3217" y="-46.4551048" z="-0.122338" />
+   <bbMax x="55.9237823" y="42.0061035" z="0.206877" />
+   <bsCentre x="-0.198959351" y="-2.22449875" z="0.0422694981" />
+   <bsRadius value="71.45723" />
+   <hdTextureDist value="66.13" />
+   <name>hei_dt1_23_ground</name>
+   <textureDictionary>hash_EDE85438</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_23_ground</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-37.2809372" y="-19.9333038" z="-1.168272" />
+   <bbMax x="37.2809448" y="19.9333076" z="1.20896" />
+   <bsCentre x="3.81469727E-06" y="1.90734863E-06" z="0.0203440189" />
+   <bsRadius value="42.29206" />
+   <hdTextureDist value="5000" />
+   <name>hei_dt1_23_grounddecals</name>
+   <textureDictionary>dt1_23_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_23_grounddecals</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100.1" />
+   <flags value="131104" />
+   <specialAttribute value="2" />
+   <bbMin x="-0.343276" y="-0.107324" z="-3.53678" />
+   <bbMax x="0.343276" y="0.107543" z="3.53678" />
+   <bsCentre x="0" y="0.000109501183" z="0" />
+   <bsRadius value="3.555024" />
+   <hdTextureDist value="15" />
+   <name>hei_dt1_23_ladder_004</name>
+   <textureDictionary>dt1_23_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>dt1_23</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_23_ladder_004</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>dt1_23_ladder_004</name>
+     <offsetPosition x="-0.00482177734" y="0.0720214844" z="3.20319557" />
+     <bottom x="-0.00482177734" y="0.0720214844" z="-3.29680443" />
+     <top x="-0.00482177734" y="0.0720214844" z="3.20319557" />
+     <normal x="0" y="1" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-30.8466034" y="-3.351513" z="-3.969191" />
+   <bbMax x="30.84661" y="2.699411" z="5.38896" />
+   <bsCentre x="3.81469727E-06" y="-0.326051" z="0.709884167" />
+   <bsRadius value="31.34582" />
+   <hdTextureDist value="60" />
+   <name>hei_dt1_23_ov3</name>
+   <textureDictionary>dt1_23_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_dt1_23_ov3</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>hei_downtown_01_metadata_001_strm</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

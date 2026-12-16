@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.680191" y="-0.009092" z="-0.1" />
+   <bbMax x="0.680178" y="0.009897" z="1.951502" />
+   <bsCentre x="-6.49690628E-06" y="0.000402499922" z="0.925751" />
+   <bsRadius value="1.230815" />
+   <hdTextureDist value="5" />
+   <name>gr_prop_gr_bunkerglass</name>
+   <textureDictionary>gr_prop_gr_bunkerglass</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>gr_prop_gr_bunkerglass</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.751217" y="-1.224273" z="0" />
+   <bbMax x="0.751216" y="1.224273" z="0.888502955" />
+   <bsCentre x="-4.76837158E-07" y="0" z="0.444251478" />
+   <bsRadius value="1.503506" />
+   <hdTextureDist value="10" />
+   <name>gr_prop_gr_cratespile_01a</name>
+   <textureDictionary>gr_prop_gr_cratespile_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>gr_prop_gr_cratespile_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_11C9D6C7</name>
+     <offsetPosition x="0" y="0.001709" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_hi_octane</explosionName>
+     <boneTag value="-1" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="0" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_11C9D6C7</name>
+     <offsetPosition x="0" y="0" z="-5E-05" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_chunky</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_11C9D6C7</name>
+     <offsetPosition x="0" y="0" z="-5E-05" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_splinter</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_11C9D6C7</name>
+     <offsetPosition x="0" y="0" z="-5E-05" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_structures</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>gr_prop_gr_cratespile</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

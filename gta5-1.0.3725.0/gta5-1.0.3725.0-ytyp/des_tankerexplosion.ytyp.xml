@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-206.313965" y="-244.727539" z="-33.9085464" />
+   <bbMax x="200.4823" y="29.2304688" z="178.34314" />
+   <bsCentre x="-2.91583252" y="-107.748535" z="72.21729" />
+   <bsRadius value="267.2017" />
+   <hdTextureDist value="5" />
+   <name>des_tankerexplosion_01</name>
+   <textureDictionary>des_tankerexplosion</textureDictionary>
+   <clipDictionary>des_tankerexplosion</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_tankerexplosion_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_tankerexplosion_01</name>
+     <offsetPosition x="0" y="0" z="1.65162659" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_finale1_explosion</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_tankerexplosion_01</name>
+     <offsetPosition x="0" y="-0.610839844" z="1.65162659" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_finale1_explosion_trails</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-189.162231" y="-235.5376" z="-43.42871" />
+   <bbMax x="193.304077" y="33.0327148" z="156.087" />
+   <bsCentre x="2.07092285" y="-101.252441" z="56.3291473" />
+   <bsRadius value="254.0753" />
+   <hdTextureDist value="5" />
+   <name>des_tankerexplosion_02</name>
+   <textureDictionary>des_tankerexplosion</textureDictionary>
+   <clipDictionary>des_tankerexplosion</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_tankerexplosion_02</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_tankerexplosion</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_tankerexplosion</Name>
+   <lodDist value="-1" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-206.313965" y="-244.727539" z="-43.42871" />
+   <bbMax x="200.4823" y="33.0327148" z="178.34314" />
+   <bsCentre x="-2.91583252" y="-105.847412" z="67.4572144" />
+   <bsRadius value="270.1003" />
+   <StartModel></StartModel>
+   <EndModel></EndModel>
+   <StartImapFile>tankerexp_grp1</StartImapFile>
+   <EndImapFile>tankerexp_grp2</EndImapFile>
+   <PtFxAssetName>des_tanker_crash</PtFxAssetName>
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_tankerexplosion</AnimDict>
+     <AnimName>DES_tankerexplosion_01</AnimName>
+     <AnimatedModel>DES_tankerexplosion_01</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="-0.6108398" z="1.651627" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_finale1_explosion_trails</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="0" z="1.651627" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_finale1_explosion</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_tankerexplosion</AnimDict>
+     <AnimName>DES_tankerexplosion_02</AnimName>
+     <AnimatedModel>DES_tankerexplosion_02</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

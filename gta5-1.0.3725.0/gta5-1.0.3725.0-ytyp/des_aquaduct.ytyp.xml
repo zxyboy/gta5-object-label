@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-30" y="-35" z="-12" />
+   <bbMax x="1" y="8" z="4" />
+   <bsCentre x="-14.5" y="-13.5" z="-4" />
+   <bsRadius value="27.68574" />
+   <hdTextureDist value="5" />
+   <name>des_aquaduct_root</name>
+   <textureDictionary>hash_FCEEEA62</textureDictionary>
+   <clipDictionary>des_aquaduct</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_aquaduct_root</name>
+     <offsetPosition x="-0.04724121" y="0.0126724243" z="0.0147094727" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>RAY_FBI2_AQUADUCT_TRAILS</fxName>
+     <fxType value="6" />
+     <boneTag value="24481" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_aquaduct_root</name>
+     <offsetPosition x="3.05175781E-05" y="1.52587891E-05" z="0.005065918" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>RAY_FBI2_AQUADUCT_TRAILS</fxName>
+     <fxType value="6" />
+     <boneTag value="24478" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_aquaduct_root</name>
+     <offsetPosition x="0.0144348145" y="-0.04101181" z="-0.0532226563" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>RAY_FBI2_AQUADUCT_TRAILS</fxName>
+     <fxType value="6" />
+     <boneTag value="24480" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_aquaduct_root</name>
+     <offsetPosition x="-0.0256347656" y="0.0157547" z="0.009887695" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>RAY_FBI2_AQUADUCT_TRAILS</fxName>
+     <fxType value="6" />
+     <boneTag value="24508" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_aquaduct_root</name>
+     <offsetPosition x="0.0632019043" y="-0.026512146" z="0.0440673828" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>RAY_FBI2_AQUADUCT_TRAILS</fxName>
+     <fxType value="6" />
+     <boneTag value="24475" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_aquaduct_root</name>
+     <offsetPosition x="-0.6182251" y="-0.206611633" z="1.80194092" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>RAY_FBI2_AQUADUCT_IMPACT</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.167633" y="-3.763695" z="2.728638" />
+   <bbMax x="-0.06604" y="6.275818" z="4.81427" />
+   <bsCentre x="-0.1168365" y="1.25606132" z="3.77145386" />
+   <bsRadius value="5.127182" />
+   <hdTextureDist value="5" />
+   <name>fence_root</name>
+   <textureDictionary>hash_FCEEEA62</textureDictionary>
+   <clipDictionary>des_aquaduct</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_aquaduct</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>Des_Aquaduct</Name>
+   <lodDist value="-1" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-30" y="-35" z="-12" />
+   <bbMax x="1" y="8" z="4.81427" />
+   <bsCentre x="-14.5" y="-13.5" z="-3.592865" />
+   <bsRadius value="27.80611" />
+   <StartModel></StartModel>
+   <EndModel></EndModel>
+   <StartImapFile>hash_B6A05E82</StartImapFile>
+   <EndImapFile>hash_75A9A704</EndImapFile>
+   <PtFxAssetName>des_setpiece</PtFxAssetName>
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_aquaduct</AnimDict>
+     <AnimName>DES_Aquaduct_ROOT</AnimName>
+     <AnimatedModel>DES_Aquaduct_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.04724121" y="0.01267242" z="0.01470947" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="24481" />
+       <startPhase value="0" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>RAY_FBI2_AQUADUCT_TRAILS</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.01443481" y="-0.04101181" z="-0.05322266" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="24480" />
+       <startPhase value="0" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>RAY_FBI2_AQUADUCT_TRAILS</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="3.051758E-05" y="1.525879E-05" z="0.005065918" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="24478" />
+       <startPhase value="0" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>RAY_FBI2_AQUADUCT_TRAILS</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.0632019" y="-0.02651215" z="0.04406738" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="24475" />
+       <startPhase value="0" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>RAY_FBI2_AQUADUCT_TRAILS</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.02563477" y="0.0157547" z="0.009887695" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="24508" />
+       <startPhase value="0" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>RAY_FBI2_AQUADUCT_TRAILS</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.6182251" y="-0.2066116" z="1.801941" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_FBI2_AQUADUCT_IMPACT</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="0.492" y="0.492" z="0.492" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_aquaduct</AnimDict>
+     <AnimName>Fence_ROOT</AnimName>
+     <AnimatedModel>Fence_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

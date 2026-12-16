@@ -103,6 +103,13 @@ R Read(unsigned long long* result) {
     }
 }
 
+template <typename... Args>
+void Call(unsigned long long hash, Args... args) {
+    shv::NativeInit(hash);
+    (Push(args), ...);
+    shv::NativeCall();
+}
+
 template <typename R>
 R Invoke(unsigned long long hash) {
     shv::NativeInit(hash);
@@ -151,6 +158,21 @@ R Invoke(unsigned long long hash, A0 a0, A1 a1, A2 a2, A3 a3, A4 a4) {
     Push(a2);
     Push(a3);
     Push(a4);
+    return Read<R>(shv::NativeCall());
+}
+
+template <typename R, typename A0, typename A1, typename A2, typename A3, typename A4, typename A5,
+          typename A6, typename A7>
+R Invoke(unsigned long long hash, A0 a0, A1 a1, A2 a2, A3 a3, A4 a4, A5 a5, A6 a6, A7 a7) {
+    shv::NativeInit(hash);
+    Push(a0);
+    Push(a1);
+    Push(a2);
+    Push(a3);
+    Push(a4);
+    Push(a5);
+    Push(a6);
+    Push(a7);
     return Read<R>(shv::NativeCall());
 }
 
@@ -280,6 +302,7 @@ inline ScrVec OffsetInWorld(int entity, float x, float y, float z) {
 }
 
 struct ProbeHit {
+    bool complete = false;
     bool hit = false;
     float x = 0.0f;
     float y = 0.0f;
@@ -287,21 +310,25 @@ struct ProbeHit {
     int entity = 0;
 };
 
-inline ProbeHit Probe(float x1, float y1, float z1, float x2, float y2, float z2, int ignore) {
-    const int handle = Invoke<int>(kStartExpensiveLosProbe, x1, y1, z1, x2, y2, z2, kProbeMapAndObjects,
-                                   ignore, kProbeOptions);
+inline ProbeHit Probe(float x1, float y1, float z1, float x2, float y2, float z2, int ignore, int flags,
+                      int options = kProbeOptions) {
+    const int handle = Invoke<int>(kStartExpensiveLosProbe, x1, y1, z1, x2, y2, z2, flags, ignore, options);
     int hit = 0;
     ScrVec end{};
     ScrVec normal{};
     int entity = 0;
-    Invoke<int>(kGetShapeTestResult, handle, &hit, &end, &normal, &entity);
     ProbeHit out;
+    out.complete = Invoke<int>(kGetShapeTestResult, handle, &hit, &end, &normal, &entity) == 2;
     out.hit = hit != 0;
     out.x = end.x;
     out.y = end.y;
     out.z = end.z;
     out.entity = entity;
     return out;
+}
+
+inline ProbeHit Probe(float x1, float y1, float z1, float x2, float y2, float z2, int ignore) {
+    return Probe(x1, y1, z1, x2, y2, z2, ignore, kProbeMapAndObjects);
 }
 
 inline int VehicleClass(int vehicle) { return Invoke<int>(kGetVehicleClass, vehicle); }

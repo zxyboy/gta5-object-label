@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CMloArchetypeDef">
+   <lodDist value="30" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="0" y="0" z="0" />
+   <bbMax x="0" y="0" z="0" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0" />
+   <hdTextureDist value="5" />
+   <name>int_dlc_surgery</name>
+   <textureDictionary />
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>int_dlc_surgery</physicsDictionary>
+   <assetType>ASSET_TYPE_ASSETLESS</assetType>
+   <assetName>int_dlc_surgery</assetName>
+   <extensions />
+   <mloFlags value="0" />
+   <entities />
+   <rooms itemType="CMloRoomDef">
+    <Item>
+     <name>limbo</name>
+     <bbMin x="3.40282347E+38" y="3.40282347E+38" z="3.40282347E+38" />
+     <bbMax x="-3.40282347E+38" y="-3.40282347E+38" z="-3.40282347E+38" />
+     <blend value="1" />
+     <timecycleName />
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="0" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects />
+    </Item>
+    <Item>
+     <name>SurgeryRoom</name>
+     <bbMin x="3.40282347E+38" y="3.40282347E+38" z="3.40282347E+38" />
+     <bbMax x="-3.40282347E+38" y="-3.40282347E+38" z="-3.40282347E+38" />
+     <blend value="1" />
+     <timecycleName>v_torture</timecycleName>
+     <secondaryTimecycleName />
+     <flags value="111" />
+     <portalCount value="0" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects />
+    </Item>
+   </rooms>
+   <portals itemType="CMloPortalDef" />
+   <entitySets itemType="CMloEntitySet" />
+   <timeCycleModifiers itemType="CMloTimeCycleModifier" />
+  </Item>
+ </archetypes>
+ <name>v_int_75</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

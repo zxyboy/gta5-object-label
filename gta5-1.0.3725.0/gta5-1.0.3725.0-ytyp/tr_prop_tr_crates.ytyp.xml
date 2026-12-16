@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="99" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.487632" y="-0.437758" z="-0.294389" />
+   <bbMax x="0.487571" y="0.435162" z="0.294389" />
+   <bsCentre x="-3.04877758E-05" y="-0.00129798055" z="0" />
+   <bsRadius value="0.7175775" />
+   <hdTextureDist value="5" />
+   <name>tr_prop_tr_adv_case_01a</name>
+   <textureDictionary>hash_BB05F1AB</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_adv_case</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>tr_prop_tr_adv_case_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.866922" y="-1.117589" z="0" />
+   <bbMax x="0.911487" y="1.130892" z="1.828294" />
+   <bsCentre x="0.0222824812" y="0.00665152073" z="0.914147" />
+   <bsRadius value="1.700078" />
+   <hdTextureDist value="5" />
+   <name>tr_prop_tr_crates_sam_01a</name>
+   <textureDictionary>tr_prop_tr_crates_sam_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_tr_crates</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>tr_prop_tr_crates_sam_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.570666" y="-0.603267" z="-0.001465" />
+   <bbMax x="0.523609" y="0.528104" z="0.926492" />
+   <bsCentre x="-0.0235285163" y="-0.0375815034" z="0.4625135" />
+   <bsRadius value="0.9135839" />
+   <hdTextureDist value="12.5" />
+   <name>tr_prop_tr_mil_crate_02</name>
+   <textureDictionary>tr_prop_tr_mil_crate_02</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>tr_prop_tr_mil_crate_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_E07C0B5B</name>
+     <offsetPosition x="0.0363769531" y="0.048584044" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_gas_tank</explosionName>
+     <boneTag value="39804" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="6" />
+    </Item>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_E07C0B5B</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0.30070594" w="0.953716934" />
+     <explosionName></explosionName>
+     <boneTag value="39804" />
+     <explosionTag value="0" />
+     <explosionType value="0" />
+     <flags value="0" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_E07C0B5B</name>
+     <offsetPosition x="0.0363769531" y="0.048584044" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_metal_frag</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF474939" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_E07C0B5B</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_metal_frag</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF474939" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>tr_prop_tr_crates</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.568841" y="-6.95811" z="-17.5602646" />
+   <bbMax x="0.047804" y="4.89803" z="4.350962" />
+   <bsCentre x="-1.26051843" y="-1.03003979" z="-6.60465145" />
+   <bsRadius value="12.52514" />
+   <hdTextureDist value="5" />
+   <name>rig_root_skin01</name>
+   <textureDictionary>des_billboard</textureDictionary>
+   <clipDictionary>des_heli_billboard</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.083416" y="-10.1421251" z="-17.5602646" />
+   <bbMax x="0.048221" y="1.869015" z="6.674791" />
+   <bsCentre x="-0.0175974965" y="-4.136555" z="-5.44273663" />
+   <bsRadius value="13.52426" />
+   <hdTextureDist value="5" />
+   <name>rig_root_skin02</name>
+   <textureDictionary>des_billboard</textureDictionary>
+   <clipDictionary>des_heli_billboard</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>rig_root_skin02</name>
+     <offsetPosition x="0" y="3.423148E-06" z="2.155275E-07" />
+     <offsetRotation x="-0.116205059" y="0" z="0" w="0.9932252" />
+     <fxName>RAY_BILLBOARD_SMOKE_TRAIL</fxName>
+     <fxType value="6" />
+     <boneTag value="51253" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>rig_root_skin02</name>
+     <offsetPosition x="-1.52587891E-05" y="-3.89517345E-06" z="1.68902E-05" />
+     <offsetRotation x="-0.116205059" y="0" z="0" w="0.9932252" />
+     <fxName>RAY_BILLBOARD_SMOKE_TRAIL</fxName>
+     <fxType value="6" />
+     <boneTag value="51206" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>rig_root_skin02</name>
+     <offsetPosition x="-7.62939453E-06" y="3.27676134E-05" z="-1.25740371E-06" />
+     <offsetRotation x="-0.116205059" y="0" z="0" w="0.9932252" />
+     <fxName>RAY_BILLBOARD_SMOKE_TRAIL</fxName>
+     <fxType value="6" />
+     <boneTag value="51207" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.568816" y="-17.9792423" z="-36.3142471" />
+   <bbMax x="9.031291" y="5.68178" z="7.528187" />
+   <bsCentre x="3.23123765" y="-6.148731" z="-14.39303" />
+   <bsRadius value="25.57619" />
+   <hdTextureDist value="5" />
+   <name>rig_root_skin03</name>
+   <textureDictionary>des_billboard</textureDictionary>
+   <clipDictionary>des_heli_billboard</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>rig_root_skin03</name>
+     <offsetPosition x="-5.73376E-06" y="6.28245471E-06" z="-2.92659524E-06" />
+     <offsetRotation x="-1.01454258E-08" y="-8.222676E-10" z="1.10954206E-08" w="1" />
+     <fxName>RAY_BILLBOARD_CRATE_DEBRIS</fxName>
+     <fxType value="6" />
+     <boneTag value="518" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>rig_root_skin03</name>
+     <offsetPosition x="0.879966736" y="-3.177124" z="14.799614" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>RAY_BILLBOARD_IMPACT</fxName>
+     <fxType value="6" />
+     <boneTag value="51447" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>rig_root_skin03</name>
+     <offsetPosition x="0.213096619" y="-3.43198872" z="-5.10068464" />
+     <offsetRotation x="-0.116205059" y="0" z="0" w="0.9932252" />
+     <fxName>RAY_BILLBOARD_SMOKE_TRAIL</fxName>
+     <fxType value="6" />
+     <boneTag value="40053" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>rig_root_skin03</name>
+     <offsetPosition x="3.05175781E-05" y="5.032239E-05" z="5.533626E-05" />
+     <offsetRotation x="-0.116205059" y="0" z="0" w="0.9932252" />
+     <fxName>RAY_BILLBOARD_SMOKE_TRAIL</fxName>
+     <fxType value="6" />
+     <boneTag value="40070" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>rig_root_skin03</name>
+     <offsetPosition x="0.157699585" y="-9.015024" z="1.0617888" />
+     <offsetRotation x="-0.116205059" y="0" z="0" w="0.9932252" />
+     <fxName>RAY_BILLBOARD_SMOKE_TRAIL</fxName>
+     <fxType value="6" />
+     <boneTag value="40051" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>rig_root_skin03</name>
+     <offsetPosition x="0" y="0.0001129226" z="5.03291849E-05" />
+     <offsetRotation x="-0.116205059" y="0" z="0" w="0.9932252" />
+     <fxName>RAY_BILLBOARD_SMOKE_TRAIL</fxName>
+     <fxType value="6" />
+     <boneTag value="50972" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>rig_root_skin03</name>
+     <offsetPosition x="1.52587891E-05" y="3.0946052E-05" z="1.02532413E-05" />
+     <offsetRotation x="-0.116205059" y="0" z="0" w="0.9932252" />
+     <fxName>RAY_BILLBOARD_SMOKE_TRAIL</fxName>
+     <fxType value="6" />
+     <boneTag value="40181" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>rig_root_skin03</name>
+     <offsetPosition x="-3.05175781E-05" y="2.62489375E-05" z="-5.01803333E-06" />
+     <offsetRotation x="-0.116205059" y="0" z="0" w="0.9932252" />
+     <fxName>RAY_BILLBOARD_SMOKE_TRAIL</fxName>
+     <fxType value="6" />
+     <boneTag value="40065" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>rig_root_skin03</name>
+     <offsetPosition x="0.1370163" y="-6.45691252" z="-0.357740432" />
+     <offsetRotation x="-0.116205059" y="0" z="0" w="0.9932252" />
+     <fxName>RAY_BILLBOARD_SMOKE_TRAIL</fxName>
+     <fxType value="6" />
+     <boneTag value="40052" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>des_heli_billboard</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>DES_billboard001</Name>
+   <lodDist value="-1" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.568841" y="-17.9792423" z="-36.3142471" />
+   <bbMax x="9.031291" y="5.68178" z="7.528187" />
+   <bsCentre x="3.231225" y="-6.148731" z="-14.39303" />
+   <bsRadius value="25.57619" />
+   <StartModel></StartModel>
+   <EndModel></EndModel>
+   <StartImapFile>hash_73401985</StartImapFile>
+   <EndImapFile>hash_BC712BEA</EndImapFile>
+   <PtFxAssetName>des_heli_billboard</PtFxAssetName>
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_heli_billboard</AnimDict>
+     <AnimName>rig_root_skin01</AnimName>
+     <AnimatedModel>rig_root_skin01</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_heli_billboard</AnimDict>
+     <AnimName>rig_root_skin02</AnimName>
+     <AnimatedModel>rig_root_skin02</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-1.525879E-05" y="6.699946E-06" z="1.35177E-05" />
+       <fxOffsetRot x="-0.1162051" y="0" z="0" w="0.9932252" />
+       <boneTag value="51206" />
+       <startPhase value="0.07058824" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>RAY_BILLBOARD_SMOKE_TRAIL</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-7.629395E-06" y="1.79902E-05" z="-2.505231E-05" />
+       <fxOffsetRot x="-0.1162051" y="0" z="0" w="0.9932252" />
+       <boneTag value="51207" />
+       <startPhase value="0.06470589" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>RAY_BILLBOARD_SMOKE_TRAIL</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="-7.560658E-06" z="-1.873041E-07" />
+       <fxOffsetRot x="-0.1162051" y="0" z="0" w="0.9932252" />
+       <boneTag value="51253" />
+       <startPhase value="0.05294118" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>RAY_BILLBOARD_SMOKE_TRAIL</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_heli_billboard</AnimDict>
+     <AnimName>rig_root_skin03</AnimName>
+     <AnimatedModel>rig_root_skin03</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.8799667" y="-3.177124" z="14.79961" />
+       <fxOffsetRot x="0" y="0" z="0.7071068" w="0.7071068" />
+       <boneTag value="51447" />
+       <startPhase value="0.04117647" />
+       <endPhase value="0.04117647" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_BILLBOARD_IMPACT</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="8.352601E-06" y="-2.54397E-07" z="4.624894E-08" />
+       <fxOffsetRot x="-1.014543E-08" y="-8.222676E-10" z="1.109542E-08" w="1" />
+       <boneTag value="518" />
+       <startPhase value="0.08235294" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>RAY_BILLBOARD_CRATE_DEBRIS</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="0.0001242646" z="-1.154313E-05" />
+       <fxOffsetRot x="-0.1162051" y="0" z="0" w="0.9932252" />
+       <boneTag value="50972" />
+       <startPhase value="0.06470589" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>RAY_BILLBOARD_SMOKE_TRAIL</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.525879E-05" y="3.887923E-05" z="-4.964333E-06" />
+       <fxOffsetRot x="-0.1162051" y="0" z="0" w="0.9932252" />
+       <boneTag value="40181" />
+       <startPhase value="0.07058824" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>RAY_BILLBOARD_SMOKE_TRAIL</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="3.051758E-05" y="8.232948E-05" z="3.008913E-05" />
+       <fxOffsetRot x="-0.1162051" y="0" z="0" w="0.9932252" />
+       <boneTag value="40070" />
+       <startPhase value="0.07058824" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>RAY_BILLBOARD_SMOKE_TRAIL</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-3.051758E-05" y="3.453398E-05" z="-2.115494E-05" />
+       <fxOffsetRot x="-0.1162051" y="0" z="0" w="0.9932252" />
+       <boneTag value="40065" />
+       <startPhase value="0.08235294" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>RAY_BILLBOARD_SMOKE_TRAIL</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.2130966" y="-5.357496" z="-3.015439" />
+       <fxOffsetRot x="-0.1162051" y="0" z="0" w="0.9932252" />
+       <boneTag value="40053" />
+       <startPhase value="0.07647059" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>RAY_BILLBOARD_SMOKE_TRAIL</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.1370163" y="-5.92951" z="2.580853" />
+       <fxOffsetRot x="-0.1162051" y="0" z="0" w="0.9932252" />
+       <boneTag value="40052" />
+       <startPhase value="0.07647059" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>RAY_BILLBOARD_SMOKE_TRAIL</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.1576996" y="-7.577347" z="4.998213" />
+       <fxOffsetRot x="-0.1162051" y="0" z="0" w="0.9932252" />
+       <boneTag value="40051" />
+       <startPhase value="0.08235294" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>RAY_BILLBOARD_SMOKE_TRAIL</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

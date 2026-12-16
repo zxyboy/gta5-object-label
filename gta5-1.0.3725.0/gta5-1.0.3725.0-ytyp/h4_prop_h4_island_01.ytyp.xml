@@ -1,0 +1,556 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="13238784" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.78780222" y="-4.87701225" z="-0.617034" />
+   <bbMax x="4.44004869" y="4.872479" z="9.817043" />
+   <bsCentre x="1.32612324" y="-0.00226688385" z="4.60000467" />
+   <bsRadius value="7.789555" />
+   <hdTextureDist value="75" />
+   <name>h4_prop_h4_air_bigradar</name>
+   <textureDictionary>h4_prop_h4_air_bigradar</textureDictionary>
+   <clipDictionary>h4_prop_h4_island_01</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>h4_prop_h4_air_bigradar</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.495186" y="-0.849393" z="0" />
+   <bbMax x="0.486412" y="0.955684" z="0.962228" />
+   <bsCentre x="-0.00438699126" y="0.0531455278" z="0.481114" />
+   <bsRadius value="1.134429" />
+   <hdTextureDist value="15" />
+   <name>h4_prop_h4_crates_full_01a</name>
+   <textureDictionary>h4_prop_h4_crates_full_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_crates_full_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="604110848" />
+   <specialAttribute value="7" />
+   <bbMin x="-0.000389" y="-0.094849" z="-1.196175" />
+   <bbMax x="1.18068" y="0.094849" z="1.359891" />
+   <bsCentre x="0.5901455" y="0" z="0.08185804" />
+   <bsRadius value="1.411062" />
+   <hdTextureDist value="5" />
+   <name>h4_prop_h4_door_01a</name>
+   <textureDictionary>h4_prop_h4_door_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_door_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="604110848" />
+   <specialAttribute value="7" />
+   <bbMin x="-0.017472" y="-0.025339" z="-1.149044" />
+   <bbMax x="1.330337" y="0.022696" z="1.149044" />
+   <bsCentre x="0.6564325" y="-0.00132150017" z="0" />
+   <bsRadius value="1.332301" />
+   <hdTextureDist value="15" />
+   <name>h4_prop_h4_door_03a</name>
+   <textureDictionary>h4_prop_h4_door_03a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_door_03a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.459844" y="-0.342747" z="0" />
+   <bbMax x="0.459844" y="0.176693" z="2.351189" />
+   <bsCentre x="0" y="-0.0830270052" z="1.17559445" />
+   <bsRadius value="1.288772" />
+   <hdTextureDist value="15" />
+   <name>h4_prop_h4_elecbox_01a</name>
+   <textureDictionary>h4_prop_h4_elecbox_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_elecbox_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>hash_70CE1E01</name>
+     <offsetPosition x="-0.154418945" y="-0.069187" z="0.898241043" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <effectHash value="3249542554" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-4" y="-0.04184" z="-0.508659" />
+   <bbMax x="4" y="0.04184" z="0.508659" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="4.032429" />
+   <hdTextureDist value="5" />
+   <name>h4_prop_h4_fence_arches_x2_01a</name>
+   <textureDictionary>h4_prop_h4_hatch_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_fence_arches_x2_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.482727" y="-0.04187" z="-0.508659" />
+   <bbMax x="5.482727" y="0.04187" z="0.508659" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="5.506431" />
+   <hdTextureDist value="5" />
+   <name>h4_prop_h4_fence_arches_x3_01a</name>
+   <textureDictionary>h4_prop_h4_hatch_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_fence_arches_x3_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.539978" y="-0.041809" z="-0.508658" />
+   <bbMax x="0.539978" y="0.041809" z="0.508658" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.7430055" />
+   <hdTextureDist value="5" />
+   <name>h4_prop_h4_fence_seg_x1_01a</name>
+   <textureDictionary>h4_prop_h4_fence_seg_x1_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_fence_seg_x1_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.539246" y="-0.04187" z="-0.508658" />
+   <bbMax x="1.539246" y="0.04187" z="0.508658" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="1.621655" />
+   <hdTextureDist value="5" />
+   <name>h4_prop_h4_fence_seg_x3_01a</name>
+   <textureDictionary>h4_prop_h4_fence_seg_x3_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_fence_seg_x3_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.517181" y="-0.04184" z="-0.508659" />
+   <bbMax x="2.517181" y="0.04184" z="0.508659" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="2.568401" />
+   <hdTextureDist value="5" />
+   <name>h4_prop_h4_fence_seg_x5_01a</name>
+   <textureDictionary>h4_prop_h4_fence_seg_x5_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_fence_seg_x5_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="67239936" />
+   <specialAttribute value="5" />
+   <bbMin x="-1.500306" y="-0.019569" z="-1.502156" />
+   <bbMax x="1.500306" y="0.0853" z="1.501176" />
+   <bsCentre x="0" y="0.0328655019" z="-0.0004899502" />
+   <bsRadius value="2.123363" />
+   <hdTextureDist value="15" />
+   <name>h4_prop_h4_garage_door_01a</name>
+   <textureDictionary>h4_prop_h4_garage_door_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_garage_door_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="604110848" />
+   <specialAttribute value="7" />
+   <bbMin x="-1.143857" y="-0.025881" z="-1.102885" />
+   <bbMax x="0.024331" y="0.025321" z="1.454856" />
+   <bsCentre x="-0.559763" y="-0.000280000269" z="0.175985575" />
+   <bsRadius value="1.406176" />
+   <hdTextureDist value="15" />
+   <name>h4_prop_h4_gate_02a</name>
+   <textureDictionary>hash_B73052A2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_gate_02a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="604110848" />
+   <specialAttribute value="7" />
+   <bbMin x="-1.144691" y="-0.027114" z="-1.102885" />
+   <bbMax x="0.024331" y="0.027113" z="1.454856" />
+   <bsCentre x="-0.56018" y="-4.991889E-07" z="0.175985575" />
+   <bsRadius value="1.406378" />
+   <hdTextureDist value="15" />
+   <name>h4_prop_h4_gate_03a</name>
+   <textureDictionary>h4_prop_h4_gate_03a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_gate_03a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="604110848" />
+   <specialAttribute value="7" />
+   <bbMin x="-0.01181" y="-0.03331" z="-1.086221" />
+   <bbMax x="1.114756" y="0.011902" z="1.086806" />
+   <bsCentre x="0.551472962" y="-0.010704" z="0.0002925396" />
+   <bsRadius value="1.224055" />
+   <hdTextureDist value="15" />
+   <name>h4_prop_h4_gate_04a</name>
+   <textureDictionary>h4_prop_h4_gate_04a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_gate_04a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="604110848" />
+   <specialAttribute value="7" />
+   <bbMin x="-0.015636" y="-0.113746" z="-1.089951" />
+   <bbMax x="1.185995" y="0.033798" z="1.089951" />
+   <bsCentre x="0.585179448" y="-0.039974004" z="0" />
+   <bsRadius value="1.246762" />
+   <hdTextureDist value="15" />
+   <name>h4_prop_h4_gate_05a</name>
+   <textureDictionary>h4_prop_h4_gate_05a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_gate_05a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="604110848" />
+   <specialAttribute value="7" />
+   <bbMin x="-0.019032" y="-0.032366" z="-1.393367" />
+   <bbMax x="1.240538" y="0.029463" z="1.959892" />
+   <bsCentre x="0.610753" y="-0.00145149976" z="0.2832625" />
+   <bsRadius value="1.791276" />
+   <hdTextureDist value="15" />
+   <name>h4_prop_h4_gate_l_01a</name>
+   <textureDictionary>hash_B73052A2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_gate_l_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="604110848" />
+   <specialAttribute value="7" />
+   <bbMin x="-0.020401" y="-0.037323" z="-1.894133" />
+   <bbMax x="2.342658" y="0.036912" z="2.315423" />
+   <bsCentre x="1.16112852" y="-0.000205498189" z="0.21064508" />
+   <bsRadius value="2.414017" />
+   <hdTextureDist value="15" />
+   <name>h4_prop_h4_gate_l_03a</name>
+   <textureDictionary>h4_prop_h4_gate_r_03a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_gate_l_03a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="604110848" />
+   <specialAttribute value="7" />
+   <bbMin x="-1.240538" y="-0.040835" z="-1.393367" />
+   <bbMax x="0.019032" y="0.041288" z="1.959892" />
+   <bsCentre x="-0.610753" y="0.00022649765" z="0.2832625" />
+   <bsRadius value="1.79148" />
+   <hdTextureDist value="15" />
+   <name>h4_prop_h4_gate_r_01a</name>
+   <textureDictionary>hash_B73052A2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_gate_r_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="604110848" />
+   <specialAttribute value="7" />
+   <bbMin x="-2.342658" y="-0.037323" z="-1.894133" />
+   <bbMax x="0.020401" y="0.036912" z="2.315423" />
+   <bsCentre x="-1.16112852" y="-0.000205498189" z="0.21064508" />
+   <bsRadius value="2.414017" />
+   <hdTextureDist value="15" />
+   <name>h4_prop_h4_gate_r_03a</name>
+   <textureDictionary>h4_prop_h4_gate_r_03a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_gate_r_03a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.768476" y="-0.627687" z="-0.019854" />
+   <bbMax x="0.385611" y="1.292131" z="0.019854" />
+   <bsCentre x="-0.6914325" y="0.332221985" z="0" />
+   <bsRadius value="1.442859" />
+   <hdTextureDist value="5" />
+   <name>h4_prop_h4_hatch_01a</name>
+   <textureDictionary>h4_prop_h4_hatch_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_hatch_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="604110848" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.000662" y="-0.053795" z="-1.150039" />
+   <bbMax x="1.300663" y="0.054822" z="1.150039" />
+   <bsCentre x="0.650000453" y="0.000513501465" z="0" />
+   <bsRadius value="1.32246" />
+   <hdTextureDist value="5" />
+   <name>h4_prop_h4_ilev_roc_door2</name>
+   <textureDictionary>h4_prop_h4_ilev_roc_door2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_ilev_roc_door2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.063" y="-0.333031" z="-0.015623" />
+   <bbMax x="0.187735" y="0.003" z="0.015738" />
+   <bsCentre x="0.0623675063" y="-0.1650155" z="5.74989244E-05" />
+   <bsRadius value="0.2102192" />
+   <hdTextureDist value="5" />
+   <name>h4_prop_h4_keys_jail_01a</name>
+   <textureDictionary>h4_prop_h4_keys_jail_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_keys_jail_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="800" />
+   <flags value="604110848" />
+   <specialAttribute value="7" />
+   <bbMin x="-0.042271" y="-0.026177" z="-1.156845" />
+   <bbMax x="2.865245" y="0.037594" z="4.233818" />
+   <bsCentre x="1.411487" y="0.00570850074" z="1.5384866" />
+   <bsRadius value="3.062555" />
+   <hdTextureDist value="15" />
+   <name>h4_prop_h4_lrggate_01_l</name>
+   <textureDictionary>hash_BFE72690</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_lrggate_01_l</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.097732" y="-0.060592" z="-1.167881" />
+   <bbMax x="0.097736" y="0.060592" z="2.667826" />
+   <bsCentre x="2.00420618E-06" y="0" z="0.749972463" />
+   <bsRadius value="1.921298" />
+   <hdTextureDist value="15" />
+   <name>h4_prop_h4_lrggate_01_pst</name>
+   <textureDictionary>hash_BFE72690</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_lrggate_01_pst</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="800" />
+   <flags value="604110848" />
+   <specialAttribute value="7" />
+   <bbMin x="-2.741575" y="-0.026177" z="-1.156845" />
+   <bbMax x="0.042271" y="0.037594" z="4.077606" />
+   <bsCentre x="-1.349652" y="0.00570850074" z="1.46038067" />
+   <bsRadius value="2.964513" />
+   <hdTextureDist value="15" />
+   <name>h4_prop_h4_lrggate_01_r</name>
+   <textureDictionary>hash_BFE72690</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_lrggate_01_r</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="131072" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.818035" y="-1.251579" z="-15.9278717" />
+   <bbMax x="11.4242878" y="0.818034" z="1.699999" />
+   <bsCentre x="5.30312634" y="-0.216772556" z="-7.11393642" />
+   <bsRadius value="10.78077" />
+   <hdTextureDist value="50" />
+   <name>h4_prop_h4_sluce_gate_l_01a</name>
+   <textureDictionary>h4_prop_h4_sluce_gate</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_sluce_gate_l_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="131072" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.4242859" y="-1.251583" z="-15.8892965" />
+   <bbMax x="0.818037" y="0.818034" z="1.699999" />
+   <bsCentre x="-5.30312443" y="-0.216774464" z="-7.09464836" />
+   <bsRadius value="10.765" />
+   <hdTextureDist value="50" />
+   <name>h4_prop_h4_sluce_gate_r_01a</name>
+   <textureDictionary>h4_prop_h4_sluce_gate</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_sluce_gate_r_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.939599" y="-0.044508" z="-2.992422" />
+   <bbMax x="0.939599" y="0.044508" z="0" />
+   <bsCentre x="0" y="0" z="-1.496211" />
+   <bsRadius value="1.767335" />
+   <hdTextureDist value="5" />
+   <name>h4_prop_h4_win_blind_01a</name>
+   <textureDictionary>h4_prop_h4_win_blind_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_win_blind_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.949413" y="-0.044508" z="-2.537369" />
+   <bbMax x="0.949417" y="0.044508" z="1E-06" />
+   <bsCentre x="1.96695328E-06" y="0" z="-1.268684" />
+   <bsRadius value="1.585223" />
+   <hdTextureDist value="5" />
+   <name>h4_prop_h4_win_blind_02a</name>
+   <textureDictionary>h4_prop_h4_win_blind_02a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_win_blind_02a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.949413" y="-0.044508" z="-2.537369" />
+   <bbMax x="0.949417" y="0.044508" z="1E-06" />
+   <bsCentre x="1.96695328E-06" y="0" z="-1.268684" />
+   <bsRadius value="1.585223" />
+   <hdTextureDist value="5" />
+   <name>h4_prop_h4_win_blind_03a</name>
+   <textureDictionary>h4_prop_h4_win_blind_03a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_h4_island_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_prop_h4_win_blind_03a</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>h4_prop_h4_island_01</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

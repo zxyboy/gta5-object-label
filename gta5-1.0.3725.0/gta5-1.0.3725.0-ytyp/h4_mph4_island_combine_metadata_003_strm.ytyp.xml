@@ -1,0 +1,1629 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.38578" y="-33.7047729" z="-2.738467" />
+   <bbMax x="6.129427" y="-18.2035217" z="2.253255" />
+   <bsCentre x="-2.12817669" y="-25.9541473" z="-0.242605925" />
+   <bsRadius value="11.59696" />
+   <hdTextureDist value="2500" />
+   <name>h4_mph4_dock_barracks_01</name>
+   <textureDictionary>h4_mph4_dock_barracks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_barracks_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.338905" y="-30.8622036" z="-1.314968" />
+   <bbMax x="3.986403" y="-22.8853569" z="0.247533" />
+   <bsCentre x="-1.67625093" y="-26.87378" z="-0.5337175" />
+   <bsRadius value="6.970188" />
+   <hdTextureDist value="120" />
+   <name>h4_mph4_dock_barracks_01_emissive</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks_emissve</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_barracks_01_emissive</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.179409" y="-12.5275574" z="-2.599343" />
+   <bbMax x="5.160231" y="12.52712" z="2.540764" />
+   <bsCentre x="-0.009589195" y="-0.0002193451" z="-0.029289484" />
+   <bsRadius value="13.79371" />
+   <hdTextureDist value="48" />
+   <name>h4_mph4_dock_barracks_02</name>
+   <textureDictionary>h4_mph4_dock_barracks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_barracks_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_F43948DE</name>
+     <offsetPosition x="-1.05371094" y="6.3046875" z="2.79721022" />
+     <offsetRotation x="0" y="0" z="-0.573577" w="0.8191517" />
+     <fxName>AMB_STEAM_VENT_RND_HVY</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.244388" y="-12.0783" z="-1.257294" />
+   <bbMax x="4.177554" y="12.1576872" z="0.184145" />
+   <bsCentre x="-0.0334172249" y="0.0396938324" z="-0.536574543" />
+   <bsRadius value="12.84903" />
+   <hdTextureDist value="120" />
+   <name>h4_mph4_dock_barracks_02_emissive</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks_emissve</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_barracks_02_emissive</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.487108" y="-12.4016361" z="-2.547801" />
+   <bbMax x="4.665188" y="17.6155014" z="2.540764" />
+   <bsCentre x="-2.4109602" y="2.60693264" z="-0.00351858139" />
+   <bsRadius value="16.78697" />
+   <hdTextureDist value="48" />
+   <name>h4_mph4_dock_barracks_03</name>
+   <textureDictionary>h4_mph4_dock_barracks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_barracks_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_2F0A3E7F</name>
+     <offsetPosition x="1.30078125" y="-6.1796875" z="2.85393572" />
+     <offsetRotation x="0" y="0" z="-0.573577" w="0.8191517" />
+     <fxName>AMB_STEAM_VENT_RND_HVY</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.244388" y="-12.0783" z="-1.257294" />
+   <bbMax x="4.177554" y="12.1576881" z="0.184145" />
+   <bsCentre x="-0.0334172249" y="0.0396938324" z="-0.536574543" />
+   <bsRadius value="12.84903" />
+   <hdTextureDist value="120" />
+   <name>h4_mph4_dock_barracks_03_emissive</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks_emissve</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_barracks_03_emissive</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.882612" y="-7.807958" z="-2.491645" />
+   <bbMax x="6.883213" y="7.808148" z="2.491645" />
+   <bsCentre x="0.0003004074" y="9.48905945E-05" z="0" />
+   <bsRadius value="10.70273" />
+   <hdTextureDist value="30.01" />
+   <name>h4_mph4_dock_barracks_det_01</name>
+   <textureDictionary>h4_mph4_dock_barracks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_barracks_det_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.0991211" y="-17.6992188" z="-1.287255" />
+   <bbMax x="17.0986328" y="17.69873" z="1.287255" />
+   <bsCentre x="-0.000244140625" y="-0.000244140625" z="0" />
+   <bsRadius value="24.6431" />
+   <hdTextureDist value="200" />
+   <name>h4_mph4_dock_barriera_00</name>
+   <textureDictionary>h4_mph4_dock_armco</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_barriera_00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.2070313" y="-21.3105469" z="-1.050257" />
+   <bbMax x="12.2070313" y="21.3110352" z="1.050258" />
+   <bsCentre x="0" y="0.000244140625" z="4.76837158E-07" />
+   <bsRadius value="24.58179" />
+   <hdTextureDist value="200" />
+   <name>h4_mph4_dock_barriera_01</name>
+   <textureDictionary>h4_mph4_dock_armco</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_barriera_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-72.19238" y="-49.2436523" z="-7.64354" />
+   <bbMax x="84.57471" y="30.5605469" z="8.839615" />
+   <bsCentre x="6.191162" y="-9.341553" z="0.598037243" />
+   <bsRadius value="88.34071" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab62516_hvstd001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab62516_hvstd001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-85.53906" y="-90.8227539" z="-11.4011726" />
+   <bbMax x="85.53906" y="90.8227539" z="11.4011726" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="125.2824" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab62536_hvstd001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab62536_hvstd001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-100.022949" y="-60.8173828" z="-12.6761246" />
+   <bbMax x="100.023438" y="60.8168945" z="12.6761246" />
+   <bsCentre x="0.000244140625" y="-0.000244140625" z="0" />
+   <bsRadius value="117.7457" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab62550_hvstd001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab62550_hvstd001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-52.7973633" y="-86.4189453" z="-8.453135" />
+   <bbMax x="52.7973633" y="86.41943" z="8.453135" />
+   <bsCentre x="0" y="0.000244140625" z="0" />
+   <bsRadius value="101.6233" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab62579_hvstd001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab62579_hvstd001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-66.75293" y="-88.73926" z="-4.754672" />
+   <bbMax x="42.7236328" y="88.73877" z="4.754672" />
+   <bsCentre x="-12.0146484" y="-0.000244140625" z="0" />
+   <bsRadius value="104.3719" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab62613_hvstd001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab62613_hvstd001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-41.4223633" y="-90.07471" z="-7.322753" />
+   <bbMax x="41.4223633" y="90.07471" z="7.322753" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="99.41271" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab62640_thvy001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab62640_thvy001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-59.4960938" y="-38.0859375" z="-3.422282" />
+   <bbMax x="59.4960938" y="38.0859375" z="3.422281" />
+   <bsCentre x="0" y="0" z="-4.76837158E-07" />
+   <bsRadius value="70.72507" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab62651_thvy001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab62651_thvy001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-71.43408" y="-56.5180664" z="-12.5259514" />
+   <bbMax x="71.43408" y="56.5185547" z="12.5259514" />
+   <bsCentre x="0" y="0.000244140625" z="0" />
+   <bsRadius value="91.94589" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab62656_thvy001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab62656_thvy001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-85.47656" y="-78.375" z="-10.0335121" />
+   <bbMax x="85.47656" y="78.375" z="10.0335159" />
+   <bsCentre x="0" y="0" z="1.90734863E-06" />
+   <bsRadius value="116.4026" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab62666_thvy001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab62666_thvy001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-98.98193" y="-60.4838867" z="-12.4264336" />
+   <bbMax x="98.98193" y="60.484375" z="12.4264374" />
+   <bsCentre x="0" y="0.000244140625" z="1.90734863E-06" />
+   <bsRadius value="116.6626" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab62687_thvy001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab62687_thvy001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-37.52588" y="-77.56494" z="-8.198952" />
+   <bbMax x="37.5263672" y="77.56543" z="8.198952" />
+   <bsCentre x="0.000244140625" y="0.000244140625" z="0" />
+   <bsRadius value="86.55513" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab62717_thvy001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab62717_thvy001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.6396484" y="-102.80957" z="-7.666552" />
+   <bbMax x="28.6396484" y="102.80957" z="7.666552" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="106.9991" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab62788_tstd001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab62788_tstd001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-68.4277344" y="-51.7480469" z="-6.249638" />
+   <bbMax x="68.4277344" y="51.7480469" z="6.249641" />
+   <bsCentre x="0" y="0" z="1.43051147E-06" />
+   <bsRadius value="86.01903" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab62804_tstd001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab62804_tstd001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-66.69824" y="-99.7314453" z="-10.0368423" />
+   <bbMax x="66.69824" y="99.7314453" z="10.0368462" />
+   <bsCentre x="0" y="0" z="1.90734863E-06" />
+   <bsRadius value="120.3983" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab62805_tstd001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab62805_tstd001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-31.1850586" y="-42.65332" z="-7.049994" />
+   <bbMax x="31.1850586" y="42.652832" z="7.049995" />
+   <bsCentre x="0" y="-0.000244140625" z="4.76837158E-07" />
+   <bsRadius value="53.30568" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab62816_tstd001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab62816_tstd001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-71.0068359" y="-65.57715" z="-8.735657" />
+   <bbMax x="71.00635" y="65.57715" z="8.735657" />
+   <bsCentre x="-0.000244140625" y="0" z="0" />
+   <bsRadius value="97.04952" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab70464_thvy001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab70464_thvy001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-34.42285" y="-96.92822" z="-6.407552" />
+   <bbMax x="34.42285" y="96.92871" z="6.407552" />
+   <bsCentre x="0" y="0.000244140625" z="0" />
+   <bsRadius value="103.0588" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cab70488_hvstd001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cab70488_hvstd001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-86.19629" y="-85.87744" z="-5.20542" />
+   <bbMax x="86.19629" y="85.87793" z="5.20542" />
+   <bsCentre x="0" y="0.000244140625" z="0" />
+   <bsRadius value="121.7862" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cablemesh_001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cablemesh_001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-39.89795" y="-86.25293" z="-14.3883142" />
+   <bbMax x="39.89746" y="86.25244" z="14.3883152" />
+   <bsCentre x="-0.000244140625" y="-0.000244140625" z="9.536743E-07" />
+   <bsRadius value="96.11647" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cablemesh_55_001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cablemesh_55_001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-60.3710938" y="-51.8544922" z="-4.03504" />
+   <bbMax x="60.3706055" y="51.8544922" z="4.03504" />
+   <bsCentre x="-0.000244140625" y="0" z="0" />
+   <bsRadius value="79.68569" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cablemesh_56</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cablemesh_56</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-73.34912" y="-66.0610352" z="-11.0457315" />
+   <bbMax x="73.34961" y="66.06152" z="11.0457306" />
+   <bsCentre x="0.000244140625" y="0.000244140625" z="-9.536743E-07" />
+   <bsRadius value="99.3289" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cablemesh_57</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cablemesh_57</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-43.8901367" y="-31.5205078" z="-6.080462" />
+   <bbMax x="43.8901367" y="31.5205078" z="6.080462" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="54.377" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cablemesh_58</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cablemesh_58</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-82.0708" y="-67.81006" z="-3.87097" />
+   <bbMax x="82.0708" y="67.81006" z="3.87097" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="106.5308" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cablemesh118175_tstd001</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cablemesh118175_tstd001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-85.5556641" y="-72.03516" z="-8.632757" />
+   <bbMax x="85.5551758" y="72.03516" z="8.632759" />
+   <bsCentre x="-0.000244140625" y="0" z="9.536743E-07" />
+   <bsRadius value="112.1754" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cablemesh1448</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cablemesh1448</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-86.7143555" y="-80.8964844" z="-9.903744" />
+   <bbMax x="86.71387" y="80.89697" z="9.90374" />
+   <bsCentre x="-0.000244140625" y="0.000244140625" z="-1.90734863E-06" />
+   <bsRadius value="119.0029" />
+   <hdTextureDist value="149.5" />
+   <name>h4_mph4_dock_cablemesh2152</name>
+   <textureDictionary>h4_mph4_dock_cablemesh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_cablemesh2152</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-20.4550514" y="-25.31549" z="-0.513229" />
+   <bbMax x="20.45538" y="25.314888" z="0.513229" />
+   <bsCentre x="0.000164031982" y="-0.000301361084" z="0" />
+   <bsRadius value="32.55054" />
+   <hdTextureDist value="40" />
+   <name>h4_mph4_dock_canal_glue_00</name>
+   <textureDictionary>h4_mph4_dock_glue</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_canal_glue_00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.121953" y="-13.4545183" z="-0.1247" />
+   <bbMax x="6.121409" y="13.4545517" z="0.173924" />
+   <bsCentre x="-0.00027179718" y="1.62124634E-05" z="0.0246120021" />
+   <bsRadius value="14.78248" />
+   <hdTextureDist value="40" />
+   <name>h4_mph4_dock_canal_glue_01</name>
+   <textureDictionary>h4_mph4_dock_glue</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_canal_glue_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.6083326" y="-13.305027" z="-0.41225" />
+   <bbMax x="10.5541716" y="13.3049717" z="0.405763" />
+   <bsCentre x="-1.02708054" y="-2.76565552E-05" z="-0.003243506" />
+   <bsRadius value="17.64414" />
+   <hdTextureDist value="40" />
+   <name>h4_mph4_dock_canal_glue_02</name>
+   <textureDictionary>h4_mph4_dock_glue</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_canal_glue_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-67.62375" y="-46.1300659" z="-3.222431" />
+   <bbMax x="67.62354" y="46.1297" z="2.761203" />
+   <bsCentre x="-0.000106811523" y="-0.000183105469" z="-0.230613947" />
+   <bsRadius value="81.91382" />
+   <hdTextureDist value="150" />
+   <name>h4_mph4_dock_eastdocks_ground</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_eastdocks_ground</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.312034" y="-12.6167135" z="-0.146761" />
+   <bbMax x="5.312339" y="12.6161318" z="0.146761" />
+   <bsCentre x="0.000152111053" y="-0.000290870667" z="0" />
+   <bsRadius value="13.68996" />
+   <hdTextureDist value="40" />
+   <name>h4_mph4_dock_glueb_00</name>
+   <textureDictionary>h4_mph4_dock_glue</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_glueb_00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.557222" y="-12.5159054" z="-0.303859" />
+   <bbMax x="4.556962" y="12.5163546" z="0.303859" />
+   <bsCentre x="-0.000130176544" y="0.000225067139" z="0" />
+   <bsRadius value="13.3234" />
+   <hdTextureDist value="40" />
+   <name>h4_mph4_dock_glueb_01</name>
+   <textureDictionary>h4_mph4_dock_glue</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_glueb_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.441576" y="-2.205538" z="-0.216673" />
+   <bbMax x="1.44085" y="2.205575" z="-0.014866" />
+   <bsCentre x="-0.0003629923" y="1.835823E-05" z="-0.1157695" />
+   <bsRadius value="2.636618" />
+   <hdTextureDist value="40" />
+   <name>h4_mph4_dock_glueb_02</name>
+   <textureDictionary>h4_mph4_dock_glue</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_glueb_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.5257587" y="-15.8209476" z="-0.124981" />
+   <bbMax x="16.5264778" y="15.8215208" z="0.124981" />
+   <bsCentre x="0.0003604889" y="0.0002861023" z="0" />
+   <bsRadius value="22.8788" />
+   <hdTextureDist value="40" />
+   <name>h4_mph4_dock_glueb_03</name>
+   <textureDictionary>h4_mph4_dock_glue</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_glueb_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.0472584" y="-13.031148" z="-0.252227" />
+   <bbMax x="12.4965439" y="15.7243662" z="0.252227" />
+   <bsCentre x="-1.77535725" y="1.34660912" z="0" />
+   <bsRadius value="20.26008" />
+   <hdTextureDist value="40" />
+   <name>h4_mph4_dock_glueb_04</name>
+   <textureDictionary>h4_mph4_dock_glue</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_glueb_04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.64713" y="-12.8289719" z="-0.354134" />
+   <bbMax x="5.64749" y="12.8031445" z="0.354133" />
+   <bsCentre x="0.000180244446" y="-0.0129137039" z="-5.066395E-07" />
+   <bsRadius value="14.0096" />
+   <hdTextureDist value="40" />
+   <name>h4_mph4_dock_gluec_00</name>
+   <textureDictionary>h4_mph4_dock_glue</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_gluec_00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.5526752" y="-14.0636806" z="-0.334271" />
+   <bbMax x="11.5528536" y="14.0636969" z="0.334271" />
+   <bsCentre x="8.96453857E-05" y="7.62939453E-06" z="0" />
+   <bsRadius value="18.20345" />
+   <hdTextureDist value="40" />
+   <name>h4_mph4_dock_gluec_01</name>
+   <textureDictionary>h4_mph4_dock_glue</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_gluec_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="0" />
+   <specialAttribute value="2" />
+   <bbMin x="-0.628422" y="-0.875801" z="-3.383486" />
+   <bbMax x="0.62838" y="0.875896" z="3.383484" />
+   <bsCentre x="-2.0980835E-05" y="4.75049019E-05" z="-1.1920929E-06" />
+   <bsRadius value="3.551052" />
+   <hdTextureDist value="60" />
+   <name>h4_mph4_dock_ladder01</name>
+   <textureDictionary>h4_mph4_dock_barracks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_ladder01</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>hash_A07BD6B7</name>
+     <offsetPosition x="0.0444335938" y="0.23828125" z="2.91469955" />
+     <bottom x="-0.00244140625" y="-0.243164063" z="-3.08530045" />
+     <top x="-0.00244140625" y="-0.243164063" z="2.91469955" />
+     <normal x="-1.60932541E-06" y="1" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="0" />
+   <specialAttribute value="2" />
+   <bbMin x="-0.874702" y="-0.628365" z="-4.508046" />
+   <bbMax x="0.874684" y="0.628441" z="4.508045" />
+   <bsCentre x="-9.000301E-06" y="3.796816E-05" z="-4.76837158E-07" />
+   <bsRadius value="4.634917" />
+   <hdTextureDist value="60" />
+   <name>h4_mph4_dock_ladder02</name>
+   <textureDictionary>h4_mph4_dock_barracks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_ladder02</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>hash_4E2AB212</name>
+     <offsetPosition x="0.235839844" y="-0.04296875" z="4.006592" />
+     <bottom x="-0.2397461" y="0.001953125" z="-4.243408" />
+     <top x="-0.2397461" y="0.001953125" z="4.006592" />
+     <normal x="1" y="5.960465E-07" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="0" />
+   <specialAttribute value="2" />
+   <bbMin x="-0.628422" y="-0.874733" z="-5.422726" />
+   <bbMax x="0.628389" y="0.874649" z="5.422728" />
+   <bsCentre x="-1.65104866E-05" y="-4.196167E-05" z="9.536743E-07" />
+   <bsRadius value="5.528648" />
+   <hdTextureDist value="60" />
+   <name>h4_mph4_dock_ladder03</name>
+   <textureDictionary>h4_mph4_dock_barracks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_ladder03</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>hash_7C070DCE</name>
+     <offsetPosition x="-0.0380859375" y="-0.230957031" z="5.111477" />
+     <bottom x="-0.0029296875" y="0.233886719" z="-5.138523" />
+     <top x="-0.0029296875" y="0.233886719" z="5.111477" />
+     <normal x="0" y="-1" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.4222565" y="-13.7211609" z="-3.418222" />
+   <bbMax x="11.4232941" y="13.7212906" z="3.418222" />
+   <bsCentre x="0.0005187988" y="6.484985E-05" z="0" />
+   <bsRadius value="18.1779" />
+   <hdTextureDist value="30" />
+   <name>h4_mph4_dock_main_a_detail</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_main_a_detail</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.5413561" y="-5.051546" z="-2.427482" />
+   <bbMax x="11.2858839" y="16.0263062" z="-0.621455" />
+   <bsCentre x="-0.6277361" y="5.48738" z="-1.52446842" />
+   <bsRadius value="15.93169" />
+   <hdTextureDist value="120" />
+   <name>h4_mph4_dock_main_dock_build_a_em</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks_emissve</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_main_dock_build_a_em</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.4507332" y="-12.0501251" z="-4.836993" />
+   <bbMax x="15.2162361" y="16.94968" z="5.043873" />
+   <bsCentre x="0.882751465" y="2.4497776" z="0.103439808" />
+   <bsRadius value="20.97865" />
+   <hdTextureDist value="72" />
+   <name>h4_mph4_dock_main_dock_building_a</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_main_dock_building_a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_1A939E40</name>
+     <offsetPosition x="7.57421875" y="-10.2197266" z="1.61787271" />
+     <offsetRotation x="0" y="0" z="-0.573577" w="0.8191517" />
+     <fxName>AMB_STEAM_VENT_RND_HVY</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.8609715" y="-24.9806042" z="-6.906803" />
+   <bbMax x="20.5832367" y="21.7700081" z="0.280982" />
+   <bsCentre x="0.361131668" y="-1.605299" z="-3.31291056" />
+   <bsRadius value="31.11679" />
+   <hdTextureDist value="120" />
+   <name>h4_mph4_dock_main_warea_01_em</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks_emissve</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_main_warea_01_em</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-37.1265869" y="-0.754784" z="-1.103181" />
+   <bbMax x="37.1262436" y="-0.221632" z="0.686907" />
+   <bsCentre x="-0.000171661377" y="-0.488208" z="-0.208137035" />
+   <bsRadius value="37.13816" />
+   <hdTextureDist value="80" />
+   <name>h4_mph4_dock_main_warehouse_00</name>
+   <textureDictionary>h4_mph4_dock_warehouses</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_main_warehouse_00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.528784" y="-14.2496529" z="-3.142471" />
+   <bbMax x="7.528337" y="14.2498684" z="8.759931" />
+   <bsCentre x="-0.00022315979" y="0.0001077652" z="2.80873" />
+   <bsRadius value="17.17998" />
+   <hdTextureDist value="72" />
+   <name>h4_mph4_dock_main_warehouse_01</name>
+   <textureDictionary>h4_mph4_dock_warehouses</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_main_warehouse_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_EB8C22DE</name>
+     <offsetPosition x="-3.883789" y="12.3271484" z="6.545076" />
+     <offsetRotation x="0" y="0" z="0.8870107" w="0.4617488" />
+     <fxName>AMB_STEAM_VENT_RND_HVY</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.846917" y="-13.56719" z="2.96261" />
+   <bbMax x="7.509391" y="10.4381819" z="4.473548" />
+   <bsCentre x="1.33123684" y="-1.56450462" z="3.718079" />
+   <bsRadius value="13.52053" />
+   <hdTextureDist value="120" />
+   <name>h4_mph4_dock_main_warehouse_01_em</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks_emissve</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_main_warehouse_01_em</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.2398682" y="-25.8228664" z="-8.863316" />
+   <bbMax x="22.1445618" y="25.8224" z="8.863316" />
+   <bsCentre x="-0.0476532" y="-0.000234603882" z="0" />
+   <bsRadius value="35.18325" />
+   <hdTextureDist value="72" />
+   <name>h4_mph4_dock_main_warehousea_01</name>
+   <textureDictionary>h4_mph4_dock_warehouses</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_main_warehousea_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_F336E665</name>
+     <offsetPosition x="15.2236328" y="20.0869141" z="7.466139" />
+     <offsetRotation x="0" y="0" z="-0.573577" w="0.8191517" />
+     <fxName>AMB_SMOKE_SCRAPYARD</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF808080" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_F336E665</name>
+     <offsetPosition x="-18.3535156" y="23.59668" z="4.63385963" />
+     <offsetRotation x="0" y="0" z="-0.573577" w="0.8191517" />
+     <fxName>AMB_SMOKE_SCRAPYARD</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF808080" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.736366" y="-7.771215" z="-2.865231" />
+   <bbMax x="3.736847" y="7.770348" z="2.826534" />
+   <bsCentre x="0.000240564346" y="-0.000433444977" z="-0.0193486214" />
+   <bsRadius value="9.079995" />
+   <hdTextureDist value="30" />
+   <name>h4_mph4_dock_maindock_boat00</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_maindock_boat00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.120545" y="-9.16305" z="-2.671127" />
+   <bbMax x="3.118876" y="9.162555" z="2.671127" />
+   <bsCentre x="-0.000834465" y="-0.000247955322" z="0" />
+   <bsRadius value="10.04114" />
+   <hdTextureDist value="48" />
+   <name>h4_mph4_dock_maindock_boat01</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_maindock_boat01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.448456" y="-9.597829" z="-13.4730282" />
+   <bbMax x="11.1611986" y="5.643272" z="12.5360746" />
+   <bsCentre x="2.356371" y="-1.97727871" z="-0.468477249" />
+   <bsRadius value="17.45612" />
+   <hdTextureDist value="72" />
+   <name>h4_mph4_dock_maindock_watertower</name>
+   <textureDictionary>h4_mph4_dock_barracks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_maindock_watertower</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.168403" y="-48.1288223" z="-3.697992" />
+   <bbMax x="2.419188" y="48.12851" z="5.889001" />
+   <bsCentre x="0.125392675" y="-0.000156402588" z="1.09550452" />
+   <bsRadius value="48.42115" />
+   <hdTextureDist value="72" />
+   <name>h4_mph4_dock_mainjetty_01</name>
+   <textureDictionary>h4_mph4_dock_warehouses</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_mainjetty_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.64328" y="-5.64328" z="-9.191193" />
+   <bbMax x="7.17354" y="5.643276" z="7.06214" />
+   <bsCentre x="0.765130043" y="-1.90734863E-06" z="-1.06452656" />
+   <bsRadius value="11.788" />
+   <hdTextureDist value="60" />
+   <name>h4_mph4_dock_railing004</name>
+   <textureDictionary>h4_mph4_dock_barracks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_railing004</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.118618" y="-0.109662" z="-0.248711" />
+   <bbMax x="0.118617" y="0.092399" z="0.248711" />
+   <bsCentre x="-4.991889E-07" y="-0.008631498" z="0" />
+   <bsRadius value="0.2934867" />
+   <hdTextureDist value="240" />
+   <name>h4_mph4_dock_south_docksa_051</name>
+   <textureDictionary>h4_mph4_dock_barracks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_south_docksa_051</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.24179" y="-25.1304588" z="-7.271946" />
+   <bbMax x="22.2418137" y="25.13077" z="7.271947" />
+   <bsCentre x="1.14440918E-05" y="0.000156402588" z="4.76837158E-07" />
+   <bsRadius value="34.33842" />
+   <hdTextureDist value="36" />
+   <name>h4_mph4_dock_ware_det_01</name>
+   <textureDictionary>h4_mph4_dock_warehouses</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_ware_det_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.4585075" y="-13.5943394" z="-4.836993" />
+   <bbMax x="11.4585838" y="13.5940018" z="4.836994" />
+   <bsCentre x="3.81469727E-05" y="-0.000168800354" z="4.76837158E-07" />
+   <bsRadius value="18.42542" />
+   <hdTextureDist value="72" />
+   <name>h4_mph4_dock_warehouseb_01</name>
+   <textureDictionary>h4_mph4_dock_warehouses</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehouseb_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_0FADB91E</name>
+     <offsetPosition x="10.7558594" y="5.20703125" z="1.55588007" />
+     <offsetRotation x="0" y="0" z="-0.573577" w="0.8191517" />
+     <fxName>AMB_STEAM_VENT_RND_HVY</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.5413551" y="-10.6253166" z="-2.427482" />
+   <bbMax x="11.2858829" y="16.0263042" z="-0.621455" />
+   <bsCentre x="-0.6277361" y="2.70049381" z="-1.52446842" />
+   <bsRadius value="17.89768" />
+   <hdTextureDist value="120" />
+   <name>h4_mph4_dock_warehouseb_01_em</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks_emissve</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehouseb_01_em</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.357351" y="-7.121106" z="-2.584228" />
+   <bbMax x="4.440266" y="7.12126" z="3.599943" />
+   <bsCentre x="0.041457653" y="7.724762E-05" z="0.5078573" />
+   <bsRadius value="8.923102" />
+   <hdTextureDist value="48" />
+   <name>h4_mph4_dock_warehouseb_03</name>
+   <textureDictionary>h4_mph4_dock_warehouses</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehouseb_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-43.7581367" y="-35.45451" z="-5.950724" />
+   <bbMax x="43.7584953" y="35.45436" z="6.060145" />
+   <bsCentre x="0.000179290771" y="-7.247925E-05" z="0.05471039" />
+   <bsRadius value="56.63808" />
+   <hdTextureDist value="72" />
+   <name>h4_mph4_dock_warehousec_00</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehousec_00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.8642254" y="-10.9713783" z="-0.45676" />
+   <bbMax x="13.95002" y="11.0021429" z="0.456759" />
+   <bsCentre x="0.0428972244" y="0.0153827667" z="-4.76837158E-07" />
+   <bsRadius value="17.72923" />
+   <hdTextureDist value="30" />
+   <name>h4_mph4_dock_warehousec_01</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehousec_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.9292393" y="-14.2082453" z="-6.836287" />
+   <bbMax x="11.0717363" y="14.1315165" z="6.972746" />
+   <bsCentre x="-0.428751" y="-0.03836441" z="0.0682292" />
+   <bsRadius value="19.51202" />
+   <hdTextureDist value="72" />
+   <name>h4_mph4_dock_warehousec_02</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehousec_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_928E7FCB</name>
+     <offsetPosition x="2.30126953" y="-7.07421875" z="5.796129" />
+     <offsetRotation x="0" y="0" z="-0.573577" w="0.8191517" />
+     <fxName>AMB_STEAM_VENT_RND_HVY</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.94796" y="-9.525569" z="-2.858031" />
+   <bbMax x="8.692626" y="9.714941" z="-0.378395" />
+   <bsCentre x="-0.127666473" y="0.0946855545" z="-1.618213" />
+   <bsRadius value="13.11045" />
+   <hdTextureDist value="120" />
+   <name>h4_mph4_dock_warehousec_02_em</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks_emissve</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehousec_02_em</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.8468781" y="-16.15812" z="-6.1494" />
+   <bbMax x="14.8470116" y="16.1577721" z="6.1494" />
+   <bsCentre x="6.67572E-05" y="-0.000173568726" z="0" />
+   <bsRadius value="22.78873" />
+   <hdTextureDist value="48" />
+   <name>h4_mph4_dock_warehousec_05</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehousec_05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.30681" y="-10.7845669" z="-3.285619" />
+   <bbMax x="9.699841" y="10.6847391" z="3.28562" />
+   <bsCentre x="0.196515083" y="-0.0499134064" z="4.76837158E-07" />
+   <bsRadius value="14.70854" />
+   <hdTextureDist value="72" />
+   <name>h4_mph4_dock_warehousec_07</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehousec_07</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.7407" y="-13.3901129" z="-4.697273" />
+   <bbMax x="9.729118" y="13.3924475" z="4.406855" />
+   <bsCentre x="-0.00579071045" y="0.00116729736" z="-0.145208836" />
+   <bsRadius value="17.17021" />
+   <hdTextureDist value="30" />
+   <name>h4_mph4_dock_warehousec_09</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehousec_09</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.2085915" y="-14.09375" z="-4.267404" />
+   <bbMax x="10.1825848" y="13.978158" z="4.542211" />
+   <bsCentre x="-0.0130033493" y="-0.05779648" z="0.137403488" />
+   <bsRadius value="17.89861" />
+   <hdTextureDist value="72" />
+   <name>h4_mph4_dock_warehousec_10</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehousec_10</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.386221" y="-2.492587" z="-1.930915" />
+   <bbMax x="9.011895" y="11.5543766" z="2.440714" />
+   <bsCentre x="1.81283712" y="4.53089476" z="0.254899383" />
+   <bsRadius value="10.2924" />
+   <hdTextureDist value="120" />
+   <name>h4_mph4_dock_warehousec_10_em</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks_emissve</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehousec_10_em</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.975859" y="-13.7428284" z="-4.443211" />
+   <bbMax x="9.976381" y="13.7418365" z="4.443212" />
+   <bsCentre x="0.000261306763" y="-0.000495910645" z="4.76837158E-07" />
+   <bsRadius value="17.55326" />
+   <hdTextureDist value="60" />
+   <name>h4_mph4_dock_warehousec_12</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehousec_12</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.7486935" y="-28.1656437" z="-0.162215" />
+   <bbMax x="4.499824" y="-10.8135586" z="0.40304" />
+   <bsCentre x="-4.62443447" y="-19.4896011" z="0.1204125" />
+   <bsRadius value="12.59387" />
+   <hdTextureDist value="2500" />
+   <name>h4_mph4_dock_warehousec_13</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehousec_13</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.147647" y="-4.217303" z="-1.272827" />
+   <bbMax x="3.469585" y="4.013711" z="1.272824" />
+   <bsCentre x="-0.339030981" y="-0.101795673" z="-1.54972076E-06" />
+   <bsRadius value="5.750047" />
+   <hdTextureDist value="240" />
+   <name>h4_mph4_dock_warehousec_14</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehousec_14</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.281435" y="-17.1842556" z="-5.960174" />
+   <bbMax x="21.6171227" y="15.5280094" z="6.232124" />
+   <bsCentre x="2.16784477" y="-0.8281231" z="0.135974884" />
+   <bsRadius value="26.13351" />
+   <hdTextureDist value="72" />
+   <name>h4_mph4_dock_warehousec_16</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehousec_16</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_234DA25F</name>
+     <offsetPosition x="4.368164" y="13.6699219" z="1.26244307" />
+     <offsetRotation x="0" y="0" z="-0.573577" w="0.8191517" />
+     <fxName>AMB_STEAM_VENT_RND_HVY</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.8472385" y="-8.375718" z="-4.325284" />
+   <bbMax x="14.7524786" y="14.334096" z="0.959429" />
+   <bsCentre x="1.45261955" y="2.979189" z="-1.68292761" />
+   <bsRadius value="17.68621" />
+   <hdTextureDist value="120" />
+   <name>h4_mph4_dock_warehousec_16_em</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks_emissve</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehousec_16_em</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.283247" y="-15.5939922" z="-6.224518" />
+   <bbMax x="16.28365" y="15.5942535" z="5.873487" />
+   <bsCentre x="0.0002002716" y="0.000130653381" z="-0.175515175" />
+   <bsRadius value="23.34347" />
+   <hdTextureDist value="30" />
+   <name>h4_mph4_dock_warehousec_20</name>
+   <textureDictionary>h4_mph4_dock_islandx_maindocks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>h4_mph4_dock_warehousec_20</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>h4_mph4_island_combine_metadata_003_strm</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

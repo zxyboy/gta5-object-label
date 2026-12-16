@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.382309139" y="-0.555832446" z="1.48691714" />
+   <bbMax x="0.335692674" y="-0.00654139" z="3.360093" />
+   <bsCentre x="-0.0233082175" y="-0.2811869" z="2.423505" />
+   <bsRadius value="1.039956" />
+   <hdTextureDist value="5" />
+   <name>des_protree_root</name>
+   <textureDictionary>des_protree</textureDictionary>
+   <clipDictionary>des_protree</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_protree_root</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_protree_root</name>
+     <offsetPosition x="0" y="-0.410749435" z="3.088684" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_pro_tree_crash</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_protree_root</name>
+     <offsetPosition x="0" y="-0.410749435" z="2.94213915" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_pro_tree_crash_snow</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_protree_root</name>
+     <offsetPosition x="8.280701" y="2.11266518" z="2.94213915" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_pro_tree_crash_snow_slush</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>des_protree</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_protree</Name>
+   <lodDist value="-1" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.382309139" y="-0.555832446" z="1.48691714" />
+   <bbMax x="0.335692674" y="-0.00654139" z="3.360093" />
+   <bsCentre x="-0.0233082175" y="-0.2811869" z="2.423505" />
+   <bsRadius value="1.039956" />
+   <StartModel></StartModel>
+   <EndModel></EndModel>
+   <StartImapFile>des_protree_start</StartImapFile>
+   <EndImapFile>des_protree_end</EndImapFile>
+   <PtFxAssetName>des_pro_tree_crash</PtFxAssetName>
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_protree</AnimDict>
+     <AnimName>DES_ProTree_ROOT</AnimName>
+     <AnimatedModel>DES_ProTree_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="-0.4107494" z="3.088684" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_pro_tree_crash</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="-0.4107494" z="2.942139" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_pro_tree_crash_snow</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="8.280701" y="2.112665" z="2.942139" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_pro_tree_crash_snow_slush</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

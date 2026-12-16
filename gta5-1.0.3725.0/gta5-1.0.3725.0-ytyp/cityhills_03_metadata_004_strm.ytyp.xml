@@ -1,0 +1,4424 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.50244" y="-0.081888" z="-3.029655" />
+   <bbMax x="6.502441" y="0.08193" z="3.029662" />
+   <bsCentre x="4.76837158E-07" y="2.10031867E-05" z="3.33786E-06" />
+   <bsRadius value="7.174069" />
+   <hdTextureDist value="40" />
+   <name>ch3_03_bb_02_rock</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_bb_02_rock</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="69" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.653981" y="-3.109046" z="-2.902932" />
+   <bbMax x="6.181633" y="3.393157" z="2.766587" />
+   <bsCentre x="-0.2361741" y="0.142055511" z="-0.0681724548" />
+   <bsRadius value="7.732643" />
+   <hdTextureDist value="34.5" />
+   <name>ch3_03_bb_fracking</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_bb_fracking</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="57" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.802563" y="-1.810053" z="-0.534241" />
+   <bbMax x="4.802521" y="1.810061" z="0.534241" />
+   <bsCentre x="-2.0980835E-05" y="3.93390656E-06" z="0" />
+   <bsRadius value="5.160051" />
+   <hdTextureDist value="28.5" />
+   <name>ch3_03_bb3_robot</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_bb3_robot</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="57" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.262863" y="-1.810061" z="-2.275482" />
+   <bbMax x="4.27224" y="1.810053" z="2.257782" />
+   <bsCentre x="0.004688263" y="-4.053116E-06" z="-0.008849859" />
+   <bsRadius value="5.160031" />
+   <hdTextureDist value="28.5" />
+   <name>ch3_03_bb4_pop</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_bb4_pop</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="69" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.045476" y="-2.298769" z="0.852136" />
+   <bbMax x="9.501612" y="0.994967" z="6.714111" />
+   <bsCentre x="2.22806787" y="-0.651901" z="3.78312349" />
+   <bsRadius value="8.012946" />
+   <hdTextureDist value="34.5" />
+   <name>ch3_03_ch_03_bb_01</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ch_03_bb_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.4618721" y="-61.0205727" z="-8.86288" />
+   <bbMax x="24.461895" y="61.0206833" z="8.86288" />
+   <bsCentre x="1.14440918E-05" y="5.722046E-05" z="0" />
+   <bsRadius value="66.3359" />
+   <hdTextureDist value="75" />
+   <name>ch3_03_cliffrocks01</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_cliffrocks01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks01</name>
+     <offsetPosition x="-14.5727539" y="20.1036377" z="3.307178" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks01</name>
+     <offsetPosition x="6.78051758" y="44.5169678" z="3.307178" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks01</name>
+     <offsetPosition x="0.225830078" y="34.0998535" z="3.307178" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks01</name>
+     <offsetPosition x="-2.527832" y="29.1799316" z="3.307178" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks01</name>
+     <offsetPosition x="-3.00708" y="27.5114746" z="3.307178" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks01</name>
+     <offsetPosition x="9.035889" y="12.74939" z="3.307178" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks01</name>
+     <offsetPosition x="3.66918945" y="-67.11011" z="3.307178" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks01</name>
+     <offsetPosition x="1.62475586" y="-71.49878" z="3.307178" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.54097" y="-48.2171936" z="-9.413831" />
+   <bbMax x="22.5407715" y="48.21714" z="9.413831" />
+   <bsCentre x="-9.918213E-05" y="-2.670288E-05" z="0" />
+   <bsRadius value="54.05188" />
+   <hdTextureDist value="75" />
+   <name>ch3_03_cliffrocks02</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_cliffrocks02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks02</name>
+     <offsetPosition x="-6.58227539" y="59.5305176" z="-1.8444941" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks02</name>
+     <offsetPosition x="7.319336" y="44.4347534" z="-1.8444941" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks02</name>
+     <offsetPosition x="13.2878418" y="40.6376343" z="-1.8444941" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks02</name>
+     <offsetPosition x="9.8046875" y="33.51526" z="-1.8444941" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks02</name>
+     <offsetPosition x="16.3811035" y="12.7162476" z="-1.8444941" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-40.8882" y="-44.75113" z="-8.449832" />
+   <bbMax x="40.88835" y="44.75116" z="8.449833" />
+   <bsCentre x="7.62939453E-05" y="1.52587891E-05" z="9.536743E-07" />
+   <bsRadius value="61.20388" />
+   <hdTextureDist value="111.2" />
+   <name>ch3_03_cliffrocks03a</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_cliffrocks03a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-45.2537231" y="-62.679" z="-6.648893" />
+   <bbMax x="45.25354" y="62.67903" z="6.648893" />
+   <bsCentre x="-9.15527344E-05" y="1.52587891E-05" z="0" />
+   <bsRadius value="77.59354" />
+   <hdTextureDist value="50" />
+   <name>ch3_03_cliffrocks03b</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_cliffrocks03b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-46.51839" y="-40.2329254" z="-7.748059" />
+   <bbMax x="46.51847" y="40.2328949" z="7.748059" />
+   <bsCentre x="4.196167E-05" y="-1.52587891E-05" z="0" />
+   <bsRadius value="61.98939" />
+   <hdTextureDist value="50" />
+   <name>ch3_03_cliffrocks04a</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_cliffrocks04a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="110" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-37.95334" y="-63.81447" z="-5.701694" />
+   <bbMax x="37.9534721" y="63.81443" z="5.701694" />
+   <bsCentre x="6.866455E-05" y="-1.90734863E-05" z="0" />
+   <bsRadius value="74.46647" />
+   <hdTextureDist value="126.77" />
+   <name>ch3_03_cliffrocks04b</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_cliffrocks04b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks04b</name>
+     <offsetPosition x="88.10498" y="-91.89783" z="2.812245" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks04b</name>
+     <offsetPosition x="93.47583" y="-122.520996" z="2.812245" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks04b</name>
+     <offsetPosition x="88.99243" y="-139.088654" z="2.812245" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks04b</name>
+     <offsetPosition x="83.81543" y="-145.6222" z="2.812245" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_cliffrocks04b</name>
+     <offsetPosition x="74.78516" y="-155.38028" z="2.812245" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="57" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.39876" y="-2.390414" z="-1.864924" />
+   <bbMax x="4.34918" y="2.361078" z="1.864931" />
+   <bsCentre x="-0.02478981" y="-0.0146679878" z="3.57627869E-06" />
+   <bsRadius value="5.315424" />
+   <hdTextureDist value="28.5" />
+   <name>ch3_03_col</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_col</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.7992659" y="-20.1873779" z="-2.604509" />
+   <bbMax x="14.2945929" y="18.5970459" z="2.604506" />
+   <bsCentre x="1.2476635" y="-0.795166" z="-1.66893E-06" />
+   <bsRadius value="23.51731" />
+   <hdTextureDist value="145.5" />
+   <name>ch3_03_crashbar_01</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_crashbar_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.8461132" y="-17.1642761" z="-2.472502" />
+   <bbMax x="14.0508127" y="19.3057556" z="2.472503" />
+   <bsCentre x="-1.39764977" y="1.07073975" z="4.76837158E-07" />
+   <bsRadius value="24.02674" />
+   <hdTextureDist value="145.5" />
+   <name>ch3_03_crashbar_02</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_crashbar_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.0910721" y="-16.9911156" z="-2.133664" />
+   <bbMax x="14.4006243" y="15.341465" z="2.133661" />
+   <bsCentre x="1.15477562" y="-0.8248253" z="-1.43051147E-06" />
+   <bsRadius value="21.00842" />
+   <hdTextureDist value="145.5" />
+   <name>ch3_03_crashbar_03</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_crashbar_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.146343" y="-21.8896961" z="-2.546473" />
+   <bbMax x="6.775669" y="23.9450226" z="3.221454" />
+   <bsCentre x="3.31466317" y="1.02766228" z="0.337490559" />
+   <bsRadius value="23.35597" />
+   <hdTextureDist value="145.5" />
+   <name>ch3_03_crashbar_04</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_crashbar_04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.1777344" y="-19.3628235" z="-3.883462" />
+   <bbMax x="13.17763" y="19.3627911" z="5.413091" />
+   <bsCentre x="-5.14984131E-05" y="-1.52587891E-05" z="0.7648144" />
+   <bsRadius value="23.87836" />
+   <hdTextureDist value="145.5" />
+   <name>ch3_03_crashbar_05</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_crashbar_05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.92587" y="-20.93103" z="-3.597491" />
+   <bbMax x="12.9256458" y="20.93103" z="3.597485" />
+   <bsCentre x="-0.000111579895" y="0" z="-3.09944153E-06" />
+   <bsRadius value="24.86212" />
+   <hdTextureDist value="145.5" />
+   <name>ch3_03_crashbar_06</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_crashbar_06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.8816967" y="-20.8687744" z="-1.994482" />
+   <bbMax x="12.8815422" y="20.8687744" z="1.994478" />
+   <bsCentre x="-7.724762E-05" y="0" z="-2.026558E-06" />
+   <bsRadius value="24.60528" />
+   <hdTextureDist value="145.5" />
+   <name>ch3_03_crashbar_07</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_crashbar_07</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.967984" y="-19.1528835" z="-2.346851" />
+   <bbMax x="12.3491058" y="20.0897846" z="1.726242" />
+   <bsCentre x="4.69056129" y="0.468450546" z="-0.310304642" />
+   <bsRadius value="21.16123" />
+   <hdTextureDist value="145.5" />
+   <name>ch3_03_crashbar_08</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_crashbar_08</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.886056" y="-17.4790134" z="-2.710474" />
+   <bbMax x="8.198203" y="19.2020321" z="2.452211" />
+   <bsCentre x="2.65607357" y="0.8615093" z="-0.129131556" />
+   <bsRadius value="19.3327" />
+   <hdTextureDist value="145.5" />
+   <name>ch3_03_crashbar_09</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_crashbar_09</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.9395742" y="-17.3634338" z="-4.370225" />
+   <bbMax x="11.9394989" y="17.3633423" z="4.370218" />
+   <bsCentre x="-3.71933E-05" y="-4.57763672E-05" z="-3.81469727E-06" />
+   <bsRadius value="21.52066" />
+   <hdTextureDist value="145.5" />
+   <name>ch3_03_crashbar_10</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_crashbar_10</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="155" />
+   <flags value="8196" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.1074486" y="-67.62639" z="-2.040423" />
+   <bbMax x="14.4632692" y="37.1137962" z="0.354182" />
+   <bsCentre x="-1.32209015" y="-15.2562943" z="-0.843120456" />
+   <bsRadius value="54.71049" />
+   <hdTextureDist value="77.5" />
+   <name>ch3_03_dcl_rd_jn_01</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_dcl_rd_jn_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.9220047" y="-34.8132" z="-6.061661" />
+   <bbMax x="24.3671875" y="43.3584" z="6.061664" />
+   <bsCentre x="3.7225914" y="4.27259827" z="1.90734863E-06" />
+   <bsRadius value="44.61662" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_decal002</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_decal002</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-65.21616" y="-16.9352417" z="-4.232055" />
+   <bbMax x="-13.427845" y="80.651825" z="5.189359" />
+   <bsCentre x="-39.3220062" y="31.8582916" z="0.478652" />
+   <bsRadius value="55.43922" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_decal002j</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_decal002j</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.6259766" y="-20.1217651" z="-4.654505" />
+   <bbMax x="12.6259766" y="20.1216431" z="4.654499" />
+   <bsCentre x="0" y="-6.10351563E-05" z="-2.861023E-06" />
+   <bsRadius value="24.20667" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_decal003</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_decal003</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-26.642334" y="-43.75006" z="-5.648228" />
+   <bbMax x="26.6428223" y="43.7501221" z="5.648216" />
+   <bsCentre x="0.000244140625" y="3.05175781E-05" z="-6.198883E-06" />
+   <bsRadius value="51.53445" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_decal005</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_decal005</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.0751953" y="-52.92035" z="-5.410522" />
+   <bbMax x="15.0749512" y="52.92035" z="5.41053" />
+   <bsCentre x="-0.000122070313" y="0" z="4.29153442E-06" />
+   <bsRadius value="55.291" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_decal007</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_decal007</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.00412" y="-26.3412857" z="-5.348796" />
+   <bbMax x="19.0077057" y="26.34895" z="5.367613" />
+   <bsCentre x="0.00179290771" y="0.0038318634" z="0.009408474" />
+   <bsRadius value="32.92416" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_decal007a</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_decal007a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.928894" y="-32.0504837" z="-2.285305" />
+   <bbMax x="16.9271088" y="32.0566559" z="2.303349" />
+   <bsCentre x="-0.00089263916" y="0.00308609" z="0.009021997" />
+   <bsRadius value="36.32152" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_decal916</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_decal916</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-42.6345673" y="-75.75787" z="-5.359871" />
+   <bbMax x="42.63447" y="75.7578" z="5.359861" />
+   <bsCentre x="-4.57763672E-05" y="-3.81469727E-05" z="-4.76837158E-06" />
+   <bsRadius value="87.09581" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_decalbots</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_decalbots</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-35.80951" y="-39.2463226" z="-7.370155" />
+   <bbMax x="35.7717743" y="39.2391357" z="7.524342" />
+   <bsCentre x="-0.0188674927" y="-0.00359344482" z="0.0770936" />
+   <bsRadius value="53.6323" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_03_decrt5467</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_decrt5467</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.865993" y="-1.810056" z="-1.10576" />
+   <bbMax x="4.866236" y="1.810057" z="1.105701" />
+   <bsCentre x="0.000121593475" y="4.76837158E-07" z="-2.94446945E-05" />
+   <bsRadius value="5.308297" />
+   <hdTextureDist value="40" />
+   <name>ch3_03_dusche_bb</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_dusche_bb</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.2995911" y="-110.289246" z="-2.982124" />
+   <bbMax x="12.3017883" y="110.286438" z="3.005241" />
+   <bsCentre x="0.00109863281" y="-0.00140380859" z="0.0115582943" />
+   <bsRadius value="111.0121" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_edgedecal01</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_edgedecal01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-77.7614746" y="-133.617416" z="-5.330482" />
+   <bbMax x="77.7679" y="133.62738" z="5.343735" />
+   <bsCentre x="0.003211975" y="0.004989624" z="0.006626606" />
+   <bsRadius value="154.6958" />
+   <hdTextureDist value="143.63" />
+   <name>ch3_03_edgedecal02</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_edgedecal02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-55.04428" y="-135.13356" z="-3.209305" />
+   <bbMax x="55.0537643" y="135.139435" z="3.219299" />
+   <bsCentre x="0.0047416687" y="0.00294494629" z="0.004997015" />
+   <bsRadius value="145.9541" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_03_edgedecal03</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_edgedecal03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-101.950653" y="-216.552277" z="-17.049839" />
+   <bbMax x="97.17363" y="196.38736" z="6.923042" />
+   <bsCentre x="-2.38851166" y="-10.0824585" z="-5.06339836" />
+   <bsRadius value="229.5345" />
+   <hdTextureDist value="216.47" />
+   <name>ch3_03_edgedecal04</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_edgedecal04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8196" />
+   <specialAttribute value="0" />
+   <bbMin x="-92.39697" y="-157.16748" z="-4.404597" />
+   <bbMax x="92.3977051" y="151.9791" z="3.920515" />
+   <bsCentre x="0.000366210938" y="-2.5941925" z="-0.242041111" />
+   <bsRadius value="180.1319" />
+   <hdTextureDist value="167.17" />
+   <name>ch3_03_foamwet01</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_foamwet01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8196" />
+   <specialAttribute value="0" />
+   <bbMin x="-65.2019043" y="-163.87558" z="-4.969126" />
+   <bbMax x="65.20288" y="163.879578" z="4.979768" />
+   <bsCentre x="0.00048828125" y="0.00199890137" z="0.005321026" />
+   <bsRadius value="176.4425" />
+   <hdTextureDist value="173.88" />
+   <name>ch3_03_foamwet02</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_foamwet02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8196" />
+   <specialAttribute value="0" />
+   <bbMin x="-82.50195" y="-113.850891" z="-4.223102" />
+   <bbMax x="82.5061" y="113.85083" z="4.23374" />
+   <bsCentre x="0.00207519531" y="-3.05175781E-05" z="0.0053191185" />
+   <bsRadius value="140.6656" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_03_foamwet03</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_foamwet03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8196" />
+   <specialAttribute value="0" />
+   <bbMin x="-26.5239258" y="-143.171631" z="-5.006099" />
+   <bbMax x="26.7038574" y="143.171631" z="5.017078" />
+   <bsCentre x="0.08996582" y="0" z="0.00548934937" />
+   <bsRadius value="145.7104" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_03_foamwet04</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_foamwet04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="236" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-33.55542" y="-55.3161" z="-1.532852" />
+   <bbMax x="33.0744171" y="55.48197" z="1.381508" />
+   <bsCentre x="-0.2405014" y="0.08293533" z="-0.07567203" />
+   <bsRadius value="64.66112" />
+   <hdTextureDist value="118" />
+   <name>ch3_03_forecrta</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_forecrta</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_forecrta</name>
+     <offsetPosition x="-11.9985352" y="35.193512" z="1.216896" />
+     <offsetRotation x="0.000108999993" y="0.00285899965" z="0" w="0.9999959" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_forecrta</name>
+     <offsetPosition x="-13.189209" y="51.3034668" z="1.32444763" />
+     <offsetRotation x="0.000108999993" y="0.00285899965" z="0" w="0.9999959" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_forecrta</name>
+     <offsetPosition x="-0.382568359" y="-20.9889221" z="1.19070435" />
+     <offsetRotation x="-0.002447001" y="0.00148300058" z="0.8743463" w="0.4852942" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_forecrta</name>
+     <offsetPosition x="-14.65625" y="-38.8714" z="1.20475006" />
+     <offsetRotation x="-0.002447001" y="0.00148300058" z="0.8743463" w="0.4852942" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_forecrta</name>
+     <offsetPosition x="-30.7937012" y="15.3821716" z="1.06564331" />
+     <offsetRotation x="0.000108999993" y="0.00285899965" z="0" w="0.9999959" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_forecrta</name>
+     <offsetPosition x="-31.86499" y="25.1276245" z="1.19726563" />
+     <offsetRotation x="0.0013870002" y="0.00250200043" z="-0.4509691" w="0.892535" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="236" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-33.16504" y="-55.40796" z="-1.420372" />
+   <bbMax x="35.1105766" y="172.633209" z="1.338966" />
+   <bsCentre x="0.9727707" y="58.6126251" z="-0.04070306" />
+   <bsRadius value="119.0294" />
+   <hdTextureDist value="118" />
+   <name>ch3_03_forecrta_decal2</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_forecrta_decal2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="236" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-33.3789063" y="-60.05548" z="-0.374962" />
+   <bbMax x="33.39209" y="60.05551" z="0.339294" />
+   <bsCentre x="0.006591797" y="1.52587891E-05" z="-0.0178340077" />
+   <bsRadius value="68.71231" />
+   <hdTextureDist value="118" />
+   <name>ch3_03_forecrtb</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_forecrtb</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_forecrtb</name>
+     <offsetPosition x="-14.1184082" y="-47.38434" z="0.420715332" />
+     <offsetRotation x="0.000108999993" y="0.00285899965" z="0" w="0.9999959" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_forecrtb</name>
+     <offsetPosition x="-28.2241211" y="-38.7781067" z="0.420715332" />
+     <offsetRotation x="-0.002447001" y="0.00148300058" z="0.8743463" w="0.4852942" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_forecrtb</name>
+     <offsetPosition x="-30.3515625" y="-43.3169556" z="0.420715332" />
+     <offsetRotation x="-0.002447001" y="0.00148300058" z="0.8743463" w="0.4852942" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_forecrtb</name>
+     <offsetPosition x="15.8969727" y="45.25821" z="0.420715332" />
+     <offsetRotation x="-0.002447001" y="0.00148300058" z="0.8743463" w="0.4852942" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="88" />
+   <flags value="8196" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.147263" y="-24.4829979" z="-0.862844" />
+   <bbMax x="6.147491" y="24.4829941" z="0.862835" />
+   <bsCentre x="0.000113964081" y="-1.90734863E-06" z="-4.529953E-06" />
+   <bsRadius value="25.25771" />
+   <hdTextureDist value="44" />
+   <name>ch3_03_garage_rd_jn_01</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_garage_rd_jn_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="198" />
+   <flags value="8196" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.206962" y="-30.1480484" z="-1.517532" />
+   <bbMax x="7.206775" y="30.1480331" z="1.517535" />
+   <bsCentre x="-9.346008E-05" y="-7.62939453E-06" z="1.54972076E-06" />
+   <bsRadius value="31.0346" />
+   <hdTextureDist value="99" />
+   <name>ch3_03_garage_rd_jn_02</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_garage_rd_jn_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-40.16856" y="-87.26651" z="-5.981947" />
+   <bbMax x="40.168396" y="87.26651" z="5.981942" />
+   <bsCentre x="-8.010864E-05" y="0" z="-2.38418579E-06" />
+   <bsRadius value="96.25349" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_glue_01</name>
+   <textureDictionary>ch3_03_alpha</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_glue_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-50.14928" y="-97.9430847" z="-9.9575" />
+   <bbMax x="50.14904" y="97.9430847" z="9.957493" />
+   <bsCentre x="-0.000118255615" y="0" z="-3.81469727E-06" />
+   <bsRadius value="110.485" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_glue_03</name>
+   <textureDictionary>ch3_03_alpha</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_glue_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-62.875927" y="-87.76602" z="-9.417183" />
+   <bbMax x="62.87581" y="87.76602" z="9.41719" />
+   <bsCentre x="-5.722046E-05" y="0" z="3.81469727E-06" />
+   <bsRadius value="108.374" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_glue_04</name>
+   <textureDictionary>ch3_03_alpha</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_glue_04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-41.2501678" y="-92.31213" z="-4.864516" />
+   <bbMax x="41.2500038" y="92.31215" z="4.864509" />
+   <bsCentre x="-8.392334E-05" y="7.62939453E-06" z="-3.33786E-06" />
+   <bsRadius value="101.2263" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_glue_05</name>
+   <textureDictionary>ch3_03_alpha</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_glue_05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.943748" y="-28.8336468" z="-1.665997" />
+   <bbMax x="7.943973" y="28.8336468" z="1.666" />
+   <bsCentre x="0.000112533569" y="0" z="1.43051147E-06" />
+   <bsRadius value="29.95429" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_glue_06</name>
+   <textureDictionary>ch3_03_alpha</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_glue_06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-151.036072" y="-166.621826" z="-52.1009064" />
+   <bbMax x="152.218216" y="149.045685" z="52.80628" />
+   <bsCentre x="0.591064453" y="-8.788071" z="0.352684021" />
+   <bsRadius value="225.0637" />
+   <hdTextureDist value="167.84" />
+   <name>ch3_03_land01</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_land01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-182.595184" y="-156.123108" z="-49.0676651" />
+   <bbMax x="182.595062" y="156.123169" z="47.98802" />
+   <bsCentre x="-6.10351563E-05" y="3.05175781E-05" z="-0.5398216" />
+   <bsRadius value="245.0926" />
+   <hdTextureDist value="192.6" />
+   <name>ch3_03_land02</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_land02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-178.07724" y="-150.017975" z="-43.0997238" />
+   <bbMax x="178.077286" y="149.443726" z="46.0407372" />
+   <bsCentre x="3.05175781E-05" y="-0.287124634" z="1.47050476" />
+   <bsRadius value="236.891" />
+   <hdTextureDist value="188.08" />
+   <name>ch3_03_land03</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_land03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-93.57791" y="-163.932281" z="-32.2628555" />
+   <bbMax x="80.58537" y="163.8811" z="35.35299" />
+   <bsCentre x="-6.496269" y="-0.02558899" z="1.54506683" />
+   <bsRadius value="188.6573" />
+   <hdTextureDist value="173.91" />
+   <name>ch3_03_land04</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_land04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-37.33525" y="-47.2451477" z="-9.448298" />
+   <bbMax x="37.3352661" y="47.2451477" z="9.448298" />
+   <bsCentre x="7.62939453E-06" y="0" z="0" />
+   <bsRadius value="60.95323" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_03_land07</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_land07</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="27.64087" y="-4.022339" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="27.64087" y="-7.337219" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="32.97632" y="11.4256592" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="33.4680176" y="14.8302612" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="33.95874" y="23.6561279" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="20.60254" y="43.16797" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="24.04834" y="39.7265625" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="26.6435547" y="35.42865" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="29.1506348" y="31.66504" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-8.182617" y="-42.11609" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-5.631592" y="-39.9083252" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-3.64550781" y="-37.6416626" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-2.79125977" y="-35.2026978" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-28.67456" y="-64.28259" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-26.7919922" y="-66.94043" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-25.6481934" y="-75.1391" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-24.5168457" y="-79.302124" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-25.09375" y="-90.8151855" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-24.9101563" y="-87.43378" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-24.1723633" y="-82.70575" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-25.5964355" y="-69.53888" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-31.68872" y="-58.56256" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-42.60547" y="-57.36206" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-52.6623535" y="-54.11029" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-61.434082" y="-55.77826" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-32.9594727" y="-26.9750366" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-24.08496" y="-15.43988" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-19.918457" y="3.550232" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-17.5385742" y="3.82904053" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="-1.47753906" y="20.7943726" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="0.5559082" y="-32.0811157" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="13.09668" y="-18.5721436" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="32.3227539" y="6.57073975" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="33.10498" y="19.7457886" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_land07</name>
+     <offsetPosition x="32.0180664" y="27.8527222" z="-1.863873" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-93.0758057" y="-73.31323" z="-12.6141176" />
+   <bbMax x="93.0762" y="73.31319" z="12.6141224" />
+   <bsCentre x="0.000198364258" y="-2.28881836E-05" z="2.861023E-06" />
+   <bsRadius value="119.1515" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_03_lands01</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_lands01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-66.12659" y="-162.237457" z="-6.8979" />
+   <bbMax x="57.4826965" y="163.477936" z="7.137337" />
+   <bsCentre x="-4.321945" y="0.620239258" z="0.119718552" />
+   <bsRadius value="174.3321" />
+   <hdTextureDist value="172.86" />
+   <name>ch3_03_lands015</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_lands015</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-122.126587" y="-77.711586" z="-13.9365063" />
+   <bbMax x="122.126556" y="77.7116547" z="13.9365044" />
+   <bsCentre x="-1.52587891E-05" y="3.81469727E-05" z="-9.536743E-07" />
+   <bsRadius value="145.4243" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_03_lands01a</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_lands01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-168.2749" y="-180.41687" z="-22.101387" />
+   <bbMax x="134.477051" y="151.061035" z="24.7336082" />
+   <bsCentre x="-16.8989258" y="-14.6779175" z="1.31611061" />
+   <bsRadius value="225.6822" />
+   <hdTextureDist value="175.74" />
+   <name>ch3_03_lands13</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_lands13</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-65.60838" y="-93.27516" z="-7.649025" />
+   <bbMax x="67.97438" y="93.31228" z="7.831343" />
+   <bsCentre x="1.18299866" y="0.0185546875" z="0.09115887" />
+   <bsRadius value="114.9988" />
+   <hdTextureDist value="100" />
+   <name>ch3_03_lands15</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_lands15</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-92.73779" y="-100.093094" z="-4.094919" />
+   <bbMax x="20.8661633" y="54.2598267" z="9.175453" />
+   <bsCentre x="-35.9358139" y="-22.9166336" z="2.540267" />
+   <bsRadius value="96.05569" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_lands15_decal</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_lands15_decal</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-64.41904" y="-58.4764252" z="-9.302858" />
+   <bbMax x="65.21112" y="60.17209" z="9.54985" />
+   <bsCentre x="0.39604187" y="0.8478317" z="0.123496056" />
+   <bsRadius value="88.36978" />
+   <hdTextureDist value="100" />
+   <name>ch3_03_lands15j</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_lands15j</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-37.35708" y="-27.1560078" z="-3.635204" />
+   <bbMax x="11.3513184" y="136.91748" z="2.345913" />
+   <bsCentre x="-13.00288" y="54.8807373" z="-0.644645452" />
+   <bsRadius value="85.62767" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_lands15j_decal</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_lands15j_decal</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-81.55945" y="-95.74158" z="-13.09943" />
+   <bbMax x="81.5593262" y="95.74164" z="13.6988468" />
+   <bsCentre x="-6.10351563E-05" y="3.05175781E-05" z="0.299708366" />
+   <bsRadius value="126.4829" />
+   <hdTextureDist value="100" />
+   <name>ch3_03_lands15k</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_lands15k</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-36.4929428" y="-81.3309" z="-7.149376" />
+   <bbMax x="37.77336" y="113.128952" z="7.862993" />
+   <bsCentre x="0.6402092" y="15.899025" z="0.356808662" />
+   <bsRadius value="104.3498" />
+   <hdTextureDist value="100" />
+   <name>ch3_03_landsj5</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_landsj5</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.5117188" y="-74.7904053" z="-2.959183" />
+   <bbMax x="18.5114746" y="74.7904053" z="2.959198" />
+   <bsCentre x="-0.000122070313" y="0" z="7.390976E-06" />
+   <bsRadius value="77.10409" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_landsj5_decal2</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_landsj5_decal2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.267387" y="-0.367119" z="-0.104185" />
+   <bbMax x="1.526612" y="0.123275" z="0.3704" />
+   <bsCentre x="0.129612565" y="-0.121922016" z="0.1331075" />
+   <bsRadius value="1.438067" />
+   <hdTextureDist value="188.08" />
+   <name>ch3_03_log_01</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_log_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.522977" y="-0.367119" z="-0.335906" />
+   <bbMax x="1.275804" y="0.123275" z="0.144547" />
+   <bsCentre x="-0.123586535" y="-0.121922016" z="-0.09567949" />
+   <bsRadius value="1.440876" />
+   <hdTextureDist value="188.08" />
+   <name>ch3_03_log_02</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_log_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="57" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.2642994" y="-9.554085" z="-5.077956" />
+   <bbMax x="15.2642345" y="9.554049" z="5.077954" />
+   <bsCentre x="-3.24249268E-05" y="-1.8119812E-05" z="-9.536743E-07" />
+   <bsRadius value="18.70999" />
+   <hdTextureDist value="28.5" />
+   <name>ch3_03_new_gasroof</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_new_gasroof</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_new_gasroof</name>
+     <offsetPosition x="13.8583622" y="-6.935728" z="1.06652069" />
+     <offsetRotation x="-9.601758E-05" y="-9.504536E-05" z="0.705926836" w="0.7082848" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_new_gasroof</name>
+     <offsetPosition x="14.851944" y="4.844841" z="1.03697968" />
+     <offsetRotation x="-9.601758E-05" y="-9.504536E-05" z="0.705926836" w="0.7082848" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_new_gasroof</name>
+     <offsetPosition x="-14.3389778" y="1.45254552" z="1.036972" />
+     <offsetRotation x="-9.601758E-05" y="-9.504536E-05" z="0.705926836" w="0.7082848" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_new_gasroof</name>
+     <offsetPosition x="8.798043" y="7.47573137" z="1.05932617" />
+     <offsetRotation x="-0.000135033246" y="1.53264466E-07" z="0.00169133849" w="0.999998569" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_new_gasroof</name>
+     <offsetPosition x="-2.42610073" y="8.406862" z="1.05931854" />
+     <offsetRotation x="-0.000135033246" y="1.53264466E-07" z="0.00169133849" w="0.999998569" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_new_gasroof</name>
+     <offsetPosition x="-3.74480128" y="-7.84768248" z="1.10343933" />
+     <offsetRotation x="-0.000135033246" y="1.53264466E-07" z="0.00169133849" w="0.999998569" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_new_gasroof</name>
+     <offsetPosition x="-12.0572138" y="-7.16066647" z="1.10343933" />
+     <offsetRotation x="-0.000135033246" y="1.53264466E-07" z="0.00169133849" w="0.999998569" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_new_gasroof</name>
+     <offsetPosition x="7.9298687" y="-8.821005" z="1.10343933" />
+     <offsetRotation x="-0.000135033246" y="1.53264466E-07" z="0.00169133849" w="0.999998569" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="45" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-20.30497" y="-17.91684" z="-6.358769" />
+   <bbMax x="20.3047981" y="17.9169388" z="6.358776" />
+   <bsCentre x="-8.583069E-05" y="4.95910645E-05" z="3.33786E-06" />
+   <bsRadius value="27.81613" />
+   <hdTextureDist value="28.5" />
+   <name>ch3_03_new_gassign</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_new_gassign</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="257" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-34.05591" y="-45.0575562" z="-6.282799" />
+   <bbMax x="34.0561523" y="45.0576439" z="5.96389" />
+   <bsCentre x="0.000122070313" y="4.57763672E-05" z="-0.159454346" />
+   <bsRadius value="56.81105" />
+   <hdTextureDist value="128.5" />
+   <name>ch3_03_overlays01b</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_overlays01b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-148.011978" y="-136.532166" z="-44.6494026" />
+   <bbMax x="180.110153" y="136.532227" z="37.93559" />
+   <bsCentre x="16.0490875" y="3.05175781E-05" z="-3.356907" />
+   <bsRadius value="217.3986" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_overlays04</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_overlays04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="160" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-75.6694641" y="-175.892273" z="-26.8850174" />
+   <bbMax x="74.8005" y="154.520508" z="27.1674252" />
+   <bsCentre x="-0.43447876" y="-10.6858826" z="0.141204834" />
+   <bsRadius value="183.5317" />
+   <hdTextureDist value="160" />
+   <name>ch3_03_overlays07</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_overlays07</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.8244171" y="-36.83014" z="-6.918121" />
+   <bbMax x="24.8245659" y="36.83014" z="6.977572" />
+   <bsCentre x="7.43866E-05" y="0" z="0.0297255516" />
+   <bsRadius value="44.95539" />
+   <hdTextureDist value="156.58" />
+   <name>ch3_03_overlays3401</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_overlays3401</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="295" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-77.64453" y="-136.063339" z="-40.96027" />
+   <bbMax x="77.65004" y="136.069427" z="40.98925" />
+   <bsCentre x="0.00275421143" y="0.003036499" z="0.0144920349" />
+   <bsRadius value="161.9324" />
+   <hdTextureDist value="147.5" />
+   <name>ch3_03_overlays912</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_overlays912</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="295" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-96.74487" y="-125.830856" z="-16.6806259" />
+   <bbMax x="96.74463" y="62.8781967" z="16.1847038" />
+   <bsCentre x="-0.000122070313" y="-31.4763336" z="-0.247961044" />
+   <bsRadius value="136.1336" />
+   <hdTextureDist value="147.5" />
+   <name>ch3_03_overlays912a</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_overlays912a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-20.5383072" y="-27.77784" z="-5.545266" />
+   <bbMax x="20.5383453" y="27.7778778" z="5.54527" />
+   <bsCentre x="1.90734863E-05" y="1.90734863E-05" z="1.90734863E-06" />
+   <bsRadius value="34.98832" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_overlays924</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_overlays924</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.14034" y="-57.3570976" z="-11.6434383" />
+   <bbMax x="22.1401253" y="57.35705" z="11.6434422" />
+   <bsCentre x="-0.000108718872" y="-2.28881836E-05" z="1.90734863E-06" />
+   <bsRadius value="62.5747" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_overlays924a</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_overlays924a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-37.8495255" y="-33.6031342" z="-12.9565725" />
+   <bbMax x="37.84967" y="33.6031342" z="12.9565754" />
+   <bsCentre x="7.247925E-05" y="0" z="9.536743E-07" />
+   <bsRadius value="52.24591" />
+   <hdTextureDist value="156.58" />
+   <name>ch3_03_overly00</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_overly00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.77457" y="-36.84503" z="-19.6838074" />
+   <bbMax x="21.77469" y="36.8450432" z="19.68381" />
+   <bsCentre x="6.10351563E-05" y="7.62939453E-06" z="0" />
+   <bsRadius value="47.10779" />
+   <hdTextureDist value="156.58" />
+   <name>ch3_03_overly01</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_overly01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-42.2837372" y="-59.34337" z="-20.929863" />
+   <bbMax x="42.28346" y="59.3433762" z="20.9298687" />
+   <bsCentre x="-0.0001373291" y="3.81469727E-06" z="3.81469727E-06" />
+   <bsRadius value="75.81291" />
+   <hdTextureDist value="156.58" />
+   <name>ch3_03_overly02</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_overly02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-36.6030731" y="-42.0589142" z="-19.602354" />
+   <bbMax x="36.602932" y="42.0589142" z="19.60235" />
+   <bsCentre x="-6.866455E-05" y="0" z="-1.90734863E-06" />
+   <bsRadius value="59.10147" />
+   <hdTextureDist value="156.58" />
+   <name>ch3_03_overly03</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_overly03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.8339844" y="-154.455811" z="-7.193836" />
+   <bbMax x="17.8339844" y="154.455811" z="7.193832" />
+   <bsCentre x="0" y="0" z="-1.90734863E-06" />
+   <bsRadius value="155.6483" />
+   <hdTextureDist value="164.46" />
+   <name>ch3_03_ovrpss</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ovrpss</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="171" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.067871" y="-65.80812" z="-4.235008" />
+   <bbMax x="8.049805" y="77.65103" z="4.286385" />
+   <bsCentre x="0.4909668" y="5.92145538" z="0.0256886482" />
+   <bsRadius value="72.25249" />
+   <hdTextureDist value="85.5" />
+   <name>ch3_03_ps_backwall001</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_backwall001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.888428" y="-23.9193554" z="-1.297393" />
+   <bbMax x="1.888671" y="23.9193726" z="1.297395" />
+   <bsCentre x="0.000121593475" y="9.536743E-06" z="1.07288361E-06" />
+   <bsRadius value="24.02886" />
+   <hdTextureDist value="85.5" />
+   <name>ch3_03_ps_backwall001_rl01</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_backwall001_rl01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.414062" y="-23.8713684" z="-1.377976" />
+   <bbMax x="2.414062" y="23.8713531" z="1.377976" />
+   <bsCentre x="0" y="-7.62939453E-06" z="0" />
+   <bsRadius value="24.03265" />
+   <hdTextureDist value="85.5" />
+   <name>ch3_03_ps_backwall001_rl02</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_backwall001_rl02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.965331" y="-23.79486" z="-1.431275" />
+   <bbMax x="2.965088" y="23.7948761" z="1.431274" />
+   <bsCentre x="-0.000121593475" y="7.62939453E-06" z="-4.76837158E-07" />
+   <bsRadius value="24.02159" />
+   <hdTextureDist value="85.5" />
+   <name>ch3_03_ps_backwall001_rl03</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_backwall001_rl03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="230" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.055664" y="-110.940269" z="-3.755313" />
+   <bbMax x="3.05542" y="110.9403" z="3.178772" />
+   <bsCentre x="-0.000122070313" y="1.52587891E-05" z="-0.288270473" />
+   <bsRadius value="111.0365" />
+   <hdTextureDist value="115" />
+   <name>ch3_03_ps_backwall002</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_backwall002</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.004152" y="-17.9861755" z="-0.623595" />
+   <bbMax x="1.004149" y="17.9861679" z="0.623597" />
+   <bsCentre x="-1.54972076E-06" y="-3.81469727E-06" z="1.013279E-06" />
+   <bsRadius value="18.02497" />
+   <hdTextureDist value="115" />
+   <name>ch3_03_ps_backwall002_rl01</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_backwall002_rl01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.335939" y="-27.0075989" z="-0.598198" />
+   <bbMax x="0.335937" y="27.0075989" z="0.598191" />
+   <bsCentre x="-1.013279E-06" y="0" z="-3.516674E-06" />
+   <bsRadius value="27.01631" />
+   <hdTextureDist value="115" />
+   <name>ch3_03_ps_backwall002_rl02</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_backwall002_rl02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.788574" y="-29.9910126" z="-1.085206" />
+   <bbMax x="0.788574" y="29.9909973" z="1.085205" />
+   <bsCentre x="0" y="-7.62939453E-06" z="-4.76837158E-07" />
+   <bsRadius value="30.02099" />
+   <hdTextureDist value="115" />
+   <name>ch3_03_ps_backwall002_rl03</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_backwall002_rl03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.889158" y="-35.9417267" z="-1.587763" />
+   <bbMax x="1.888917" y="35.9417267" z="1.58776" />
+   <bsCentre x="-0.000120520592" y="0" z="-1.54972076E-06" />
+   <bsRadius value="36.02634" />
+   <hdTextureDist value="115" />
+   <name>ch3_03_ps_backwall002_rl04</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_backwall002_rl04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="138" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.021972" y="-59.6596069" z="-4.304031" />
+   <bbMax x="7.01831" y="59.61731" z="3.738808" />
+   <bsCentre x="-0.00183105469" y="-0.0211486816" z="-0.28261137" />
+   <bsRadius value="60.18472" />
+   <hdTextureDist value="69" />
+   <name>ch3_03_ps_backwall003</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_backwall003</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.48169" y="-17.8164673" z="-1.33731" />
+   <bbMax x="2.481689" y="17.8165321" z="1.337304" />
+   <bsCentre x="-4.76837158E-07" y="3.24249268E-05" z="-2.98023224E-06" />
+   <bsRadius value="18.03815" />
+   <hdTextureDist value="69" />
+   <name>ch3_03_ps_backwall003_rl01</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_backwall003_rl01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.713868" y="-23.8355713" z="-1.497978" />
+   <bbMax x="2.713624" y="23.8355713" z="1.49797" />
+   <bsCentre x="-0.000121831894" y="0" z="-4.053116E-06" />
+   <bsRadius value="24.03628" />
+   <hdTextureDist value="69" />
+   <name>ch3_03_ps_backwall003_rl02</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_backwall003_rl02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.545166" y="-17.9397583" z="-0.940423" />
+   <bbMax x="1.544923" y="17.9397583" z="0.940421" />
+   <bsCentre x="-0.000121593475" y="0" z="-1.013279E-06" />
+   <bsRadius value="18.03071" />
+   <hdTextureDist value="69" />
+   <name>ch3_03_ps_backwall003_rl03</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_backwall003_rl03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="135" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.2993164" y="-55.8425331" z="-4.534125" />
+   <bbMax x="24.1428928" y="82.98348" z="5.153065" />
+   <bsCentre x="3.42178726" y="13.5704765" z="0.309470177" />
+   <bsRadius value="72.60159" />
+   <hdTextureDist value="67.5" />
+   <name>ch3_03_ps_overpass1</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_overpass1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.5002441" y="-182.473389" z="-8.199239" />
+   <bbMax x="17.5004883" y="182.713562" z="6.635387" />
+   <bsCentre x="0.000122070313" y="0.12008667" z="-0.781926155" />
+   <bsRadius value="183.5801" />
+   <hdTextureDist value="192.48" />
+   <name>ch3_03_ps_overpass2</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_overpass2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="68" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.3706055" y="-17.3149414" z="-3.904224" />
+   <bbMax x="14.3706055" y="17.31488" z="3.904217" />
+   <bsCentre x="0" y="-3.05175781E-05" z="-3.33786E-06" />
+   <bsRadius value="22.83776" />
+   <hdTextureDist value="34" />
+   <name>ch3_03_ps_overpass3</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_overpass3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="79" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.7937012" y="-19.6743774" z="-4.855625" />
+   <bbMax x="18.793457" y="19.6743774" z="4.855625" />
+   <bsCentre x="-0.000122070313" y="0" z="0" />
+   <bsRadius value="27.63796" />
+   <hdTextureDist value="39.5" />
+   <name>ch3_03_ps_overpass4</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_overpass4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="142" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.6635742" y="-92.88156" z="-3.540222" />
+   <bbMax x="23.6708" y="59.8435669" z="4.762953" />
+   <bsCentre x="2.50361252" y="-16.5189972" z="0.611365557" />
+   <bsRadius value="79.35065" />
+   <hdTextureDist value="71" />
+   <name>ch3_03_ps_overpass5</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_overpass5</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="46" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2" y="-3" z="-1.715515" />
+   <bbMax x="2" y="3" z="1.715515" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="3.992868" />
+   <hdTextureDist value="23" />
+   <name>ch3_03_ps_pwr</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_pwr</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.020264" y="-3.019653" z="-1.681828" />
+   <bbMax x="2.019775" y="3.020386" z="1.68182" />
+   <bsCentre x="-0.000244379044" y="0.000366449356" z="-4.053116E-06" />
+   <bsRadius value="4.003689" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_ps_pwr_d</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ps_pwr_d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.068847" y="-20.2191162" z="-1.39291" />
+   <bbMax x="5.068848" y="20.2191162" z="1.392907" />
+   <bsCentre x="4.76837158E-07" y="0" z="-1.43051147E-06" />
+   <bsRadius value="20.89129" />
+   <hdTextureDist value="67.5" />
+   <name>ch3_03_rail1</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rail1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.932617" y="-24.9729" z="-1.425732" />
+   <bbMax x="4.932373" y="24.9729" z="1.425738" />
+   <bsCentre x="-0.000122070313" y="0" z="2.98023224E-06" />
+   <bsRadius value="25.49525" />
+   <hdTextureDist value="71" />
+   <name>ch3_03_rail10</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rail10</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.576904" y="-14.4431763" z="-1.330403" />
+   <bbMax x="3.57666" y="14.4431763" z="1.33041" />
+   <bsCentre x="-0.000122070313" y="0" z="3.4570694E-06" />
+   <bsRadius value="14.93883" />
+   <hdTextureDist value="34" />
+   <name>ch3_03_rail2</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rail2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.58984" y="-23.5533447" z="-1.974944" />
+   <bbMax x="4.589846" y="23.5533447" z="1.974951" />
+   <bsCentre x="2.861023E-06" y="0" z="3.4570694E-06" />
+   <bsRadius value="24.07752" />
+   <hdTextureDist value="192.48" />
+   <name>ch3_03_rail3</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rail3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.845457" y="-29.7319336" z="-1.574793" />
+   <bbMax x="4.84546" y="29.7319336" z="1.574797" />
+   <bsCentre x="1.43051147E-06" y="0" z="2.026558E-06" />
+   <bsRadius value="30.16532" />
+   <hdTextureDist value="192.48" />
+   <name>ch3_03_rail4</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rail4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.687255" y="-30.08545" z="-0.385064" />
+   <bbMax x="2.687012" y="30.08545" z="0.385059" />
+   <bsCentre x="-0.000121593475" y="0" z="-2.503395E-06" />
+   <bsRadius value="30.20767" />
+   <hdTextureDist value="192.48" />
+   <name>ch3_03_rail5</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rail5</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.638672" y="-30.1329956" z="-1.016372" />
+   <bbMax x="0.638672" y="30.1329956" z="1.016369" />
+   <bsCentre x="0" y="0" z="-1.43051147E-06" />
+   <bsRadius value="30.15689" />
+   <hdTextureDist value="192.48" />
+   <name>ch3_03_rail6</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rail6</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.506838" y="-36.00296" z="-2.739695" />
+   <bbMax x="1.506836" y="36.0029526" z="2.739689" />
+   <bsCentre x="-9.536743E-07" y="-3.81469727E-06" z="-2.861023E-06" />
+   <bsRadius value="36.13847" />
+   <hdTextureDist value="192.48" />
+   <name>ch3_03_rail7</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rail7</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.397464" y="-32.94799" z="-2.199834" />
+   <bbMax x="3.397703" y="32.9479675" z="2.199827" />
+   <bsCentre x="0.000119447708" y="-1.14440918E-05" z="-3.57627869E-06" />
+   <bsRadius value="33.19566" />
+   <hdTextureDist value="192.48" />
+   <name>ch3_03_rail8</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rail8</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.694825" y="-17.5120239" z="-1.158535" />
+   <bbMax x="2.694824" y="17.5120239" z="1.158527" />
+   <bsCentre x="-4.76837158E-07" y="0" z="-4.053116E-06" />
+   <bsRadius value="17.75599" />
+   <hdTextureDist value="39.5" />
+   <name>ch3_03_rail9</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rail9</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="61" />
+   <flags value="8196" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.724036" y="-16.4794312" z="-1.98592" />
+   <bbMax x="7.724461" y="16.31781" z="1.949657" />
+   <bsCentre x="0.000212669373" y="-0.08081055" z="-0.0181314945" />
+   <bsRadius value="18.23324" />
+   <hdTextureDist value="30.5" />
+   <name>ch3_03_rd_trn_dcl_01</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rd_trn_dcl_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="57" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.706112" y="-1.732599" z="-1.86149" />
+   <bbMax x="4.043284" y="3.016598" z="1.868364" />
+   <bsCentre x="-0.331414223" y="0.6419995" z="0.00343704224" />
+   <bsRadius value="5.31551" />
+   <hdTextureDist value="28.5" />
+   <name>ch3_03_righteousslaughter</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_righteousslaughter</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-63.787838" y="-166.729614" z="-6.79488" />
+   <bbMax x="63.788578" y="166.729675" z="6.79488" />
+   <bsCentre x="0.000370025635" y="3.05175781E-05" z="0" />
+   <bsRadius value="178.6446" />
+   <hdTextureDist value="176.73" />
+   <name>ch3_03_road_decal</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_road_decal</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-53.53589" y="-151.251953" z="-10.2717047" />
+   <bbMax x="92.54318" y="183.2867" z="8.497232" />
+   <bsCentre x="19.5036469" y="16.0173645" z="-0.8872366" />
+   <bsRadius value="182.7618" />
+   <hdTextureDist value="176.06" />
+   <name>ch3_03_road_decal01</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_road_decal01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-59.2067871" y="-129.614319" z="-10.231144" />
+   <bbMax x="68.00581" y="125.207092" z="10.2311516" />
+   <bsCentre x="4.39951324" y="-2.20361328" z="3.81469727E-06" />
+   <bsRadius value="142.7723" />
+   <hdTextureDist value="137.42" />
+   <name>ch3_03_road_decal02</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_road_decal02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="300" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-109.027946" y="-200.281555" z="-16.12018" />
+   <bbMax x="106.5625" y="230.406754" z="3.484928" />
+   <bsCentre x="-1.23271942" y="15.0625916" z="-6.317626" />
+   <bsRadius value="241.0166" />
+   <hdTextureDist value="231.34" />
+   <name>ch3_03_road_decal03</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_road_decal03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-45.49951" y="-29.59772" z="-3.106583" />
+   <bbMax x="27.036377" y="53.3204956" z="2.348591" />
+   <bsCentre x="-9.231567" y="11.8613873" z="-0.3789959" />
+   <bsRadius value="55.15126" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_road_decal05</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_road_decal05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.959229" y="-112.7807" z="-1.033298" />
+   <bbMax x="8.95874" y="112.7807" z="1.033291" />
+   <bsCentre x="-0.0002450943" y="0" z="-3.57627869E-06" />
+   <bsRadius value="113.1407" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_roadsidedecal1</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_roadsidedecal1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-27.5979614" y="-145.4408" z="-11.1210718" />
+   <bbMax x="27.5982647" y="145.440674" z="11.1210728" />
+   <bsCentre x="0.000152587891" y="-6.10351563E-05" z="9.536743E-07" />
+   <bsRadius value="148.4532" />
+   <hdTextureDist value="155.45" />
+   <name>ch3_03_rr_decal03</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rr_decal03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-83.86426" y="-147.3039" z="-5.299353" />
+   <bbMax x="83.86334" y="147.299377" z="5.299347" />
+   <bsCentre x="-0.000457763672" y="-0.00225830078" z="-3.33786E-06" />
+   <bsRadius value="169.5848" />
+   <hdTextureDist value="157.31" />
+   <name>ch3_03_rr_decal04</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rr_decal04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-34.1038361" y="-35.86444" z="-0.783224" />
+   <bbMax x="32.86731" y="35.8659668" z="2.42945" />
+   <bsCentre x="-0.618263245" y="0.000762939453" z="0.8231131" />
+   <bsRadius value="49.09355" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_rr_decal05</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rr_decal05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8196" />
+   <specialAttribute value="0" />
+   <bbMin x="-46.7940979" y="-60.8141556" z="-6.574347" />
+   <bbMax x="46.7941" y="60.8140869" z="6.574342" />
+   <bsCentre x="0" y="-3.43322754E-05" z="-2.38418579E-06" />
+   <bsRadius value="77.01472" />
+   <hdTextureDist value="125" />
+   <name>ch3_03_rr_decal05b</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rr_decal05b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.6584473" y="-148.311035" z="-12.627964" />
+   <bbMax x="11.6566162" y="148.310913" z="12.6279564" />
+   <bsCentre x="-0.000915527344" y="-6.10351563E-05" z="-3.81469727E-06" />
+   <bsRadius value="149.3034" />
+   <hdTextureDist value="158.33" />
+   <name>ch3_03_rr_decal06</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rr_decal06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.270501" y="-3.247653" z="-1.800056" />
+   <bbMax x="4.270742" y="3.247653" z="1.800057" />
+   <bsCentre x="0.000120162964" y="0" z="4.76837158E-07" />
+   <bsRadius value="5.659122" />
+   <hdTextureDist value="40" />
+   <name>ch3_03_rsl_mr_bb</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rsl_mr_bb</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.799888" y="-1.660056" z="-1.864923" />
+   <bbMax x="4.957054" y="1.989505" z="1.864931" />
+   <bsCentre x="0.07858324" y="0.164724469" z="4.053116E-06" />
+   <bsRadius value="5.532383" />
+   <hdTextureDist value="40" />
+   <name>ch3_03_rsl_mr_bb2</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rsl_mr_bb2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.804954" y="-1.879635" z="-1.80006" />
+   <bbMax x="4.804981" y="1.879699" z="1.800045" />
+   <bsCentre x="1.38282776E-05" y="3.20673E-05" z="-7.51018524E-06" />
+   <bsRadius value="5.464527" />
+   <hdTextureDist value="40" />
+   <name>ch3_03_rsl_mr_bb3</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_rsl_mr_bb3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="198" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.3969727" y="-92.45259" z="-3.137749" />
+   <bbMax x="16.4101563" y="92.4525757" z="3.137756" />
+   <bsCentre x="0.006591797" y="-7.62939453E-06" z="3.57627869E-06" />
+   <bsRadius value="93.94894" />
+   <hdTextureDist value="99" />
+   <name>ch3_03_servrd_01</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_servrd_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.965329" y="-16.51062" z="-0.590267" />
+   <bbMax x="5.955076" y="16.5307465" z="0.590881" />
+   <bsCentre x="-0.00512647629" y="0.0100631714" z="0.000307023525" />
+   <bsRadius value="17.57287" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_03_servrd_02</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_servrd_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="192" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.005859" y="-89.99402" z="-5.265846" />
+   <bbMax x="9.02124" y="90.00009" z="5.206642" />
+   <bsCentre x="0.00769042969" y="0.003036499" z="-0.0296015739" />
+   <bsRadius value="90.59874" />
+   <hdTextureDist value="96" />
+   <name>ch3_03_servrd_03</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_servrd_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="74" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.74679" y="-17.788147" z="-2.542328" />
+   <bbMax x="18.7469788" y="17.788147" z="2.54233" />
+   <bsCentre x="9.346008E-05" y="0" z="9.536743E-07" />
+   <bsRadius value="25.96781" />
+   <hdTextureDist value="37" />
+   <name>ch3_03_servrd_04</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_servrd_04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="66" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.7773438" y="-17.0964661" z="-2.37459" />
+   <bbMax x="13.777832" y="16.7522278" z="2.320847" />
+   <bsCentre x="0.000244140625" y="-0.172119141" z="-0.0268714428" />
+   <bsRadius value="21.9492" />
+   <hdTextureDist value="33" />
+   <name>ch3_03_servrd_05</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_servrd_05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="66" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.8806744" y="-15.2623291" z="-1.339302" />
+   <bbMax x="14.8808594" y="15.2623291" z="1.333649" />
+   <bsCentre x="9.250641E-05" y="0" z="-0.00282645226" />
+   <bsRadius value="21.35795" />
+   <hdTextureDist value="33" />
+   <name>ch3_03_servrd_06</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_servrd_06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.0826273" y="-46.18225" z="-0.541152" />
+   <bbMax x="12.0313139" y="46.2649841" z="0.541154" />
+   <bsCentre x="-0.0256567" y="0.0413665771" z="1.013279E-06" />
+   <bsRadius value="47.77328" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_03_servrd_07</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_servrd_07</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="77" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.2792969" y="-19.1229248" z="-3.272081" />
+   <bbMax x="18.3007813" y="19.0963745" z="3.271065" />
+   <bsCentre x="0.0107421875" y="-0.0132751465" z="-0.0005078316" />
+   <bsRadius value="26.65347" />
+   <hdTextureDist value="38.5" />
+   <name>ch3_03_servrd_08</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_servrd_08</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="201" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.4882" y="-92.9897842" z="-5.119907" />
+   <bbMax x="22.2662125" y="89.72511" z="4.975882" />
+   <bsCentre x="-0.110994339" y="-1.63233185" z="-0.0720124245" />
+   <bsRadius value="94.19344" />
+   <hdTextureDist value="100.5" />
+   <name>ch3_03_servrd_09</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_servrd_09</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="158" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.6479721" y="-70.88729" z="-3.726277" />
+   <bbMax x="18.7027969" y="58.0433846" z="4.572918" />
+   <bsCentre x="0.0274124146" y="-6.42195129" z="0.423320532" />
+   <bsRadius value="67.2441" />
+   <hdTextureDist value="79" />
+   <name>ch3_03_servrd_10</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_servrd_10</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="174" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.1625328" y="-67.5601349" z="-2.053249" />
+   <bbMax x="22.4899216" y="78.88826" z="2.493192" />
+   <bsCentre x="2.16369438" y="5.6640625" z="0.219971657" />
+   <bsRadius value="76.02701" />
+   <hdTextureDist value="87" />
+   <name>ch3_03_servrd_11</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_servrd_11</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="187" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.0875931" y="-82.42034" z="-3.341088" />
+   <bbMax x="26.817522" y="84.66133" z="3.387506" />
+   <bsCentre x="1.36496353" y="1.120491" z="0.0232088566" />
+   <bsRadius value="87.39692" />
+   <hdTextureDist value="93.5" />
+   <name>ch3_03_servrd_12</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_servrd_12</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="88" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.700112" y="-0.150044" z="-2.008365" />
+   <bbMax x="1.700245" y="0.150032" z="2.008367" />
+   <bsCentre x="6.651878E-05" y="-5.990267E-06" z="1.1920929E-06" />
+   <bsRadius value="2.63565" />
+   <hdTextureDist value="44" />
+   <name>ch3_03_sgn_sanfwy_002</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_sgn_sanfwy_002</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.576811" y="-0.727027" z="-5.379256" />
+   <bbMax x="1.570591" y="0.722355" z="6.57974" />
+   <bsCentre x="-0.00311005116" y="-0.00233596563" z="0.600242138" />
+   <bsRadius value="6.22544" />
+   <hdTextureDist value="22.5" />
+   <name>ch3_03_sign_fiz</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_sign_fiz</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.576811" y="-0.727027" z="-5.379256" />
+   <bbMax x="1.570591" y="0.722355" z="6.57974" />
+   <bsCentre x="-0.00311005116" y="-0.00233596563" z="0.600242138" />
+   <bsRadius value="6.22544" />
+   <hdTextureDist value="22.5" />
+   <name>ch3_03_sign1_fiz</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_sign1_fiz</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="78" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.286057" y="-12.5479488" z="-2.61691" />
+   <bbMax x="6.286166" y="12.54796" z="2.616908" />
+   <bsCentre x="5.48362732E-05" y="5.722046E-06" z="-9.536743E-07" />
+   <bsRadius value="14.27636" />
+   <hdTextureDist value="39" />
+   <name>ch3_03_ss_brand</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ss_brand</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="59" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.833008" y="-13.6229248" z="-4.734783" />
+   <bbMax x="9.832764" y="13.6229248" z="4.734791" />
+   <bsCentre x="-0.000122070313" y="0" z="3.81469727E-06" />
+   <bsRadius value="17.45531" />
+   <hdTextureDist value="29.5" />
+   <name>ch3_03_ss_bs_d</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ss_bs_d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="57" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.21279" y="-15.2528839" z="-4.793022" />
+   <bbMax x="10.5050259" y="13.803133" z="4.793029" />
+   <bsCentre x="-0.353881836" y="-0.72487545" z="3.33786E-06" />
+   <bsRadius value="18.76038" />
+   <hdTextureDist value="28.5" />
+   <name>ch3_03_ss_cb</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ss_cb</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_cb</name>
+     <offsetPosition x="-4.67431641" y="12.39566" z="0.9901428" />
+     <offsetRotation x="-0.000404999737" y="-0.000345999782" z="0.707106531" w="0.7071067" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_cb</name>
+     <offsetPosition x="3.79199219" y="12.5054321" z="0.999130249" />
+     <offsetRotation x="-0.000404999737" y="-0.000345999782" z="0.707106531" w="0.7071067" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_cb</name>
+     <offsetPosition x="-0.0239257813" y="12.8203735" z="0.8544464" />
+     <offsetRotation x="-4.1999996E-05" y="-0.000530999969" z="0.9999999" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_cb</name>
+     <offsetPosition x="7.290039" y="10.8067932" z="-0.804000854" />
+     <offsetRotation x="-4.1999996E-05" y="-0.000530999969" z="0.9999999" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_cb</name>
+     <offsetPosition x="-9.443359" y="10.8191528" z="-0.7889862" />
+     <offsetRotation x="-4.1999996E-05" y="-0.000530999969" z="0.9999999" w="0" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_cb</name>
+     <offsetPosition x="-10.8964844" y="3.08718872" z="-0.7726593" />
+     <offsetRotation x="-0.000345999782" y="0.000404999737" z="-0.707106531" w="0.7071067" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_cb</name>
+     <offsetPosition x="-11.140625" y="-7.194153" z="-1.98316956" />
+     <offsetRotation x="-0.000345999782" y="0.000404999737" z="-0.707106531" w="0.7071067" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_cb</name>
+     <offsetPosition x="-3.74707031" y="-15.1348572" z="-0.78604126" />
+     <offsetRotation x="-0.000531" y="4.20000033E-05" z="0" w="0.9999998" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_cb</name>
+     <offsetPosition x="10.4375" y="-9.603516" z="-1.98362732" />
+     <offsetRotation x="-0.000345999782" y="0.000404999737" z="-0.707106531" w="0.7071067" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_cb</name>
+     <offsetPosition x="10.2431641" y="-1.19177246" z="-0.768753052" />
+     <offsetRotation x="-0.000345999782" y="0.000404999737" z="-0.707106531" w="0.7071067" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="63" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.0847168" y="-14.3558769" z="-4.735841" />
+   <bbMax x="10.1812916" y="14.38739" z="4.73444" />
+   <bsCentre x="-0.4517126" y="0.0157566071" z="-0.0007004738" />
+   <bsRadius value="18.49395" />
+   <hdTextureDist value="31.5" />
+   <name>ch3_03_ss_cb_d</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ss_cb_d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.359642" y="-0.481186" z="-5.283768" />
+   <bbMax x="1.340456" y="0.469101" z="6.481914" />
+   <bsCentre x="-0.00959301" y="-0.00604251027" z="0.599072933" />
+   <bsRadius value="6.054438" />
+   <hdTextureDist value="94.43" />
+   <name>ch3_03_ss_emiss_01</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ss_emiss_01</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.319238" y="-0.582779" z="-5.277932" />
+   <bbMax x="1.303475" y="0.603088" z="6.468439" />
+   <bsCentre x="-0.007881403" y="0.0101545453" z="0.595253468" />
+   <bsRadius value="6.046944" />
+   <hdTextureDist value="94.43" />
+   <name>ch3_03_ss_emiss_02</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ss_emiss_02</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="57" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.697248" y="9.498512" z="-3.355496" />
+   <bbMax x="2.796607" y="10.0010185" z="0.630261" />
+   <bsCentre x="-0.450320482" y="9.749765" z="-1.36261749" />
+   <bsRadius value="3.818014" />
+   <hdTextureDist value="94.43" />
+   <name>ch3_03_ss_emiss_03</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ss_emiss_03</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="57" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.6423178" y="-8.642928" z="-0.041492" />
+   <bbMax x="14.63254" y="8.686989" z="3.635355" />
+   <bsCentre x="-0.004889488" y="0.02203083" z="1.79693151" />
+   <bsRadius value="17.10893" />
+   <hdTextureDist value="94.43" />
+   <name>ch3_03_ss_emiss_04</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ss_emiss_04</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="78" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.878752" y="-3.434357" z="-0.953516" />
+   <bbMax x="7.43487" y="26.4568977" z="1.136735" />
+   <bsCentre x="0.278058529" y="11.5112705" z="0.09160948" />
+   <bsRadius value="16.60373" />
+   <hdTextureDist value="94.43" />
+   <name>ch3_03_ss_emiss_05</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ss_emiss_05</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="78" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.684494" y="-12.87323" z="-1.079339" />
+   <bbMax x="9.897381" y="12.229538" z="4.153285" />
+   <bsCentre x="3.60644341" y="-0.321846" z="1.536973" />
+   <bsRadius value="14.28139" />
+   <hdTextureDist value="94.43" />
+   <name>ch3_03_ss_emiss_06</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ss_emiss_06</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="45" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.034277" y="-13.9306679" z="-3.382824" />
+   <bbMax x="19.1584225" y="13.9534464" z="6.36056" />
+   <bsCentre x="0.0620727539" y="0.0113887787" z="1.48886776" />
+   <bsRadius value="24.14094" />
+   <hdTextureDist value="94.43" />
+   <name>ch3_03_ss_emiss_07</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ss_emiss_07</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="104" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.7693825" y="-29.60641" z="-2.327195" />
+   <bbMax x="24.94043" y="29.4731579" z="2.187073" />
+   <bsCentre x="-1.91447639" y="-0.0666255951" z="-0.07006097" />
+   <bsRadius value="39.98599" />
+   <hdTextureDist value="52" />
+   <name>ch3_03_ss_outerwall1</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ss_outerwall1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="126" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-32.5753479" y="-47.0979271" z="-0.759644" />
+   <bbMax x="32.9322739" y="48.9233" z="2.191498" />
+   <bsCentre x="0.178462982" y="0.9126854" z="0.715927064" />
+   <bsRadius value="58.13784" />
+   <hdTextureDist value="63" />
+   <name>ch3_03_ss_outerwall2</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ss_outerwall2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="78" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.860447" y="-13.72299" z="-4.833691" />
+   <bbMax x="9.860495" y="13.7230034" z="4.793024" />
+   <bsCentre x="2.38418579E-05" y="6.67572E-06" z="-0.0203337669" />
+   <bsRadius value="17.57037" />
+   <hdTextureDist value="39" />
+   <name>ch3_03_ss_shop</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ss_shop</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shop</name>
+     <offsetPosition x="-9.725342" y="-7.06726074" z="-0.7914505" />
+     <offsetRotation x="-9.59999743E-05" y="-9.499997E-05" z="0.705961764" w="0.708249867" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shop</name>
+     <offsetPosition x="-9.722656" y="11.0921631" z="-0.783371" />
+     <offsetRotation x="-9.59999743E-05" y="-9.499997E-05" z="0.705961764" w="0.708249867" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shop</name>
+     <offsetPosition x="9.693115" y="11.0293274" z="-0.7887268" />
+     <offsetRotation x="-9.59999743E-05" y="-9.499997E-05" z="0.705961764" w="0.708249867" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shop</name>
+     <offsetPosition x="9.747314" y="-7.120636" z="-0.7860794" />
+     <offsetRotation x="-9.59999743E-05" y="-9.499997E-05" z="0.705961764" w="0.708249867" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shop</name>
+     <offsetPosition x="3.78588867" y="-12.315033" z="0.9202194" />
+     <offsetRotation x="-9.59999743E-05" y="-9.499997E-05" z="0.705961764" w="0.708249867" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shop</name>
+     <offsetPosition x="-4.656006" y="-12.28775" z="0.9650574" />
+     <offsetRotation x="-9.59999743E-05" y="-9.499997E-05" z="0.705961764" w="0.708249867" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shop</name>
+     <offsetPosition x="-6.800049" y="-10.8280029" z="-0.7971039" />
+     <offsetRotation x="-0.000134999966" y="0" z="-0.00161799975" w="0.9999987" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shop</name>
+     <offsetPosition x="7.289551" y="-10.8240662" z="-0.793258667" />
+     <offsetRotation x="-0.000134999966" y="0" z="-0.00161799975" w="0.9999987" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shop</name>
+     <offsetPosition x="7.368408" y="13.5829773" z="-0.7901459" />
+     <offsetRotation x="-0.000134999966" y="0" z="-0.00161799975" w="0.9999987" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shop</name>
+     <offsetPosition x="-4.588135" y="13.6011963" z="-0.785675049" />
+     <offsetRotation x="-0.000134999966" y="0" z="-0.00161799975" w="0.9999987" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="78" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.771769" y="-26.2159214" z="-4.793145" />
+   <bbMax x="8.940785" y="26.4535522" z="4.79315" />
+   <bsCentre x="-0.4154911" y="0.118814468" z="2.38418579E-06" />
+   <bsRadius value="28.35547" />
+   <hdTextureDist value="39" />
+   <name>ch3_03_ss_shops</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ss_shops</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shops</name>
+     <offsetPosition x="5.76269531" y="-8.142975" z="-0.8018265" />
+     <offsetRotation x="-9.699998E-05" y="-9.399998E-05" z="0.6955169" w="0.7185098" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shops</name>
+     <offsetPosition x="5.229492" y="-21.5526428" z="-0.8056717" />
+     <offsetRotation x="-9.799998E-05" y="-9.299999E-05" z="0.69083786" w="0.723009765" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shops</name>
+     <offsetPosition x="6.36181641" y="9.718536" z="-0.85092926" />
+     <offsetRotation x="-9.700005E-05" y="-9.40000537E-05" z="0.6955164" w="0.71851027" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shops</name>
+     <offsetPosition x="6.95019531" y="23.4830017" z="-0.808052063" />
+     <offsetRotation x="-9.699998E-05" y="-9.399998E-05" z="0.6955169" w="0.7185098" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shops</name>
+     <offsetPosition x="-0.907226563" y="-26.10196" z="-2.00122833" />
+     <offsetRotation x="0.000470999919" y="-0.000142999983" z="0.999867737" w="0.016258996" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shops</name>
+     <offsetPosition x="-9.012695" y="-8.143097" z="-0.8018265" />
+     <offsetRotation x="-9.699998E-05" y="-9.399998E-05" z="0.6955169" w="0.7185098" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shops</name>
+     <offsetPosition x="-8.30957" y="6.63900757" z="-0.801979065" />
+     <offsetRotation x="-9.800007E-05" y="-9.300008E-05" z="0.690487564" w="0.7233443" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shops</name>
+     <offsetPosition x="-7.675293" y="23.4830017" z="-0.7968826" />
+     <offsetRotation x="-9.699998E-05" y="-9.399998E-05" z="0.6955169" w="0.7185098" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shops</name>
+     <offsetPosition x="-8.338379" y="13.903656" z="-1.99225616" />
+     <offsetRotation x="-9.800007E-05" y="-9.300008E-05" z="0.690487564" w="0.7233443" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shops</name>
+     <offsetPosition x="7.46289063" y="3.88021851" z="0.9792099" />
+     <offsetRotation x="-3.00000147E-06" y="-0.000135000053" z="0.999748349" w="0.02243601" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shops</name>
+     <offsetPosition x="0.790039063" y="26.0681458" z="-1.99994659" />
+     <offsetRotation x="0.000470999919" y="-0.000142999983" z="0.999867737" w="0.016258996" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shops</name>
+     <offsetPosition x="-9.545898" y="-21.5525818" z="-0.8056717" />
+     <offsetRotation x="-9.70000037E-05" y="-9.400001E-05" z="0.697575033" w="0.716511846" />
+     <fxName>AMB_WATER_ROOF_DRIPS_SHORT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_03_ss_shops</name>
+     <offsetPosition x="7.40576172" y="-4.58499146" z="0.9792099" />
+     <offsetRotation x="-3.00000147E-06" y="-0.000135000053" z="0.999748349" w="0.02243601" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="79" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.9003792" y="-25.9498272" z="-5.278609" />
+   <bbMax x="8.909313" y="44.00565" z="4.719054" />
+   <bsCentre x="-1.995533" y="9.02791" z="-0.27977705" />
+   <bsRadius value="36.97764" />
+   <hdTextureDist value="39.5" />
+   <name>ch3_03_ss_shopsdecal</name>
+   <textureDictionary>ch3_03_ss_shop</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ss_shopsdecal</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.607527" y="-1.470573" z="-8.534336" />
+   <bbMax x="2.607439" y="1.470382" z="8.232605" />
+   <bsCentre x="-4.41074371E-05" y="-9.548664E-05" z="-0.150865555" />
+   <bsRadius value="8.901901" />
+   <hdTextureDist value="22.5" />
+   <name>ch3_03_ssbigsign</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ssbigsign</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="43" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.313965" y="-1.177063" z="-6.973476" />
+   <bbMax x="2.313965" y="1.177063" z="6.973476" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="7.441054" />
+   <hdTextureDist value="21.5" />
+   <name>ch3_03_ssbigsign_d</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ssbigsign_d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="43" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.342041" y="-0.997192" z="-6.973473" />
+   <bbMax x="2.342773" y="0.997131" z="6.973465" />
+   <bsCentre x="0.000365972519" y="-3.05175781E-05" z="-4.29153442E-06" />
+   <bsRadius value="7.423643" />
+   <hdTextureDist value="21.5" />
+   <name>ch3_03_ssbigsign_d004</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ssbigsign_d004</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.607527" y="-1.47039" z="-8.23259" />
+   <bbMax x="2.607439" y="1.470566" z="8.23259" />
+   <bsCentre x="-4.41074371E-05" y="8.8095665E-05" z="0" />
+   <bsRadius value="8.759954" />
+   <hdTextureDist value="22.5" />
+   <name>ch3_03_ssbigsign004</name>
+   <textureDictionary>ch3_03_ch3_roads</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_ssbigsign004</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="82" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-26.87843" y="-51.5456619" z="-0.369819" />
+   <bbMax x="26.87819" y="51.54563" z="0.369824" />
+   <bsCentre x="-0.000120162964" y="-1.52587891E-05" z="2.503395E-06" />
+   <bsRadius value="58.13376" />
+   <hdTextureDist value="61.55" />
+   <name>ch3_03_weed_01</name>
+   <textureDictionary>ch3_03_alpha</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_weed_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="74" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-27.5498352" y="-30.6649017" z="-4.546896" />
+   <bbMax x="27.5498466" y="30.664875" z="4.452234" />
+   <bsCentre x="5.722046E-06" y="-1.335144E-05" z="-0.0473308563" />
+   <bsRadius value="41.46776" />
+   <hdTextureDist value="53.84" />
+   <name>ch3_03_weed_02a</name>
+   <textureDictionary>ch3_03_alpha</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_weed_02a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="74" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-33.31356" y="-44.96712" z="-4.078186" />
+   <bbMax x="33.313385" y="44.9671478" z="4.078183" />
+   <bsCentre x="-8.773804E-05" y="1.14440918E-05" z="-1.43051147E-06" />
+   <bsRadius value="56.11116" />
+   <hdTextureDist value="53.84" />
+   <name>ch3_03_weed_02b</name>
+   <textureDictionary>ch3_03_alpha</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_weed_02b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="74" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-26.8336411" y="-35.4515228" z="-4.318774" />
+   <bbMax x="26.8334885" y="35.4514923" z="4.192985" />
+   <bsCentre x="-7.62939453E-05" y="-1.52587891E-05" z="-0.06289482" />
+   <bsRadius value="44.665" />
+   <hdTextureDist value="53.84" />
+   <name>ch3_03_weed_02c</name>
+   <textureDictionary>ch3_03_alpha</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03_weed_02c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="66" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.43261" y="-15.421876" z="-2.243758" />
+   <bbMax x="15.4323769" y="15.4218435" z="2.24376" />
+   <bsCentre x="-0.000116348267" y="-1.62124634E-05" z="1.1920929E-06" />
+   <bsRadius value="21.9324" />
+   <hdTextureDist value="33" />
+   <name>ch3_03sliprdsswall01</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03sliprdsswall01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="74" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.17749" y="-18.0231323" z="-3.46537" />
+   <bbMax x="19.17749" y="18.0231323" z="3.465363" />
+   <bsCentre x="0" y="0" z="-3.57627869E-06" />
+   <bsRadius value="26.54465" />
+   <hdTextureDist value="37" />
+   <name>ch3_03sliprdsswall02</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03sliprdsswall02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="117" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.9746094" y="-46.40863" z="-1.461189" />
+   <bbMax x="12.9744492" y="46.40869" z="1.461189" />
+   <bsCentre x="-8.010864E-05" y="3.05175781E-05" z="0" />
+   <bsRadius value="48.21035" />
+   <hdTextureDist value="58.5" />
+   <name>ch3_03sliprdsswall03</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03sliprdsswall03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="61" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.859127" y="-16.6379089" z="-1.506102" />
+   <bbMax x="6.859302" y="16.6378784" z="1.5061" />
+   <bsCentre x="8.773804E-05" y="-1.52587891E-05" z="-9.536743E-07" />
+   <bsRadius value="18.05926" />
+   <hdTextureDist value="30.5" />
+   <name>ch3_03sliprdsswall04</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03sliprdsswall04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="160" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.78097" y="-70.56952" z="-5.489297" />
+   <bbMax x="18.3857422" y="70.50525" z="5.489296" />
+   <bsCentre x="-0.19761467" y="-0.03213501" z="-4.76837158E-07" />
+   <bsRadius value="73.15051" />
+   <hdTextureDist value="80" />
+   <name>ch3_03sliprdsswall05</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03sliprdsswall05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="196" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.8898849" y="-302.6538" z="-5.883749" />
+   <bbMax x="21.8899" y="-122.885468" z="5.88376" />
+   <bsCentre x="7.62939453E-06" y="-212.769638" z="5.722046E-06" />
+   <bsRadius value="92.69817" />
+   <hdTextureDist value="98" />
+   <name>ch3_03sliprdsswall07</name>
+   <textureDictionary>ch3_03_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_03sliprdsswall07</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>cityhills_03_metadata_004_strm</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

@@ -1,0 +1,915 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.371111" y="-2.804381" z="0.803546" />
+   <bbMax x="6.378166" y="1.199866" z="6.705534" />
+   <bsCentre x="0.0035276413" y="-0.802257538" z="3.75454" />
+   <bsRadius value="7.304306" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_billboard_01_frame</name>
+   <textureDictionary>m25_2_prop_m52_billboard_01_frame</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m25_2_signs</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m25_2_prop_m52_billboard_01_frame</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1000" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.000003" y="-0.0181" z="-1.9607" />
+   <bbMax x="6.000003" y="0.207343" z="1.959599" />
+   <bsCentre x="0" y="0.0946215" z="-0.0005505085" />
+   <bsRadius value="6.313076" />
+   <hdTextureDist value="25" />
+   <name>m25_2_prop_m52_billboard_01a</name>
+   <textureDictionary>m25_2_prop_m52_billboard_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_billboard_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_C678FD8A</name>
+     <offsetPosition x="-3.07139015" y="-0.54808104" z="2.668595" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_wood_planks</fxName>
+     <fxType value="3" />
+     <boneTag value="33733" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_C678FD8A</name>
+     <offsetPosition x="-3.17920876" y="-0.591699958" z="1.459336" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_wood_splinter</fxName>
+     <fxType value="3" />
+     <boneTag value="33733" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_C678FD8A</name>
+     <offsetPosition x="-4.371216" y="0.09997001" z="0.155828953" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="34790" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_C678FD8A</name>
+     <offsetPosition x="-0.898965836" y="-0.591699958" z="2.64955688" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33731" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_C678FD8A</name>
+     <offsetPosition x="-3.81469727E-06" y="-0.591699958" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33729" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_C678FD8A</name>
+     <offsetPosition x="2.55437469" y="-0.60275" z="1.459336" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33732" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_C678FD8A</name>
+     <offsetPosition x="1.24992943" y="-0.597172" z="2.599006" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33730" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1000" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.000003" y="-0.0181" z="-1.9607" />
+   <bbMax x="5.999998" y="0.175584" z="1.959599" />
+   <bsCentre x="-2.38418579E-06" y="0.0787420049" z="-0.0005505085" />
+   <bsRadius value="6.31281" />
+   <hdTextureDist value="25" />
+   <name>m25_2_prop_m52_billboard_01b</name>
+   <textureDictionary>m25_2_prop_m52_billboard_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_billboard_01b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_D04E1138</name>
+     <offsetPosition x="-3.07138824" y="-0.54808" z="2.668595" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_wood_planks</fxName>
+     <fxType value="3" />
+     <boneTag value="33733" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_D04E1138</name>
+     <offsetPosition x="3.10203934" y="-0.548443" z="2.668595" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_wood_planks</fxName>
+     <fxType value="3" />
+     <boneTag value="33732" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_D04E1138</name>
+     <offsetPosition x="-3.17920685" y="-0.591699" z="1.459336" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_wood_splinter</fxName>
+     <fxType value="3" />
+     <boneTag value="33733" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_D04E1138</name>
+     <offsetPosition x="2.99422073" y="-0.592062" z="1.459336" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_wood_splinter</fxName>
+     <fxType value="3" />
+     <boneTag value="33732" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_D04E1138</name>
+     <offsetPosition x="-0.898967743" y="-0.591699" z="2.64955688" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33731" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_D04E1138</name>
+     <offsetPosition x="-3.81469727E-06" y="-0.591699958" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33729" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_D04E1138</name>
+     <offsetPosition x="1.24993134" y="-0.597172" z="2.599006" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33730" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1000" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.000003" y="-0.0181" z="-1.9607" />
+   <bbMax x="6.000003" y="0.207343" z="1.959599" />
+   <bsCentre x="0" y="0.0946215" z="-0.0005505085" />
+   <bsRadius value="6.313076" />
+   <hdTextureDist value="25" />
+   <name>m25_2_prop_m52_billboard_01c</name>
+   <textureDictionary>m25_2_prop_m52_billboard_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_billboard_01c</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_50439121</name>
+     <offsetPosition x="-3.071392" y="-0.548081" z="2.668595" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_wood_planks</fxName>
+     <fxType value="3" />
+     <boneTag value="33733" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_50439121</name>
+     <offsetPosition x="-3.17921066" y="-0.5917" z="1.459336" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_wood_splinter</fxName>
+     <fxType value="3" />
+     <boneTag value="33733" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_50439121</name>
+     <offsetPosition x="-0.8989639" y="-0.5917" z="2.64955688" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33731" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_50439121</name>
+     <offsetPosition x="-4.371216" y="0.09996998" z="0.155828953" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="45873" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_50439121</name>
+     <offsetPosition x="-7.62939453E-06" y="-0.5917" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33729" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_50439121</name>
+     <offsetPosition x="2.55437469" y="-0.60275" z="1.459336" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33732" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_50439121</name>
+     <offsetPosition x="1.24993134" y="-0.597172" z="2.599006" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33730" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.686504" y="-0.702451" z="-9E-06" />
+   <bbMax x="0.715048" y="0.697456" z="1.751678" />
+   <bsCentre x="0.0142719746" y="-0.00249749422" z="0.875834465" />
+   <bsRadius value="1.322166" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_billboard_02_base</name>
+   <textureDictionary>m25_2_prop_m52_billboard_02_base</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m25_2_signs</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m25_2_prop_m52_billboard_02_base</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.536843" y="-4.411263" z="0" />
+   <bbMax x="3.200892" y="4.425393" z="10.5520248" />
+   <bsCentre x="0.832024455" y="0.007065296" z="5.27601242" />
+   <bsRadius value="7.278012" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_billboard_02_frame</name>
+   <textureDictionary>m25_2_prop_m52_billboard_02_frame</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m25_2_signs</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m25_2_prop_m52_billboard_02_frame</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1000" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.413071" y="-4.875379" z="-1.858064" />
+   <bbMax x="0.077461" y="4.875377" z="1.858123" />
+   <bsCentre x="-1.167805" y="-9.536743E-07" z="2.94446945E-05" />
+   <bsRadius value="5.364001" />
+   <hdTextureDist value="25" />
+   <name>m25_2_prop_m52_billboard_02a</name>
+   <textureDictionary>m25_2_prop_m52_billboard_02a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_billboard_02a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_1750099F</name>
+     <offsetPosition x="0.0570640564" y="-2.942381" z="0.6380199" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>brk_wood_planks</fxName>
+     <fxType value="3" />
+     <boneTag value="33733" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_1750099F</name>
+     <offsetPosition x="-0.08030319" y="-3.24967" z="0.6380199" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>brk_wood_planks</fxName>
+     <fxType value="3" />
+     <boneTag value="33737" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_1750099F</name>
+     <offsetPosition x="0" y="-3.6740818" z="-0.364076972" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>brk_wood_splinter</fxName>
+     <fxType value="3" />
+     <boneTag value="33733" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_1750099F</name>
+     <offsetPosition x="-0.07797241" y="-2.690813" z="-1.563059" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>brk_wood_splinter</fxName>
+     <fxType value="3" />
+     <boneTag value="33737" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_1750099F</name>
+     <offsetPosition x="0.0570640564" y="3.375174" z="0.430848" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33732" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_1750099F</name>
+     <offsetPosition x="-0.113483429" y="-0.225381017" z="-0.364076972" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33735" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_1750099F</name>
+     <offsetPosition x="0.0570640564" y="-0.0262579918" z="0.780959964" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33731" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_1750099F</name>
+     <offsetPosition x="0.012260437" y="3.375174" z="0.430848" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="27627" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_1750099F</name>
+     <offsetPosition x="-0.07649231" y="0.623335" z="-0.67118" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33736" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_1750099F</name>
+     <offsetPosition x="-0.143203735" y="0.174727023" z="-2.303354" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33734" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_1750099F</name>
+     <offsetPosition x="0" y="0.174727023" z="-2.303354" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33729" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_1750099F</name>
+     <offsetPosition x="0" y="0.886356" z="-0.67118" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33730" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1000" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.413071" y="-4.875379" z="-1.858064" />
+   <bbMax x="0.077461" y="4.875377" z="1.858123" />
+   <bsCentre x="-1.167805" y="-9.536743E-07" z="2.94446945E-05" />
+   <bsRadius value="5.364001" />
+   <hdTextureDist value="25" />
+   <name>m25_2_prop_m52_billboard_02b</name>
+   <textureDictionary>m25_2_prop_m52_billboard_02b</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_billboard_02b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_4486640B</name>
+     <offsetPosition x="-0.0803146362" y="-3.24967" z="0.6380199" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>brk_wood_planks</fxName>
+     <fxType value="3" />
+     <boneTag value="33733" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_4486640B</name>
+     <offsetPosition x="0.05706024" y="-2.942381" z="0.6380199" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>brk_wood_planks</fxName>
+     <fxType value="3" />
+     <boneTag value="33737" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_4486640B</name>
+     <offsetPosition x="-0.07798004" y="-2.690813" z="-1.563059" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>brk_wood_splinter</fxName>
+     <fxType value="3" />
+     <boneTag value="33733" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_4486640B</name>
+     <offsetPosition x="0" y="-3.6740818" z="-0.364076972" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>brk_wood_splinter</fxName>
+     <fxType value="3" />
+     <boneTag value="33737" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_4486640B</name>
+     <offsetPosition x="0" y="0.886356" z="-0.67118" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33730" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_4486640B</name>
+     <offsetPosition x="0" y="2.788549" z="-0.54168" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33732" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_4486640B</name>
+     <offsetPosition x="-0.143203735" y="0.174727023" z="-2.303354" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33729" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_4486640B</name>
+     <offsetPosition x="-0.113487244" y="-0.225381017" z="-0.364076972" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33731" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_4486640B</name>
+     <offsetPosition x="0" y="0.174727023" z="-2.303354" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33734" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_4486640B</name>
+     <offsetPosition x="0" y="-0.839404" z="-0.364076972" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33735" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_4486640B</name>
+     <offsetPosition x="-0.07649231" y="0.623335" z="-0.67118" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33736" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_4486640B</name>
+     <offsetPosition x="-0.0448074341" y="2.788549" z="-0.54168" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="27627" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1000" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.413071" y="-4.875379" z="-1.858064" />
+   <bbMax x="0.077461" y="4.875377" z="1.858123" />
+   <bsCentre x="-1.167805" y="-9.536743E-07" z="2.94446945E-05" />
+   <bsRadius value="5.364001" />
+   <hdTextureDist value="25" />
+   <name>m25_2_prop_m52_billboard_02c</name>
+   <textureDictionary>m25_2_prop_m52_billboard_02c</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_billboard_02c</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_33F2C2E4</name>
+     <offsetPosition x="-0.08029938" y="-3.24967" z="0.6380199" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>brk_wood_planks</fxName>
+     <fxType value="3" />
+     <boneTag value="33733" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_33F2C2E4</name>
+     <offsetPosition x="0.05706024" y="-2.942381" z="0.6380199" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>brk_wood_planks</fxName>
+     <fxType value="3" />
+     <boneTag value="33737" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_33F2C2E4</name>
+     <offsetPosition x="-0.07796478" y="-2.690813" z="-1.563059" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>brk_wood_splinter</fxName>
+     <fxType value="3" />
+     <boneTag value="33733" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_33F2C2E4</name>
+     <offsetPosition x="0" y="-3.6740818" z="-0.364076972" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>brk_wood_splinter</fxName>
+     <fxType value="3" />
+     <boneTag value="33737" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_33F2C2E4</name>
+     <offsetPosition x="0.0122680664" y="3.375174" z="0.430848" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="27627" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_33F2C2E4</name>
+     <offsetPosition x="-0.0194320679" y="1.158917" z="0.540963054" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33736" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_33F2C2E4</name>
+     <offsetPosition x="0.05706024" y="-0.0262579918" z="0.780959964" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33735" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_33F2C2E4</name>
+     <offsetPosition x="0.05706024" y="-0.749458" z="-1.21066" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33734" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_33F2C2E4</name>
+     <offsetPosition x="-0.0564193726" y="-1.987536" z="0.780959964" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33731" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_33F2C2E4</name>
+     <offsetPosition x="-0.0861358643" y="-0.749458" z="-1.21066" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33729" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_33F2C2E4</name>
+     <offsetPosition x="0.05706024" y="3.375174" z="0.430848" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33732" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_33F2C2E4</name>
+     <offsetPosition x="0.05706024" y="1.42193711" z="0.540963054" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>dst_billboard</fxName>
+     <fxType value="4" />
+     <boneTag value="33730" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.430586" y="0" z="-0.026796" />
+   <bbMax x="1.430586" y="0.02" z="0.960124" />
+   <bsCentre x="0" y="0.01" z="0.466664" />
+   <bsRadius value="1.513334" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_sign_knoway</name>
+   <textureDictionary>m25_2_prop_m52_sign_knoway</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m25_2_signs</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m25_2_prop_m52_sign_knoway</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.456081" y="-1.528418" z="-1.454522" />
+   <bbMax x="5.456081" y="1.512365" z="1.454522" />
+   <bsCentre x="0" y="-0.008026481" z="0" />
+   <bsRadius value="5.847738" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_sign_knoway_lrg</name>
+   <textureDictionary>m25_2_prop_m52_sign_knoway_lrg</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m25_2_signs</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m25_2_prop_m52_sign_knoway_lrg</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.499512" y="-0.000544" z="-0.499512" />
+   <bbMax x="0.499512" y="0.000767" z="0.499512" />
+   <bsCentre x="0" y="0.000111499976" z="0" />
+   <bsRadius value="0.7064169" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_sign_noentry</name>
+   <textureDictionary>m25_2_prop_m52_sign_noentry</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m25_2_signs</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m25_2_prop_m52_sign_noentry</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>m25_2_prop_m25_2_signs</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

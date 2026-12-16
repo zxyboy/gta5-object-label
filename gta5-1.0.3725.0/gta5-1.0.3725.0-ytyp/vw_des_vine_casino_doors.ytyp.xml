@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.4439831" y="-7.932469" z="-0.769145" />
+   <bbMax x="10.1665392" y="7.38385" z="3.568998" />
+   <bsCentre x="-0.138721466" y="-0.274309635" z="1.39992666" />
+   <bsRadius value="13.02116" />
+   <hdTextureDist value="5" />
+   <name>vw_des_vine_casino_doors_end</name>
+   <textureDictionary>vw_des_vine_casino_doors</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>vw_des_vine_casino_doors_end</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.914917" y="-4.621357" z="-2.014466" />
+   <bbMax x="2.914856" y="4.621357" z="2.014458" />
+   <bsCentre x="-3.05175781E-05" y="0" z="-4.053116E-06" />
+   <bsRadius value="5.823363" />
+   <hdTextureDist value="5" />
+   <name>vw_des_vine_casino_doors_skin</name>
+   <textureDictionary>vw_des_vine_casino_doors</textureDictionary>
+   <clipDictionary>vw_des_vine_casino_doors</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>vw_des_vine_casino_doors_skin</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.91494" y="-4.621344" z="-2.01445" />
+   <bbMax x="2.914848" y="4.621372" z="2.014458" />
+   <bsCentre x="-4.60147858E-05" y="1.38282776E-05" z="3.81469727E-06" />
+   <bsRadius value="5.823365" />
+   <hdTextureDist value="5" />
+   <name>vw_des_vine_casino_doors_start</name>
+   <textureDictionary>vw_des_vine_casino_doors</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>vw_des_vine_casino_doors_start</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>vw_des_vine_casino_doors</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_vine_casino_doors</Name>
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.4439831" y="-7.932469" z="-2.014466" />
+   <bbMax x="10.1665392" y="7.38385" z="3.568998" />
+   <bsCentre x="-0.138721466" y="-0.274309635" z="0.777266" />
+   <bsRadius value="13.13924" />
+   <StartModel>DES_vine_casino_doors_START</StartModel>
+   <EndModel>DES_vine_casino_doors_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName />
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_vine_casino_doors</AnimDict>
+     <AnimName>DES_vine_casino_doors_skin</AnimName>
+     <AnimatedModel>DES_vine_casino_doors_skin</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

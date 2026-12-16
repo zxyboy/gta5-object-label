@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="175" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.297556" y="-0.297986" z="-0.001563" />
+   <bbMax x="0.295768" y="0.295338" z="0.885175" />
+   <bsCentre x="-0.000894010067" y="-0.001323998" z="0.441806" />
+   <bsRadius value="0.6104038" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_barrel_01a_wl</name>
+   <textureDictionary>hash_5EE66CDF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_mines_wasteland</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_barrel_01a_wl</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_6B4A350D</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="-0.30070594" w="0.953716934" />
+     <fxName>sht_petrol</fxName>
+     <fxType value="2" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="6" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.017139" y="-1.002304" z="-0.120299" />
+   <bbMax x="1.012785" y="1.191626" z="0.185988" />
+   <bsCentre x="-0.002177" y="0.094661" z="0.0328445" />
+   <bsRadius value="1.502309" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_landmine_01c_wl</name>
+   <textureDictionary>hash_156A006A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_mines_wasteland</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_landmine_01c_wl</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.00304" y="-1.005234" z="-0.120299" />
+   <bbMax x="1.002806" y="1.106218" z="0.826432" />
+   <bsCentre x="-0.000116944313" y="0.05049205" z="0.3530665" />
+   <bsRadius value="1.531172" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_landmine_03a_wl</name>
+   <textureDictionary>hash_2C19D590</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_mines_wasteland</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_landmine_03a_wl</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>xs_prop_arena_mines_wasteland</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

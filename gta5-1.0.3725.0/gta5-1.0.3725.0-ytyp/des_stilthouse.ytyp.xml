@@ -1,0 +1,1813 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.9624023" y="-5.730957" z="-7.679642" />
+   <bbMax x="22.9205933" y="26.6741333" z="11.1973572" />
+   <bsCentre x="2.97909546" y="10.4715881" z="1.75885725" />
+   <bsRadius value="27.37282" />
+   <hdTextureDist value="5" />
+   <name>des_stilthouse_root</name>
+   <textureDictionary>des_stilthouse_txd</textureDictionary>
+   <clipDictionary>des_stilthouse</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_stilthouse_root</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root</name>
+     <offsetPosition x="3.9833374" y="-7.14630127" z="-8.732559" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fam3_dust_cloud</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root</name>
+     <offsetPosition x="-1.42749023" y="-12.6472778" z="-13.8781281" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fam3_dust_cloud_linger</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-31.9202271" y="-25.6342812" z="-18.5747833" />
+   <bbMax x="28.5308228" y="2.576593" z="2.738203" />
+   <bsCentre x="-1.69470215" y="-11.5288439" z="-7.91829" />
+   <bsRadius value="35.0158" />
+   <hdTextureDist value="5" />
+   <name>des_stilthouse_root2</name>
+   <textureDictionary>des_stilthouse_txd</textureDictionary>
+   <clipDictionary>des_stilthouse</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_stilthouse_root2</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root2</name>
+     <offsetPosition x="-9.941162" y="0.000305175781" z="-0.194442749" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fam3_creaking_dust</fxName>
+     <fxType value="6" />
+     <boneTag value="47187" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root2</name>
+     <offsetPosition x="0.8479004" y="0" z="-0.194229126" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fam3_creaking_dust</fxName>
+     <fxType value="6" />
+     <boneTag value="47187" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root2</name>
+     <offsetPosition x="1.65777588" y="0.186340332" z="-0.350616455" />
+     <offsetRotation x="-0.0005230002" y="-0.00266000116" z="-8.30000354E-05" w="0.9999963" />
+     <fxName>ray_fam3_deck_fracture</fxName>
+     <fxType value="6" />
+     <boneTag value="47284" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root2</name>
+     <offsetPosition x="0" y="0" z="-1.52587891E-05" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fam3_concrete_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="16487" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root2</name>
+     <offsetPosition x="0" y="0" z="-1.52587891E-05" />
+     <offsetRotation x="-0.188827023" y="-0.466896027" z="0.8050651" w="-0.313405" />
+     <fxName>ray_fam3_concrete_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="16485" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root2</name>
+     <offsetPosition x="0" y="0" z="6.10351563E-05" />
+     <offsetRotation x="-0.086722" y="-0.434263945" z="0.8375739" w="0.319943964" />
+     <fxName>ray_fam3_concrete_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="16702" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root2</name>
+     <offsetPosition x="-0.2802124" y="-0.1159668" z="0.0207366943" />
+     <offsetRotation x="-0.213099882" y="0.311200857" z="0.737219632" w="-0.5605798" />
+     <fxName>ray_fam3_dust_trails</fxName>
+     <fxType value="6" />
+     <boneTag value="16485" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root2</name>
+     <offsetPosition x="0" y="0" z="-1.52587891E-05" />
+     <offsetRotation x="0.5556769" y="-0.3269119" z="0.3785139" w="0.66413784" />
+     <fxName>ray_fam3_dust_trails</fxName>
+     <fxType value="6" />
+     <boneTag value="16487" />
+     <scale value="0.3" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root2</name>
+     <offsetPosition x="0.06677246" y="0.0249633789" z="-0.174453735" />
+     <offsetRotation x="0.6051789" y="0.468602866" z="0.5160559" w="0.384520918" />
+     <fxName>ray_fam3_dust_trails</fxName>
+     <fxType value="6" />
+     <boneTag value="16686" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root2</name>
+     <offsetPosition x="-0.0199584961" y="-0.09637451" z="0.06816101" />
+     <offsetRotation x="0.5727331" y="0.5029921" z="0.05560103" w="0.644891" />
+     <fxName>ray_fam3_dust_trails</fxName>
+     <fxType value="6" />
+     <boneTag value="16702" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.8358154" y="-24.4122925" z="-14.9625912" />
+   <bbMax x="6.897236" y="2.576593" z="3.866842" />
+   <bsCentre x="-4.46929" y="-10.91785" z="-5.54787445" />
+   <bsRadius value="19.99837" />
+   <hdTextureDist value="5" />
+   <name>des_stilthouse_root3</name>
+   <textureDictionary>des_stilthouse_txd</textureDictionary>
+   <clipDictionary>des_stilthouse</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_stilthouse_root3</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root3</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="-0.00720199849" y="-0.0007179999" z="0.00146799977" w="0.9999727" />
+     <fxName>ray_fam3_creaking_dust</fxName>
+     <fxType value="6" />
+     <boneTag value="47246" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root3</name>
+     <offsetPosition x="-1.19934082" y="-0.5336304" z="-0.204223633" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>ray_fam3_deck_fracture</fxName>
+     <fxType value="6" />
+     <boneTag value="47089" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root3</name>
+     <offsetPosition x="-1.03918457" y="2.18719482" z="-0.588775635" />
+     <offsetRotation x="-0.001234" y="-0.005007" z="-0.707094" w="0.7071008" />
+     <fxName>ray_fam3_deck_fracture</fxName>
+     <fxType value="6" />
+     <boneTag value="47246" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root3</name>
+     <offsetPosition x="0.8874512" y="-0.7971802" z="-0.6231537" />
+     <offsetRotation x="-0.00102100114" y="-0.03336501" z="0.7066692" w="0.706756234" />
+     <fxName>ray_fam3_deck_fracture</fxName>
+     <fxType value="6" />
+     <boneTag value="47265" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root3</name>
+     <offsetPosition x="3.467041" y="0.463745117" z="-0.5495148" />
+     <offsetRotation x="-0.001234" y="-0.005007" z="-0.707094" w="0.7071008" />
+     <fxName>ray_fam3_deck_fracture</fxName>
+     <fxType value="6" />
+     <boneTag value="47246" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root3</name>
+     <offsetPosition x="2.829773" y="0.0334472656" z="-0.204223633" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fam3_deck_fracture</fxName>
+     <fxType value="6" />
+     <boneTag value="47089" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root3</name>
+     <offsetPosition x="-0.203125" y="-0.323364258" z="-0.164535522" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fam3_terrain_dust</fxName>
+     <fxType value="6" />
+     <boneTag value="51854" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root3</name>
+     <offsetPosition x="0" y="0" z="0.923080444" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fam3_falling_leaves</fxName>
+     <fxType value="6" />
+     <boneTag value="24202" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root3</name>
+     <offsetPosition x="1.66259766" y="-0.000244140625" z="0.7866974" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>ray_fam3_wall_glass</fxName>
+     <fxType value="6" />
+     <boneTag value="51854" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root3</name>
+     <offsetPosition x="-1.76977539" y="-0.000244140625" z="0.7866974" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>ray_fam3_wall_glass</fxName>
+     <fxType value="6" />
+     <boneTag value="51854" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.589694" y="-25.6542969" z="-15.41102" />
+   <bbMax x="10.2023935" y="2.576593" z="10.2847843" />
+   <bsCentre x="-0.693650246" y="-11.5388517" z="-2.563118" />
+   <bsRadius value="21.97813" />
+   <hdTextureDist value="5" />
+   <name>des_stilthouse_root4</name>
+   <textureDictionary>des_stilthouse_txd</textureDictionary>
+   <clipDictionary>des_stilthouse</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_stilthouse_root4</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root4</name>
+     <offsetPosition x="0" y="0" z="2.59860229" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fam3_falling_leaves</fxName>
+     <fxType value="6" />
+     <boneTag value="46398" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root4</name>
+     <offsetPosition x="-0.0715332" y="-0.0195922852" z="1.24383545" />
+     <offsetRotation x="0.006103001" y="-0.0291390046" z="0.0608450063" w="0.997703135" />
+     <fxName>ray_fam3_falling_leaves</fxName>
+     <fxType value="6" />
+     <boneTag value="24204" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root4</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fam3_falling_leaves</fxName>
+     <fxType value="6" />
+     <boneTag value="24469" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.5735588" y="-10.2272" z="-2.821793" />
+   <bbMax x="8.542255" y="2.792963" z="1.96244" />
+   <bsCentre x="-3.0156517" y="-3.71711826" z="-0.429676533" />
+   <bsRadius value="13.47919" />
+   <hdTextureDist value="5" />
+   <name>des_stilthouse_root5</name>
+   <textureDictionary>des_stilthouse_txd</textureDictionary>
+   <clipDictionary>des_stilthouse</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_stilthouse_root5</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="6.70581055" y="-8.092041" z="0.9243164" />
+     <offsetRotation x="0.00052" y="0.000625" z="-0.258612" w="0.965980947" />
+     <fxName>ray_fam3_concrete_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="8.565186" y="-5.19213867" z="-0.04675293" />
+     <offsetRotation x="0.00052" y="0.000625" z="-0.258612" w="0.965980947" />
+     <fxName>ray_fam3_concrete_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="2.27307129" y="-2.760498" z="-7.539673" />
+     <offsetRotation x="0.000491999963" y="0.0006469999" z="-0.216230959" w="0.9763419" />
+     <fxName>ray_fam3_concrete_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="6.23510742" y="-9.105286" z="1.27545166" />
+     <offsetRotation x="0.00052" y="0.000625" z="-0.258612" w="0.965980947" />
+     <fxName>ray_fam3_concrete_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="9.511475" y="-4.01806641" z="0.4829712" />
+     <offsetRotation x="0.00052" y="0.000625" z="-0.258612" w="0.965980947" />
+     <fxName>ray_fam3_concrete_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="9.817017" y="-2.265625" z="0.153930664" />
+     <offsetRotation x="0.000491999963" y="0.0006469999" z="-0.216230959" w="0.9763419" />
+     <fxName>ray_fam3_concrete_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="7.38501" y="-6.634033" z="0.925415039" />
+     <offsetRotation x="0.000491999963" y="0.0006469999" z="-0.216230959" w="0.9763419" />
+     <fxName>ray_fam3_concrete_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="5.722412" y="-10.0847168" z="0.9227905" />
+     <offsetRotation x="0.000597000064" y="0.000552" z="-0.382486016" w="0.9239609" />
+     <fxName>ray_fam3_concrete_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="8.870728" y="-3.43969727" z="-0.375793457" />
+     <offsetRotation x="0.000491999963" y="0.0006469999" z="-0.216230959" w="0.9763419" />
+     <fxName>ray_fam3_concrete_frags</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="0" y="0" z="-1.52587891E-05" />
+     <offsetRotation x="-0.01947101" y="-0.00545500265" z="-0.00024000011" w="0.9997955" />
+     <fxName>ray_fam3_creaking_dust</fxName>
+     <fxType value="6" />
+     <boneTag value="47053" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="0.0194702148" y="2.41156" z="-0.3055725" />
+     <offsetRotation x="0.0115199955" y="0.0135719953" z="0.707095742" w="-0.706893742" />
+     <fxName>ray_fam3_deck_fracture</fxName>
+     <fxType value="6" />
+     <boneTag value="47057" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="2.97009277" y="-1.421936" z="-0.2050476" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fam3_terrain_dust</fxName>
+     <fxType value="6" />
+     <boneTag value="59037" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="1.60980225" y="3.25085449" z="6.10351563E-05" />
+     <offsetRotation x="-1.00000011E-06" y="0" z="0.527381063" w="0.8496289" />
+     <fxName>ray_fam3_terrain_dust</fxName>
+     <fxType value="6" />
+     <boneTag value="51962" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="2.59283447" y="-0.000244140625" z="0.7866821" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>ray_fam3_wall_glass</fxName>
+     <fxType value="6" />
+     <boneTag value="51856" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="-0.8529053" y="-0.000244140625" z="0.7866821" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>ray_fam3_wall_glass</fxName>
+     <fxType value="6" />
+     <boneTag value="51856" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="-4.284912" y="-0.000244140625" z="0.7866821" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>ray_fam3_wall_glass</fxName>
+     <fxType value="6" />
+     <boneTag value="51856" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="3.81530762" y="4.23205566" z="2.60656738" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>ray_fam3_windows</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="3.05603027" y="1.78588867" z="2.60656738" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fam3_windows</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root5</name>
+     <offsetPosition x="3.81530762" y="2.59484863" z="2.60656738" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="0.707106769" />
+     <fxName>ray_fam3_windows</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.6868629" y="-10.1588678" z="-2.822266" />
+   <bbMax x="5.919334" y="8.017188" z="9.538734" />
+   <bsCentre x="-4.38376427" y="-1.07083988" z="3.358234" />
+   <bsRadius value="15.06468" />
+   <hdTextureDist value="5" />
+   <name>des_stilthouse_root7</name>
+   <textureDictionary>des_stilthouse_txd</textureDictionary>
+   <clipDictionary>des_stilthouse</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_stilthouse_root7</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.899041" y="-0.748054" z="-2.822266" />
+   <bbMax x="0.31593" y="2.792737" z="9.552846" />
+   <bsCentre x="-3.7915554" y="1.02234149" z="3.36529016" />
+   <bsRadius value="7.634893" />
+   <hdTextureDist value="5" />
+   <name>des_stilthouse_root8</name>
+   <textureDictionary>des_stilthouse_txd</textureDictionary>
+   <clipDictionary>des_stilthouse</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_stilthouse_root8</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-20.3157959" y="-18.1001053" z="-28.6018181" />
+   <bbMax x="8.978161" y="23.5101242" z="-2.722265" />
+   <bsCentre x="-5.66881752" y="2.70500946" z="-15.6620417" />
+   <bsRadius value="28.54513" />
+   <hdTextureDist value="5" />
+   <name>des_stilthouse_root9</name>
+   <textureDictionary>des_stilthouse_txd</textureDictionary>
+   <clipDictionary>des_stilthouse</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_stilthouse_root9</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root9</name>
+     <offsetPosition x="-0.105407715" y="-5.07782" z="0.01878357" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fam3_creaking_dust</fxName>
+     <fxType value="6" />
+     <boneTag value="23328" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root9</name>
+     <offsetPosition x="-4.277405" y="-5.07855225" z="-0.009353638" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fam3_creaking_dust</fxName>
+     <fxType value="6" />
+     <boneTag value="23328" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root9</name>
+     <offsetPosition x="6.187683" y="-5.07855225" z="-0.0102386475" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fam3_creaking_dust</fxName>
+     <fxType value="6" />
+     <boneTag value="23328" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root9</name>
+     <offsetPosition x="5.44671631" y="-1.56707764" z="-0.255004883" />
+     <offsetRotation x="-0.008254" y="0.00735900039" z="0.7070631" w="0.707064033" />
+     <fxName>ray_fam3_deck_fracture</fxName>
+     <fxType value="6" />
+     <boneTag value="23328" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root9</name>
+     <offsetPosition x="-2.63433838" y="-4.169983" z="-0.459320068" />
+     <offsetRotation x="0.00110300037" y="-0.00412900141" z="-0.00117700035" w="0.999990165" />
+     <fxName>ray_fam3_deck_fracture</fxName>
+     <fxType value="6" />
+     <boneTag value="23328" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root9</name>
+     <offsetPosition x="3.301941" y="-0.194030762" z="-0.401519775" />
+     <offsetRotation x="0.00110300037" y="-0.00412900141" z="-0.00117700035" w="0.999990165" />
+     <fxName>ray_fam3_deck_fracture</fxName>
+     <fxType value="6" />
+     <boneTag value="23328" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root9</name>
+     <offsetPosition x="6.196594" y="-1.35723877" z="-0.3855896" />
+     <offsetRotation x="0.00213999953" y="0.003698999" z="0.7079318" w="-0.706267834" />
+     <fxName>ray_fam3_deck_fracture</fxName>
+     <fxType value="6" />
+     <boneTag value="23328" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root9</name>
+     <offsetPosition x="-6.10351563E-05" y="6.10351563E-05" z="1.52587891E-05" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fam3_terrain_dust</fxName>
+     <fxType value="6" />
+     <boneTag value="23328" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root9</name>
+     <offsetPosition x="4.281616" y="-5.720459" z="5.524521" />
+     <offsetRotation x="-0.00197199965" y="-0.0262259878" z="0.70690465" w="-0.706819654" />
+     <fxName>ray_fam3_wall_glass</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_stilthouse_root9</name>
+     <offsetPosition x="5.853882" y="-4.11413574" z="5.6489563" />
+     <offsetRotation x="0.0143469954" y="0.0131339952" z="-0.0006909998" w="0.9998106" />
+     <fxName>ray_fam3_wall_glass</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>des_stilthouse</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_stilthouse</Name>
+   <lodDist value="-1" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-31.9202271" y="-25.6542969" z="-28.6018181" />
+   <bbMax x="28.5308228" y="26.6741333" z="11.1973572" />
+   <bsCentre x="-1.69470215" y="0.5099182" z="-8.70223" />
+   <bsRadius value="44.65582" />
+   <StartModel></StartModel>
+   <EndModel></EndModel>
+   <StartImapFile>des_stilthouse_imapstart</StartImapFile>
+   <EndImapFile>des_stilthouse_imapend</EndImapFile>
+   <PtFxAssetName>des_stilthouse</PtFxAssetName>
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_stilthouse</AnimDict>
+     <AnimName>DES_StiltHouse_ROOT</AnimName>
+     <AnimatedModel>DES_StiltHouse_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="3.983337" y="-7.146301" z="-8.732559" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0.5315315" />
+       <endPhase value="0.5315315" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_dust_cloud</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="5.442" y="2.06" z="2.153" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-1.42749" y="-12.64728" z="-13.87813" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0.9369369" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>ray_fam3_dust_cloud_linger</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_stilthouse</AnimDict>
+     <AnimName>DES_StiltHouse_ROOT8</AnimName>
+     <AnimatedModel>DES_StiltHouse_ROOT8</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_stilthouse</AnimDict>
+     <AnimName>DES_StiltHouse_ROOT7</AnimName>
+     <AnimatedModel>DES_StiltHouse_ROOT7</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_stilthouse</AnimDict>
+     <AnimName>DES_StiltHouse_ROOT4</AnimName>
+     <AnimatedModel>DES_StiltHouse_ROOT4</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.0715332" y="-0.01959229" z="1.243835" />
+       <fxOffsetRot x="0.006103001" y="-0.029139" z="0.06084501" w="0.9977031" />
+       <boneTag value="24204" />
+       <startPhase value="0.5397924" />
+       <endPhase value="0.5397924" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_falling_leaves</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="0" z="2.598602" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="46398" />
+       <startPhase value="0.03460208" />
+       <endPhase value="0.03460208" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_falling_leaves</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="0" z="0" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="24469" />
+       <startPhase value="0.03460208" />
+       <endPhase value="0.03460208" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_falling_leaves</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_stilthouse</AnimDict>
+     <AnimName>DES_StiltHouse_ROOT5</AnimName>
+     <AnimatedModel>DES_StiltHouse_ROOT5</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.609802" y="3.250854" z="6.103516E-05" />
+       <fxOffsetRot x="-1E-06" y="0" z="0.5273811" w="0.8496289" />
+       <boneTag value="51962" />
+       <startPhase value="0.5692042" />
+       <endPhase value="0.6228374" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>ray_fam3_terrain_dust</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="2.592834" y="-0.0002441406" z="0.7866821" />
+       <fxOffsetRot x="0" y="0" z="0.7071068" w="-0.7071068" />
+       <boneTag value="51856" />
+       <startPhase value="0.1678201" />
+       <endPhase value="0.1678201" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_wall_glass</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.8529053" y="-0.0002441406" z="0.7866821" />
+       <fxOffsetRot x="0" y="0" z="0.7071068" w="-0.7071068" />
+       <boneTag value="51856" />
+       <startPhase value="0.1730104" />
+       <endPhase value="0.1730104" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_wall_glass</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-4.284912" y="-0.0002441406" z="0.7866821" />
+       <fxOffsetRot x="0" y="0" z="0.7071068" w="-0.7071068" />
+       <boneTag value="51856" />
+       <startPhase value="0.1972318" />
+       <endPhase value="0.1972318" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_wall_glass</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="0" z="-1.525879E-05" />
+       <fxOffsetRot x="-0.01947101" y="-0.005455003" z="-0.0002400001" w="0.9997955" />
+       <boneTag value="47053" />
+       <startPhase value="0.07612456" />
+       <endPhase value="0.07612456" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_creaking_dust</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.01947021" y="2.41156" z="-0.3055725" />
+       <fxOffsetRot x="0.01152" y="0.013572" z="0.7070957" w="-0.7068937" />
+       <boneTag value="47057" />
+       <startPhase value="0.4411765" />
+       <endPhase value="0.4411765" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_deck_fracture</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1.957" y="1.957" z="1.957" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="2.970093" y="-1.421936" z="-0.2050476" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="59037" />
+       <startPhase value="0.5103806" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>ray_fam3_terrain_dust</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="7.38501" y="-6.634033" z="0.925415" />
+       <fxOffsetRot x="0.000492" y="0.0006469999" z="-0.216231" w="0.9763419" />
+       <boneTag value="0" />
+       <startPhase value="0.005190311" />
+       <endPhase value="0.005190311" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_concrete_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="5.722412" y="-10.08472" z="0.9227905" />
+       <fxOffsetRot x="0.0005970001" y="0.000552" z="-0.382486" w="0.9239609" />
+       <boneTag value="0" />
+       <startPhase value="0.01038062" />
+       <endPhase value="0.01038062" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_concrete_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="8.870728" y="-3.439697" z="-0.3757935" />
+       <fxOffsetRot x="0.000492" y="0.0006469999" z="-0.216231" w="0.9763419" />
+       <boneTag value="0" />
+       <startPhase value="0.1989619" />
+       <endPhase value="0.1989619" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_concrete_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="6.705811" y="-8.092041" z="0.9243164" />
+       <fxOffsetRot x="0.00052" y="0.000625" z="-0.258612" w="0.9659809" />
+       <boneTag value="0" />
+       <startPhase value="0.005190311" />
+       <endPhase value="0.005190311" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_concrete_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="8.565186" y="-5.192139" z="-0.04675293" />
+       <fxOffsetRot x="0.00052" y="0.000625" z="-0.258612" w="0.9659809" />
+       <boneTag value="0" />
+       <startPhase value="0.1903114" />
+       <endPhase value="0.1903114" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_concrete_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="3.815308" y="4.232056" z="2.606567" />
+       <fxOffsetRot x="0" y="0" z="0.7071068" w="0.7071068" />
+       <boneTag value="0" />
+       <startPhase value="0.1851211" />
+       <endPhase value="0.1851211" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_windows</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="0.96" y="1" z="1.701" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="3.05603" y="1.785889" z="2.606567" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0.1799308" />
+       <endPhase value="0.1799308" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_windows</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="0.96" y="1" z="1.701" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="3.815308" y="2.594849" z="2.606567" />
+       <fxOffsetRot x="0" y="0" z="0.7071068" w="0.7071068" />
+       <boneTag value="0" />
+       <startPhase value="0.1799308" />
+       <endPhase value="0.1799308" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_windows</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="0.96" y="1" z="1.701" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="2.273071" y="-2.760498" z="-7.539673" />
+       <fxOffsetRot x="0.000492" y="0.0006469999" z="-0.216231" w="0.9763419" />
+       <boneTag value="0" />
+       <startPhase value="0.1591696" />
+       <endPhase value="0.1591696" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_concrete_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="6.235107" y="-9.105286" z="1.275452" />
+       <fxOffsetRot x="0.00052" y="0.000625" z="-0.258612" w="0.9659809" />
+       <boneTag value="0" />
+       <startPhase value="0.005190311" />
+       <endPhase value="0.005190311" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_concrete_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="9.511475" y="-4.018066" z="0.4829712" />
+       <fxOffsetRot x="0.00052" y="0.000625" z="-0.258612" w="0.9659809" />
+       <boneTag value="0" />
+       <startPhase value="0.1903114" />
+       <endPhase value="0.1903114" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_concrete_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="9.817017" y="-2.265625" z="0.1539307" />
+       <fxOffsetRot x="0.000492" y="0.0006469999" z="-0.216231" w="0.9763419" />
+       <boneTag value="0" />
+       <startPhase value="0.1989619" />
+       <endPhase value="0.1989619" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_concrete_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_stilthouse</AnimDict>
+     <AnimName>DES_StiltHouse_ROOT9</AnimName>
+     <AnimatedModel>DES_StiltHouse_ROOT9</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="6.187683" y="-5.078552" z="-0.01023865" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="23328" />
+       <startPhase value="0.1295547" />
+       <endPhase value="0.1295547" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_creaking_dust</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="5.446716" y="-1.567078" z="-0.2550049" />
+       <fxOffsetRot x="-0.008254" y="0.007359" z="0.7070631" w="0.707064" />
+       <boneTag value="23328" />
+       <startPhase value="0.194332" />
+       <endPhase value="0.194332" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_deck_fracture</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1.957" y="1.957" z="1.957" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-2.634338" y="-4.169983" z="-0.4593201" />
+       <fxOffsetRot x="0.001103" y="-0.004129001" z="-0.001177" w="0.9999902" />
+       <boneTag value="23328" />
+       <startPhase value="0.02024291" />
+       <endPhase value="0.02024291" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_deck_fracture</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1.957" y="1.957" z="1.957" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="3.301941" y="-0.1940308" z="-0.4015198" />
+       <fxOffsetRot x="0.001103" y="-0.004129001" z="-0.001177" w="0.9999902" />
+       <boneTag value="23328" />
+       <startPhase value="0.04048583" />
+       <endPhase value="0.04048583" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_deck_fracture</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1.957" y="1.957" z="1.957" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="6.196594" y="-1.357239" z="-0.3855896" />
+       <fxOffsetRot x="0.00214" y="0.003698999" z="0.7079318" w="-0.7062678" />
+       <boneTag value="23328" />
+       <startPhase value="0.1821862" />
+       <endPhase value="0.1821862" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_deck_fracture</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1.957" y="1.957" z="1.957" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.1054077" y="-5.07782" z="0.01878357" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="23328" />
+       <startPhase value="0.1295547" />
+       <endPhase value="0.1295547" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_creaking_dust</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-4.277405" y="-5.078552" z="-0.009353638" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="23328" />
+       <startPhase value="0.1295547" />
+       <endPhase value="0.1295547" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_creaking_dust</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-6.103516E-05" y="6.103516E-05" z="1.525879E-05" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="23328" />
+       <startPhase value="0.6275303" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>ray_fam3_terrain_dust</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="5.442" y="2.06" z="2.153" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="5.853882" y="-4.114136" z="5.648956" />
+       <fxOffsetRot x="0.014347" y="0.013134" z="-0.0006909998" w="0.9998106" />
+       <boneTag value="0" />
+       <startPhase value="0.1477733" />
+       <endPhase value="0.1477733" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_wall_glass</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="4.281616" y="-5.720459" z="5.524521" />
+       <fxOffsetRot x="-0.001972" y="-0.02622599" z="0.7069046" w="-0.7068197" />
+       <boneTag value="0" />
+       <startPhase value="0.1538462" />
+       <endPhase value="0.1538462" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_wall_glass</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_stilthouse</AnimDict>
+     <AnimName>DES_StiltHouse_ROOT2</AnimName>
+     <AnimatedModel>DES_StiltHouse_ROOT2</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.657776" y="0.1863403" z="-0.3506165" />
+       <fxOffsetRot x="-0.0005230002" y="-0.002660001" z="-8.300004E-05" w="0.9999963" />
+       <boneTag value="47284" />
+       <startPhase value="0.1557093" />
+       <endPhase value="0.1557093" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_deck_fracture</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1.957" y="1.957" z="1.957" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.8479004" y="0" z="-0.1942291" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="47187" />
+       <startPhase value="0.008650519" />
+       <endPhase value="0.008650519" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_creaking_dust</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-9.941162" y="0.0003051758" z="-0.1944427" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="47187" />
+       <startPhase value="0.008650519" />
+       <endPhase value="0.008650519" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_creaking_dust</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.06677246" y="0.02496338" z="-0.1744537" />
+       <fxOffsetRot x="0.6051789" y="0.4686029" z="0.5160559" w="0.3845209" />
+       <boneTag value="16686" />
+       <startPhase value="0.2958477" />
+       <endPhase value="0.3719723" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>ray_fam3_dust_trails</ptFxTag>
+       <ptFxScale value="0.5" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.0199585" y="-0.09637451" z="0.06816101" />
+       <fxOffsetRot x="0.5727331" y="0.5029921" z="0.05560103" w="0.644891" />
+       <boneTag value="16702" />
+       <startPhase value="0.2889273" />
+       <endPhase value="0.3788927" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>ray_fam3_dust_trails</ptFxTag>
+       <ptFxScale value="0.5" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="0" z="6.103516E-05" />
+       <fxOffsetRot x="-0.086722" y="-0.4342639" z="0.8375739" w="0.319944" />
+       <boneTag value="16702" />
+       <startPhase value="0.3200692" />
+       <endPhase value="0.3200692" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_concrete_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="0" z="-1.525879E-05" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="16487" />
+       <startPhase value="0.08650519" />
+       <endPhase value="0.08650519" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_concrete_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="0" z="-1.525879E-05" />
+       <fxOffsetRot x="0.5556769" y="-0.3269119" z="0.3785139" w="0.6641378" />
+       <boneTag value="16487" />
+       <startPhase value="0.0882353" />
+       <endPhase value="0.1211073" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>ray_fam3_dust_trails</ptFxTag>
+       <ptFxScale value="0.3" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.2802124" y="-0.1159668" z="0.02073669" />
+       <fxOffsetRot x="-0.2130999" y="0.3112009" z="0.7372196" w="-0.5605798" />
+       <boneTag value="16485" />
+       <startPhase value="0.07612456" />
+       <endPhase value="0.1193772" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>ray_fam3_dust_trails</ptFxTag>
+       <ptFxScale value="0.5" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="0" z="-1.525879E-05" />
+       <fxOffsetRot x="-0.188827" y="-0.466896" z="0.8050651" w="-0.313405" />
+       <boneTag value="16485" />
+       <startPhase value="0.07612456" />
+       <endPhase value="0.07612456" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_concrete_frags</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_stilthouse</AnimDict>
+     <AnimName>DES_StiltHouse_ROOT3</AnimName>
+     <AnimatedModel>DES_StiltHouse_ROOT3</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.8874512" y="-0.7971802" z="-0.6231537" />
+       <fxOffsetRot x="-0.001021001" y="-0.03336501" z="0.7066692" w="0.7067562" />
+       <boneTag value="47265" />
+       <startPhase value="0.2179931" />
+       <endPhase value="0.2179931" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_deck_fracture</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1.957" y="1.957" z="1.957" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="2.829773" y="0.03344727" z="-0.2042236" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="47089" />
+       <startPhase value="0.01384083" />
+       <endPhase value="0.01384083" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_deck_fracture</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1.957" y="1.957" z="1.957" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-1.199341" y="-0.5336304" z="-0.2042236" />
+       <fxOffsetRot x="0" y="0" z="0.7071068" w="-0.7071068" />
+       <boneTag value="47089" />
+       <startPhase value="0.1522491" />
+       <endPhase value="0.1522491" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_deck_fracture</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1.957" y="1.957" z="1.957" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="0" z="0.9230804" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="24202" />
+       <startPhase value="0.5657439" />
+       <endPhase value="0.5657439" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_falling_leaves</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-1.039185" y="2.187195" z="-0.5887756" />
+       <fxOffsetRot x="-0.001234" y="-0.005007" z="-0.707094" w="0.7071008" />
+       <boneTag value="47246" />
+       <startPhase value="0.467128" />
+       <endPhase value="0.467128" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_deck_fracture</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1.957" y="1.957" z="1.957" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="3.467041" y="0.4637451" z="-0.5495148" />
+       <fxOffsetRot x="-0.001234" y="-0.005007" z="-0.707094" w="0.7071008" />
+       <boneTag value="47246" />
+       <startPhase value="0.467128" />
+       <endPhase value="0.467128" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_deck_fracture</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1.957" y="1.957" z="1.957" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="0" z="0" />
+       <fxOffsetRot x="-0.007201998" y="-0.0007179999" z="0.001468" w="0.9999727" />
+       <boneTag value="47246" />
+       <startPhase value="0.07612456" />
+       <endPhase value="0.07612456" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_creaking_dust</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.662598" y="-0.0002441406" z="0.7866974" />
+       <fxOffsetRot x="0" y="0" z="0.7071068" w="-0.7071068" />
+       <boneTag value="51854" />
+       <startPhase value="0.1868512" />
+       <endPhase value="0.1868512" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_wall_glass</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-1.769775" y="-0.0002441406" z="0.7866974" />
+       <fxOffsetRot x="0" y="0" z="0.7071068" w="-0.7071068" />
+       <boneTag value="51854" />
+       <startPhase value="0.4792387" />
+       <endPhase value="0.4792387" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_wall_glass</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.203125" y="-0.3233643" z="-0.1645355" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="51854" />
+       <startPhase value="0.5103806" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>ray_fam3_terrain_dust</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

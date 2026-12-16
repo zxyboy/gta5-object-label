@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.0727177" y="-3.431254" z="0" />
+   <bbMax x="1.701253" y="4.024872" z="3.034985" />
+   <bsCentre x="-7.685732" y="0.296808958" z="1.51749253" />
+   <bsRadius value="10.21356" />
+   <hdTextureDist value="5" />
+   <name>des_ranchsafe001_end</name>
+   <textureDictionary>des_ranchsafe</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_ranchsafe</physicsDictionary>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.021513" y="-3.425872" z="-1.36895" />
+   <bbMax x="2.143087" y="4.035908" z="3.221436" />
+   <bsCentre x="-7.439213" y="0.3050182" z="0.926242948" />
+   <bsRadius value="10.53603" />
+   <hdTextureDist value="5" />
+   <name>des_ranchsafe001_root</name>
+   <textureDictionary>des_ranchsafe</textureDictionary>
+   <clipDictionary>des_ranchsafe</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.48474" y="-3.425873" z="0" />
+   <bbMax x="1.711254" y="4.024871" z="3.034985" />
+   <bsCentre x="-1.88674283" y="0.2994988" z="1.51749253" />
+   <bsRadius value="5.396922" />
+   <hdTextureDist value="5" />
+   <name>des_ranchsafe001_start</name>
+   <textureDictionary>des_ranchsafe</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_ranchsafe</physicsDictionary>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.91802" y="-2.5" z="0" />
+   <bbMax x="0.91802" y="2.5" z="0.1" />
+   <bsCentre x="0" y="0" z="0.05" />
+   <bsRadius value="2.663693" />
+   <hdTextureDist value="5" />
+   <name>des_ranchsafe002_end</name>
+   <textureDictionary>des_ranchsafe</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.0660086" y="-3.431901" z="-1.574867" />
+   <bbMax x="2.886966" y="2.621115" z="1.53951" />
+   <bsCentre x="-6.08952141" y="-0.405393124" z="-0.0176785" />
+   <bsRadius value="9.6001" />
+   <hdTextureDist value="5" />
+   <name>des_ranchsafe002_root</name>
+   <textureDictionary>des_ranchsafe</textureDictionary>
+   <clipDictionary>des_ranchsafe</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.347324" y="-1.061213" z="0.408925" />
+   <bbMax x="0.974149" y="1.247725" z="2.187608" />
+   <bsCentre x="-3.68658781" y="0.093256" z="1.29826641" />
+   <bsRadius value="4.883256" />
+   <hdTextureDist value="5" />
+   <name>des_ranchsafe003_skin_root</name>
+   <textureDictionary>des_ranchsafe</textureDictionary>
+   <clipDictionary>des_ranchsafe</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_ranchsafe</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>DES_ranchsafe001</Name>
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.0727177" y="-3.431901" z="-1.574867" />
+   <bbMax x="2.886966" y="4.035908" z="3.221436" />
+   <bsCentre x="-7.09287548" y="0.302003622" z="0.8232844" />
+   <bsRadius value="10.92202" />
+   <StartModel>DES_ranchsafe001_START</StartModel>
+   <EndModel>DES_ranchsafe001_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName />
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_ranchsafe</AnimDict>
+     <AnimName>DES_ranchsafe001_ROOT</AnimName>
+     <AnimatedModel>DES_ranchsafe001_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_ranchsafe</AnimDict>
+     <AnimName>DES_ranchsafe002_ROOT</AnimName>
+     <AnimatedModel>DES_ranchsafe002_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_ranchsafe</AnimDict>
+     <AnimName>DES_ranchsafe003_skin_ROOT</AnimName>
+     <AnimatedModel>DES_ranchsafe003_skin_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

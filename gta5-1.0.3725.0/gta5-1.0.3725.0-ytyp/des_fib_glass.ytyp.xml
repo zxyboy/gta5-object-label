@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="199" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.066187" y="-0.854833" z="-1.264768" />
+   <bbMax x="4.246665" y="0.883625" z="1.35408" />
+   <bsCentre x="0.09023905" y="0.0143959522" z="0.04465592" />
+   <bsRadius value="4.44365" />
+   <hdTextureDist value="5" />
+   <name>des_fib_frame</name>
+   <textureDictionary>hash_26F97AB5</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>des_fib_frame</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.128716" y="-0.513218" z="-2.250413" />
+   <bbMax x="4.04351" y="3.499999" z="1.244432" />
+   <bsCentre x="0.457396984" y="1.49339056" z="-0.5029905" />
+   <bsRadius value="4.465442" />
+   <hdTextureDist value="5" />
+   <name>des_glass_end</name>
+   <textureDictionary>des_glass_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_glass_end</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="0.079269" y="-0.478579" z="-2.378643" />
+   <bbMax x="2.065457" y="0.272798" z="1.244432" />
+   <bsCentre x="1.072363" y="-0.102890521" z="-0.567105532" />
+   <bsRadius value="2.099773" />
+   <hdTextureDist value="5" />
+   <name>des_glass_root</name>
+   <textureDictionary>des_glass_txd</textureDictionary>
+   <clipDictionary>des_fib_glass</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_glass_root</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_glass_root</name>
+     <offsetPosition x="1.05780888" y="-0.17988205" z="0.39239192" />
+     <offsetRotation x="0" y="0" z="0.149980024" w="0.988689" />
+     <fxName>ray_fbi2_glass_drop</fxName>
+     <fxType value="6" />
+     <boneTag value="18446" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF5C6074" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_glass_root</name>
+     <offsetPosition x="1.056231" y="-0.188621521" z="-0.423709035" />
+     <offsetRotation x="0" y="0" z="0.9891885" w="-0.146650076" />
+     <fxName>ray_fbi2_window_break</fxName>
+     <fxType value="6" />
+     <boneTag value="18446" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF5C6074" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="0.200209" y="-0.441583" z="-2.378643" />
+   <bbMax x="1.946777" y="0.27154" z="-0.051921" />
+   <bsCentre x="1.073493" y="-0.0850215256" z="-1.215282" />
+   <bsRadius value="1.497722" />
+   <hdTextureDist value="5" />
+   <name>des_glass_root2</name>
+   <textureDictionary>des_glass_txd</textureDictionary>
+   <clipDictionary>des_fib_glass</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_glass_root2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="0.256392" y="-0.424486" z="-2.378643" />
+   <bbMax x="2.003355" y="0.262703" z="0.470444" />
+   <bsCentre x="1.12987351" y="-0.08089152" z="-0.954099536" />
+   <bsRadius value="1.705975" />
+   <hdTextureDist value="5" />
+   <name>des_glass_root3</name>
+   <textureDictionary>des_glass_txd</textureDictionary>
+   <clipDictionary>des_fib_glass</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_glass_root3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.954825" y="-0.513218" z="0.049119" />
+   <bbMax x="4.043511" y="0.909939" z="1.242304" />
+   <bsCentre x="1.04434288" y="0.1983605" z="0.6457115" />
+   <bsRadius value="3.13963" />
+   <hdTextureDist value="5" />
+   <name>des_glass_root4</name>
+   <textureDictionary>des_glass_txd</textureDictionary>
+   <clipDictionary>des_fib_glass</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_glass_root4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537133088" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.954818" y="-0.513253" z="-1.244072" />
+   <bbMax x="4.043509" y="2.8" z="1.244441" />
+   <bsCentre x="1.04434562" y="1.14337349" z="0.00018453598" />
+   <bsRadius value="3.645212" />
+   <hdTextureDist value="5" />
+   <name>des_glass_start</name>
+   <textureDictionary>des_glass_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_fib_glass</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_glass_start</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_fib_glass</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_fib_glass</Name>
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.128716" y="-0.513253" z="-2.378643" />
+   <bbMax x="4.043511" y="3.499999" z="1.244441" />
+   <bsCentre x="0.457397461" y="1.49337316" z="-0.567101" />
+   <bsRadius value="4.490929" />
+   <StartModel>DES_Glass_START</StartModel>
+   <EndModel>DES_Glass_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName>des_fib_glass</PtFxAssetName>
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_fib_glass</AnimDict>
+     <AnimName>DES_Glass_ROOT4</AnimName>
+     <AnimatedModel>DES_Glass_ROOT4</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_fib_glass</AnimDict>
+     <AnimName>DES_Glass_ROOT</AnimName>
+     <AnimatedModel>DES_Glass_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.056231" y="-0.1886215" z="-0.423709" />
+       <fxOffsetRot x="0" y="0" z="0.9891885" w="-0.1466501" />
+       <boneTag value="18446" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi2_window_break</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="true" />
+       <ptFxTintR value="92" />
+       <ptFxTintG value="96" />
+       <ptFxTintB value="116" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.057809" y="-0.179882" z="0.3923919" />
+       <fxOffsetRot x="0" y="0" z="0.14998" w="0.988689" />
+       <boneTag value="18446" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi2_glass_drop</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="true" />
+       <ptFxTintR value="92" />
+       <ptFxTintG value="96" />
+       <ptFxTintB value="116" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_fib_glass</AnimDict>
+     <AnimName>DES_Glass_ROOT2</AnimName>
+     <AnimatedModel>DES_Glass_ROOT2</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_fib_glass</AnimDict>
+     <AnimName>DES_Glass_ROOT3</AnimName>
+     <AnimatedModel>DES_Glass_ROOT3</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

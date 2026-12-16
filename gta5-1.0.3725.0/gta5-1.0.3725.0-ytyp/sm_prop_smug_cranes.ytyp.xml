@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.8587914" y="-4.367856" z="-1.76127" />
+   <bbMax x="19.8601837" y="4.344406" z="1.477422" />
+   <bsCentre x="0.000696182251" y="-0.0117249489" z="-0.141924024" />
+   <bsRadius value="20.39601" />
+   <hdTextureDist value="5" />
+   <name>sm_prop_smug_crane_01</name>
+   <textureDictionary>sm_prop_smug_crane</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_smug_cranes</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_prop_smug_crane_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.584686" y="-3.756206" z="-6.749257" />
+   <bbMax x="7.430344" y="4.029849" z="6.760656" />
+   <bsCentre x="-0.07717085" y="0.136821508" z="0.00569915771" />
+   <bsRadius value="10.82349" />
+   <hdTextureDist value="5" />
+   <name>sm_prop_smug_crane_02</name>
+   <textureDictionary>sm_prop_smug_crane</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_smug_cranes</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_prop_smug_crane_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>hash_0006C45C</name>
+     <offsetPosition x="-7.53072357" y="0.001151" z="5.627828" />
+     <bottom x="-7.53072357" y="0.001151" z="-6.372172" />
+     <top x="-7.53072357" y="0.001151" z="5.627828" />
+     <normal x="-1" y="1.1920929E-07" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template />
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.721838" y="-1.915623" z="-6.176343" />
+   <bbMax x="1.806015" y="1.897531" z="1.881484" />
+   <bsCentre x="0.04208851" y="-0.00904595852" z="-2.14742947" />
+   <bsRadius value="4.793602" />
+   <hdTextureDist value="5" />
+   <name>sm_prop_smug_cranecrab_01</name>
+   <textureDictionary>sm_prop_smug_crane</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_smug_cranes</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_prop_smug_cranecrab_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.144754" y="-1.627501" z="1.348713" />
+   <bbMax x="2.374184" y="1.608634" z="7.324966" />
+   <bsCentre x="1.11471486" y="-0.009433508" z="4.33683968" />
+   <bsRadius value="3.62399" />
+   <hdTextureDist value="5" />
+   <name>sm_prop_smug_cranecrab_02</name>
+   <textureDictionary>sm_prop_smug_crane</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_smug_cranes</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_prop_smug_cranecrab_02</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>sm_prop_smug_cranes</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

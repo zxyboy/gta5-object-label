@@ -1,0 +1,2990 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.616095" y="-0.643354" z="0.000262" />
+   <bbMax x="0.616095" y="0.643354" z="1.526553" />
+   <bsCentre x="0" y="0" z="0.7634075" />
+   <bsRadius value="1.172974" />
+   <hdTextureDist value="5" />
+   <name>v_med_apecrate</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_apecrate</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.562216" y="-0.620681" z="-0.001977" />
+   <bbMax x="0.562216" y="0.620681" z="2.421254" />
+   <bsCentre x="0" y="0" z="1.20963848" />
+   <bsRadius value="1.472869" />
+   <hdTextureDist value="5" />
+   <name>v_med_apecratelrg</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_apecratelrg</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.321277" y="-0.317397" z="-7.1E-05" />
+   <bbMax x="0.321283" y="0.317397" z="1.114305" />
+   <bsCentre x="3.01003456E-06" y="0" z="0.557117045" />
+   <bsRadius value="0.7172309" />
+   <hdTextureDist value="5" />
+   <name>v_med_barrel</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_barrel</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.254407" y="-0.119293377" z="0" />
+   <bbMax x="0.2133531" y="0.119294" z="0.27664" />
+   <bsCentre x="-0.0205269456" y="3.12924385E-07" z="0.13832" />
+   <bsRadius value="0.2967546" />
+   <hdTextureDist value="5" />
+   <name>v_med_beaker</name>
+   <textureDictionary>v_med_lab_flasks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_beaker</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_beaker</name>
+     <offsetPosition x="-0.183837891" y="0.00499153137" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bottles</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_beaker</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bottles</fxName>
+     <fxType value="4" />
+     <boneTag value="51220" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.687631" y="-1.225952" z="-0.562307" />
+   <bbMax x="0.662848" y="1.227282" z="0.562307" />
+   <bsCentre x="-0.0123915076" y="0.0006650686" z="0" />
+   <bsRadius value="1.508883" />
+   <hdTextureDist value="5" />
+   <name>v_med_bed1</name>
+   <textureDictionary>hash_95CCA88E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_bed1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.674704" y="-1.220293" z="-0.562307" />
+   <bbMax x="0.67336" y="1.220046" z="0.562307" />
+   <bsCentre x="-0.00067204237" y="-0.000123500824" z="0" />
+   <bsRadius value="1.503104" />
+   <hdTextureDist value="5" />
+   <name>v_med_bed2</name>
+   <textureDictionary>hash_95CCA88E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_bed2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.268468" y="-0.675599" z="-0.580414" />
+   <bbMax x="0.268472" y="0.675598" z="0.580414" />
+   <bsCentre x="1.9967556E-06" y="-4.76837158E-07" z="0" />
+   <bsRadius value="0.9302633" />
+   <hdTextureDist value="5" />
+   <name>v_med_bedtable</name>
+   <textureDictionary>hash_F74638FD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_bedtable</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.194599" y="-0.399878" z="0.000437" />
+   <bbMax x="1.194602" y="0.399878" z="1.099953" />
+   <bsCentre x="1.54972076E-06" y="0" z="0.550195038" />
+   <bsRadius value="1.374484" />
+   <hdTextureDist value="5" />
+   <name>v_med_bench1</name>
+   <textureDictionary>hash_1E267160</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_bench1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.194599" y="-0.399878" z="0.000436" />
+   <bbMax x="1.194602" y="0.399878" z="1.099953" />
+   <bsCentre x="1.54972076E-06" y="0" z="0.550194561" />
+   <bsRadius value="1.374484" />
+   <hdTextureDist value="5" />
+   <name>v_med_bench2</name>
+   <textureDictionary>hash_1E267160</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_bench2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.542589" y="-0.799306" z="0" />
+   <bbMax x="1.542591" y="0.799307" z="2.054244" />
+   <bsCentre x="9.536743E-07" y="5.364418E-07" z="1.027122" />
+   <bsRadius value="2.01828" />
+   <hdTextureDist value="5" />
+   <name>v_med_benchcentr</name>
+   <textureDictionary>hash_1E267160</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_benchcentr</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549454848" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.126929" y="-0.345393" z="-0.004949" />
+   <bbMax x="1.126925" y="0.345393" z="0.549513" />
+   <bsCentre x="-2.026558E-06" y="0" z="0.272281975" />
+   <bsRadius value="1.210834" />
+   <hdTextureDist value="5" />
+   <name>v_med_benchset1</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary>int_medical</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_benchset1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.331781" y="-1.029133" z="0.000431" />
+   <bbMax x="4.450166" y="1.019893" z="3.500004" />
+   <bsCentre x="2.05919266" y="-0.004619956" z="1.75021744" />
+   <bsRadius value="3.134985" />
+   <hdTextureDist value="5" />
+   <name>v_med_bigtable</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_bigtable</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.288055" y="-0.346186" z="-0.614002" />
+   <bbMax x="0.288054" y="0.346187" z="0.614002" />
+   <bsCentre x="-5.066395E-07" y="5.066395E-07" z="0" />
+   <bsRadius value="0.7614585" />
+   <hdTextureDist value="5" />
+   <name>v_med_bin</name>
+   <textureDictionary>hash_F74638FD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_bin</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>v_med_bin</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_0FF633EB</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="512" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.385013" y="-0.3841171" z="-0.060007" />
+   <bbMax x="0.385013" y="0.3841209" z="0.080408" />
+   <bsCentre x="0" y="1.90734863E-06" z="0.0102005005" />
+   <bsRadius value="0.5483717" />
+   <hdTextureDist value="5" />
+   <name>v_med_bl_fan_base</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary>int_medical</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_bl_fan_base</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.4110263" y="-0.154946029" z="-0.000785" />
+   <bbMax x="0.3244897" y="0.145468563" z="0.234993" />
+   <bsCentre x="-0.0432682931" y="-0.004738733" z="0.117103994" />
+   <bsRadius value="0.4143742" />
+   <hdTextureDist value="5" />
+   <name>v_med_bottles1</name>
+   <textureDictionary>v_med_bottles_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_bottles1</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_bottles1</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_plastic_cont</fxName>
+     <fxType value="4" />
+     <boneTag value="21109" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_bottles1</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_plastic_cont</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_bottles1</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_plastic_cont</fxName>
+     <fxType value="4" />
+     <boneTag value="21110" />
+     <scale value="0.7" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_bottles1</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_plastic_cont</fxName>
+     <fxType value="4" />
+     <boneTag value="21108" />
+     <scale value="0.7" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.427886367" y="-0.106928" z="-0.000504" />
+   <bbMax x="0.378866047" y="0.182164222" z="0.234761" />
+   <bsCentre x="-0.0245101452" y="0.0376181081" z="0.1171285" />
+   <bsRadius value="0.444346" />
+   <hdTextureDist value="5" />
+   <name>v_med_bottles2</name>
+   <textureDictionary>v_med_bottles_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_bottles2</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_bottles2</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_plastic_cont</fxName>
+     <fxType value="4" />
+     <boneTag value="21107" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_bottles2</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_plastic_cont</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_bottles2</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_plastic_cont</fxName>
+     <fxType value="4" />
+     <boneTag value="46934" />
+     <scale value="0.7" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_bottles2</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_plastic_cont</fxName>
+     <fxType value="4" />
+     <boneTag value="32532" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.32986322" y="-0.135779" z="0" />
+   <bbMax x="0.26403892" y="0.210161835" z="0.300885" />
+   <bsCentre x="-0.0329121649" y="0.03719142" z="0.1504425" />
+   <bsRadius value="0.3751422" />
+   <hdTextureDist value="5" />
+   <name>v_med_bottles3</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_bottles3</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_bottles3</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_plastic_cont</fxName>
+     <fxType value="4" />
+     <boneTag value="3226" />
+     <scale value="0.7" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_bottles3</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bottles</fxName>
+     <fxType value="4" />
+     <boneTag value="3225" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF39230B" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_bottles3</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bottles</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF320D05" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.249366" y="-0.263422" z="3.2E-05" />
+   <bbMax x="0.249175" y="0.263537" z="0.514142" />
+   <bsCentre x="-9.550154E-05" y="5.748868E-05" z="0.257087" />
+   <bsRadius value="0.444561" />
+   <hdTextureDist value="5" />
+   <name>v_med_centrifuge1</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_centrifuge1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.277684" y="-0.246975" z="0.000207" />
+   <bbMax x="0.277686" y="0.246975" z="0.34617" />
+   <bsCentre x="9.834766E-07" y="0" z="0.173188508" />
+   <bsRadius value="0.4099124" />
+   <hdTextureDist value="5" />
+   <name>v_med_centrifuge2</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_centrifuge2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.235507" y="-0.27602" z="0" />
+   <bbMax x="0.171387" y="0.274758" z="0.555555" />
+   <bsCentre x="-0.0320599973" y="-0.00063097477" z="0.2777775" />
+   <bsRadius value="0.440897" />
+   <hdTextureDist value="5" />
+   <name>v_med_cooler</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cooler</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549454336" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.78371" y="-3.750484" z="-3.000216" />
+   <bbMax x="3.734771" y="3.746073" z="0.370023" />
+   <bsCentre x="-0.0244693756" y="-0.00220537186" z="-1.3150965" />
+   <bsRadius value="5.56966" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_alarmlight</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary>int_medical</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_alarmlight</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.516508" y="-1.383971" z="0" />
+   <bbMax x="0.513547" y="1.403185" z="1.505793" />
+   <bsCentre x="-0.00148046017" y="0.009607077" z="0.7528965" />
+   <bsRadius value="1.665583" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_autopsytbl</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_autopsytbl</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.242889" y="-0.080316" z="-1.230829" />
+   <bbMax x="0.242889" y="0.167576" z="0" />
+   <bsCentre x="0" y="0.0436299965" z="-0.6154145" />
+   <bsRadius value="0.6731216" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_ceilingmonitor</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_ceilingmonitor</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.31591" y="-0.357633" z="-0.007021" />
+   <bbMax x="0.315911" y="0.357634" z="0.758369" />
+   <bsCentre x="5.066395E-07" y="5.066395E-07" z="0.375674" />
+   <bsRadius value="0.6116835" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_cembin</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_cembin</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>v_med_cor_cembin</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_22FFC3AF</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.410957" y="-0.291961" z="-0.467299" />
+   <bbMax x="0.410957" y="0.3097542" z="0.535843968" />
+   <bsCentre x="0" y="0.008896589" z="0.0342724621" />
+   <bsRadius value="0.7148251" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_cemtrolly</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_cor_cemtrolly</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_cor_cemtrolly</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bottles</fxName>
+     <fxType value="4" />
+     <boneTag value="64112" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_cor_cemtrolly</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bottles</fxName>
+     <fxType value="4" />
+     <boneTag value="64111" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_cor_cemtrolly</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bottles</fxName>
+     <fxType value="4" />
+     <boneTag value="64113" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_cor_cemtrolly</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bottles</fxName>
+     <fxType value="4" />
+     <boneTag value="6806" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_cor_cemtrolly</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bottles</fxName>
+     <fxType value="4" />
+     <boneTag value="64110" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>v_med_cor_cemtrolly</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_58A992CA</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.410957" y="-0.291961" z="-0.467299" />
+   <bbMax x="0.410957" y="0.291961" z="0.467299" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.6873829" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_cemtrolly2</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_cemtrolly2</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>v_med_cor_cemtrolly2</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_DD4F5F90</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.079824" y="-0.154552" z="0" />
+   <bbMax x="0.079825" y="0.154552" z="0.418126" />
+   <bsCentre x="4.991889E-07" y="0" z="0.209063" />
+   <bsRadius value="0.2719662" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_chemical</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_chemical</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.880265" y="0" z="-0.025" />
+   <bbMax x="0.880265" y="0" z="2.825702" />
+   <bsCentre x="0" y="0" z="1.400351" />
+   <bsRadius value="1.675259" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_divider</name>
+   <textureDictionary>hash_30DBCA0E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_cor_divider</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.880264" y="-0.019484" z="0" />
+   <bbMax x="0.880265" y="0.019484" z="3.118253" />
+   <bsCentre x="5.364418E-07" y="0" z="1.5591265" />
+   <bsRadius value="1.790564" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_dividerframe</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>int_medical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_dividerframe</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.167054" y="-0.167054" z="-0.033411" />
+   <bbMax x="0.167054" y="0.167054" z="0" />
+   <bsCentre x="0" y="0" z="-0.0167055" />
+   <bsRadius value="0.2368399" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_downlight</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_downlight</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.47535" y="-1.128973" z="-0.004062" />
+   <bbMax x="0.475077" y="1.127569" z="1.039736" />
+   <bsCentre x="-0.000136494637" y="-0.0007020235" z="0.517837048" />
+   <bsRadius value="1.330865" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_emblmtable</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_emblmtable</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>v_med_cor_emblmtable</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_0664F7D8</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.161218" y="-0.207412" z="0" />
+   <bbMax x="0.161218" y="0.207412" z="0.28132" />
+   <bsCentre x="0" y="0" z="0.14066" />
+   <bsRadius value="0.297987" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_fileboxa</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_fileboxa</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.272715" y="-0.44417" z="-0.00034" />
+   <bbMax x="0.272714" y="0.44566" z="1.846121" />
+   <bsCentre x="-5.066395E-07" y="0.000744998455" z="0.9228905" />
+   <bsRadius value="1.060508" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_filingcab</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_filingcab</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.810902" y="0.055864" z="0.007821" />
+   <bbMax x="0.810902" y="0.197245" z="1.098439" />
+   <bsCentre x="0" y="0.126554489" z="0.553130031" />
+   <bsRadius value="0.9797556" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_flatscreentv</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_flatscreentv</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.414635" y="-0.425129" z="-0.926448" />
+   <bbMax x="0.42277" y="1E-06" z="0.388024" />
+   <bsCentre x="0.00406748056" y="-0.212563992" z="-0.269212" />
+   <bsRadius value="0.8077467" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_hose</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_hose</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.178635" y="-0.729662" z="-1.40937" />
+   <bbMax x="1.178635" y="1E-06" z="1.40937" />
+   <bsCentre x="0" y="-0.3648305" z="0" />
+   <bsRadius value="1.873127" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_largecupboard</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_largecupboard</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.59428" y="-0.211551" z="-0.48559" />
+   <bbMax x="0.59428" y="0" z="0.621257" />
+   <bsCentre x="0" y="-0.1057755" z="0.06783351" />
+   <bsRadius value="0.8189229" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_lightbox</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_lightbox</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.230064" y="-0.200017" z="-0.000861" />
+   <bbMax x="0.245913" y="0.214705" z="0.196289" />
+   <bsCentre x="0.007924497" y="0.00734400749" z="0.09771401" />
+   <bsRadius value="0.3306874" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_mask</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_mask</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.149778" y="-0.008818" z="-0.307163" />
+   <bbMax x="0.149778" y="0.298829" z="0.307163" />
+   <bsCentre x="0" y="0.1450055" z="0" />
+   <bsRadius value="0.3747589" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_masks</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_masks</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.42645" y="-0.719209" z="-0.816525" />
+   <bbMax x="0.288595" y="-0.001072" z="2.130659" />
+   <bsCentre x="-0.06892753" y="-0.3601405" z="0.65706706" />
+   <bsRadius value="1.558277" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_medhose</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_medhose</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.298361" y="-0.338825" z="0" />
+   <bbMax x="0.297174" y="0.295228" z="0.638815" />
+   <bsCentre x="-0.000593483448" y="-0.0217984915" z="0.3194075" />
+   <bsRadius value="0.5396225" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_medstool</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_medstool</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>v_med_cor_medstool</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_BEC32219</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.370432" y="-0.253509" z="0" />
+   <bbMax x="0.370432" y="0.253509" z="0.988697" />
+   <bsCentre x="0" y="0" z="0.4943485" />
+   <bsRadius value="0.6677328" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_minifridge</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_minifridge</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.086784" y="-0.056764" z="0" />
+   <bbMax x="0.086784" y="0.056762" z="0.156576" />
+   <bsCentre x="0" y="-9.983778E-07" z="0.078288" />
+   <bsRadius value="0.1299327" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_neckrest</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>int_medical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_neckrest</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.68252" y="0" z="-2.195151" />
+   <bbMax x="0.682519" y="0" z="0.749303043" />
+   <bsCentre x="-4.76837158E-07" y="0" z="-0.722924" />
+   <bsRadius value="1.62274" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_offglass</name>
+   <textureDictionary>hash_30DBCA0E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_cor_offglass</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="683802624" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.682519" y="0" z="-0.033102" />
+   <bbMax x="0.682519" y="0" z="0.749303043" />
+   <bsCentre x="0" y="0" z="0.3581005" />
+   <bsRadius value="0.7866839" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_offglasssm</name>
+   <textureDictionary>hash_30DBCA0E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_cor_offglasssm</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="683802624" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.290222" y="-0.0008583069" z="-0.033102" />
+   <bbMax x="1.290222" y="0" z="0.749304056" />
+   <bsCentre x="0" y="-0.000429153442" z="0.358101" />
+   <bsRadius value="1.348226" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_offglasstopw</name>
+   <textureDictionary>hash_30DBCA0E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_cor_offglasstopw</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.172113" y="-0.148257" z="-0.493773" />
+   <bbMax x="0.007795" y="0.148257" z="0.242745" />
+   <bsCentre x="-0.082159" y="0" z="-0.125514" />
+   <bsRadius value="0.4070461" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_papertowels</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_papertowels</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.756055" y="-0.366199" z="-0.633621" />
+   <bbMax x="0.756055" y="0.366199" z="0.633621" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="1.052234" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_photocopy</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_photocopy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.562657" y="-0.055561" z="-0.804697" />
+   <bbMax x="0.562657" y="0" z="0.804697" />
+   <bsCentre x="0" y="-0.0277805" z="0" />
+   <bsRadius value="0.9822891" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_pinboard</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_pinboard</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="683802624" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.482444" y="-0.0008621216" z="-0.860555" />
+   <bbMax x="1.48262715" y="0" z="0.860555" />
+   <bsCentre x="9.15527344E-05" y="-0.0004310608" z="0" />
+   <bsRadius value="1.714196" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_reception_glass</name>
+   <textureDictionary>hash_30DBCA0E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_cor_reception_glass</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.76289" y="-0.290611" z="0" />
+   <bbMax x="0.76289" y="0.290611" z="2.077969" />
+   <bsCentre x="0" y="0" z="1.03898454" />
+   <bsRadius value="1.321342" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_shelfrack</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_shelfrack</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.998899" y="-0.419916" z="0" />
+   <bbMax x="0.998903" y="0.419917" z="2.495773" />
+   <bsCentre x="2.026558E-06" y="5.066395E-07" z="1.24788654" />
+   <bsRadius value="1.652681" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_stepladder</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_stepladder</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.576576" y="-0.494021" z="-1.115249" />
+   <bbMax x="0.600568" y="0.494018" z="1.11525" />
+   <bsCentre x="0.0119960308" y="-1.49011612E-06" z="4.76837158E-07" />
+   <bsRadius value="1.354346" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_tvstand</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_tvstand</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.593502" y="-0.382331" z="-4.4E-05" />
+   <bbMax x="4.441013" y="0.360741" z="1.326224" />
+   <bsCentre x="1.92375541" y="-0.0107949972" z="0.66309" />
+   <bsRadius value="2.629519" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_unita</name>
+   <textureDictionary>kt1_08_48_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>int_medical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_unita</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.247772992" y="-0.06262356" z="-0.248555" />
+   <bbMax x="0.249336019" y="0.062136" z="0.248555" />
+   <bsCentre x="0.0007815063" y="-0.000243783" z="0" />
+   <bsRadius value="0.3570016" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_walllight</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_cor_walllight</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_cor_walllight</name>
+     <offsetPosition x="0" y="0" z="0.0257660151" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electric_crackle</fxName>
+     <fxType value="4" />
+     <boneTag value="2028" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.017874" y="-0.159749" z="-0.604464" />
+   <bbMax x="0.988722" y="0.367956" z="0.511322" />
+   <bsCentre x="-0.0145759583" y="0.104103506" z="-0.0465709567" />
+   <bsRadius value="1.177909" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_wallunita</name>
+   <textureDictionary>kt1_08_48_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_wallunita</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.017874" y="-0.159749" z="-0.604464" />
+   <bbMax x="0.988722" y="0.367956" z="0.511322" />
+   <bsCentre x="-0.0145759583" y="0.104103506" z="-0.0465709567" />
+   <bsRadius value="1.177909" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_wallunitb</name>
+   <textureDictionary>kt1_08_48_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_wallunitb</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.131643" y="-0.446346" z="0" />
+   <bbMax x="1.131643" y="0.446346" z="0.954335" />
+   <bsCentre x="0" y="0" z="0.4771675" />
+   <bsRadius value="1.306725" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_wheelbench</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_wheelbench</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.947838" y="-0.117415" z="-0.671271" />
+   <bbMax x="0.947838" y="0.012241" z="0.669336" />
+   <bsCentre x="0" y="-0.0525870025" z="-0.0009675026" />
+   <bsRadius value="1.162715" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_whiteboard</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_cor_whiteboard</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="683802624" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.29023755" y="0" z="-0.025" />
+   <bbMax x="1.29034436" y="0.00283432" z="0.5190811" />
+   <bsCentre x="5.340576E-05" y="0.00141716" z="0.24704054" />
+   <bsRadius value="1.318658" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_winftop</name>
+   <textureDictionary>hash_30DBCA0E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_cor_winftop</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="683802624" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.27571964" y="0" z="-2.181454" />
+   <bbMax x="1.27570641" y="0.00283822743" z="0.5190811" />
+   <bsCentre x="-6.67572E-06" y="0.00141911372" z="-0.8311864" />
+   <bsRadius value="1.857597" />
+   <hdTextureDist value="5" />
+   <name>v_med_cor_winfwide</name>
+   <textureDictionary>hash_30DBCA0E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_cor_winfwide</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.826855" y="-0.279382" z="0" />
+   <bbMax x="0.826855" y="0.279382" z="0.879168" />
+   <bsCentre x="0" y="0" z="0.439584" />
+   <bsRadius value="0.9772295" />
+   <hdTextureDist value="5" />
+   <name>v_med_corlowfilecab</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_corlowfilecab</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.08" y="-0.158632" z="-0.015741" />
+   <bbMax x="0.08" y="0.16828" z="1.290079" />
+   <bsCentre x="0" y="0.00482399762" z="0.637169" />
+   <bsRadius value="0.6777974" />
+   <hdTextureDist value="5" />
+   <name>v_med_crutch01</name>
+   <textureDictionary>hash_96663D6A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_3F85A0E7</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_crutch01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.798774" y="-1.879148" z="0.614308" />
+   <bbMax x="1.798774" y="1.879152" z="1.879717" />
+   <bsCentre x="0" y="2.026558E-06" z="1.2470125" />
+   <bsRadius value="2.677145" />
+   <hdTextureDist value="5" />
+   <name>v_med_curtains</name>
+   <textureDictionary>v_med_hospcurt_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_curtains</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.798774" y="-1.879148" z="0.614308" />
+   <bbMax x="1.798774" y="1.879152" z="1.879717" />
+   <bsCentre x="0" y="2.026558E-06" z="1.2470125" />
+   <bsRadius value="2.677145" />
+   <hdTextureDist value="5" />
+   <name>v_med_curtains1</name>
+   <textureDictionary>v_med_hospcurt_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_curtains1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.798774" y="-1.879147" z="0.614308" />
+   <bbMax x="1.798774" y="1.87915" z="1.879717" />
+   <bsCentre x="0" y="1.43051147E-06" z="1.2470125" />
+   <bsRadius value="2.677144" />
+   <hdTextureDist value="5" />
+   <name>v_med_curtains2</name>
+   <textureDictionary>v_med_hospcurt_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_curtains2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.797988" y="-1.879149" z="0.614308" />
+   <bbMax x="1.799559" y="1.879149" z="1.879717" />
+   <bsCentre x="0.00078547" y="0" z="1.2470125" />
+   <bsRadius value="2.677144" />
+   <hdTextureDist value="5" />
+   <name>v_med_curtains3</name>
+   <textureDictionary>v_med_hospcurt_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_curtains3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="570556416" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.23452" y="-0.630096" z="0" />
+   <bbMax x="-0.157643" y="0.936838" z="2.797142" />
+   <bsCentre x="-0.1960815" y="0.153370976" z="1.398571" />
+   <bsRadius value="1.603527" />
+   <hdTextureDist value="5" />
+   <name>v_med_curtainsnewcloth1</name>
+   <textureDictionary>v_med_hospcurt_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_curtainsnewcloth1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="570556416" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.23452" y="-0.242999" z="0" />
+   <bbMax x="-0.157643" y="0.456646" z="2.797142" />
+   <bsCentre x="-0.1960815" y="0.106823489" z="1.398571" />
+   <bsRadius value="1.44217" />
+   <hdTextureDist value="5" />
+   <name>v_med_curtainsnewcloth2</name>
+   <textureDictionary>v_med_hospcurt_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_curtainsnewcloth2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.673363" y="-1.220047" z="-0.562307" />
+   <bbMax x="0.674703" y="1.220294" z="0.562307" />
+   <bsCentre x="0.0006700158" y="0.000123500824" z="0" />
+   <bsRadius value="1.503105" />
+   <hdTextureDist value="5" />
+   <name>v_med_emptybed</name>
+   <textureDictionary>hash_95CCA88E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_emptybed</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.443406" y="-0.443406" z="-0.093034" />
+   <bbMax x="0.443406" y="0.925137" z="1.677073" />
+   <bsCentre x="0" y="0.240865469" z="0.7920195" />
+   <bsRadius value="1.203394" />
+   <hdTextureDist value="5" />
+   <name>v_med_examlight</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_examlight</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>v_med_examlight</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_D3274C42</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.443406" y="-0.443406" z="-0.093034" />
+   <bbMax x="0.443406" y="0.925137" z="1.677073" />
+   <bsCentre x="0" y="0.240865469" z="0.7920195" />
+   <bsRadius value="1.203394" />
+   <hdTextureDist value="5" />
+   <name>v_med_examlight_static</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_examlight_static</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.358426" y="-0.395711" z="-0.482072" />
+   <bbMax x="0.358426" y="0.395711" z="0.482072" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.7193398" />
+   <hdTextureDist value="5" />
+   <name>v_med_fabricchair1</name>
+   <textureDictionary>hash_0973BD86</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_fabricchair1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.220513" y="-0.131523" z="0" />
+   <bbMax x="0.367906272" y="0.131523" z="0.378435" />
+   <bsCentre x="0.07369663" y="0" z="0.1892175" />
+   <bsRadius value="0.3737123" />
+   <hdTextureDist value="5" />
+   <name>v_med_flask</name>
+   <textureDictionary>v_med_lab_flasks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_flask</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_flask</name>
+     <offsetPosition x="-0.06668091" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bottles</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_flask</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bottles</fxName>
+     <fxType value="4" />
+     <boneTag value="59079" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.800081" y="-0.509546" z="0.0004" />
+   <bbMax x="0.800079" y="0.509547" z="3" />
+   <bsCentre x="-1.013279E-06" y="5.364418E-07" z="1.50019991" />
+   <bsRadius value="1.774589" />
+   <hdTextureDist value="5" />
+   <name>v_med_fumesink</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_fumesink</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.449515" y="-0.54991" z="0.000183" />
+   <bbMax x="0.449513" y="0.545546" z="3.559003" />
+   <bsCentre x="-1.013279E-06" y="-0.00218200684" z="1.779593" />
+   <bsRadius value="1.915299" />
+   <hdTextureDist value="5" />
+   <name>v_med_gastank</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_gastank</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.225611" y="-0.358023" z="0" />
+   <bbMax x="0.225611" y="0.358023" z="1.26581" />
+   <bsCentre x="0" y="0" z="0.632905" />
+   <bsRadius value="0.7613472" />
+   <hdTextureDist value="5" />
+   <name>v_med_hazmatscan</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_hazmatscan</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.867613" y="-0.131193" z="-0.683616" />
+   <bbMax x="0.867615" y="0.131194" z="0.683616" />
+   <bsCentre x="1.013279E-06" y="4.917383E-07" z="0" />
+   <bsRadius value="1.112338" />
+   <hdTextureDist value="5" />
+   <name>v_med_hospheadwall1</name>
+   <textureDictionary>hash_F74638FD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_hospheadwall1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.319374" y="-1.427133" z="-0.446095" />
+   <bbMax x="0.319367" y="1.427129" z="0.446095" />
+   <bsCentre x="-3.48687172E-06" y="-2.026558E-06" z="0" />
+   <bsRadius value="1.528954" />
+   <hdTextureDist value="5" />
+   <name>v_med_hospseating1</name>
+   <textureDictionary>hash_B971B290</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_hospseating1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.774759" y="-1.323139" z="-0.5991" />
+   <bbMax x="0.774349" y="1.323141" z="0.5991" />
+   <bsCentre x="-0.000204980373" y="9.536743E-07" z="0" />
+   <bsRadius value="1.646072" />
+   <hdTextureDist value="5" />
+   <name>v_med_hospseating2</name>
+   <textureDictionary>hash_B971B290</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_hospseating2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.507336" y="-1.502085" z="-0.49759" />
+   <bbMax x="0.492489" y="1.502082" z="0.49759" />
+   <bsCentre x="-0.00742352" y="-1.43051147E-06" z="0" />
+   <bsRadius value="1.659447" />
+   <hdTextureDist value="5" />
+   <name>v_med_hospseating3</name>
+   <textureDictionary>hash_B971B290</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_hospseating3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.623119" y="-1.293312" z="-0.528976" />
+   <bbMax x="0.55145" y="1.504582" z="0.528976" />
+   <bsCentre x="-0.03583449" y="0.105635047" z="0" />
+   <bsRadius value="1.606789" />
+   <hdTextureDist value="5" />
+   <name>v_med_hospseating4</name>
+   <textureDictionary>hash_B971B290</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_hospseating4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.380954" y="-0.869493" z="-0.23617" />
+   <bbMax x="0.380955" y="0.869495" z="0.23617" />
+   <bsCentre x="5.066395E-07" y="9.536743E-07" z="0" />
+   <bsRadius value="0.9782241" />
+   <hdTextureDist value="5" />
+   <name>v_med_hosptable</name>
+   <textureDictionary>hash_F74638FD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_hosptable</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.333628" y="-0.803263" z="0" />
+   <bbMax x="0.327696" y="0.810438" z="0.012098" />
+   <bsCentre x="-0.00296598673" y="0.00358748436" z="0.006049" />
+   <bsRadius value="0.8719987" />
+   <hdTextureDist value="5" />
+   <name>v_med_hosptableglass</name>
+   <textureDictionary>hash_F74638FD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_hosptableglass</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.510993" y="-0.172313" z="0.000267" />
+   <bbMax x="0.510993" y="0.000135" z="2.503019" />
+   <bsCentre x="0" y="-0.086089" z="1.25164306" />
+   <bsRadius value="1.354434" />
+   <hdTextureDist value="5" />
+   <name>v_med_lab_elecbox1</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_lab_elecbox1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.199347" y="-0.088998" z="0.000204" />
+   <bbMax x="0.199347" y="0" z="2.216466" />
+   <bsCentre x="0" y="-0.044499" z="1.1083349" />
+   <bsRadius value="1.126798" />
+   <hdTextureDist value="5" />
+   <name>v_med_lab_elecbox2</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_lab_elecbox2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.162283" y="-0.365173" z="-0.000248" />
+   <bbMax x="1.162282" y="0" z="2.088269" />
+   <bsCentre x="-4.76837158E-07" y="-0.1825865" z="1.04401052" />
+   <bsRadius value="1.573122" />
+   <hdTextureDist value="5" />
+   <name>v_med_lab_elecbox3</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_lab_elecbox3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.761858" y="-0.444573" z="0.000171" />
+   <bbMax x="0.761811" y="0.442466" z="3.47403" />
+   <bsCentre x="-2.348423E-05" y="-0.0010535121" z="1.73710048" />
+   <bsRadius value="1.947826" />
+   <hdTextureDist value="15" />
+   <name>v_med_lab_filtera</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_lab_filtera</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.761759" y="-0.478668" z="0.000171" />
+   <bbMax x="0.761811" y="0.478669" z="3.47403" />
+   <bsCentre x="2.604723E-05" y="5.066395E-07" z="1.73710048" />
+   <bsRadius value="1.956109" />
+   <hdTextureDist value="15" />
+   <name>v_med_lab_filterb</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_lab_filterb</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.789685" y="-0.374586" z="0.000171" />
+   <bbMax x="0.789684" y="0.374587" z="2.307132" />
+   <bsCentre x="-4.76837158E-07" y="5.066395E-07" z="1.15365148" />
+   <bsRadius value="1.447216" />
+   <hdTextureDist value="5" />
+   <name>v_med_lab_fridge</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_lab_fridge</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.051379" y="-0.598244" z="-0.000828" />
+   <bbMax x="1.051378" y="0.598251" z="2.174169" />
+   <bsCentre x="-4.76837158E-07" y="3.516674E-06" z="1.08667052" />
+   <bsRadius value="1.626638" />
+   <hdTextureDist value="5" />
+   <name>v_med_lab_optable</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_lab_optable</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.300828" y="-0.23934" z="-0.366225" />
+   <bbMax x="2.300827" y="0.239347" z="0.366225" />
+   <bsCentre x="-4.76837158E-07" y="3.48687172E-06" z="0" />
+   <bsRadius value="2.342053" />
+   <hdTextureDist value="5" />
+   <name>v_med_lab_wallcab</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_lab_wallcab</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.802455" y="-0.026472" z="-0.469284" />
+   <bbMax x="0.802456" y="0.026472" z="0.469283" />
+   <bsCentre x="5.364418E-07" y="0" z="-4.76837158E-07" />
+   <bsRadius value="0.9299799" />
+   <hdTextureDist value="5" />
+   <name>v_med_lab_whboard1</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_lab_whboard1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.802455" y="-0.026472" z="-0.469284" />
+   <bbMax x="0.802456" y="0.026472" z="0.469283" />
+   <bsCentre x="5.364418E-07" y="0" z="-4.76837158E-07" />
+   <bsRadius value="0.9299799" />
+   <hdTextureDist value="5" />
+   <name>v_med_lab_whboard2</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_lab_whboard2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.118567" y="-0.079206" z="-0.050002" />
+   <bbMax x="0.118568" y="0.079204" z="0.050002" />
+   <bsCentre x="4.991889E-07" y="-9.983778E-07" z="0" />
+   <bsRadius value="0.1511022" />
+   <hdTextureDist value="5" />
+   <name>v_med_latexgloveboxblue</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_latexgloveboxblue</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.118567" y="-0.079205" z="-0.050002" />
+   <bbMax x="0.118568" y="0.079205" z="0.050002" />
+   <bsCentre x="4.991889E-07" y="0" z="0" />
+   <bsRadius value="0.1511022" />
+   <hdTextureDist value="5" />
+   <name>v_med_latexgloveboxgreen</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_latexgloveboxgreen</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.118566" y="-0.079205" z="-0.050002" />
+   <bbMax x="0.118568" y="0.079205" z="0.050002" />
+   <bsCentre x="1.00582838E-06" y="0" z="0" />
+   <bsRadius value="0.1511018" />
+   <hdTextureDist value="5" />
+   <name>v_med_latexgloveboxred</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_latexgloveboxred</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.311632" y="-1.703627" z="1E-06" />
+   <bbMax x="2.312364" y="1.703627" z="3.953511" />
+   <bsCentre x="0.000365972519" y="0" z="1.976756" />
+   <bsRadius value="3.486436" />
+   <hdTextureDist value="5" />
+   <name>v_med_lrgisolator</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_lrgisolator</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.564232" y="-1.089366" z="-0.108864" />
+   <bbMax x="0.564232" y="1.089368" z="0.108864" />
+   <bsCentre x="0" y="9.536743E-07" z="0" />
+   <bsRadius value="1.231637" />
+   <hdTextureDist value="5" />
+   <name>v_med_mattress</name>
+   <textureDictionary>hash_95CCA88E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_mattress</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.186685" y="-0.184333" z="-0.470429" />
+   <bbMax x="0.186684" y="0.184332" z="0.470429" />
+   <bsCentre x="-5.066395E-07" y="-5.066395E-07" z="0" />
+   <bsRadius value="0.53864" />
+   <hdTextureDist value="5" />
+   <name>v_med_medwastebin</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_medwastebin</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.174703" y="-0.790186" z="0" />
+   <bbMax x="1.174704" y="0.790186" z="2.534072" />
+   <bsCentre x="4.76837158E-07" y="0" z="1.267036" />
+   <bsRadius value="1.899922" />
+   <hdTextureDist value="5" />
+   <name>v_med_metalfume</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_metalfume</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.266931" y="-0.369429" z="0" />
+   <bbMax x="0.266931" y="0.369429" z="0.796905" />
+   <bsCentre x="0" y="0" z="0.3984525" />
+   <bsRadius value="0.6053877" />
+   <hdTextureDist value="5" />
+   <name>v_med_microscope</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_microscope</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.177518" y="-0.147351" z="-0.00102" />
+   <bbMax x="0.177515" y="0.147351" z="0.548202" />
+   <bsCentre x="-1.50501728E-06" y="0" z="0.273590982" />
+   <bsRadius value="0.3586581" />
+   <hdTextureDist value="5" />
+   <name>v_med_oscillator1</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_oscillator1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549454848" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.225" y="-0.16" z="3.2E-05" />
+   <bbMax x="0.225" y="0.16" z="0.150331" />
+   <bsCentre x="0" y="0" z="0.07518151" />
+   <bsRadius value="0.2861336" />
+   <hdTextureDist value="5" />
+   <name>v_med_oscillator2</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary>int_medical</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_oscillator2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549454848" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.261162" y="-0.279458" z="-0.001615" />
+   <bbMax x="0.261162" y="0.279457" z="0.277581" />
+   <bsCentre x="0" y="-4.76837158E-07" z="0.137983" />
+   <bsRadius value="0.4071728" />
+   <hdTextureDist value="5" />
+   <name>v_med_oscillator3</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary>int_medical</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_oscillator3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.225" y="-0.175876" z="-0.00052" />
+   <bbMax x="0.225" y="0.175876" z="0.191164" />
+   <bsCentre x="0" y="0" z="0.0953220055" />
+   <bsRadius value="0.3012359" />
+   <hdTextureDist value="5" />
+   <name>v_med_oscillator4</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_oscillator4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.699635" y="-0.70081" z="0.000497" />
+   <bbMax x="0.700447" y="0.703335" z="0.399691" />
+   <bsCentre x="0.00040602684" y="0.001262486" z="0.200093985" />
+   <bsRadius value="1.011337" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_coffeetable</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F3999173</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_coffeetable</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.403335" y="-0.736306" z="0" />
+   <bbMax x="1.403335" y="0.736306" z="0.74936" />
+   <bsCentre x="0" y="0" z="0.37468" />
+   <bsRadius value="1.62846" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_desk</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F3999173</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_desk</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.311921" y="-0.258122" z="-0.000828" />
+   <bbMax x="0.311921" y="0.264947" z="0.826357" />
+   <bsCentre x="0" y="0.003412515" z="0.412764519" />
+   <bsRadius value="0.5803049" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_deskchair</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F3999173</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_deskchair</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.507728" y="-0.383051" z="-0.000239" />
+   <bbMax x="0.507728" y="0.38305" z="0.853536" />
+   <bsCentre x="0" y="-5.066395E-07" z="0.4266485" />
+   <bsRadius value="0.765995" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_easychair</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F3999173</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_easychair</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="536936448" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.532321" y="-0.55837" z="-0.037774" />
+   <bbMax x="0.424787" y="0.435502" z="0.773421" />
+   <bsCentre x="-0.0537669659" y="-0.061434" z="0.3678235" />
+   <bsRadius value="0.8002928" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_ext_plant</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F3999173</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_ext_plant</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549462528" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.881288" y="-0.881289" z="-0.983399" />
+   <bbMax x="0.881289" y="0.881288" z="-4.4E-05" />
+   <bsCentre x="5.364418E-07" y="-4.76837158E-07" z="-0.491721481" />
+   <bsRadius value="1.339808" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_fanlight</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary>int_medical</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_fanlight</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.213556" y="-0.119998" z="-7.5E-05" />
+   <bbMax x="0.213414" y="0.120002" z="0.475317" />
+   <bsCentre x="-7.100403E-05" y="2.00420618E-06" z="0.237621009" />
+   <bsRadius value="0.3412847" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_figfish</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F3999173</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_figfish</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549462016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.165095" y="-0.498406" z="0" />
+   <bbMax x="0.164905" y="0.498409" z="2.234949" />
+   <bsCentre x="-9.50098038E-05" y="1.49011612E-06" z="1.11747456" />
+   <bsRadius value="1.23466" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_floorlamp</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F3999173</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_floorlamp</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549462016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.238609" y="-0.179233" z="-0.001437" />
+   <bbMax x="0.238611" y="0.179234" z="0.901136" />
+   <bsCentre x="9.983778E-07" y="4.917383E-07" z="0.4498495" />
+   <bsRadius value="0.541035" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_lamp_on</name>
+   <textureDictionary>hash_F3999173</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_5BC22DDA</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_lamp_on</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.25" y="-0.175" z="-0.000415" />
+   <bbMax x="0.25" y="0.175" z="0.030428" />
+   <bsCentre x="0" y="0" z="0.0150064994" />
+   <bsRadius value="0.3055533" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_notebook</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F3999173</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_notebook</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.126317" y="-0.159098" z="-5.3E-05" />
+   <bbMax x="0.126315" y="0.1591" z="0.493519" />
+   <bsCentre x="-9.983778E-07" y="9.983778E-07" z="0.246733" />
+   <bsRadius value="0.3196428" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_phrenhead</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_p_phrenhead</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_p_phrenhead</name>
+     <offsetPosition x="-0.009386063" y="0.0149536133" z="0.358215" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_ceramics</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1.2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_p_phrenhead</name>
+     <offsetPosition x="-0.009386063" y="0.0149536133" z="0.103943" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_ceramics</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.423328" y="-0.396545" z="0" />
+   <bbMax x="0.423331" y="0.403837" z="2.263514" />
+   <bsCentre x="1.49011612E-06" y="0.00364601612" z="1.131757" />
+   <bsRadius value="1.272884" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_planter</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F3999173</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_planter</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.055153" y="-0.256206" z="-0.000783" />
+   <bbMax x="1.055153" y="0.25" z="0.999803" />
+   <bsCentre x="0" y="-0.003102988" z="0.49951002" />
+   <bsRadius value="1.194865" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_sideboard</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F3999173</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_sideboard</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.444172" y="-0.42" z="0" />
+   <bbMax x="0.444172" y="0.42" z="0.617016" />
+   <bsCentre x="0" y="0" z="0.308508" />
+   <bsRadius value="0.6847379" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_sidetable</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F3999173</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_sidetable</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.476766" y="-0.475212" z="0" />
+   <bbMax x="1.476766" y="0.475212" z="0.848973" />
+   <bsCentre x="0" y="0" z="0.4244865" />
+   <bsRadius value="1.60837" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_sofa</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F3999173</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_sofa</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.255531" y="-0.170951" z="-0.000485" />
+   <bbMax x="0.255533" y="0.170948" z="0.360906" />
+   <bsCentre x="1.013279E-06" y="-1.50501728E-06" z="0.1802105" />
+   <bsRadius value="0.3566107" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_tidybox</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F3999173</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_tidybox</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.189542" y="-0.189542" z="1.6E-05" />
+   <bbMax x="0.189542" y="0.189542" z="0.602859" />
+   <bsCentre x="0" y="0" z="0.301437527" />
+   <bsRadius value="0.4033699" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_vaseround</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_p_vaseround</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_p_vaseround</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_ceramics</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF534A44" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.106015" y="-0.100827" z="0" />
+   <bbMax x="0.106015" y="0.100826" z="1.030119" />
+   <bsCentre x="0" y="-4.991889E-07" z="0.5150595" />
+   <bsRadius value="0.5354357" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_vasetall</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F3999173</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_vasetall</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.341029" y="-0.103863" z="-0.403411" />
+   <bbMax x="0.341029" y="0.000202" z="0.403411" />
+   <bsCentre x="0" y="-0.0518305" z="0" />
+   <bsRadius value="0.5307999" />
+   <hdTextureDist value="5" />
+   <name>v_med_p_wallhead</name>
+   <textureDictionary>hash_F6F27DB4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_F3999173</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_p_wallhead</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.433302" y="-0.283887" z="-0.091148" />
+   <bbMax x="0.433302" y="0.283886" z="0.091148" />
+   <bsCentre x="0" y="-5.066395E-07" z="0" />
+   <bsRadius value="0.5259754" />
+   <hdTextureDist value="5" />
+   <name>v_med_pillow</name>
+   <textureDictionary>hash_95CCA88E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_pillow</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.107304" y="-0.110064" z="-0.127115" />
+   <bbMax x="0.107304" y="0.110064" z="2E-06" />
+   <bsCentre x="0" y="0" z="-0.0635565" />
+   <bsRadius value="0.1663368" />
+   <hdTextureDist value="5" />
+   <name>v_med_smokealarm</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_smokealarm</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>v_med_smokealarm</name>
+     <offsetPosition x="-0.000813961" y="-0.000122070313" z="-0.194634" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <effectHash value="2947259520" />
+    </Item>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>v_med_smokealarm</name>
+     <offsetPosition x="0.00420999527" y="-0.002380371" z="-0.159544" />
+     <offsetRotation x="0" y="0.7071068" z="-0.707106769" w="0" />
+     <effectHash value="2947259520" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_smokealarm</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_metal_frag</fxName>
+     <fxType value="4" />
+     <boneTag value="58074" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="5" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.399042" y="-0.094604" z="-0.007883" />
+   <bbMax x="0.399041" y="0.094605" z="0.500559" />
+   <bsCentre x="-5.066395E-07" y="4.991889E-07" z="0.246338" />
+   <bsRadius value="0.4825064" />
+   <hdTextureDist value="5" />
+   <name>v_med_soapdisp</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_soapdisp</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.07186" y="-0.112129" z="-0.163486" />
+   <bbMax x="0.07186" y="0" z="0.163486" />
+   <bsCentre x="0" y="-0.0560645" z="0" />
+   <bsRadius value="0.1871758" />
+   <hdTextureDist value="5" />
+   <name>v_med_soapdispencer</name>
+   <textureDictionary>hash_63A2173A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7C5315DD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_soapdispencer</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.390994" y="-0.393222" z="-1.5E-05" />
+   <bbMax x="0.390994" y="0.393221" z="2.590682" />
+   <bsCentre x="0" y="-5.066395E-07" z="1.2953335" />
+   <bsRadius value="1.409052" />
+   <hdTextureDist value="5" />
+   <name>v_med_storage</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_storage</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.161241" y="-0.11383" z="0" />
+   <bbMax x="0.161241" y="0.11383" z="0.220466" />
+   <bsCentre x="0" y="0" z="0.110233" />
+   <bsRadius value="0.2260691" />
+   <hdTextureDist value="5" />
+   <name>v_med_testtubes</name>
+   <textureDictionary>v_med_lab_tubes</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_testtubes</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_testtubes</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_plastic_cont</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_testtubes</name>
+     <offsetPosition x="0" y="0" z="0.093201" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bottles</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.161241" y="-0.11383" z="0" />
+   <bbMax x="0.161241" y="0.11383" z="0.207409" />
+   <bsCentre x="0" y="0" z="0.1037045" />
+   <bsRadius value="0.2229586" />
+   <hdTextureDist value="5" />
+   <name>v_med_testuberack</name>
+   <textureDictionary>v_med_lab_tubes</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_testuberack</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_testuberack</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_plastic_cont</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_med_testuberack</name>
+     <offsetPosition x="0" y="0" z="0.087952" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bottles</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.653995" y="-0.401846" z="-0.000134" />
+   <bbMax x="0.653998" y="0.401846" z="1.026256" />
+   <bsCentre x="1.49011612E-06" y="0" z="0.513061" />
+   <bsRadius value="0.9233421" />
+   <hdTextureDist value="5" />
+   <name>v_med_trolley</name>
+   <textureDictionary>v_med_labtrly_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_trolley</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>v_med_trolley</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_1BFC81EE</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.653995" y="-0.425852" z="-0.000134" />
+   <bbMax x="0.653998" y="0.401846" z="1.404325" />
+   <bsCentre x="1.49011612E-06" y="-0.0120030046" z="0.7020955" />
+   <bsRadius value="1.04504" />
+   <hdTextureDist value="5" />
+   <name>v_med_trolley2</name>
+   <textureDictionary>v_med_labtrly_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_trolley2</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>v_med_trolley2</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_2E14BF4F</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.078743" y="-0.63392" z="4.7E-05" />
+   <bbMax x="1.078745" y="0.633919" z="1.222943" />
+   <bsCentre x="9.536743E-07" y="-5.364418E-07" z="0.611495" />
+   <bsRadius value="1.392627" />
+   <hdTextureDist value="5" />
+   <name>v_med_vats</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_vats</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="683802624" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.112458" y="0" z="-2.181454" />
+   <bbMax x="1.112453" y="0.00283813477" z="0.5190811" />
+   <bsCentre x="-2.503395E-06" y="0.00141906738" z="-0.8311864" />
+   <bsRadius value="1.749509" />
+   <hdTextureDist value="5" />
+   <name>v_med_vcor_winfnarrow</name>
+   <textureDictionary>hash_30DBCA0E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_med_vcor_winfnarrow</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.34453" y="-0.0078" z="-0.306036" />
+   <bbMax x="0.344529" y="0.015978" z="0.306036" />
+   <bsCentre x="-4.76837158E-07" y="0.0040889997" z="0" />
+   <bsRadius value="0.4609772" />
+   <hdTextureDist value="5" />
+   <name>v_med_wallpicture1</name>
+   <textureDictionary>hash_F74638FD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>int_medical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_wallpicture1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.546984" y="-0.0078" z="-0.434698" />
+   <bbMax x="0.546983" y="0.024889" z="0.434698" />
+   <bsCentre x="-5.364418E-07" y="0.008544499" z="0" />
+   <bsRadius value="0.6988708" />
+   <hdTextureDist value="5" />
+   <name>v_med_wallpicture2</name>
+   <textureDictionary>hash_F74638FD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>int_medical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_wallpicture2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.3383" y="-0.525188" z="-0.359087" />
+   <bbMax x="0.37373" y="0.518152" z="0.359087" />
+   <bsCentre x="0.0177150071" y="-0.003518045" z="0" />
+   <bsRadius value="0.7265189" />
+   <hdTextureDist value="5" />
+   <name>v_med_whickchair2</name>
+   <textureDictionary>hash_0973BD86</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_whickchair2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.303469" y="-0.365684" z="-0.05867" />
+   <bbMax x="0.303115" y="0.350647" z="0.05867" />
+   <bsCentre x="-0.000176995993" y="-0.0075185" z="0" />
+   <bsRadius value="0.4729807" />
+   <hdTextureDist value="5" />
+   <name>v_med_whickchair2bit</name>
+   <textureDictionary>hash_0973BD86</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_whickchair2bit</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.358426" y="-0.395714" z="-0.482072" />
+   <bbMax x="0.358426" y="0.39571" z="0.482072" />
+   <bsCentre x="0" y="-1.9967556E-06" z="0" />
+   <bsRadius value="0.7193404" />
+   <hdTextureDist value="5" />
+   <name>v_med_whickerchair1</name>
+   <textureDictionary>hash_0973BD86</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_79EEFDC8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_whickerchair1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.060353" y="-0.935914" z="0.00017" />
+   <bbMax x="1.060353" y="0.935914" z="3.126082" />
+   <bsCentre x="0" y="0" z="1.563126" />
+   <bsRadius value="2.10787" />
+   <hdTextureDist value="5" />
+   <name>v_med_xray</name>
+   <textureDictionary>hash_0FB6A387</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_825EED8C</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_med_xray</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>int_medical</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

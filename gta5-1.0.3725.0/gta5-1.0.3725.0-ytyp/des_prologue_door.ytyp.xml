@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.312515" y="-6.755693" z="-1.43631" />
+   <bbMax x="2.437634" y="3.163659" z="1.4" />
+   <bsCentre x="0.0625593662" y="-1.79601717" z="-0.018155098" />
+   <bsRadius value="5.678955" />
+   <hdTextureDist value="5" />
+   <name>des_plog_decal_root</name>
+   <textureDictionary>des_prologue_door</textureDictionary>
+   <clipDictionary>des_prologue_door</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_plog_decal_root</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537133092" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.396898" y="-8.204043" z="-2.543127" />
+   <bbMax x="2.485054" y="12.500001" z="2.352016" />
+   <bsCentre x="-2.45592165" y="2.14797878" z="-0.0955555439" />
+   <bsRadius value="11.72895" />
+   <hdTextureDist value="5" />
+   <name>des_plog_door_end</name>
+   <textureDictionary>des_prologue_door</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_prologue_door</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_plog_door_end</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_plog_door_end</name>
+     <offsetPosition x="-2.357582" y="3.98245955" z="1.868629" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_pro_bdoor_water_drip</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_plog_door_end</name>
+     <offsetPosition x="-2.02364349" y="5.094026" z="1.80780792" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_pro_bdoor_water_drip</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.458346" y="-6.964442" z="-1.15" />
+   <bbMax x="2.49584" y="0.750245" z="1.5" />
+   <bsCentre x="0.0187470913" y="-3.10709834" z="0.175000072" />
+   <bsRadius value="4.771867" />
+   <hdTextureDist value="5" />
+   <name>des_plog_door_root</name>
+   <textureDictionary>des_prologue_door</textureDictionary>
+   <clipDictionary>des_prologue_door</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_plog_door_root</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_plog_door_root</name>
+     <offsetPosition x="-2.47001839" y="4.886501" z="2.309672" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_pro_door_ceiling_debris</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_plog_door_root</name>
+     <offsetPosition x="-1.37138557" y="7.76628065" z="2.309672" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_pro_door_ceiling_debris</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_plog_door_root</name>
+     <offsetPosition x="0.141187668" y="10.1678925" z="2.309672" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_pro_door_ceiling_debris</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_plog_door_root</name>
+     <offsetPosition x="0" y="0" z="-0.04965198" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_pro_door_fireball_light</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_plog_door_root</name>
+     <offsetPosition x="-2.53976631" y="2.63760328" z="1.66452289" />
+     <offsetRotation x="1" y="0" z="0" w="0" />
+     <fxName>ray_pro_door_sparks</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_plog_door_root</name>
+     <offsetPosition x="2.24824429" y="3.37872267" z="1.379641" />
+     <offsetRotation x="0" y="0.7071068" z="0" w="-0.707106769" />
+     <fxName>ray_pro_door_sparks</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_plog_door_root</name>
+     <offsetPosition x="-1.88019371" y="0.220638752" z="1.80883694" />
+     <offsetRotation x="-0.3362581" y="0.6650422" z="0.44089815" w="0.5002582" />
+     <fxName>ray_pro_door_steam</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_plog_door_root</name>
+     <offsetPosition x="-2.37217045" y="4.02686262" z="1.89710307" />
+     <offsetRotation x="-0.3481671" y="0.8647302" z="0.122210033" w="0.3407141" />
+     <fxName>ray_pro_door_steam</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_plog_door_root</name>
+     <offsetPosition x="-2.20595551" y="5.217131" z="1.794189" />
+     <offsetRotation x="0.835404" y="0.325321" z="-0.407363" w="0.174132" />
+     <fxName>ray_pro_door_steam</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537133088" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.5" y="-0.145844" z="-1.15" />
+   <bbMax x="1.300001" y="10" z="2.350281" />
+   <bsCentre x="-1.59999943" y="4.92707825" z="0.600140452" />
+   <bsRadius value="6.099798" />
+   <hdTextureDist value="5" />
+   <name>des_plog_door_start</name>
+   <textureDictionary>des_prologue_door</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_prologue_door</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_plog_door_start</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537002496" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.970507" y="-0.05" z="-1.431592" />
+   <bbMax x="2.313196" y="11.3471165" z="1.5" />
+   <bsCentre x="-0.328655481" y="5.648558" z="0.0342040062" />
+   <bsRadius value="6.449923" />
+   <hdTextureDist value="5" />
+   <name>des_plog_light_root</name>
+   <textureDictionary>des_prologue_door</textureDictionary>
+   <clipDictionary>des_prologue_door</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_plog_light_root</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_plog_light_root</name>
+     <offsetPosition x="0.06936836" y="-0.0824451447" z="-0.0115110874" />
+     <offsetRotation x="0" y="1" z="0" w="0" />
+     <fxName>ray_pro_door_light_glass</fxName>
+     <fxType value="6" />
+     <boneTag value="35146" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537002496" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.639089" y="1.398057" z="0" />
+   <bbMax x="1.271157" y="6.317608" z="2.350281" />
+   <bsCentre x="-3.18396616" y="3.85783243" z="1.1751405" />
+   <bsRadius value="5.222985" />
+   <hdTextureDist value="5" />
+   <name>des_plog_vent_root</name>
+   <textureDictionary>des_prologue_door</textureDictionary>
+   <clipDictionary>des_prologue_door</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_plog_vent_root</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_plog_vent_root</name>
+     <offsetPosition x="-9.854172E-05" y="-0.000347844674" z="-0.03274378" />
+     <offsetRotation x="0.999982357" y="-0.00221700082" z="0.00150400086" w="-0.00530600175" />
+     <fxName>ray_pro_door_sparks</fxName>
+     <fxType value="6" />
+     <boneTag value="35174" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>des_prologue_door</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_prologue_door</Name>
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.639089" y="-8.204043" z="-2.543127" />
+   <bbMax x="2.49584" y="12.500001" z="2.352016" />
+   <bsCentre x="-2.57162428" y="2.14797878" z="-0.0955555439" />
+   <bsRadius value="11.78279" />
+   <StartModel>DES_Plog_door_START</StartModel>
+   <EndModel>DES_Plog_door_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName />
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_prologue_door</AnimDict>
+     <AnimName>DES_Plog_door_ROOT</AnimName>
+     <AnimatedModel>DES_Plog_door_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-2.470018" y="4.886501" z="2.309672" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0.1" />
+       <endPhase value="0.1" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_pro_door_ceiling_debris</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-1.371386" y="7.766281" z="2.309672" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0.1" />
+       <endPhase value="0.1" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_pro_door_ceiling_debris</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.1411877" y="10.16789" z="2.309672" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0.15" />
+       <endPhase value="0.15" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_pro_door_ceiling_debris</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-1.880194" y="0.2206388" z="1.808837" />
+       <fxOffsetRot x="-0.3362581" y="0.6650422" z="0.4408982" w="0.5002582" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_pro_door_steam</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-2.37217" y="4.026863" z="1.897103" />
+       <fxOffsetRot x="-0.3481671" y="0.8647302" z="0.12221" w="0.3407141" />
+       <boneTag value="0" />
+       <startPhase value="0.07" />
+       <endPhase value="0.07" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_pro_door_steam</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-2.539766" y="2.637603" z="1.664523" />
+       <fxOffsetRot x="1" y="0" z="0" w="0" />
+       <boneTag value="0" />
+       <startPhase value="0.04" />
+       <endPhase value="0.04" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_pro_door_sparks</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="2.248244" y="3.378723" z="1.379641" />
+       <fxOffsetRot x="0" y="0.7071068" z="0" w="-0.7071068" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_pro_door_sparks</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-2.205956" y="5.217131" z="1.794189" />
+       <fxOffsetRot x="0.835404" y="0.325321" z="-0.407363" w="0.174132" />
+       <boneTag value="0" />
+       <startPhase value="0.05" />
+       <endPhase value="0.05" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_pro_door_steam</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="0" z="-0.04965198" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_pro_door_fireball_light</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_prologue_door</AnimDict>
+     <AnimName>DES_Plog_Decal_ROOT</AnimName>
+     <AnimatedModel>DES_Plog_Decal_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_prologue_door</AnimDict>
+     <AnimName>DES_Plog_vent_root</AnimName>
+     <AnimatedModel>DES_Plog_vent_root</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="9.797939E-05" y="0.0003473961" z="-0.03274385" />
+       <fxOffsetRot x="0.9999824" y="-0.002217001" z="0.001504001" w="-0.005306002" />
+       <boneTag value="35174" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_pro_door_sparks</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_prologue_door</AnimDict>
+     <AnimName>DES_Plog_Light_root</AnimName>
+     <AnimatedModel>DES_Plog_Light_root</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.06936836" y="-0.08244514" z="-0.01151109" />
+       <fxOffsetRot x="0" y="1" z="0" w="0" />
+       <boneTag value="35146" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_pro_door_light_glass</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

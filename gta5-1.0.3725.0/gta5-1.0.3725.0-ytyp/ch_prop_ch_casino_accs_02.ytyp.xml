@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.067582" y="-0.231449" z="-0.038338" />
+   <bbMax x="0.070167" y="-0.101729" z="0.217368" />
+   <bsCentre x="0.00129249692" y="-0.166588992" z="0.089515" />
+   <bsRadius value="0.15905" />
+   <hdTextureDist value="5" />
+   <name>ch_p_ch_jimmy_necklace_2_s</name>
+   <textureDictionary>hash_9F746531</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_p_ch_jimmy_necklace_2_s</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.399998" y="-6.999999" z="-6.000003" />
+   <bbMax x="5.899997" y="6.299998" z="6.399993" />
+   <bsCentre x="-0.250000477" y="-0.350000381" z="0.199995041" />
+   <bsRadius value="10.97656" />
+   <hdTextureDist value="5" />
+   <name>ch_p_ch_rope_tie_01a</name>
+   <textureDictionary>hash_96CEFA4B</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_p_ch_rope_tie_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.222645" y="-0.077016" z="-0.353015" />
+   <bbMax x="0.222186" y="0.076065" z="0.043461" />
+   <bsCentre x="-0.000229492784" y="-0.0004755035" z="-0.154777" />
+   <bsRadius value="0.3076124" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_ch_case_01a</name>
+   <textureDictionary>ch_prop_ch_case_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_case_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.423371" y="-0.629287" z="0" />
+   <bbMax x="0.423371" y="0.629287" z="0.932375" />
+   <bsCentre x="0" y="0" z="0.4661875" />
+   <bsRadius value="0.8902673" />
+   <hdTextureDist value="15" />
+   <name>ch_prop_ch_generator_01a</name>
+   <textureDictionary>hash_63CCD111</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>ch_prop_ch_generator_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_D6A06CE1</name>
+     <offsetPosition x="0" y="-0.069583" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_grenade</explosionName>
+     <boneTag value="36560" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="6" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_D6A06CE1</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>sht_petrol</fxName>
+     <fxType value="2" />
+     <boneTag value="36560" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_D6A06CE1</name>
+     <offsetPosition x="-7.62939453E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>sht_petrol</fxName>
+     <fxType value="2" />
+     <boneTag value="36560" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="2" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.0144" y="0" z="-0.0144" />
+   <bbMax x="0.0144" y="0" z="0.0144" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.02036468" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_ch_hole_01a</name>
+   <textureDictionary>ch_prop_ch_hole_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_hole_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.040415" y="-0.003932" z="-0.069983" />
+   <bbMax x="0.039179" y="0.006121" z="0.073179" />
+   <bsCentre x="-0.0006179996" y="0.0010944996" z="0.00159800053" />
+   <bsRadius value="0.08205429" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_ch_phone_ing_01a</name>
+   <textureDictionary>ch_prop_ch_phone_ing_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_phone_ing_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.040943" y="-0.00468" z="-0.069039" />
+   <bbMax x="0.037509" y="0.005764" z="0.075744" />
+   <bsCentre x="-0.00171699747" y="0.0005420004" z="0.0033525005" />
+   <bsRadius value="0.08250138" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_ch_phone_ing_02a</name>
+   <textureDictionary>ch_prop_ch_phone_ing_02a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_phone_ing_02a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.524787" y="-0.34412" z="-0.476556" />
+   <bbMax x="0.539423" y="0.267986" z="0.661389" />
+   <bsCentre x="0.00731796026" y="-0.038067013" z="0.0924164653" />
+   <bsRadius value="0.836979" />
+   <hdTextureDist value="15" />
+   <name>ch_prop_ch_trolly_01a</name>
+   <textureDictionary>ch_prop_ch_trolly_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_trolly_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.2310715" y="-8.90901" z="-0.80975" />
+   <bbMax x="-0.08839" y="1.448921" z="0.909266" />
+   <bsCentre x="-9.159731" y="-3.73004436" z="0.0497580171" />
+   <bsRadius value="10.48092" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_ch_tv_rt_01a</name>
+   <textureDictionary>ch_prop_ch_tv_rt_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_tv_rt_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.213519" y="-0.207885" z="-0.006369" />
+   <bbMax x="0.204361" y="0.19081" z="0.243244" />
+   <bsCentre x="-0.00457900763" y="-0.008537501" z="0.1184375" />
+   <bsRadius value="0.3145982" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_ch_uni_stacks_01a</name>
+   <textureDictionary>ch_prop_ch_uni_stacks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_uni_stacks_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.194262" y="-0.213613" z="-0.011088" />
+   <bbMax x="0.218083" y="0.203717" z="0.170398" />
+   <bsCentre x="0.0119104981" y="-0.004948005" z="0.079655" />
+   <bsRadius value="0.3070545" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_ch_uni_stacks_02a</name>
+   <textureDictionary>ch_prop_ch_uni_stacks</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_uni_stacks_02a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.375606" y="-0.051587" z="-0.47991" />
+   <bbMax x="0.375181" y="-0.001587" z="0.48026" />
+   <bsCentre x="-0.000212490559" y="-0.026587" z="0.000175029039" />
+   <bsRadius value="0.6099401" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_ch_wallart_01a</name>
+   <textureDictionary>ch_prop_ch_wallart_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_wallart_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.375606" y="-0.051587" z="-0.47991" />
+   <bbMax x="0.375181" y="-0.001587" z="0.48026" />
+   <bsCentre x="-0.000212490559" y="-0.026587" z="0.000175029039" />
+   <bsRadius value="0.6099401" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_ch_wallart_02a</name>
+   <textureDictionary>ch_prop_ch_wallart_02a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_wallart_02a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.375606" y="-0.051587" z="-0.47991" />
+   <bbMax x="0.375181" y="-0.001587" z="0.48026" />
+   <bsCentre x="-0.000212490559" y="-0.026587" z="0.000175029039" />
+   <bsRadius value="0.6099401" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_ch_wallart_03a</name>
+   <textureDictionary>ch_prop_ch_wallart_03a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_wallart_03a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.375606" y="-0.051587" z="-0.47991" />
+   <bbMax x="0.375181" y="-0.001587" z="0.48026" />
+   <bsCentre x="-0.000212490559" y="-0.026587" z="0.000175029039" />
+   <bsRadius value="0.6099401" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_ch_wallart_04a</name>
+   <textureDictionary>ch_prop_ch_wallart_04a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_wallart_04a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.375606" y="-0.051587" z="-0.47991" />
+   <bbMax x="0.375181" y="-0.001587" z="0.48026" />
+   <bsCentre x="-0.000212490559" y="-0.026587" z="0.000175029039" />
+   <bsRadius value="0.6099401" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_ch_wallart_05a</name>
+   <textureDictionary>ch_prop_ch_wallart_05a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_wallart_05a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.375606" y="-0.051587" z="-0.47991" />
+   <bbMax x="0.375181" y="-0.001587" z="0.48026" />
+   <bsCentre x="-0.000212490559" y="-0.026587" z="0.000175029039" />
+   <bsRadius value="0.6099401" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_ch_wallart_06a</name>
+   <textureDictionary>ch_prop_ch_wallart_06a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_wallart_06a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.375606" y="-0.051587" z="-0.47991" />
+   <bbMax x="0.375181" y="-0.001587" z="0.48026" />
+   <bsCentre x="-0.000212490559" y="-0.026587" z="0.000175029039" />
+   <bsRadius value="0.6099401" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_ch_wallart_07a</name>
+   <textureDictionary>ch_prop_ch_wallart_07a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_wallart_07a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.375606" y="-0.051587" z="-0.47991" />
+   <bbMax x="0.375181" y="-0.001587" z="0.48026" />
+   <bsCentre x="-0.000212490559" y="-0.026587" z="0.000175029039" />
+   <bsRadius value="0.6099401" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_ch_wallart_08a</name>
+   <textureDictionary>ch_prop_ch_wallart_08a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_wallart_08a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.375606" y="-0.051587" z="-0.47991" />
+   <bbMax x="0.375181" y="-0.001587" z="0.48026" />
+   <bsCentre x="-0.000212490559" y="-0.026587" z="0.000175029039" />
+   <bsRadius value="0.6099401" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_ch_wallart_09a</name>
+   <textureDictionary>ch_prop_ch_wallart_09a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ch_casino_accs_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch_prop_ch_wallart_09a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.610303" y="-0.118107" z="0" />
+   <bbMax x="0.610303" y="0.120898" z="0.938927" />
+   <bsCentre x="0" y="0.0013955012" z="0.4694635" />
+   <bsRadius value="0.7791961" />
+   <hdTextureDist value="5" />
+   <name>ch_prop_pit_sign_01a</name>
+   <textureDictionary>ch_prop_pit_sign_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>ch_prop_pit_sign_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_56B5E5E6</name>
+     <offsetPosition x="0" y="0" z="0.777955" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_plastic_cont</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFFFDB49" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>ch_prop_ch_casino_accs_02</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

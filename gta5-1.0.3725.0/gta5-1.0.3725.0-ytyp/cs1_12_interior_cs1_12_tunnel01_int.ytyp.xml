@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-83.5336151" y="-53.2780457" z="-5.1108" />
+   <bbMax x="63.58142" y="68.15993" z="8.389481" />
+   <bsCentre x="-9.976097" y="7.440941" z="1.6393404" />
+   <bsRadius value="95.61939" />
+   <hdTextureDist value="149.5" />
+   <name>cs1_12_tunnel01shell_int</name>
+   <textureDictionary>cs1_12_tunnel</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs1_12_tunnel01shell_int</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-80.2564" y="-54.90306" z="-6.086478" />
+   <bbMax x="66.08353" y="64.79649" z="7.562943" />
+   <bsCentre x="-7.08643341" y="4.94671631" z="0.7382326" />
+   <bsRadius value="94.77561" />
+   <hdTextureDist value="60" />
+   <name>cs1_12_tunnel01stuff_int</name>
+   <textureDictionary>cs1_12_tunnel</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs1_12_tunnel01stuff_int</assetName>
+   <extensions />
+  </Item>
+  <Item type="CMloArchetypeDef">
+   <lodDist value="150" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="0" y="0" z="0" />
+   <bbMax x="0" y="0" z="0" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0" />
+   <hdTextureDist value="5" />
+   <name>cs1_12_tunnel01_int</name>
+   <textureDictionary />
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>cs1_12_tunnel01_int</physicsDictionary>
+   <assetType>ASSET_TYPE_ASSETLESS</assetType>
+   <assetName>cs1_12_tunnel01_int</assetName>
+   <extensions />
+   <mloFlags value="1024" />
+   <entities>
+    <Item type="CEntityDef">
+     <archetypeName>cs1_12_tunnel01shell_int</archetypeName>
+     <flags value="1572864" />
+     <guid value="3460495653" />
+     <position x="0" y="0" z="0" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="150" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>cs1_12_tunnel01stuff_int</archetypeName>
+     <flags value="1572864" />
+     <guid value="3828506298" />
+     <position x="-2.9362793" y="2.790039" z="1.08865356" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="150" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+   </entities>
+   <rooms itemType="CMloRoomDef">
+    <Item>
+     <name>limbo</name>
+     <bbMin x="-83.5336151" y="-53.2780457" z="-5.1108" />
+     <bbMax x="63.58142" y="68.15993" z="8.651596" />
+     <blend value="1" />
+     <timecycleName />
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="2" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects>0 1</attachedObjects>
+    </Item>
+    <Item>
+     <name>GtaMloRoom003</name>
+     <bbMin x="3.40282347E+38" y="3.40282347E+38" z="3.40282347E+38" />
+     <bbMax x="-3.40282347E+38" y="-3.40282347E+38" z="-3.40282347E+38" />
+     <blend value="1" />
+     <timecycleName>hash_CBCCF9E3</timecycleName>
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="2" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects />
+    </Item>
+   </rooms>
+   <portals itemType="CMloPortalDef">
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="74" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>65.00151, -42.40473, -7.220697, NaN</Item>
+      <Item>65.00151, -42.40473, 3.28057241, NaN</Item>
+      <Item>56.2884064, -53.47027, 3.28057241, NaN</Item>
+      <Item>56.2884064, -53.47027, -7.220697, NaN</Item>
+     </corners>
+     <attachedObjects />
+    </Item>
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="64" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>-84.66147, 58.6111679, -1.67308915, NaN</Item>
+      <Item>-84.66147, 58.6111679, 8.828179, NaN</Item>
+      <Item>-76.4595, 70.06071, 8.828179, NaN</Item>
+      <Item>-76.4595, 70.06071, -1.67308915, NaN</Item>
+     </corners>
+     <attachedObjects />
+    </Item>
+   </portals>
+   <entitySets itemType="CMloEntitySet" />
+   <timeCycleModifiers itemType="CMloTimeCycleModifier" />
+  </Item>
+ </archetypes>
+ <name>cs1_12_interior_cs1_12_tunnel01_int</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

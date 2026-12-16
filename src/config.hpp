@@ -4,15 +4,17 @@
 
 struct Settings {
     bool enabled = true;
-    float distance = 8.0f;
+    float distance = 40.0f;
+    // 0 means -/= and distance= have no ceiling.
+    float maxDistance = 0.0f;
     int maxLabels = 20;
+    // 0 means [/] and max_labels= have no ceiling.
+    int maxLabelsLimit = 0;
     // Building, shop, and factory names. Separate from the prop distance.
     float placeDistance = 60.0f;
     int maxPlaces = 6;
-    // Public services and shops on the pause map: hospital, police, fire,
-    // 24/7, Ammu-Nation, barber, tattoo, clothes, gas, and Los Santos Customs.
-    // The corner radar shows them only nearby.
-    bool mapBlips = true;
+    // Public services and shops on the pause map. Off until F3 turns them on.
+    bool mapBlips = false;
     // 0 props, 1 props and vehicles, 2 everything, 3 vehicles only
     int filter = 0;
     bool showModelId = false;
@@ -20,6 +22,10 @@ struct Settings {
     bool showUnknown = true;
     // Hide anything a wall, terrain, or closed door stands between it and the camera.
     bool lineOfSight = true;
+    // Insert toggles the help panel without moving the status line.
+    bool showHelp = false;
+    // How long the word card stays open. 0 stays until F5.
+    int wordSeconds = 30;
 };
 
 namespace config {

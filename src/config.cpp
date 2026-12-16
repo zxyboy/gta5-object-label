@@ -36,21 +36,30 @@ bool ParseBool(const std::string& value, bool fallback) {
 }
 
 void Clamp(Settings& settings) {
+    if (settings.maxDistance < 0.0f) settings.maxDistance = 0.0f;
+    if (settings.maxLabelsLimit < 0) settings.maxLabelsLimit = 0;
     if (settings.distance < 1.0f) settings.distance = 1.0f;
-    if (settings.distance > 40.0f) settings.distance = 40.0f;
     if (settings.maxLabels < 1) settings.maxLabels = 1;
-    if (settings.maxLabels > 30) settings.maxLabels = 30;
+    if (settings.maxDistance >= 1.0f && settings.distance > settings.maxDistance) {
+        settings.distance = settings.maxDistance;
+    }
+    if (settings.maxLabelsLimit >= 1 && settings.maxLabels > settings.maxLabelsLimit) {
+        settings.maxLabels = settings.maxLabelsLimit;
+    }
     if (settings.placeDistance < 10.0f) settings.placeDistance = 10.0f;
     if (settings.placeDistance > 150.0f) settings.placeDistance = 150.0f;
     if (settings.maxPlaces < 1) settings.maxPlaces = 1;
     if (settings.maxPlaces > 12) settings.maxPlaces = 12;
     if (settings.filter < 0 || settings.filter > 3) settings.filter = 0;
+    if (settings.wordSeconds < 0) settings.wordSeconds = 0;
 }
 
 void Apply(Settings& settings, const std::string& key, const std::string& value) {
     if (key == "enabled") settings.enabled = ParseBool(value, settings.enabled);
     else if (key == "distance") settings.distance = std::strtof(value.c_str(), nullptr);
+    else if (key == "max_distance") settings.maxDistance = std::strtof(value.c_str(), nullptr);
     else if (key == "max_labels") settings.maxLabels = std::atoi(value.c_str());
+    else if (key == "max_labels_limit") settings.maxLabelsLimit = std::atoi(value.c_str());
     else if (key == "place_distance") settings.placeDistance = std::strtof(value.c_str(), nullptr);
     else if (key == "max_places") settings.maxPlaces = std::atoi(value.c_str());
     else if (key == "filter") settings.filter = std::atoi(value.c_str());
@@ -59,6 +68,8 @@ void Apply(Settings& settings, const std::string& key, const std::string& value)
     else if (key == "show_unknown") settings.showUnknown = ParseBool(value, settings.showUnknown);
     else if (key == "line_of_sight") settings.lineOfSight = ParseBool(value, settings.lineOfSight);
     else if (key == "map_blips") settings.mapBlips = ParseBool(value, settings.mapBlips);
+    else if (key == "show_help") settings.showHelp = ParseBool(value, settings.showHelp);
+    else if (key == "word_seconds") settings.wordSeconds = std::atoi(value.c_str());
 }
 
 }  // namespace
@@ -99,25 +110,70 @@ void Save() {
     std::ofstream out(path, std::ios::out | std::ios::trunc);
     if (!out) return;
     out << "# ObjectLabel\n";
-    out << "# F7 toggle   F8 filter   F9 model id   F10 unknown   F3 line of sight   F4 map icons   F11 reload\n";
-    out << "# -/= distance   [/] count   E word   F5 close   F6 save\n";
-    out << "# filter: 0 props, 1 props+vehicles, 2 everything, 3 vehicles\n";
-    out << "# line_of_sight: 1 only what the camera can see, 0 also through walls\n";
-    out << "# ObjectLabel.hash.txt: 0xHASH = English name, used before Unknown object\n";
-    out << "# ObjectLabel.places.txt: x, y, z = English name, for buildings the catalog misses\n";
-    out << "# place_distance: how far shop, factory, and building names show\n";
-    out << "# map_blips: 1 shows custom map icons. F4 toggles this and saves it.\n";
+    out << "# 一行一个设置。# 后面是注释，程序不读取。改完后在游戏里按 F11 重新读取。\n";
+    out << "# F1 留给游戏录像，F4 留给 Native Trainer。\n";
+    out << "#\n";
+    out << "# F7  显示或隐藏名字\n";
+    out << "# F8  物体 / 物体+载具 / 全部 / 仅载具\n";
+    out << "# F9  显示或隐藏模型名\n";
+    out << "# F10 显示或隐藏不认识的物体\n";
+    out << "# F2  只显示看得见的，或穿墙显示\n";
+    out << "# F3  暂停地图上的自定义图标。左下角小地图不显示\n";
+    out << "# F11 重新读取名字、词典和这份配置\n";
+    out << "# Insert  在状态栏左侧展开或收起按键帮助。状态栏固定在单词卡上方\n";
+    out << "# F12  把当前驾驶的车、飞机或船存成这个主角的默认载具\n";
+    out << "# Page Up 叫车    Page Down 叫飞机    Home 叫船\n";
+    out << "# - 和 = 改距离，小键盘加减也可以    [ 和 ] 改同时显示的数量\n";
+    out << "# E 查黄字对准的单词    F5 关掉单词卡    F6 收藏这个词\n";
+    out << "#\n";
+    out << "# ObjectLabel.hash.txt：一行一个，0x哈希 = 英文名，用在 Unknown object 之前\n";
+    out << "# ObjectLabel.places.txt：一行一个，x, y, z = 英文名，补目录里没有的建筑\n";
+    out << "# ObjectLabel.models.txt：一行一个，模型名 = 英文名，盖过内置名字\n";
+    out << "\n";
+    out << "# 1 显示名字，0 关闭。F7 也会改这一项。\n";
     out << "enabled=" << (g_settings.enabled ? 1 : 0) << "\n";
+    out << "\n";
+    out << "# 当前感应距离，单位是米。量的是人物到物体表面的空隙。\n";
     out << "distance=" << g_settings.distance << "\n";
+    out << "\n";
+    out << "# 距离上限。0 表示不封顶。键盘加减和上面的 distance 都不能超过这个数。\n";
+    out << "max_distance=" << g_settings.maxDistance << "\n";
+    out << "\n";
+    out << "# 同时显示多少个名字。物体、载具、武器共用这一个数量。\n";
     out << "max_labels=" << g_settings.maxLabels << "\n";
+    out << "\n";
+    out << "# 数量上限。0 表示不封顶。键盘加减和上面的 max_labels 都不能超过这个数。\n";
+    out << "max_labels_limit=" << g_settings.maxLabelsLimit << "\n";
+    out << "\n";
+    out << "# 商店、工厂、建筑名的显示距离，单位是米。和上面的物体距离分开，范围 10 到 150。\n";
     out << "place_distance=" << g_settings.placeDistance << "\n";
+    out << "\n";
+    out << "# 同时显示多少个地点名。范围 1 到 12。\n";
     out << "max_places=" << g_settings.maxPlaces << "\n";
+    out << "\n";
+    out << "# 0 只标物体，1 物体和载具，2 全部，3 只标载具。F8 按这个顺序切换。\n";
     out << "filter=" << g_settings.filter << "\n";
+    out << "\n";
+    out << "# 1 在英文名下面再显示模型名，例如 prop_bench_01a。默认关闭。F9 切换。\n";
     out << "show_model_id=" << (g_settings.showModelId ? 1 : 0) << "\n";
+    out << "\n";
+    out << "# 1 在英文名下面显示距离。\n";
     out << "show_distance=" << (g_settings.showDistance ? 1 : 0) << "\n";
+    out << "\n";
+    out << "# 1 连还不认识的物体也显示。0 只显示已经有英文名的。F10 切换。\n";
     out << "show_unknown=" << (g_settings.showUnknown ? 1 : 0) << "\n";
+    out << "\n";
+    out << "# 1 只显示镜头看得到的。0 墙后面的也显示。玻璃不算挡住。F2 切换。\n";
     out << "line_of_sight=" << (g_settings.lineOfSight ? 1 : 0) << "\n";
+    out << "\n";
+    out << "# 1 在暂停地图（Esc）上显示医院、警局等自定义图标。默认关闭，小地图不显示。F3 切换。\n";
     out << "map_blips=" << (g_settings.mapBlips ? 1 : 0) << "\n";
+    out << "\n";
+    out << "# 1 显示按键帮助。0 只显示当前状态。默认关闭。Insert 切换。\n";
+    out << "show_help=" << (g_settings.showHelp ? 1 : 0) << "\n";
+    out << "\n";
+    out << "# 单词详情停留的秒数。默认 30。0 表示一直显示，直到按 F5 关掉。\n";
+    out << "word_seconds=" << g_settings.wordSeconds << "\n";
 }
 
 }  // namespace config

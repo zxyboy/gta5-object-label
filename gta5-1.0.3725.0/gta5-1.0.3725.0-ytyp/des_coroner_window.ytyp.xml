@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.188864" y="-1.734669" z="-1.438154" />
+   <bbMax x="2.589378" y="2.275218" z="-0.403129" />
+   <bsCentre x="1.20025706" y="0.2702744" z="-0.9206415" />
+   <bsRadius value="2.493446" />
+   <hdTextureDist value="5" />
+   <name>des_cnr_window_end</name>
+   <textureDictionary>des_coroner</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.08247113" y="-0.733192" z="-0.578797" />
+   <bbMax x="0.069218874" y="0.719599" z="0.4804352" />
+   <bsCentre x="-0.006626129" y="-0.006796539" z="-0.0491808653" />
+   <bsRadius value="0.9021619" />
+   <hdTextureDist value="5" />
+   <name>des_cnr_window_root1</name>
+   <textureDictionary>des_coroner</textureDictionary>
+   <clipDictionary>des_coroner_window</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.08065313" y="-0.739231" z="-0.578797" />
+   <bbMax x="0.06740087" y="0.704388" z="0.480215847" />
+   <bsCentre x="-0.006626129" y="-0.017421484" z="-0.0492905378" />
+   <bsRadius value="0.8982573" />
+   <hdTextureDist value="5" />
+   <name>des_cnr_window_root2</name>
+   <textureDictionary>des_coroner</textureDictionary>
+   <clipDictionary>des_coroner_window</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.08476313" y="-0.72201395" z="-0.578797" />
+   <bbMax x="0.0715108737" y="0.741052032" z="0.484134018" />
+   <bsCentre x="-0.006626129" y="0.009519041" z="-0.0473314524" />
+   <bsRadius value="0.90758" />
+   <hdTextureDist value="5" />
+   <name>des_cnr_window_root3</name>
+   <textureDictionary>des_coroner</textureDictionary>
+   <clipDictionary>des_coroner_window</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.07988113" y="-0.727587" z="-0.578797" />
+   <bbMax x="0.06662887" y="0.723246" z="0.4835251" />
+   <bsCentre x="-0.006626129" y="-0.00217050314" z="-0.0476359129" />
+   <bsRadius value="0.9020684" />
+   <hdTextureDist value="5" />
+   <name>des_cnr_window_root4</name>
+   <textureDictionary>des_coroner</textureDictionary>
+   <clipDictionary>des_coroner_window</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.2E-05" y="-0.699971" z="-0.478093" />
+   <bbMax x="7.2E-05" y="0.699971" z="0.478093" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.8476629" />
+   <hdTextureDist value="5" />
+   <name>des_cnr_window_start</name>
+   <textureDictionary>des_coroner</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_coroner_window</physicsDictionary>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_coroner_window</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_coroner_window</Name>
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.188864" y="-1.734669" z="-1.438154" />
+   <bbMax x="2.589378" y="2.275218" z="0.484134018" />
+   <bsCentre x="1.20025706" y="0.2702744" z="-0.47701" />
+   <bsRadius value="2.621689" />
+   <StartModel>des_cnr_window_START</StartModel>
+   <EndModel>des_cnr_window_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName />
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_coroner_window</AnimDict>
+     <AnimName>des_cnr_window_ROOT1</AnimName>
+     <AnimatedModel>des_cnr_window_ROOT1</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_coroner_window</AnimDict>
+     <AnimName>des_cnr_window_ROOT2</AnimName>
+     <AnimatedModel>des_cnr_window_ROOT2</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_coroner_window</AnimDict>
+     <AnimName>des_cnr_window_ROOT3</AnimName>
+     <AnimatedModel>des_cnr_window_ROOT3</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_coroner_window</AnimDict>
+     <AnimName>des_cnr_window_ROOT4</AnimName>
+     <AnimatedModel>des_cnr_window_ROOT4</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

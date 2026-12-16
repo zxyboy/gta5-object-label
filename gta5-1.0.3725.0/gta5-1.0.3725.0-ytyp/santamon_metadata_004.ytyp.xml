@@ -1,0 +1,2817 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="350" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.2120972" y="-18.6644363" z="-23.88881" />
+   <bbMax x="16.2121658" y="18.6644211" z="23.8888168" />
+   <bsCentre x="3.43322754E-05" y="-7.62939453E-06" z="3.81469727E-06" />
+   <bsRadius value="34.37833" />
+   <hdTextureDist value="128" />
+   <name>sm_01_emissive_lod</name>
+   <textureDictionary>sm_01_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_01_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_01_emissive_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="8000" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-42.51536" y="-36.9111137" z="-17.9462852" />
+   <bbMax x="42.4252472" y="36.92759" z="17.8136253" />
+   <bsCentre x="-0.04505539" y="0.008235931" z="-0.0663299561" />
+   <bsRadius value="59.04624" />
+   <hdTextureDist value="4000" />
+   <name>sm_01_emissive_slod</name>
+   <textureDictionary>sm_lod_emissive_01_06_26_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_01_06_26_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_01_emissive_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="350" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.7235756" y="-16.2135658" z="-23.8450966" />
+   <bbMax x="18.7235184" y="16.2135811" z="23.8451042" />
+   <bsCentre x="-2.861023E-05" y="7.62939453E-06" z="3.81469727E-06" />
+   <bsRadius value="34.38081" />
+   <hdTextureDist value="128" />
+   <name>sm_01_emissive_sm_01b_lod</name>
+   <textureDictionary>sm_01_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_01_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_01_emissive_sm_01b_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="350" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-47.0460968" y="-61.5953751" z="-11.371666" />
+   <bbMax x="46.9439354" y="61.7178345" z="11.2805786" />
+   <bsCentre x="-0.0510787964" y="0.0612297058" z="-0.04554367" />
+   <bsRadius value="78.34762" />
+   <hdTextureDist value="175" />
+   <name>sm_01_ground_lod</name>
+   <textureDictionary>sm_01_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_01_sm1_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_01_ground_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="350" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-58.93368" y="-73.98062" z="-8.840412" />
+   <bbMax x="58.8752747" y="73.996994" z="5.856403" />
+   <bsCentre x="-0.0292015076" y="0.00818634" z="-1.49200439" />
+   <bsRadius value="94.85822" />
+   <hdTextureDist value="175" />
+   <name>sm_01_ground2_lod</name>
+   <textureDictionary>sm_01_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_01_sm1_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_01_ground2_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="625" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-66.41072" y="-95.82304" z="-28.875349" />
+   <bbMax x="65.16548" y="95.92943" z="31.0047932" />
+   <bsCentre x="-0.6226196" y="0.0531997681" z="1.06472206" />
+   <bsRadius value="120.0697" />
+   <hdTextureDist value="312.5" />
+   <name>sm_01_sm1_slod1</name>
+   <textureDictionary>sm_lod_slod2_01_06_26_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_slod2_01_06_26_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_01_sm1_slod1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="350" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-49.08816" y="-49.66568" z="-4.099663" />
+   <bbMax x="49.490242" y="50.46271" z="4.528021" />
+   <bsCentre x="0.201038361" y="0.3985138" z="0.214179039" />
+   <bsRadius value="70.38791" />
+   <hdTextureDist value="175" />
+   <name>sm_01_tower_base_lod</name>
+   <textureDictionary>sm_01_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_01_sm1_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_01_tower_base_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="350" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.2120972" y="-18.6644363" z="-23.88881" />
+   <bbMax x="16.2120457" y="18.6644211" z="23.8888168" />
+   <bsCentre x="-2.670288E-05" y="-7.62939453E-06" z="3.81469727E-06" />
+   <bsRadius value="34.3783" />
+   <hdTextureDist value="175" />
+   <name>sm_01_tower1_lod</name>
+   <textureDictionary>sm_01_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_01_sm1_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_01_tower1_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="350" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.7235756" y="-16.2135658" z="-23.8450966" />
+   <bbMax x="18.7235184" y="16.2135811" z="23.8451023" />
+   <bsCentre x="-2.861023E-05" y="7.62939453E-06" z="3.81469727E-06" />
+   <bsRadius value="34.38081" />
+   <hdTextureDist value="175" />
+   <name>sm_01_tower2_lod</name>
+   <textureDictionary>sm_01_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_01_sm1_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_01_tower2_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.9978943" y="-31.33051" z="-9.999144" />
+   <bbMax x="28.997879" y="31.330513" z="9.999146" />
+   <bsCentre x="-7.62939453E-06" y="1.90734863E-06" z="1.90734863E-06" />
+   <bsRadius value="43.84588" />
+   <hdTextureDist value="125" />
+   <name>sm_06_apartment01_lod</name>
+   <textureDictionary>sm_06_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_06_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_06_apartment01_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.03584" y="-25.4151955" z="-11.3488617" />
+   <bbMax x="22.0357971" y="25.4152145" z="11.3488646" />
+   <bsCentre x="-2.0980835E-05" y="9.536743E-06" z="1.90734863E-06" />
+   <bsRadius value="35.5008" />
+   <hdTextureDist value="125" />
+   <name>sm_06_apartment02_lod</name>
+   <textureDictionary>sm_06_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_06_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_06_apartment02_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="8000" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-35.54642" y="-35.4365768" z="-8.976546" />
+   <bbMax x="41.28207" y="31.4788742" z="7.978504" />
+   <bsCentre x="2.86782455" y="-1.97885132" z="-0.499020576" />
+   <bsRadius value="51.64244" />
+   <hdTextureDist value="4000" />
+   <name>sm_06_emissive_slod</name>
+   <textureDictionary>sm_lod_emissive_01_06_26_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_01_06_26_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_06_emissive_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.03584" y="-25.4151955" z="-11.3488617" />
+   <bbMax x="22.0357971" y="25.4152145" z="11.3488665" />
+   <bsCentre x="-2.0980835E-05" y="9.536743E-06" z="1.90734863E-06" />
+   <bsRadius value="35.5008" />
+   <hdTextureDist value="125" />
+   <name>sm_06_emissive_sm_06_lod</name>
+   <textureDictionary>sm_06_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_06_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_06_emissive_sm_06_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.9978943" y="-31.33051" z="-9.999144" />
+   <bbMax x="28.997879" y="31.330513" z="9.999147" />
+   <bsCentre x="-7.62939453E-06" y="1.90734863E-06" z="1.90734863E-06" />
+   <bsRadius value="43.84588" />
+   <hdTextureDist value="125" />
+   <name>sm_06_emissive_sm_06b_lod</name>
+   <textureDictionary>sm_06_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_06_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_06_emissive_sm_06b_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="625" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-45.58999" y="-41.3726845" z="-13.2034845" />
+   <bbMax x="45.69373" y="41.2009277" z="12.7763023" />
+   <bsCentre x="0.0518722534" y="-0.08588028" z="-0.213591576" />
+   <bsRadius value="62.90085" />
+   <hdTextureDist value="312.5" />
+   <name>sm_06_slod1</name>
+   <textureDictionary>sm_lod_slod2_01_06_26_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_slod2_01_06_26_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_06_slod1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-45.63031" y="-39.9674339" z="-3.181651" />
+   <bbMax x="45.485302" y="41.76936" z="3.077936" />
+   <bsCentre x="-0.0725021362" y="0.9009628" z="-0.05185747" />
+   <bsRadius value="61.28242" />
+   <hdTextureDist value="125" />
+   <name>sm_06_terrain_lod</name>
+   <textureDictionary>sm_06_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_06_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_06_terrain_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-45.59012" y="-40.8086052" z="-3.785511" />
+   <bbMax x="45.6967964" y="41.7761459" z="4.590246" />
+   <bsCentre x="0.0533370972" y="0.483768463" z="0.4023676" />
+   <bsRadius value="61.69217" />
+   <hdTextureDist value="125" />
+   <name>sm_06_terrain2_lod</name>
+   <textureDictionary>sm_06_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_06_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_06_terrain2_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="320" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-40.82835" y="-35.2125626" z="-7.08339" />
+   <bbMax x="40.82828" y="35.2125244" z="7.083394" />
+   <bsCentre x="-3.43322754E-05" y="-1.90734863E-05" z="1.90734863E-06" />
+   <bsRadius value="54.37876" />
+   <hdTextureDist value="136.5" />
+   <name>sm_07_building_left_lod</name>
+   <textureDictionary>sm_07_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_07_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_07_building_left_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="320" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.5675488" y="-34.2321739" z="-6.99389" />
+   <bbMax x="25.64878" y="33.76668" z="7.157632" />
+   <bsCentre x="0.04061699" y="-0.232746124" z="0.08187103" />
+   <bsRadius value="43.14864" />
+   <hdTextureDist value="136.5" />
+   <name>sm_07_building_lleft_lod</name>
+   <textureDictionary>sm_07_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_07_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_07_building_lleft_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="320" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-45.8510132" y="-36.1995621" z="-7.623923" />
+   <bbMax x="39.5249634" y="26.9305725" z="7.633966" />
+   <bsCentre x="-3.163025" y="-4.634495" z="0.005021572" />
+   <bsRadius value="53.63598" />
+   <hdTextureDist value="136.5" />
+   <name>sm_07_building_right_lod</name>
+   <textureDictionary>sm_07_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_07_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_07_building_right_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="320" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.5675488" y="-34.2321739" z="-6.99389" />
+   <bbMax x="25.6487827" y="33.76668" z="7.157632" />
+   <bsCentre x="0.04061699" y="-0.232746124" z="0.08187103" />
+   <bsRadius value="43.14864" />
+   <hdTextureDist value="131" />
+   <name>sm_07_emissive_a_lod</name>
+   <textureDictionary>sm_07_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_07_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_07_emissive_a_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="320" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-40.82835" y="-35.2125626" z="-7.08339" />
+   <bbMax x="40.82828" y="35.2125244" z="7.083394" />
+   <bsCentre x="-3.43322754E-05" y="-1.90734863E-05" z="1.90734863E-06" />
+   <bsRadius value="54.37876" />
+   <hdTextureDist value="131" />
+   <name>sm_07_emissive_b_lod</name>
+   <textureDictionary>sm_07_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_07_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_07_emissive_b_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="320" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-45.8510132" y="-36.1995621" z="-7.623923" />
+   <bbMax x="39.5249634" y="26.9305725" z="7.633966" />
+   <bsCentre x="-3.163025" y="-4.634495" z="0.005021572" />
+   <bsRadius value="53.63598" />
+   <hdTextureDist value="131" />
+   <name>sm_07_emissive_c_lod</name>
+   <textureDictionary>sm_07_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_07_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_07_emissive_c_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="8000" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-67.72532" y="-78.443634" z="-7.272062" />
+   <bbMax x="62.9466743" y="79.67929" z="8.062635" />
+   <bsCentre x="-2.38932037" y="0.617828369" z="0.395287037" />
+   <bsRadius value="102.8508" />
+   <hdTextureDist value="4000" />
+   <name>sm_07_emissive_slod</name>
+   <textureDictionary>sm_lod_emissive_11_10_12_07_09_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_11_10_12_07_09_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_07_emissive_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-75.75696" y="-92.80273" z="-10.3686829" />
+   <bbMax x="76.10836" y="92.71183" z="10.3413382" />
+   <bsCentre x="0.175704956" y="-0.0454483032" z="-0.013671875" />
+   <bsRadius value="120.32" />
+   <hdTextureDist value="250" />
+   <name>sm_07_slod1</name>
+   <textureDictionary>sm_lod_slod2_11_10_12_07_09_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_slod2_11_10_12_07_09_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_07_slod1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="320" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-45.7167358" y="-28.01751" z="-4.270344" />
+   <bbMax x="48.0754776" y="55.18672" z="8.663575" />
+   <bsCentre x="1.17937088" y="13.5846062" z="2.1966157" />
+   <bsRadius value="63.02224" />
+   <hdTextureDist value="136.5" />
+   <name>sm_07_terrain_left_lod</name>
+   <textureDictionary>sm_07_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_07_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_07_terrain_left_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="320" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-42.0674438" y="-63.6321068" z="-5.637136" />
+   <bbMax x="62.6878128" y="66.01274" z="5.558717" />
+   <bsCentre x="10.3101845" y="1.19031906" z="-0.0392098427" />
+   <bsRadius value="83.52664" />
+   <hdTextureDist value="136.5" />
+   <name>sm_07_terrain_right_lod</name>
+   <textureDictionary>sm_07_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_07_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_07_terrain_right_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.7310028" y="-19.4801216" z="-7.781961" />
+   <bbMax x="21.4940147" y="19.4342651" z="7.188828" />
+   <bsCentre x="-0.118494034" y="-0.0229282379" z="-0.2965665" />
+   <bsRadius value="30.02855" />
+   <hdTextureDist value="125" />
+   <name>sm_09_buildnew_lod</name>
+   <textureDictionary>sm_09_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_09_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_09_buildnew_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-40.1056976" y="-40.2055168" z="-6.899033" />
+   <bbMax x="38.8509521" y="48.3074379" z="6.88413" />
+   <bsCentre x="-0.627372742" y="4.05096054" z="-0.00745153427" />
+   <bsRadius value="59.70484" />
+   <hdTextureDist value="125" />
+   <name>sm_09_emissive_sm_09_lod</name>
+   <textureDictionary>hash_0BB8401E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_09_emissive_sm_09_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_09_emissive_sm_09_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="8000" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-37.4313774" y="-49.3085251" z="-3.434859" />
+   <bbMax x="37.6919441" y="35.5307579" z="10.1873932" />
+   <bsCentre x="0.130283356" y="-6.8888855" z="3.37626719" />
+   <bsRadius value="57.06747" />
+   <hdTextureDist value="4000" />
+   <name>sm_09_emissive_sm_09_slod</name>
+   <textureDictionary>sm_lod_emissive_11_10_12_07_09_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_11_10_12_07_09_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_09_emissive_sm_09_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.7310028" y="-19.4801216" z="-7.781969" />
+   <bbMax x="21.4940147" y="19.4342651" z="7.18882" />
+   <bsCentre x="-0.118494034" y="-0.0229282379" z="-0.2965746" />
+   <bsRadius value="30.02855" />
+   <hdTextureDist value="125" />
+   <name>sm_09_emissive_sm_09b_lod</name>
+   <textureDictionary>hash_0BB8401E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_09_emissive_sm_09_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_09_emissive_sm_09b_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-39.48973" y="-56.3290749" z="-7.13746" />
+   <bbMax x="39.4472656" y="55.4757576" z="10.8186922" />
+   <bsCentre x="-0.021232605" y="-0.42665863" z="1.84061575" />
+   <bsRadius value="69.01774" />
+   <hdTextureDist value="250" />
+   <name>sm_09_slod</name>
+   <textureDictionary>sm_lod_slod2_11_10_12_07_09_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_slod2_11_10_12_07_09_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_09_slod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-40.1056976" y="-40.2055168" z="-6.899033" />
+   <bbMax x="38.8509521" y="48.30744" z="6.88413" />
+   <bsCentre x="-0.627372742" y="4.05096054" z="-0.00745153427" />
+   <bsRadius value="59.70484" />
+   <hdTextureDist value="125" />
+   <name>hash_ABE001C0</name>
+   <textureDictionary>sm_09_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_09_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_ABE001C0</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-38.30851" y="-55.3230629" z="-5.051312" />
+   <bbMax x="39.232048" y="56.5746422" z="4.858444" />
+   <bsCentre x="0.4617691" y="0.625789642" z="-0.09643412" />
+   <bsRadius value="68.24924" />
+   <hdTextureDist value="125" />
+   <name>sm_09mesh077_lod</name>
+   <textureDictionary>sm_09_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_09_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_09mesh077_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-33.1744843" y="-37.9442062" z="-11.593318" />
+   <bbMax x="35.6984558" y="34.3424835" z="8.855192" />
+   <bsCentre x="1.26198578" y="-1.80086136" z="-1.36906338" />
+   <bsRadius value="50.95829" />
+   <hdTextureDist value="125" />
+   <name>hash_A77720ED</name>
+   <textureDictionary>sm_10_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_10_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_A77720ED</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-31.52975" y="-25.1118011" z="-5.625618" />
+   <bbMax x="31.6239967" y="25.11871" z="5.619594" />
+   <bsCentre x="0.0471229553" y="0.00345420837" z="-0.00301170349" />
+   <bsRadius value="40.73682" />
+   <hdTextureDist value="125" />
+   <name>sm_10_bld3_lod</name>
+   <textureDictionary>sm_10_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_10_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_10_bld3_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-34.4008026" y="-36.13775" z="-10.2077208" />
+   <bbMax x="34.4721375" y="36.14894" z="10.2407885" />
+   <bsCentre x="0.03566742" y="0.005596161" z="0.0165338516" />
+   <bsRadius value="50.95829" />
+   <hdTextureDist value="45" />
+   <name>sm_10_emissive_01_lod</name>
+   <textureDictionary>sm_10_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_10_emissive_01_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_10_emissive_01_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="500" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-26.78954" y="-30.77533" z="-7.484972" />
+   <bbMax x="24.0833874" y="29.8563938" z="8.643604" />
+   <bsCentre x="-1.35307693" y="-0.459468842" z="0.579316139" />
+   <bsRadius value="40.38685" />
+   <hdTextureDist value="45" />
+   <name>sm_10_emissive_01_slod</name>
+   <textureDictionary>sm_lod_emissive_11_10_12_07_09_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_11_10_12_07_09_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_10_emissive_01_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-65.50574" y="-61.9884262" z="-7.120193" />
+   <bbMax x="48.4359436" y="62.87239" z="8.526964" />
+   <bsCentre x="-8.534897" y="0.441982269" z="0.70338583" />
+   <bsRadius value="84.87898" />
+   <hdTextureDist value="125" />
+   <name>hash_7380C7C8</name>
+   <textureDictionary>sm_10_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_10_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_7380C7C8</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-34.89587" y="-37.63411" z="-7.302276" />
+   <bbMax x="38.64168" y="37.7637634" z="7.349533" />
+   <bsCentre x="1.87290573" y="0.0648269653" z="0.0236287117" />
+   <bsRadius value="53.16786" />
+   <hdTextureDist value="125" />
+   <name>sm_10_lascuadras_em_lod</name>
+   <textureDictionary>sm_10_night_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_10_lascuadras_em_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_10_lascuadras_em_lod</assetName>
+   <extensions />
+   <timeFlags value="33030207" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="8000" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-1" y="-1" z="0" />
+   <bbMax x="1" y="1" z="0" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="1.414214" />
+   <hdTextureDist value="125" />
+   <name>sm_10_lascuadras_em_slod</name>
+   <textureDictionary>sm_lod_emissive_5_19_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_5_19_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_10_lascuadras_em_slod</assetName>
+   <extensions />
+   <timeFlags value="33030207" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="500" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.698658" y="4.4E-05" z="-1.157694" />
+   <bbMax x="0.660452" y="0.042822" z="1.174328" />
+   <bsCentre x="-0.01910299" y="0.021433" z="0.008316994" />
+   <bsRadius value="1.349753" />
+   <hdTextureDist value="250" />
+   <name>sm_10_liourstore_slod</name>
+   <textureDictionary>sm_lod_slod2_11_10_12_07_09_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_slod2_11_10_12_07_09_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_10_liourstore_slod</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-34.89587" y="-37.63411" z="-7.302276" />
+   <bbMax x="38.6416855" y="37.7637634" z="7.349533" />
+   <bsCentre x="1.87290573" y="0.0648269653" z="0.0236287117" />
+   <bsRadius value="53.16786" />
+   <hdTextureDist value="125" />
+   <name>hash_E962AE2A</name>
+   <textureDictionary>sm_10_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_10_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_E962AE2A</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-20.832262" y="-18.1781349" z="-4.548266" />
+   <bbMax x="18.1549454" y="18.3139" z="11.7262955" />
+   <bsCentre x="-1.33865929" y="0.06788254" z="3.58901453" />
+   <bsRadius value="27.91295" />
+   <hdTextureDist value="125" />
+   <name>hash_AC7B2EB8</name>
+   <textureDictionary>sm_10_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_10_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_AC7B2EB8</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-32.6596527" y="-77.75516" z="-15.4497223" />
+   <bbMax x="98.48923" y="60.04527" z="9.052818" />
+   <bsCentre x="32.9147873" y="-8.854942" z="-3.198452" />
+   <bsRadius value="95.90276" />
+   <hdTextureDist value="250" />
+   <name>sm_10_slod1</name>
+   <textureDictionary>sm_lod_slod2_11_10_12_07_09_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_slod2_11_10_12_07_09_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_10_slod1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.823787" y="-8.347616" z="-1.323987" />
+   <bbMax x="3.702668" y="0.716961" z="2.322073" />
+   <bsCentre x="-0.06055951" y="-3.81532764" z="0.499043" />
+   <bsRadius value="6.1666" />
+   <hdTextureDist value="125" />
+   <name>hash_6A5D30AD</name>
+   <textureDictionary>sm_10_ilod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_10_liourstore_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_6A5D30AD</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.9284372" y="-13.9647055" z="-5.184763" />
+   <bbMax x="13.9284363" y="13.7131844" z="8.164211" />
+   <bsCentre x="-9.536743E-07" y="-0.125760078" z="1.48972416" />
+   <bsRadius value="20.73804" />
+   <hdTextureDist value="125" />
+   <name>sm_11_bld1_lod</name>
+   <textureDictionary>sm_11_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_11_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_11_bld1_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-36.1623039" y="-34.10853" z="-8.52254" />
+   <bbMax x="36.16248" y="34.1175079" z="8.522539" />
+   <bsCentre x="8.773804E-05" y="0.00448989868" z="-9.536743E-07" />
+   <bsRadius value="50.43858" />
+   <hdTextureDist value="125" />
+   <name>sm_11_bld2_lod</name>
+   <textureDictionary>sm_11_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_11_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_11_bld2_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.684185" y="-32.1830063" z="-13.2535791" />
+   <bbMax x="28.1294022" y="32.18303" z="13.253581" />
+   <bsCentre x="1.22260857" y="1.14440918E-05" z="9.536743E-07" />
+   <bsRadius value="43.99295" />
+   <hdTextureDist value="125" />
+   <name>sm_11_bld3_lod</name>
+   <textureDictionary>sm_11_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_11_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_11_bld3_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.9151554" y="-37.94624" z="-13.228652" />
+   <bbMax x="28.915123" y="37.9462471" z="13.228735" />
+   <bsCentre x="-1.71661377E-05" y="3.81469727E-06" z="4.10079956E-05" />
+   <bsRadius value="49.50758" />
+   <hdTextureDist value="125" />
+   <name>sm_11_bld4_lod</name>
+   <textureDictionary>sm_11_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_11_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_11_bld4_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.684185" y="-32.1830063" z="-13.2535782" />
+   <bbMax x="28.1294022" y="32.18303" z="13.253582" />
+   <bsCentre x="1.22260857" y="1.14440918E-05" z="1.90734863E-06" />
+   <bsRadius value="43.99295" />
+   <hdTextureDist value="131" />
+   <name>sm_11_emissive_07d_lod</name>
+   <textureDictionary>sm_11_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_11_emissive_07d_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_11_emissive_07d_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="8000" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-59.25403" y="-43.93126" z="-5.530086" />
+   <bbMax x="16.3381" y="56.04708" z="10.771616" />
+   <bsCentre x="-21.457962" y="6.057911" z="2.62076521" />
+   <bsRadius value="63.19728" />
+   <hdTextureDist value="4000" />
+   <name>sm_11_emissive_07d_slod</name>
+   <textureDictionary>sm_lod_emissive_11_10_12_07_09_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_11_10_12_07_09_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_11_emissive_07d_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.9151554" y="-37.94624" z="-13.228652" />
+   <bbMax x="28.9151211" y="37.9462471" z="13.228734" />
+   <bsCentre x="-1.71661377E-05" y="3.81469727E-06" z="4.10079956E-05" />
+   <bsRadius value="49.50758" />
+   <hdTextureDist value="131" />
+   <name>sm_11_emissive_07e_lod</name>
+   <textureDictionary>sm_11_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_11_emissive_07d_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_11_emissive_07e_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-36.1623039" y="-34.10853" z="-8.52254" />
+   <bbMax x="36.16248" y="34.1175079" z="8.522538" />
+   <bsCentre x="8.773804E-05" y="0.00448989868" z="-9.536743E-07" />
+   <bsRadius value="50.43858" />
+   <hdTextureDist value="125" />
+   <name>sm_11_emissive_bld2_em_lod</name>
+   <textureDictionary>sm_11_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_11_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_11_emissive_bld2_em_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="0.876911" y="-43.0741348" z="-12.3701744" />
+   <bbMax x="28.1325684" y="3.519169" z="-4.259041" />
+   <bsCentre x="14.50474" y="-19.777483" z="-8.314608" />
+   <bsRadius value="27.29284" />
+   <hdTextureDist value="900" />
+   <name>sm_11_emissive_slod</name>
+   <textureDictionary>sm_lod_emissive_11_10_12_07_09_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_11_10_12_07_09_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_11_emissive_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-59.56205" y="-59.27687" z="-5.862435" />
+   <bbMax x="59.36736" y="59.276886" z="13.9327831" />
+   <bsCentre x="-0.0973434448" y="7.62939453E-06" z="4.035174" />
+   <bsRadius value="84.54444" />
+   <hdTextureDist value="125" />
+   <name>sm_11_grnd_lod</name>
+   <textureDictionary>sm_11_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_11_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_11_grnd_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-62.25498" y="-60.174118" z="-14.6955175" />
+   <bbMax x="64.53113" y="59.8347168" z="14.6955156" />
+   <bsCentre x="1.138073" y="-0.169700623" z="-9.536743E-07" />
+   <bsRadius value="88.51648" />
+   <hdTextureDist value="250" />
+   <name>sm_11_slod1</name>
+   <textureDictionary>sm_lod_slod2_11_10_12_07_09_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_slod2_11_10_12_07_09_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_11_slod1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="360" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.1796341" y="-31.5625381" z="-21.5782547" />
+   <bbMax x="28.24319" y="35.7304764" z="33.6553535" />
+   <bsCentre x="0.0317783356" y="2.083969" z="6.03854942" />
+   <bsRadius value="51.87156" />
+   <hdTextureDist value="180" />
+   <name>sm_12_emissive_lod</name>
+   <textureDictionary>sm_12_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_12_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_12_emissive_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="8000" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.08923" y="-25.2893429" z="-24.9520531" />
+   <bbMax x="28.8863468" y="30.8598442" z="20.6260643" />
+   <bsCentre x="3.89855957" y="2.78524971" z="-2.16299438" />
+   <bsRadius value="43.95354" />
+   <hdTextureDist value="4000" />
+   <name>sm_12_emissive_slod</name>
+   <textureDictionary>sm_lod_emissive_11_10_12_07_09_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_11_10_12_07_09_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_12_emissive_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="360" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-42.52602" y="-44.5460167" z="-3.915617" />
+   <bbMax x="42.6776581" y="44.1407166" z="3.116195" />
+   <bsCentre x="0.07581711" y="-0.202648163" z="-0.399711132" />
+   <bsRadius value="61.59231" />
+   <hdTextureDist value="200" />
+   <name>hash_B998660B</name>
+   <textureDictionary>sm_12_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_12_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_B998660B</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="360" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.1063919" y="-33.5612564" z="-27.62679" />
+   <bbMax x="28.10645" y="33.7317619" z="27.6068172" />
+   <bsCentre x="2.861023E-05" y="0.0852508545" z="-0.009986877" />
+   <bsRadius value="51.81453" />
+   <hdTextureDist value="200" />
+   <name>hash_86FADBC9</name>
+   <textureDictionary>sm_12_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_12_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_86FADBC9</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-42.6964" y="-44.2243233" z="-27.4225731" />
+   <bbMax x="42.7673" y="44.0839157" z="28.2413177" />
+   <bsCentre x="0.03544998" y="-0.0702018738" z="0.40937233" />
+   <bsRadius value="67.45528" />
+   <hdTextureDist value="250" />
+   <name>sm_12_slod1</name>
+   <textureDictionary>sm_lod_slod2_11_10_12_07_09_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_slod2_11_10_12_07_09_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_12_slod1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-29.32203" y="-23.2432861" z="-10.2694683" />
+   <bbMax x="29.3220711" y="24.0525246" z="10.2694635" />
+   <bsCentre x="2.0980835E-05" y="0.404619217" z="-1.90734863E-06" />
+   <bsRadius value="39.04444" />
+   <hdTextureDist value="125" />
+   <name>sm_15_bld1_lod</name>
+   <textureDictionary>sm_15_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_15_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_15_bld1_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-46.27881" y="-34.5693321" z="-29.57787" />
+   <bbMax x="46.2787552" y="34.569313" z="29.0323143" />
+   <bsCentre x="-2.670288E-05" y="-1.14440918E-05" z="-0.272777557" />
+   <bsRadius value="64.77308" />
+   <hdTextureDist value="125" />
+   <name>sm_15_bld2_lod</name>
+   <textureDictionary>sm_15_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_15_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_15_bld2_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-40.78064" y="-31.8896446" z="-31.9567375" />
+   <bbMax x="51.7769241" y="37.2489967" z="26.6534462" />
+   <bsCentre x="5.49814224" y="2.679676" z="-2.65164566" />
+   <bsRadius value="64.77308" />
+   <hdTextureDist value="125" />
+   <name>sm_15_emissive_lod</name>
+   <textureDictionary>sm_15_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_15_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_15_emissive_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="8000" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-30.4736176" y="-17.4588737" z="-10.7461224" />
+   <bbMax x="33.9950676" y="16.2012329" z="19.361557" />
+   <bsCentre x="1.76072693" y="-0.6288204" z="4.30771732" />
+   <bsRadius value="39.35634" />
+   <hdTextureDist value="4000" />
+   <name>sm_15_emissive_slod</name>
+   <textureDictionary>sm_lod_emissive_13_14_15_16_17_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_13_14_15_16_17_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_15_emissive_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-54.2802734" y="-56.6571" z="-3.229074" />
+   <bbMax x="54.8784981" y="56.6571045" z="3.229073" />
+   <bsCentre x="0.2991104" y="3.81469727E-06" z="-4.76837158E-07" />
+   <bsRadius value="78.73604" />
+   <hdTextureDist value="125" />
+   <name>hash_FC01C284</name>
+   <textureDictionary>sm_15_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_15_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_FC01C284</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-39.4011459" y="-22.6302719" z="-7.87518" />
+   <bbMax x="39.40108" y="23.2542229" z="7.875181" />
+   <bsCentre x="-3.05175781E-05" y="0.311975479" z="4.76837158E-07" />
+   <bsRadius value="46.26892" />
+   <hdTextureDist value="125" />
+   <name>hash_1F7D5E82</name>
+   <textureDictionary>sm_15_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_15_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_1F7D5E82</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.27645" y="-8.184892" z="-4.053387" />
+   <bbMax x="9.948953" y="8.215243" z="4.058327" />
+   <bsCentre x="0.336251259" y="0.0151758194" z="0.00247001648" />
+   <bsRadius value="13.27008" />
+   <hdTextureDist value="125" />
+   <name>hash_BE9AD2F0</name>
+   <textureDictionary>sm_15_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_15_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_BE9AD2F0</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.5458412" y="-10.5465927" z="-0.36927" />
+   <bbMax x="10.5457516" y="10.5465736" z="0.369272" />
+   <bsCentre x="-4.48226929E-05" y="-9.536743E-06" z="9.834766E-07" />
+   <bsRadius value="14.91914" />
+   <hdTextureDist value="250" />
+   <name>sm_15_props_heli_slod</name>
+   <textureDictionary>sm_15_props_slod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_15_props_heli_slod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.5462322" y="-10.5471106" z="-1.105614" />
+   <bbMax x="10.5461178" y="10.5470905" z="1.105612" />
+   <bsCentre x="-5.722046E-05" y="-1.04904175E-05" z="-9.536743E-07" />
+   <bsRadius value="14.95612" />
+   <hdTextureDist value="125" />
+   <name>hash_76BB7125</name>
+   <textureDictionary>sm_15_props_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_15_props_heli_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_76BB7125</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-54.3105354" y="-56.7338028" z="-29.9718781" />
+   <bbMax x="54.72252" y="56.6774559" z="30.9669762" />
+   <bsCentre x="0.205989838" y="-0.028175354" z="0.497549057" />
+   <bsRadius value="84.35619" />
+   <hdTextureDist value="250" />
+   <name>sm_15_slod</name>
+   <textureDictionary>sm_lod_slod2_13_14_15_16_17_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_slod2_13_14_15_16_17_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_15_slod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-52.9367" y="-28.4604454" z="-2.783128" />
+   <bbMax x="52.9365234" y="28.4604568" z="2.783128" />
+   <bsCentre x="-8.773804E-05" y="5.722046E-06" z="0" />
+   <bsRadius value="60.16667" />
+   <hdTextureDist value="125" />
+   <name>hash_8ACAC957</name>
+   <textureDictionary>sm_16_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_16_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_8ACAC957</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-45.86609" y="-30.9517174" z="-9.780153" />
+   <bbMax x="46.751358" y="33.3279152" z="19.3197155" />
+   <bsCentre x="0.442634583" y="1.18809891" z="4.769781" />
+   <bsRadius value="58.21655" />
+   <hdTextureDist value="125" />
+   <name>sm_16_emissive_b_lod</name>
+   <textureDictionary>sm_16_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_16_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_16_emissive_b_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-37.98152" y="-23.295517" z="-9.162398" />
+   <bbMax x="37.9814758" y="41.3366852" z="9.560632" />
+   <bsCentre x="-2.28881836E-05" y="9.020584" z="0.1991167" />
+   <bsRadius value="50.74015" />
+   <hdTextureDist value="125" />
+   <name>sm_16_emissive_c_lod</name>
+   <textureDictionary>sm_16_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_16_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_16_emissive_c_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-59.667984" y="-35.28163" z="-7.590044" />
+   <bbMax x="56.7279968" y="33.6471863" z="11.47592" />
+   <bsCentre x="-1.46999359" y="-0.8172226" z="1.94293785" />
+   <bsRadius value="68.30578" />
+   <hdTextureDist value="125" />
+   <name>sm_16_emissive_lod</name>
+   <textureDictionary>sm_16_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_16_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_16_emissive_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="500" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-85.3132248" y="-63.5198631" z="-14.5050821" />
+   <bbMax x="89.9521561" y="67.10478" z="6.179573" />
+   <bsCentre x="2.31946564" y="1.7924614" z="-4.162755" />
+   <bsRadius value="109.7823" />
+   <hdTextureDist value="4000" />
+   <name>sm_16_emissive_slod</name>
+   <textureDictionary>sm_lod_emissive_13_14_15_16_17_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_13_14_15_16_17_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_16_emissive_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-23.1723251" y="-25.34431" z="-11.9822369" />
+   <bbMax x="21.534729" y="25.8290024" z="13.00276" />
+   <bsCentre x="-0.818798065" y="0.24234581" z="0.510261536" />
+   <bsRadius value="36.19972" />
+   <hdTextureDist value="125" />
+   <name>sm_16_emissive2z_lod</name>
+   <textureDictionary>sm_16_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_16_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_16_emissive2z_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-57.6061325" y="-36.3809052" z="-2.703471" />
+   <bbMax x="57.60614" y="36.3808823" z="2.70347" />
+   <bsCentre x="3.81469727E-06" y="-1.14440918E-05" z="-4.76837158E-07" />
+   <bsRadius value="68.1861" />
+   <hdTextureDist value="125" />
+   <name>sm_16_ground_lod</name>
+   <textureDictionary>sm_16_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_16_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_16_ground_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-37.98152" y="-21.0028286" z="-9.162398" />
+   <bbMax x="37.98148" y="41.33669" z="9.560633" />
+   <bsCentre x="-2.28881836E-05" y="10.1669292" z="0.1991167" />
+   <bsRadius value="50.01786" />
+   <hdTextureDist value="125" />
+   <name>sm_16_mtl_lod</name>
+   <textureDictionary>sm_16_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_16_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_16_mtl_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-89.759964" y="-66.638504" z="-16.2646561" />
+   <bbMax x="91.1754761" y="66.6385651" z="16.2646542" />
+   <bsCentre x="0.707756042" y="3.05175781E-05" z="0" />
+   <bsRadius value="113.5326" />
+   <hdTextureDist value="250" />
+   <name>sm_16_slod1</name>
+   <textureDictionary>sm_lod_slod2_13_14_15_16_17_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_slod2_13_14_15_16_17_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_16_slod1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-26.7100372" y="-11.1778412" z="-6.678599" />
+   <bbMax x="26.7101288" y="11.1778126" z="6.678602" />
+   <bsCentre x="4.57763672E-05" y="-1.43051147E-05" z="1.43051147E-06" />
+   <bsRadius value="29.71491" />
+   <hdTextureDist value="125" />
+   <name>hash_F0AA668F</name>
+   <textureDictionary>sm_16_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_16_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_F0AA668F</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.3535976" y="-25.5866814" z="-12.48987" />
+   <bbMax x="22.3534546" y="25.5866318" z="12.4951267" />
+   <bsCentre x="-7.05719E-05" y="-2.47955322E-05" z="0.00262832642" />
+   <bsRadius value="36.19972" />
+   <hdTextureDist value="125" />
+   <name>hash_167D6CB2</name>
+   <textureDictionary>sm_16_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_16_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_167D6CB2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-46.3087158" y="-32.1398277" z="-14.5499363" />
+   <bbMax x="46.30873" y="32.13981" z="14.5499315" />
+   <bsCentre x="7.62939453E-06" y="-1.14440918E-05" z="-1.90734863E-06" />
+   <bsRadius value="58.21655" />
+   <hdTextureDist value="125" />
+   <name>hash_AD854BF8</name>
+   <textureDictionary>sm_16_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_16_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_AD854BF8</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.79361" y="-10.9071007" z="-1.102124" />
+   <bbMax x="-9.256874" y="-6.59618" z="0.792814" />
+   <bsCentre x="-11.0252419" y="-8.75164" z="-0.15465498" />
+   <bsRadius value="2.944628" />
+   <hdTextureDist value="125" />
+   <name>sm_16_tmp2_decal_lod</name>
+   <textureDictionary>sm_16_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_16_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_16_tmp2_decal_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-58.1980133" y="-34.46443" z="-8.218882" />
+   <bbMax x="58.1979675" y="34.464386" z="10.8470831" />
+   <bsCentre x="-2.28881836E-05" y="-2.28881836E-05" z="1.31410027" />
+   <bsRadius value="68.30578" />
+   <hdTextureDist value="125" />
+   <name>sm_16_tmp2_lod</name>
+   <textureDictionary>sm_16_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_16_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_16_tmp2_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="230" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-35.3490944" y="-38.83314" z="-20.05474" />
+   <bbMax x="35.3671227" y="38.8524933" z="20.05478" />
+   <bsCentre x="0.00901413" y="0.009677887" z="1.90734863E-05" />
+   <bsRadius value="56.22414" />
+   <hdTextureDist value="115" />
+   <name>sm_17_building1_lod</name>
+   <textureDictionary>sm_17_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_17_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_17_building1_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="230" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.7255058" y="-23.3627014" z="-6.631592" />
+   <bbMax x="19.72551" y="23.36272" z="6.63159" />
+   <bsCentre x="1.90734863E-06" y="9.536743E-06" z="-9.536743E-07" />
+   <bsRadius value="31.28722" />
+   <hdTextureDist value="115" />
+   <name>sm_17_building2_lod</name>
+   <textureDictionary>sm_17_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_17_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_17_building2_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="230" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.362196" y="-25.1885757" z="-8.576429" />
+   <bbMax x="21.3623085" y="25.188633" z="8.576431" />
+   <bsCentre x="5.531311E-05" y="2.861023E-05" z="9.536743E-07" />
+   <bsRadius value="34.12282" />
+   <hdTextureDist value="115" />
+   <name>sm_17_building3_lod</name>
+   <textureDictionary>sm_17_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_17_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_17_building3_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.442247" y="-13.7825785" z="-3.084394" />
+   <bbMax x="25.1874924" y="25.02275" z="6.176878" />
+   <bsCentre x="9.372623" y="5.62008572" z="1.54624224" />
+   <bsRadius value="25.45616" />
+   <hdTextureDist value="90" />
+   <name>sm_17_details_lod</name>
+   <textureDictionary>sm_17_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_17_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_17_details_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="230" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.3621979" y="-25.1885757" z="-8.576429" />
+   <bbMax x="21.3623085" y="25.188633" z="8.576431" />
+   <bsCentre x="5.531311E-05" y="2.861023E-05" z="9.536743E-07" />
+   <bsRadius value="34.12282" />
+   <hdTextureDist value="115" />
+   <name>hash_3BAB1D80</name>
+   <textureDictionary>sm_17_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_17_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_3BAB1D80</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="230" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.7255058" y="-23.3627014" z="-6.631592" />
+   <bbMax x="19.72551" y="23.36272" z="6.63159" />
+   <bsCentre x="1.90734863E-06" y="9.536743E-06" z="-9.536743E-07" />
+   <bsRadius value="31.28722" />
+   <hdTextureDist value="115" />
+   <name>hash_A0E39756</name>
+   <textureDictionary>sm_17_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_17_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_A0E39756</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="230" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-35.3490944" y="-38.83314" z="-20.05474" />
+   <bbMax x="35.3671227" y="38.8524971" z="20.05478" />
+   <bsCentre x="0.00901413" y="0.009677887" z="1.90734863E-05" />
+   <bsRadius value="56.22414" />
+   <hdTextureDist value="115" />
+   <name>sm_17_emissive_lod</name>
+   <textureDictionary>sm_17_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_17_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_17_emissive_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="8000" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-47.9121475" y="-50.0084229" z="-9.823288" />
+   <bbMax x="40.96759" y="47.7500572" z="7.265787" />
+   <bsCentre x="-3.47227859" y="-1.12918091" z="-1.27875042" />
+   <bsRadius value="66.6115" />
+   <hdTextureDist value="4000" />
+   <name>sm_17_emissive_slod</name>
+   <textureDictionary>sm_lod_emissive_13_14_15_16_17_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_13_14_15_16_17_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_17_emissive_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="230" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-47.72205" y="-49.7442474" z="-4.017516" />
+   <bbMax x="46.79704" y="47.404213" z="3.420722" />
+   <bsCentre x="-0.462505341" y="-1.17001724" z="-0.298397064" />
+   <bsRadius value="67.87306" />
+   <hdTextureDist value="115" />
+   <name>sm_17_ground_lod</name>
+   <textureDictionary>sm_17_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_17_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_17_ground_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-37.1707039" y="-46.3459549" z="-3.540056" />
+   <bbMax x="47.37892" y="49.2815781" z="4.017516" />
+   <bsCentre x="5.104107" y="1.46781158" z="0.238730192" />
+   <bsRadius value="63.9343" />
+   <hdTextureDist value="125" />
+   <name>sm_17_ground2_lod</name>
+   <textureDictionary>sm_17_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_17_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_17_ground2_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="230" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.0397644" y="-36.7908058" z="-5.23468" />
+   <bbMax x="25.03984" y="36.79077" z="5.234682" />
+   <bsCentre x="3.81469727E-05" y="-1.90734863E-05" z="9.536743E-07" />
+   <bsRadius value="44.81022" />
+   <hdTextureDist value="115" />
+   <name>sm_17_pavil2_lod</name>
+   <textureDictionary>sm_17_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_17_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_17_pavil2_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="450" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-61.2165527" y="-60.0263138" z="-11.4378567" />
+   <bbMax x="61.2166138" y="60.026268" z="11.43786" />
+   <bsCentre x="3.05175781E-05" y="-2.28881836E-05" z="1.90734863E-06" />
+   <bsRadius value="86.49538" />
+   <hdTextureDist value="225" />
+   <name>sm_17_slod1</name>
+   <textureDictionary>sm_lod_slod2_13_14_15_16_17_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_slod2_13_14_15_16_17_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_17_slod1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="230" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.7264462" y="-16.7871628" z="-1.244845" />
+   <bbMax x="12.743515" y="23.99075" z="3.429917" />
+   <bsCentre x="0.008534431" y="3.60179329" z="1.09253609" />
+   <bsRadius value="24.15269" />
+   <hdTextureDist value="115" />
+   <name>sm_17_vegbed3_lod</name>
+   <textureDictionary>sm_17_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_17_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_17_vegbed3_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="230" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.5975723" y="-12.806076" z="-2.135337" />
+   <bbMax x="25.5550537" y="12.7389717" z="1.952221" />
+   <bsCentre x="-0.0212593079" y="-0.03355217" z="-0.09155798" />
+   <bsRadius value="28.66116" />
+   <hdTextureDist value="115" />
+   <name>sm_17_vegbed4_lod</name>
+   <textureDictionary>sm_17_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_17_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_17_vegbed4_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="230" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.4328156" y="-29.25431" z="-1.264743" />
+   <bbMax x="22.2432938" y="29.3785858" z="1.03717" />
+   <bsCentre x="-0.0947608948" y="0.0621376038" z="-0.113786459" />
+   <bsRadius value="36.87503" />
+   <hdTextureDist value="115" />
+   <name>sm_17_vegbed5_lod</name>
+   <textureDictionary>sm_17_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_17_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_17_vegbed5_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-32.1572266" y="-36.88357" z="-5.009344" />
+   <bbMax x="42.9259" y="40.56686" z="13.0921726" />
+   <bsCentre x="5.38433838" y="1.84164429" z="4.04141426" />
+   <bsRadius value="54.68937" />
+   <hdTextureDist value="125" />
+   <name>hash_0938CF0F</name>
+   <textureDictionary>sm_18_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_0938CF0F</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-71.8617249" y="-25.6085129" z="-0.23793" />
+   <bbMax x="-0.000984" y="47.303257" z="21.2807827" />
+   <bsCentre x="-35.9313545" y="10.847374" z="10.5214262" />
+   <bsRadius value="52.30475" />
+   <hdTextureDist value="125" />
+   <name>hash_96E29CD2</name>
+   <textureDictionary>sm_18_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_96E29CD2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-38.4277573" y="-41.0678024" z="-13.8976288" />
+   <bbMax x="38.7017632" y="41.01886" z="13.8976364" />
+   <bsCentre x="0.137001038" y="-0.024471283" z="3.81469727E-06" />
+   <bsRadius value="58.0081" />
+   <hdTextureDist value="125" />
+   <name>sm_18_build3_lod</name>
+   <textureDictionary>sm_18_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_build3_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.1410217" y="-19.7864914" z="-17.79957" />
+   <bbMax x="22.1410217" y="19.7864723" z="17.79957" />
+   <bsCentre x="0" y="-9.536743E-06" z="0" />
+   <bsRadius value="34.62014" />
+   <hdTextureDist value="125" />
+   <name>sm_18_build4_lod</name>
+   <textureDictionary>sm_18_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_build4_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-32.3377037" y="-32.2211571" z="-13.0695705" />
+   <bbMax x="32.36528" y="31.1347656" z="13.0697145" />
+   <bsCentre x="0.0137901306" y="-0.5431957" z="7.247925E-05" />
+   <bsRadius value="47.12672" />
+   <hdTextureDist value="125" />
+   <name>hash_D23ED216</name>
+   <textureDictionary>sm_18_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_D23ED216</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.9354229" y="-27.9672356" z="-5.95787" />
+   <bbMax x="24.8298416" y="27.9595566" z="13.21785" />
+   <bsCentre x="-0.0527896881" y="-0.0038394928" z="3.62999" />
+   <bsRadius value="38.63967" />
+   <hdTextureDist value="125" />
+   <name>hash_8AA81421</name>
+   <textureDictionary>sm_18_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_8AA81421</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-23.0749168" y="-27.2011471" z="-7.276973" />
+   <bbMax x="23.0750179" y="27.2011719" z="15.1989841" />
+   <bsCentre x="4.95910645E-05" y="1.335144E-05" z="3.96100521" />
+   <bsRadius value="37.39852" />
+   <hdTextureDist value="125" />
+   <name>sm_18_build6_lod</name>
+   <textureDictionary>sm_18_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_build6_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.6050549" y="-22.2654972" z="-20.3626366" />
+   <bbMax x="17.88082" y="21.1007748" z="52.7040977" />
+   <bsCentre x="-1.86211777" y="-0.5823612" z="16.17073" />
+   <bsRadius value="46.84687" />
+   <hdTextureDist value="125" />
+   <name>sm_18_build7_lod</name>
+   <textureDictionary>sm_18_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_build7_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.3680077" y="-33.7339859" z="-7.458383" />
+   <bbMax x="21.7819252" y="20.668335" z="15.0175734" />
+   <bsCentre x="-1.29304123" y="-6.53282547" z="3.779595" />
+   <bsRadius value="37.39852" />
+   <hdTextureDist value="150" />
+   <name>sm_18_emissive_a_lod</name>
+   <textureDictionary>sm_18_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_emissive_a_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.6050549" y="-22.2654953" z="-20.3626366" />
+   <bbMax x="17.8808231" y="21.1007767" z="52.7040977" />
+   <bsCentre x="-1.86211586" y="-0.5823593" z="16.17073" />
+   <bsRadius value="46.84687" />
+   <hdTextureDist value="150" />
+   <name>sm_18_emissive_build7_lod</name>
+   <textureDictionary>sm_18_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_emissive_build7_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.8096313" y="-31.4181175" z="-13.9399529" />
+   <bbMax x="39.8933563" y="31.9378052" z="12.1993332" />
+   <bsCentre x="7.54186249" y="0.259843826" z="-0.8703098" />
+   <bsRadius value="47.12672" />
+   <hdTextureDist value="150" />
+   <name>sm_18_emissive_lod</name>
+   <textureDictionary>sm_18_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_emissive_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-36.260376" y="-34.0495262" z="-7.046156" />
+   <bbMax x="38.8227539" y="43.4009056" z="11.0553608" />
+   <bsCentre x="1.281189" y="4.6756897" z="2.00460243" />
+   <bsRadius value="54.68937" />
+   <hdTextureDist value="125" />
+   <name>sm_18_emissive_nw1_lod</name>
+   <textureDictionary>sm_18_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_emissive_nw1_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_emissive_nw1_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="8000" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="71.72868" y="-67.39675" z="-33.2896042" />
+   <bbMax x="102.125755" y="-8.291851" z="-24.46011" />
+   <bsCentre x="86.9272156" y="-37.8443" z="-28.8748569" />
+   <bsRadius value="33.52362" />
+   <hdTextureDist value="4000" />
+   <name>sm_18_emissive_nw1_slod</name>
+   <textureDictionary>sm_lod_emissive_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_emissive_nw1_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-35.8419533" y="-43.2867355" z="-10.5900173" />
+   <bbMax x="36.018795" y="29.6250381" z="10.9286957" />
+   <bsCentre x="0.08842087" y="-6.83084869" z="0.16933918" />
+   <bsRadius value="52.30475" />
+   <hdTextureDist value="125" />
+   <name>sm_18_emissive_nw2_lod</name>
+   <textureDictionary>sm_18_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_emissive_nw2_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_emissive_nw2_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="8000" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="24.4030933" y="-0.481491" z="-27.9850121" />
+   <bbMax x="59.9148979" y="52.17563" z="-12.6806774" />
+   <bsCentre x="42.1589966" y="25.8470688" z="-20.3328438" />
+   <bsRadius value="32.66528" />
+   <hdTextureDist value="4000" />
+   <name>sm_18_emissive_nw2_slod</name>
+   <textureDictionary>sm_lod_emissive_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_emissive_nw2_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-38.4276352" y="-41.0678024" z="-13.8976288" />
+   <bbMax x="38.70188" y="41.01886" z="13.8976364" />
+   <bsCentre x="0.137123108" y="-0.024471283" z="3.81469727E-06" />
+   <bsRadius value="58.0081" />
+   <hdTextureDist value="125" />
+   <name>sm_18_emissive_nw3_lod</name>
+   <textureDictionary>sm_18_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_emissive_nw3_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_emissive_nw3_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="8000" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.184326" y="53.3667755" z="-23.9067173" />
+   <bbMax x="22.951458" y="85.23314" z="-14.996767" />
+   <bsCentre x="8.383566" y="69.29996" z="-19.4517422" />
+   <bsRadius value="22.04397" />
+   <hdTextureDist value="4000" />
+   <name>sm_18_emissive_nw3_slod</name>
+   <textureDictionary>sm_lod_emissive_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_emissive_nw3_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="8000" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-94.2430649" y="-96.823" z="-30.366169" />
+   <bbMax x="75.89899" y="67.25338" z="15.538" />
+   <bsCentre x="-9.172035" y="-14.7848053" z="-7.41408539" />
+   <bsRadius value="120.3916" />
+   <hdTextureDist value="4000" />
+   <name>sm_18_emissive_slod</name>
+   <textureDictionary>sm_lod_emissive_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_emissive_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.9354248" y="-27.96724" z="-5.95787" />
+   <bbMax x="24.8298416" y="27.9595566" z="13.21785" />
+   <bsCentre x="-0.0527915955" y="-0.00384140015" z="3.62999" />
+   <bsRadius value="38.63967" />
+   <hdTextureDist value="150" />
+   <name>hash_8AB130E4</name>
+   <textureDictionary>sm_18_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_8AB130E4</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.7253723" y="-21.26928" z="-18.0126057" />
+   <bbMax x="19.5566711" y="18.3036842" z="17.5865345" />
+   <bsCentre x="-2.58435059" y="-1.48279762" z="-0.213035583" />
+   <bsRadius value="34.62014" />
+   <hdTextureDist value="150" />
+   <name>hash_1F256670</name>
+   <textureDictionary>sm_18_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_1F256670</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-55.3299942" y="-62.1425" z="-4.661448" />
+   <bbMax x="55.30815" y="62.1558" z="4.661447" />
+   <bsCentre x="-0.0109214783" y="0.00664901733" z="-4.76837158E-07" />
+   <bsRadius value="83.33334" />
+   <hdTextureDist value="125" />
+   <name>sm_18_ground_lod</name>
+   <textureDictionary>sm_18_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_ground_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-62.57818" y="-49.4520264" z="-3.007648" />
+   <bbMax x="62.5781937" y="49.45201" z="3.007648" />
+   <bsCentre x="7.62939453E-06" y="-7.62939453E-06" z="0" />
+   <bsRadius value="79.8159" />
+   <hdTextureDist value="125" />
+   <name>sm_18_ground2_lod</name>
+   <textureDictionary>sm_18_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_ground2_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-104.980942" y="-104.906" z="-36.98221" />
+   <bbMax x="105.4742" y="104.522957" z="37.3168221" />
+   <bsCentre x="0.246627808" y="-0.191520691" z="0.167305" />
+   <bsRadius value="153.0296" />
+   <hdTextureDist value="250" />
+   <name>sm_18_slod1</name>
+   <textureDictionary>sm_lod_slod2_18_19_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_slod2_18_19_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_18_slod1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.8235168" y="-26.91095" z="-1.463959" />
+   <bbMax x="17.82351" y="26.9108887" z="1.463947" />
+   <bsCentre x="-3.81469727E-06" y="-3.05175781E-05" z="-5.96046448E-06" />
+   <bsRadius value="32.31127" />
+   <hdTextureDist value="125" />
+   <name>sm_18_sm19_gdec3_lod</name>
+   <textureDictionary>sm_18_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_18_sm19_gdec3_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.9923859" y="-5.42577" z="-3.535427" />
+   <bbMax x="0.938244" y="15.8377943" z="7.955678" />
+   <bsCentre x="-5.527071" y="5.20601273" z="2.21012545" />
+   <bsRadius value="13.70571" />
+   <hdTextureDist value="125" />
+   <name>hash_371E0F84</name>
+   <textureDictionary>sm_18_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_18_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_371E0F84</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-36.4251022" y="-27.2039738" z="-6.09909" />
+   <bbMax x="27.8409653" y="18.3957138" z="6.013145" />
+   <bsCentre x="-4.29206848" y="-4.404131" z="-0.0429725647" />
+   <bsRadius value="39.86278" />
+   <hdTextureDist value="125" />
+   <name>sm_21_build02_lod</name>
+   <textureDictionary>sm_21_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_21_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_21_build02_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.6850986" y="-20.6817646" z="-3.500222" />
+   <bbMax x="16.6110878" y="22.4244633" z="3.482854" />
+   <bsCentre x="-3.03700447" y="0.871349335" z="-0.00868392" />
+   <bsRadius value="29.37304" />
+   <hdTextureDist value="125" />
+   <name>sm_21_build03_lod</name>
+   <textureDictionary>sm_21_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_21_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_21_build03_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.6850986" y="-20.6817627" z="-3.500222" />
+   <bbMax x="16.61109" y="22.4244614" z="3.482854" />
+   <bsCentre x="-3.03700447" y="0.871349335" z="-0.00868392" />
+   <bsRadius value="29.37303" />
+   <hdTextureDist value="125" />
+   <name>sm_21_emissive_a_lod</name>
+   <textureDictionary>sm_21_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_21_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_21_emissive_a_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-36.4251022" y="-27.2039738" z="-6.09909" />
+   <bbMax x="27.8409653" y="18.3957119" z="6.013144" />
+   <bsCentre x="-4.29206848" y="-4.404131" z="-0.04297304" />
+   <bsRadius value="39.86278" />
+   <hdTextureDist value="125" />
+   <name>sm_21_emissive_lod</name>
+   <textureDictionary>sm_21_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_21_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_21_emissive_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="8000" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-50.7510529" y="-4.725286" z="-3.379375" />
+   <bbMax x="15.720686" y="33.81942" z="3.25128" />
+   <bsCentre x="-17.5151825" y="14.5470657" z="-0.06404734" />
+   <bsRadius value="38.56213" />
+   <hdTextureDist value="4000" />
+   <name>sm_21_emissive_slod</name>
+   <textureDictionary>sm_lod_emissive_23_21_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_23_21_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_21_emissive_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-61.3431549" y="-48.05427" z="-2.321446" />
+   <bbMax x="59.95835" y="49.2415276" z="2.069542" />
+   <bsCentre x="-0.6924019" y="0.5936279" z="-0.125952" />
+   <bsRadius value="77.78144" />
+   <hdTextureDist value="125" />
+   <name>sm_21_ground2_2_lod</name>
+   <textureDictionary>sm_21_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_21_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_21_ground2_2_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-61.3976669" y="-49.428566" z="-3.944689" />
+   <bbMax x="60.5098534" y="49.4053268" z="3.874272" />
+   <bsCentre x="-0.4439087" y="-0.0116195679" z="-0.0352084637" />
+   <bsRadius value="78.5664" />
+   <hdTextureDist value="125" />
+   <name>sm_21_ground2_lod</name>
+   <textureDictionary>sm_21_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_21_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_21_ground2_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="450" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-60.9262161" y="-49.408432" z="-7.663131" />
+   <bbMax x="60.9261246" y="49.4084663" z="7.663131" />
+   <bsCentre x="-4.57763672E-05" y="1.52587891E-05" z="0" />
+   <bsRadius value="78.81571" />
+   <hdTextureDist value="225" />
+   <name>sm_21_slod1</name>
+   <textureDictionary>sm_lod_slod2_23_21_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_slod2_23_21_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_21_slod1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="625" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-156.928314" y="-124.185104" z="-20.7820587" />
+   <bbMax x="154.043976" y="122.1798" z="18.867157" />
+   <bsCentre x="-1.44216919" y="-1.002655" z="-0.957450867" />
+   <bsRadius value="199.3561" />
+   <hdTextureDist value="312.5" />
+   <name>sm_26_a_slod01</name>
+   <textureDictionary>sm_lod_slod2_01_06_26_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_slod2_01_06_26_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_26_a_slod01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="627" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-111.4969" y="-117.145462" z="-22.6721115" />
+   <bbMax x="111.49688" y="117.145477" z="22.67211" />
+   <bsCentre x="-1.52587891E-05" y="7.62939453E-06" z="0" />
+   <bsRadius value="163.3054" />
+   <hdTextureDist value="313.5" />
+   <name>sm_26_b_slod01</name>
+   <textureDictionary>sm_lod_slod2_01_06_26_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_slod2_01_06_26_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_26_b_slod01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="350" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.7752419" y="-21.2320862" z="-0.793691" />
+   <bbMax x="21.6168518" y="21.3226738" z="0.822461" />
+   <bsCentre x="-0.07919502" y="0.045293808" z="0.0143850446" />
+   <bsRadius value="30.39898" />
+   <hdTextureDist value="175" />
+   <name>sm_26_carpark_lod</name>
+   <textureDictionary>sm_26_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_26_a_slod01_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_26_carpark_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="375" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-38.8288422" y="-49.4283066" z="-16.7836723" />
+   <bbMax x="62.1565323" y="50.69863" z="18.18864" />
+   <bsCentre x="11.6638451" y="0.635162354" z="0.702484131" />
+   <bsRadius value="73.22314" />
+   <hdTextureDist value="175" />
+   <name>sm_26_emissive_lod</name>
+   <textureDictionary>sm_26_emissive_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_26_emissive_slod_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_26_emissive_lod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="8000" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.9376183" y="-61.5632553" z="-9.389202" />
+   <bbMax x="65.73691" y="35.3282661" z="18.38865" />
+   <bsCentre x="27.3996468" y="-13.1174927" z="4.49972439" />
+   <bsRadius value="63.32172" />
+   <hdTextureDist value="4000" />
+   <name>sm_26_emissive_slod</name>
+   <textureDictionary>sm_lod_emissive_01_06_26_children</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_lod_emissive_01_06_26_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_26_emissive_slod</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="375" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-50.45616" y="-50.0018539" z="-17.4760666" />
+   <bbMax x="50.529213" y="50.12508" z="17.4962482" />
+   <bsCentre x="0.0365257263" y="0.06161499" z="0.0100898743" />
+   <bsRadius value="73.22314" />
+   <hdTextureDist value="175" />
+   <name>hash_BA823064</name>
+   <textureDictionary>sm_26_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_26_b_slod01_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_BA823064</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="350" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-39.31913" y="-60.2592545" z="-19.3263264" />
+   <bbMax x="39.3191757" y="60.2592621" z="18.572401" />
+   <bsCentre x="2.28881836E-05" y="3.81469727E-06" z="-0.376962662" />
+   <bsRadius value="74.406" />
+   <hdTextureDist value="175" />
+   <name>hash_EFCD6ADF</name>
+   <textureDictionary>sm_26_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_26_a_slod01_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_EFCD6ADF</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="350" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.3041916" y="-47.8011932" z="-9.734529" />
+   <bbMax x="25.3042564" y="47.8011932" z="8.980623" />
+   <bsCentre x="3.24249268E-05" y="0" z="-0.376952171" />
+   <bsRadius value="54.88918" />
+   <hdTextureDist value="175" />
+   <name>sm_26_fwayopas3_lod</name>
+   <textureDictionary>sm_26_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_26_a_slod01_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_26_fwayopas3_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="350" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-98.42415" y="-96.97782" z="-8.755495" />
+   <bbMax x="146.5482" y="133.591" z="15.4093437" />
+   <bsCentre x="24.062027" y="18.3065872" z="3.32692432" />
+   <bsRadius value="168.6397" />
+   <hdTextureDist value="175" />
+   <name>hash_A0321154</name>
+   <textureDictionary>sm_26_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_26_b_slod01_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_A0321154</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="350" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-68.6014938" y="-77.8249359" z="-21.4026947" />
+   <bbMax x="68.53743" y="77.1708" z="14.8824139" />
+   <bsCentre x="-0.0320358276" y="-0.327072144" z="-3.26013947" />
+   <bsRadius value="105.0564" />
+   <hdTextureDist value="175" />
+   <name>hash_20DC79F6</name>
+   <textureDictionary>sm_26_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_26_b_slod01_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_20DC79F6</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="350" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-84.51062" y="-69.66202" z="-8.584398" />
+   <bbMax x="84.51063" y="69.66199" z="8.5844" />
+   <bsCentre x="0" y="-1.52587891E-05" z="9.536743E-07" />
+   <bsRadius value="109.8569" />
+   <hdTextureDist value="175" />
+   <name>sm_26_land01_lod</name>
+   <textureDictionary>sm_26_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_26_a_slod01_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_26_land01_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="350" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-103.42276" y="-117.515274" z="-19.1503754" />
+   <bbMax x="103.422661" y="117.515259" z="19.0325317" />
+   <bsCentre x="-4.57763672E-05" y="-7.62939453E-06" z="-0.058921814" />
+   <bsRadius value="157.7041" />
+   <hdTextureDist value="175" />
+   <name>sm_26_land02_lod</name>
+   <textureDictionary>sm_26_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_26_b_slod01_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_26_land02_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="350" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-104.986366" y="-90.06409" z="-18.1491241" />
+   <bbMax x="104.98642" y="90.06416" z="14.72113" />
+   <bsCentre x="2.28881836E-05" y="3.81469727E-05" z="-1.71399689" />
+   <bsRadius value="139.2975" />
+   <hdTextureDist value="175" />
+   <name>sm_26_land03_lod</name>
+   <textureDictionary>sm_26_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_26_a_slod01_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_26_land03_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="350" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-76.16435" y="-59.0224" z="-13.3596783" />
+   <bbMax x="76.16446" y="59.0224228" z="13.3596783" />
+   <bsCentre x="5.340576E-05" y="1.14440918E-05" z="0" />
+   <bsRadius value="97.27869" />
+   <hdTextureDist value="175" />
+   <name>sm_26_land05_lod</name>
+   <textureDictionary>sm_26_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_26_a_slod01_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_26_land05_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="281018368" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.1472168" y="-10.2894983" z="-3.666982" />
+   <bbMax x="14.6873322" y="10.4319582" z="3.666981" />
+   <bsCentre x="0.270057678" y="0.0712299347" z="-4.76837158E-07" />
+   <bsRadius value="18.12868" />
+   <hdTextureDist value="200" />
+   <name>hash_296B14C3</name>
+   <textureDictionary>sm_boat_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_boat_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_296B14C3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="281018368" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.7473745" y="-7.508682" z="-0.719927" />
+   <bbMax x="14.74736" y="7.508709" z="0.710692" />
+   <bsCentre x="-6.67572E-06" y="1.38282776E-05" z="-0.004617512" />
+   <bsRadius value="16.56433" />
+   <hdTextureDist value="200" />
+   <name>hash_D40BF025</name>
+   <textureDictionary>sm_boat_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_boat_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>hash_D40BF025</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="400" />
+   <flags value="283123712" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.819042" y="-2.024523" z="-0.553627" />
+   <bbMax x="0.819088" y="2.024549" z="0.553627" />
+   <bsCentre x="2.29477882E-05" y="1.31130219E-05" z="0" />
+   <bsRadius value="2.253024" />
+   <hdTextureDist value="20" />
+   <name>sm_boat_emissive_lod</name>
+   <textureDictionary>sm_boat_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_boat_emissive_lod</assetName>
+   <extensions />
+   <timeFlags value="33292543" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="283115520" />
+   <specialAttribute value="0" />
+   <bbMin x="-57.4747467" y="-22.1477127" z="-15.1862555" />
+   <bbMax x="57.47508" y="22.1475945" z="15.1862507" />
+   <bsCentre x="0.00016784668" y="-5.91278076E-05" z="-2.861023E-06" />
+   <bsRadius value="63.439" />
+   <hdTextureDist value="250" />
+   <name>sm_boat_lod</name>
+   <textureDictionary>sm_boat_lod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>sm_boat_slod1_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>sm_boat_lod</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="2000" />
+   <flags value="2097152" />
+   <specialAttribute value="0" />
+   <bbMin x="-57.4204941" y="-22.1476841" z="-15.1862555" />
+   <bbMax x="57.3455429" y="22.1475945" z="15.1862507" />
+   <bsCentre x="-0.0374755859" y="-4.386902E-05" z="-2.861023E-06" />
+   <bsRadius value="63.35575" />
+   <hdTextureDist value="750" />
+   <name>sm_boat_slod1</name>
+   <textureDictionary>sm_boat_slod</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_boat_slod1</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>santamon_metadata_004</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

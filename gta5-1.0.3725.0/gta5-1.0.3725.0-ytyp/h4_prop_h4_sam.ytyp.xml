@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.928983" y="-0.929251" z="0" />
+   <bbMax x="0.932484" y="0.932135" z="3.237116" />
+   <bsCentre x="0.00175046921" y="0.00144201517" z="1.618558" />
+   <bsRadius value="2.086189" />
+   <hdTextureDist value="5" />
+   <name>h4_prop_h4_sam_turret_01a</name>
+   <textureDictionary>h4_prop_carrier_defense</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>h4_prop_h4_sam_turret_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_8917E5B7</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="4017" />
+     <scale value="0.2" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFC60000" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>h4_prop_h4_sam</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

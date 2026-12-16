@@ -1,0 +1,3250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.32371" y="-0.187566" z="-0.332047" />
+   <bbMax x="0.32371" y="0.187566" z="0.332047" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.5002243" />
+   <hdTextureDist value="5" />
+   <name>prop_amp_01</name>
+   <textureDictionary>hash_057ABE3F</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_057ABE3F</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_amp_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>prop_amp_01</name>
+     <offsetPosition x="1.07288361E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <effectHash value="1133430269" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.199215" y="-0.198343" z="-0.160564" />
+   <bbMax x="0.202406" y="0.190701" z="0.193262" />
+   <bsCentre x="0.00159549713" y="-0.00382100046" z="0.0163489878" />
+   <bsRadius value="0.3308502" />
+   <hdTextureDist value="5" />
+   <name>prop_cctv_01_sm</name>
+   <textureDictionary>prop_cctva</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_cctv_01_sm</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_cctv_01_sm</name>
+     <offsetPosition x="0" y="0.0397644043" z="-0.0107419938" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.199215" y="-0.198343" z="-0.160564" />
+   <bbMax x="0.202406" y="0.190701" z="0.191872" />
+   <bsCentre x="0.00159549713" y="-0.00382100046" z="0.0156539977" />
+   <bsRadius value="0.3304791" />
+   <hdTextureDist value="5" />
+   <name>prop_cctv_01_sm_02</name>
+   <textureDictionary>prop_cctva</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_cctv_01_sm_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_cctv_01_sm_02</name>
+     <offsetPosition x="0" y="0.0397644043" z="0.012695998" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.163048" y="-0.200159" z="-0.159979" />
+   <bbMax x="0.163049" y="0.200155" z="0.159979" />
+   <bsCentre x="5.066395E-07" y="-1.9967556E-06" z="0" />
+   <bsRadius value="0.3037119" />
+   <hdTextureDist value="5" />
+   <name>prop_cctv_02_sm</name>
+   <textureDictionary>cctv</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_cctv_02_sm</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.315023" y="-0.176701" z="-0.082363" />
+   <bbMax x="0.315023" y="0.176701" z="0.082363" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.3704678" />
+   <hdTextureDist value="5" />
+   <name>prop_cctv_cont_01</name>
+   <textureDictionary>prop_cctv2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_cctv2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_cctv_cont_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.321277" y="-0.1911" z="-0.090749" />
+   <bbMax x="0.321277" y="0.191099" z="0.090749" />
+   <bsCentre x="0" y="-5.066395E-07" z="0" />
+   <bsRadius value="0.384673" />
+   <hdTextureDist value="5" />
+   <name>prop_cctv_cont_02</name>
+   <textureDictionary>prop_cctv2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_cctv_cont_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_cctv_cont_02</name>
+     <offsetPosition x="0.004855156" y="0.08981323" z="-0.122077" />
+     <offsetRotation x="-0.461953163" y="0" z="0" w="0.8869043" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.303483" y="-0.196435" z="-0.055576" />
+   <bbMax x="0.303483" y="0.196436" z="0.055576" />
+   <bsCentre x="0" y="5.066395E-07" z="0" />
+   <bsRadius value="0.3657561" />
+   <hdTextureDist value="5" />
+   <name>prop_cctv_cont_03</name>
+   <textureDictionary>prop_cctv2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_cctv2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_cctv_cont_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.303483" y="-0.203432" z="-0.062061" />
+   <bbMax x="0.303483" y="0.203432" z="0.062061" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.3705915" />
+   <hdTextureDist value="5" />
+   <name>prop_cctv_cont_04</name>
+   <textureDictionary>prop_cctv2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_cctv2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_cctv_cont_04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.128553" y="-0.093304" z="-0.043042" />
+   <bbMax x="0.123958" y="0.069957" z="0.039756" />
+   <bsCentre x="-0.00229750574" y="-0.0116735026" z="-0.00164299831" />
+   <bsRadius value="0.1559419" />
+   <hdTextureDist value="5" />
+   <name>prop_cctv_cont_05</name>
+   <textureDictionary>prop_cctv2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_cctv2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_cctv_cont_05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.148578" y="-0.097635" z="-0.063309" />
+   <bbMax x="0.148582" y="0.097636" z="0.063309" />
+   <bsCentre x="1.9967556E-06" y="4.991889E-07" z="0" />
+   <bsRadius value="0.188724" />
+   <hdTextureDist value="5" />
+   <name>prop_cctv_cont_06</name>
+   <textureDictionary>prop_cctv2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_cctv2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_cctv_cont_06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.240345" y="-0.29505" z="-0.220423" />
+   <bbMax x="0.240345" y="0.295041" z="0.251219" />
+   <bsCentre x="0" y="-4.50015068E-06" z="0.0153980106" />
+   <bsRadius value="0.4476931" />
+   <hdTextureDist value="5" />
+   <name>prop_cctv_mon_02</name>
+   <textureDictionary>cctv</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_cctv_mon_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.139975" y="-0.195664" z="-0.112408" />
+   <bbMax x="0.149887" y="0.20237" z="0.175191" />
+   <bsCentre x="0.004955992" y="0.00335299969" z="0.0313915" />
+   <bsRadius value="0.2851159" />
+   <hdTextureDist value="5" />
+   <name>prop_cctv_unit_01</name>
+   <textureDictionary>v_displays</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_cctv_unit_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.472466" y="-0.179446" z="-0.135894" />
+   <bbMax x="0.473588" y="0.210042" z="0.191645" />
+   <bsCentre x="0.0005609989" y="0.015297994" z="0.0278754979" />
+   <bsRadius value="0.5371221" />
+   <hdTextureDist value="5" />
+   <name>prop_cctv_unit_02</name>
+   <textureDictionary>v_displays</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_cctv_unit_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="12715008" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.303858" y="-0.136989" z="-0.259253" />
+   <bbMax x="0.305449" y="0.184244" z="0.365694" />
+   <bsCentre x="0.0007955134" y="0.0236275047" z="0.05322048" />
+   <bsRadius value="0.4650281" />
+   <hdTextureDist value="5" />
+   <name>prop_cctv_unit_03</name>
+   <textureDictionary>v_displays</textureDictionary>
+   <clipDictionary>v_electrical</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_cctv_unit_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_cctv_unit_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_cctv_unit_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.469086" y="-0.182483" z="-0.273295" />
+   <bbMax x="0.470481" y="0.208247" z="0.383374" />
+   <bsCentre x="0.000697493553" y="0.0128820091" z="0.055039525" />
+   <bsRadius value="0.6055308" />
+   <hdTextureDist value="5" />
+   <name>prop_cctv_unit_04</name>
+   <textureDictionary>hash_D85DC24D</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_cctv_unit_04</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_cctv_unit_04</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_cctv_unit_04</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_sparking_wires</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.51751" y="-0.17548" z="-0.273285" />
+   <bbMax x="0.538215" y="0.214329" z="0.383384" />
+   <bsCentre x="0.0103524923" y="0.019424513" z="0.05504951" />
+   <bsRadius value="0.651483" />
+   <hdTextureDist value="5" />
+   <name>prop_cctv_unit_05</name>
+   <textureDictionary>v_displays</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_cctv_unit_05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.192659" y="-0.138939" z="-0.067494" />
+   <bbMax x="0.192659" y="0.13808" z="0.067494" />
+   <bsCentre x="0" y="-0.000429496169" z="0" />
+   <bsRadius value="0.2466938" />
+   <hdTextureDist value="5" />
+   <name>prop_console_01</name>
+   <textureDictionary>prop_console_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_console_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.230259" y="-0.202805" z="-0.076399" />
+   <bbMax x="0.230257" y="0.202805" z="0.422189" />
+   <bsCentre x="-9.983778E-07" y="0" z="0.172895" />
+   <bsRadius value="0.395343" />
+   <hdTextureDist value="5" />
+   <name>prop_crt_mon_01</name>
+   <textureDictionary>prop_crt_mon_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_crt_mon_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_crt_mon_01</name>
+     <offsetPosition x="-0.005109787" y="-0.008399963" z="0.166555" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_crt_mon_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.230259" y="-0.202805" z="-0.076399" />
+   <bbMax x="0.230257" y="0.202805" z="0.422189" />
+   <bsCentre x="-9.983778E-07" y="0" z="0.172895" />
+   <bsRadius value="0.395343" />
+   <hdTextureDist value="5" />
+   <name>prop_crt_mon_02</name>
+   <textureDictionary>prop_crt_mon_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_crt_mon_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_crt_mon_02</name>
+     <offsetPosition x="0" y="0" z="0.0747299939" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_crt_mon_02</name>
+     <offsetPosition x="0" y="0" z="0.212357014" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.205331" y="-0.151216" z="-0.032155" />
+   <bbMax x="0.205331" y="0.151228" z="0.032155" />
+   <bsCentre x="0" y="5.990267E-06" z="0" />
+   <bsRadius value="0.2570269" />
+   <hdTextureDist value="5" />
+   <name>prop_cs_dvd_player</name>
+   <textureDictionary>hash_47ECBD07</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_cs_dvd_player</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.254469" y="-0.0882" z="-0.017519" />
+   <bbMax x="0.250668" y="0.091164" z="0.015039" />
+   <bsCentre x="-0.0019005239" y="0.001481995" z="-0.00124000013" />
+   <bsRadius value="0.268512" />
+   <hdTextureDist value="5" />
+   <name>prop_cs_keyboard_01</name>
+   <textureDictionary>hash_604DA90A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_604DA90A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_cs_keyboard_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.037358" y="-0.070723" z="-0.020099" />
+   <bbMax x="0.037358" y="0.066133" z="0.01786" />
+   <bsCentre x="0" y="-0.00229500234" z="-0.0011195" />
+   <bsRadius value="0.0802386" />
+   <hdTextureDist value="5" />
+   <name>prop_cs_mouse_01</name>
+   <textureDictionary>hash_604DA90A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_604DA90A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_cs_mouse_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.599413" y="-0.366551" z="-0.143474" />
+   <bbMax x="0.567588" y="0.274822" z="1.587304" />
+   <bsCentre x="-0.0159124732" y="-0.0458644927" z="0.721915" />
+   <bsRadius value="1.091884" />
+   <hdTextureDist value="5" />
+   <name>prop_cs_tv_stand</name>
+   <textureDictionary>hash_9618FC91</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_9618FC91</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_cs_tv_stand</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537003008" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.273664" y="-0.272466" z="-0.220569" />
+   <bbMax x="0.278047" y="0.261968" z="0.244823" />
+   <bsCentre x="0.002191484" y="-0.00524902344" z="0.0121269971" />
+   <bsRadius value="0.449053" />
+   <hdTextureDist value="5" />
+   <name>prop_dest_cctv_01</name>
+   <textureDictionary>prop_cctva</textureDictionary>
+   <clipDictionary>v_electrical</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_dest_cctv_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_dest_cctv_01</name>
+     <offsetPosition x="0" y="0" z="-0.0107420087" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_dest_cctv_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_9E0A71DD</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.250954" y="-0.276596" z="-1.141627" />
+   <bbMax x="0.254357" y="0.326296" z="0.00128" />
+   <bsCentre x="0.001701504" y="0.02485001" z="-0.5701735" />
+   <bsRadius value="0.6937316" />
+   <hdTextureDist value="5" />
+   <name>prop_dest_cctv_02</name>
+   <textureDictionary>prop_cctva</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_dest_cctv_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_dest_cctv_02</name>
+     <offsetPosition x="-0.003127098" y="0.0440979" z="-0.848277" />
+     <offsetRotation x="0.809491158" y="0" z="0" w="0.5871321" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_dest_cctv_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_1FA7F51A</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537003008" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.250954" y="-0.276596" z="-1.141627" />
+   <bbMax x="0.254357" y="0.326296" z="0.00128" />
+   <bsCentre x="0.001701504" y="0.02485001" z="-0.5701735" />
+   <bsRadius value="0.6937316" />
+   <hdTextureDist value="5" />
+   <name>prop_dest_cctv_03</name>
+   <textureDictionary>prop_cctva</textureDictionary>
+   <clipDictionary>v_electrical</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_dest_cctv_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_dest_cctv_03</name>
+     <offsetPosition x="-0.00466346741" y="0.008865356" z="-0.841815948" />
+     <offsetRotation x="0.8191523" y="0" z="0" w="0.573576152" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_dest_cctv_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_11DDD986</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537003008" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.250954" y="-0.276596" z="-1.141627" />
+   <bbMax x="0.254357" y="0.326296" z="0.00128" />
+   <bsCentre x="0.001701504" y="0.02485001" z="-0.5701735" />
+   <bsRadius value="0.6937316" />
+   <hdTextureDist value="5" />
+   <name>prop_dest_cctv_03b</name>
+   <textureDictionary>prop_cctva</textureDictionary>
+   <clipDictionary>v_electrical</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_dest_cctv_03b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_dest_cctv_03b</name>
+     <offsetPosition x="-0.0106840134" y="0.0647773743" z="-0.844617963" />
+     <offsetRotation x="0.7933535" y="0" z="0" w="0.60876137" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.219709" y="-0.180199" z="-0.052935" />
+   <bbMax x="0.220413" y="0.180199" z="0.052935" />
+   <bsCentre x="0.000352010131" y="0" z="0" />
+   <bsRadius value="0.2893106" />
+   <hdTextureDist value="5" />
+   <name>prop_dj_deck_01</name>
+   <textureDictionary>prop_dj</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_dj</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_dj_deck_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.220062" y="-0.186711" z="-0.052935" />
+   <bbMax x="0.945744" y="0.19284" z="0.060456" />
+   <bsCentre x="0.36284095" y="0.00306449831" z="0.003760498" />
+   <bsRadius value="0.6156338" />
+   <hdTextureDist value="5" />
+   <name>prop_dj_deck_02</name>
+   <textureDictionary>prop_dj</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_dj</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_dj_deck_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.119426" y="-0.257275" z="-0.266121" />
+   <bbMax x="0.11918" y="0.252354" z="0.265465" />
+   <bsCentre x="-0.000122994184" y="-0.00246047974" z="-0.00032800436" />
+   <bsRadius value="0.3870524" />
+   <hdTextureDist value="5" />
+   <name>prop_dyn_pc</name>
+   <textureDictionary>prop_dyn_pc_1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_dyn_pc</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_dyn_pc</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_dyn_pc</name>
+     <offsetPosition x="0" y="0" z="0.008229017" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_dyn_pc</name>
+     <offsetPosition x="0" y="0" z="0.0513520241" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.117134109" y="-0.252346" z="-0.26612097" />
+   <bbMax x="0.116276" y="0.252354" z="0.265465" />
+   <bsCentre x="-0.000429049134" y="3.993511E-06" z="-0.00032800436" />
+   <bsRadius value="0.3846381" />
+   <hdTextureDist value="5" />
+   <name>prop_dyn_pc_02</name>
+   <textureDictionary>prop_dyn_pc_1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_dyn_pc_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_dyn_pc_02</name>
+     <offsetPosition x="9.536743E-07" y="0" z="-0.00472599268" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_dyn_pc_02</name>
+     <offsetPosition x="0" y="0" z="0.035292" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.330706" y="-0.06915" z="-0.09596" />
+   <bbMax x="0.330706" y="0.06915" z="0.09596" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.3512214" />
+   <hdTextureDist value="5" />
+   <name>prop_el_tapeplayer_01</name>
+   <textureDictionary>prop_el_audio</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_el_audio</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_el_tapeplayer_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.41633" y="-0.062374" z="-0.636591" />
+   <bbMax x="0.301055" y="0.000517" z="0.052065" />
+   <bsCentre x="-0.0576374829" y="-0.0309285" z="-0.292263" />
+   <bsRadius value="0.4982077" />
+   <hdTextureDist value="5" />
+   <name>prop_elec_heater_01</name>
+   <textureDictionary>hash_E6C6DB67</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_elec_heater_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_elec_heater_01</name>
+     <offsetPosition x="-0.0541000366" y="-0.043182373" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.997621" y="-2E-06" z="-0.559377" />
+   <bbMax x="0.997497" y="-1E-06" z="0.560919" />
+   <bsCentre x="-6.198883E-05" y="-1.5E-06" z="0.0007709861" />
+   <bsRadius value="1.144067" />
+   <hdTextureDist value="5" />
+   <name>prop_flatscreen_overlay</name>
+   <textureDictionary>hash_8966C550</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_B8F91BDD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_flatscreen_overlay</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.301263" y="-0.086176" z="-0.236487" />
+   <bbMax x="0.293578" y="0.072737" z="0.186528" />
+   <bsCentre x="-0.00384250283" y="-0.0067195" z="-0.024979502" />
+   <bsRadius value="0.3735073" />
+   <hdTextureDist value="5" />
+   <name>prop_ghettoblast_01</name>
+   <textureDictionary>prop_el_audio</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_el_audio</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_ghettoblast_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.223746" y="-0.070551" z="-0.160253" />
+   <bbMax x="0.238331" y="0.075844" z="0.145195" />
+   <bsCentre x="0.007292509" y="0.00264649838" z="-0.00752900541" />
+   <bsRadius value="0.2864634" />
+   <hdTextureDist value="5" />
+   <name>prop_ghettoblast_02</name>
+   <textureDictionary>prop_el_audio</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_el_audio</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_ghettoblast_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>prop_ghettoblast_02</name>
+     <offsetPosition x="0.007475853" y="-0.037361145" z="-0.063669" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <effectHash value="1133430269" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.220186" y="-0.175827" z="-0.155425" />
+   <bbMax x="0.220185" y="0.175827" z="0.155425" />
+   <bsCentre x="-5.066395E-07" y="0" z="0" />
+   <bsRadius value="0.3217976" />
+   <hdTextureDist value="5" />
+   <name>prop_hifi_01</name>
+   <textureDictionary>hash_36925857</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_hifi_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_hifi_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_42978D1C</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.254469" y="-0.086472" z="-0.000611" />
+   <bbMax x="0.250668" y="0.092892" z="0.031948" />
+   <bsCentre x="-0.0019005239" y="0.00321000069" z="0.0156685" />
+   <bsRadius value="0.268512" />
+   <hdTextureDist value="5" />
+   <name>prop_keyboard_01a</name>
+   <textureDictionary>prop_peripherals_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_peripherals_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_keyboard_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_keyboard_01a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_F54377F2</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.254469" y="-0.0882" z="-0.000611" />
+   <bbMax x="0.250668" y="0.091164" z="0.031948" />
+   <bsCentre x="-0.0019005239" y="0.001481995" z="0.0156685" />
+   <bsRadius value="0.268512" />
+   <hdTextureDist value="5" />
+   <name>prop_keyboard_01b</name>
+   <textureDictionary>prop_peripherals_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_peripherals_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_keyboard_01b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.180588" y="-0.223651" z="0.001994" />
+   <bbMax x="0.17759" y="0.139548" z="0.25584" />
+   <bsCentre x="-0.00149899721" y="-0.04205151" z="0.128917" />
+   <bsRadius value="0.2848872" />
+   <hdTextureDist value="5" />
+   <name>prop_laptop_01a</name>
+   <textureDictionary>prop_laptop_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_laptop_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_laptop_01a</name>
+     <offsetPosition x="0.0063700676" y="0.114284515" z="0.185205" />
+     <offsetRotation x="-0.04164802" y="0" z="0" w="0.999132335" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_laptop_01a</name>
+     <offsetPosition x="0.0063700676" y="0.0510063171" z="0.077662" />
+     <offsetRotation x="-0.04164802" y="0" z="0" w="0.999132335" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.233048" y="-0.288624" z="0.002573" />
+   <bbMax x="0.229179" y="0.044814" z="0.042671" />
+   <bsCentre x="-0.00193451345" y="-0.121905" z="0.022622" />
+   <bsRadius value="0.2856757" />
+   <hdTextureDist value="5" />
+   <name>prop_laptop_02_closed</name>
+   <textureDictionary>hash_35C7F7E6</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_laptop_02_closed</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.180588" y="-0.223651" z="0.001994" />
+   <bbMax x="0.17759" y="0.104647" z="0.25584" />
+   <bsCentre x="-0.00149899721" y="-0.0595020056" z="0.128917" />
+   <bsRadius value="0.2740934" />
+   <hdTextureDist value="5" />
+   <name>prop_laptop_jimmy</name>
+   <textureDictionary>hash_86DB7982</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_laptop_jimmy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.180588" y="-0.223651" z="0.001994" />
+   <bbMax x="0.17759" y="0.104647" z="0.25584" />
+   <bsCentre x="-0.00149899721" y="-0.0595020056" z="0.128917" />
+   <bsRadius value="0.2740934" />
+   <hdTextureDist value="5" />
+   <name>prop_laptop_lester</name>
+   <textureDictionary>hash_28D09846</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_laptop_lester</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.180588" y="-0.223651" z="0.001994" />
+   <bbMax x="0.17759" y="0.104647" z="0.25584" />
+   <bsCentre x="-0.00149899721" y="-0.0595020056" z="0.128917" />
+   <bsRadius value="0.2740934" />
+   <hdTextureDist value="5" />
+   <name>prop_laptop_lester2</name>
+   <textureDictionary>prop_laptop_lester2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_laptop_lester2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_laptop_lester2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.459671" y="0" z="-0.310822" />
+   <bbMax x="0.626948" y="0" z="0.228589" />
+   <bsCentre x="0.08363852" y="0" z="-0.0411165059" />
+   <bsRadius value="0.6065693" />
+   <hdTextureDist value="5" />
+   <name>prop_michaels_credit_tv</name>
+   <textureDictionary>hash_9618FC91</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_9618FC91</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_michaels_credit_tv</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.236848" y="-0.089564" z="-0.000105" />
+   <bbMax x="0.234187" y="0.048226" z="0.490298" />
+   <bsCentre x="-0.00133049488" y="-0.0206690058" z="0.2450965" />
+   <bsRadius value="0.3468988" />
+   <hdTextureDist value="5" />
+   <name>prop_monitor_01a</name>
+   <textureDictionary>prop_desk_monitor</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_monitor_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_monitor_01a</name>
+     <offsetPosition x="0" y="0.0283851624" z="0.287142" />
+     <offsetRotation x="-0.0416490138" y="0" z="0" w="0.999132335" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_monitor_01a</name>
+     <offsetPosition x="0" y="-0.0488433838" z="0.311213" />
+     <offsetRotation x="-0.0416490138" y="0" z="0" w="0.999132335" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.256848" y="-0.089564" z="-0.000105" />
+   <bbMax x="0.254187" y="0.048226" z="0.489816" />
+   <bsCentre x="-0.00133052468" y="-0.0206690058" z="0.244855508" />
+   <bsRadius value="0.3606125" />
+   <hdTextureDist value="5" />
+   <name>prop_monitor_01b</name>
+   <textureDictionary>prop_desk_monitor</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_monitor_01b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_monitor_01b</name>
+     <offsetPosition x="0" y="0.0485610962" z="0.299927" />
+     <offsetRotation x="-0.04164802" y="0" z="0" w="0.999132335" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_monitor_01b</name>
+     <offsetPosition x="0" y="-0.06486893" z="0.305534" />
+     <offsetRotation x="-0.04164802" y="0" z="0" w="0.999132335" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.245199" y="-0.087669" z="-0.00038" />
+   <bbMax x="0.242498" y="0.065579" z="0.448756" />
+   <bsCentre x="-0.00135049224" y="-0.0110450014" z="0.224188015" />
+   <bsRadius value="0.3402413" />
+   <hdTextureDist value="5" />
+   <name>prop_monitor_01c</name>
+   <textureDictionary>hash_60A21823</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_60A21823</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_monitor_01c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.236848" y="-0.092449" z="-0.000105" />
+   <bbMax x="0.234187" y="0.057738" z="0.448332" />
+   <bsCentre x="-0.00133049488" y="-0.0173555017" z="0.224113509" />
+   <bsRadius value="0.3337386" />
+   <hdTextureDist value="5" />
+   <name>prop_monitor_01d</name>
+   <textureDictionary>hash_60A21823</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_60A21823</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_monitor_01d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.23296" y="-0.087669" z="-0.00038" />
+   <bbMax x="0.230094" y="0.065579" z="0.457893" />
+   <bsCentre x="-0.001433" y="-0.0110450014" z="0.228756517" />
+   <bsRadius value="0.3346334" />
+   <hdTextureDist value="5" />
+   <name>prop_monitor_02</name>
+   <textureDictionary>hash_39000090</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_monitor_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.254118" y="-0.275577" z="0" />
+   <bbMax x="0.258331" y="0.2222" z="0.473241" />
+   <bsCentre x="0.00210651755" y="-0.0266885012" z="0.2366205" />
+   <bsRadius value="0.4284691" />
+   <hdTextureDist value="5" />
+   <name>prop_monitor_03b</name>
+   <textureDictionary>v_monitors</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_monitor_03b</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_monitor_03b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_92A94D8E</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537526272" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.407856" y="-0.094483" z="-0.000105" />
+   <bbMax x="0.410432" y="0.048225" z="0.655416" />
+   <bsCentre x="0.00128799677" y="-0.0231290013" z="0.327655524" />
+   <bsRadius value="0.529072" />
+   <hdTextureDist value="5" />
+   <name>prop_monitor_04a</name>
+   <textureDictionary>prop_desk_monitor</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_monitor_04a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_monitor_04a</name>
+     <offsetPosition x="0" y="-0.0116729736" z="0.388794" />
+     <offsetRotation x="-0.04164802" y="0" z="0" w="0.999132335" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_monitor_04a</name>
+     <offsetPosition x="0" y="-0.0825958252" z="0.416146" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.256848" y="-0.089564" z="-0.000105" />
+   <bbMax x="0.254187" y="0.048226" z="0.489816" />
+   <bsCentre x="-0.00133052468" y="-0.0206690058" z="0.244855508" />
+   <bsRadius value="0.3606125" />
+   <hdTextureDist value="5" />
+   <name>prop_monitor_li</name>
+   <textureDictionary>prop_monitor_li</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_monitor_li</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_monitor_li</name>
+     <offsetPosition x="0" y="0.037399292" z="0.298218" />
+     <offsetRotation x="-0.04164802" y="0" z="0" w="0.999132335" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_monitor_li</name>
+     <offsetPosition x="0" y="-0.0258789063" z="0.190674" />
+     <offsetRotation x="-0.04164802" y="0" z="0" w="0.999132335" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.407856" y="-0.085148" z="-0.00011" />
+   <bbMax x="0.410432" y="0.057738" z="0.653695" />
+   <bsCentre x="0.00128799677" y="-0.013705" z="0.326792479" />
+   <bsRadius value="0.5285528" />
+   <hdTextureDist value="5" />
+   <name>prop_monitor_w_large</name>
+   <textureDictionary>hash_AFD965E3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_monitor_w_large</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_monitor_w_large</name>
+     <offsetPosition x="0" y="0.0545959473" z="0.385336" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.037358" y="-0.070723" z="-0.000469" />
+   <bbMax x="0.037358" y="0.066133" z="0.03749" />
+   <bsCentre x="0" y="-0.00229500234" z="0.0185105" />
+   <bsRadius value="0.0802386" />
+   <hdTextureDist value="5" />
+   <name>prop_mouse_01</name>
+   <textureDictionary>to_remove</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_mouse_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.037358" y="-0.070723" z="-0.000469" />
+   <bbMax x="0.037358" y="0.066133" z="0.03749" />
+   <bsCentre x="0" y="-0.00229500234" z="0.0185105" />
+   <bsRadius value="0.0802386" />
+   <hdTextureDist value="5" />
+   <name>prop_mouse_01a</name>
+   <textureDictionary>prop_peripherals_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_peripherals_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_mouse_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.037358" y="-0.070723" z="-0.000469" />
+   <bbMax x="0.037358" y="0.066133" z="0.03749" />
+   <bsCentre x="0" y="-0.00229500234" z="0.0185105" />
+   <bsRadius value="0.0802386" />
+   <hdTextureDist value="5" />
+   <name>prop_mouse_01b</name>
+   <textureDictionary>prop_peripherals_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_peripherals_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_mouse_01b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.037358" y="-0.070723" z="-0.000469" />
+   <bbMax x="0.037358" y="0.066133" z="0.03749" />
+   <bsCentre x="0" y="-0.00229500234" z="0.0185105" />
+   <bsRadius value="0.0802386" />
+   <hdTextureDist value="5" />
+   <name>prop_mouse_02</name>
+   <textureDictionary>to_remove</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_mouse_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.11553" y="-0.259227" z="0.000157" />
+   <bbMax x="0.115465" y="0.258497" z="0.531088" />
+   <bsCentre x="-3.24994326E-05" y="-0.000364989042" z="0.2656225" />
+   <bsRadius value="0.388357" />
+   <hdTextureDist value="5" />
+   <name>prop_pc_01a</name>
+   <textureDictionary>v_officetech</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_pc_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.115188" y="-0.217171" z="0.00048" />
+   <bbMax x="0.115188" y="0.217171" z="0.486518" />
+   <bsCentre x="0" y="0" z="0.243499" />
+   <bsRadius value="0.3456729" />
+   <hdTextureDist value="5" />
+   <name>prop_pc_02a</name>
+   <textureDictionary>v_officetech</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_pc_02a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.411075" y="-0.154771" z="-0.099677" />
+   <bbMax x="0.137025" y="0.164609" z="0.620767" />
+   <bsCentre x="-0.137025" y="0.00491899252" z="0.260545" />
+   <bsRadius value="0.4799627" />
+   <hdTextureDist value="5" />
+   <name>prop_portable_hifi_01</name>
+   <textureDictionary>hash_B6B1FBF0</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_B6B1FBF0</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_portable_hifi_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.600061" y="-1E-06" z="-0.911541" />
+   <bbMax x="1.600061" y="0" z="0.911541" />
+   <bsCentre x="0" y="-5E-07" z="0" />
+   <bsRadius value="1.841495" />
+   <hdTextureDist value="5" />
+   <name>prop_projector_overlay</name>
+   <textureDictionary>hash_8966C550</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_B8F91BDD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_projector_overlay</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.163492" y="-0.038683" z="-0.081521" />
+   <bbMax x="0.166206" y="0.04594" z="0.205297" />
+   <bsCentre x="0.001357004" y="0.00362849981" z="0.061888" />
+   <bsRadius value="0.2225569" />
+   <hdTextureDist value="5" />
+   <name>prop_radio_01</name>
+   <textureDictionary>prop_el_audio</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_el_audio</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_radio_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>prop_radio_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <effectHash value="1133430269" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_radio_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="12" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_radio_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_3D58D5E5</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.137701" y="-0.203838" z="-0.000389" />
+   <bbMax x="0.137701" y="0.202266" z="2.156838" />
+   <bsCentre x="0" y="-0.000786006451" z="1.07822454" />
+   <bsRadius value="1.106164" />
+   <hdTextureDist value="5" />
+   <name>prop_speaker_01</name>
+   <textureDictionary>hash_057ABE3F</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_057ABE3F</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_speaker_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>prop_speaker_01</name>
+     <offsetPosition x="0.0152499676" y="-0.05079651" z="1.24515" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <effectHash value="1133430269" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_speaker_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_E540EC42</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.137701" y="-0.216266" z="0.002699" />
+   <bbMax x="0.137701" y="0.200971" z="0.852168" />
+   <bsCentre x="0" y="-0.00764749944" z="0.4274335" />
+   <bsRadius value="0.4928313" />
+   <hdTextureDist value="5" />
+   <name>prop_speaker_02</name>
+   <textureDictionary>hash_057ABE3F</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_057ABE3F</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_speaker_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>prop_speaker_02</name>
+     <offsetPosition x="0" y="0" z="0.434703" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <effectHash value="1133430269" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.249348" y="-0.388194" z="-0.000957" />
+   <bbMax x="0.249348" y="0.063836" z="0.904232" />
+   <bsCentre x="0" y="-0.162179" z="0.4516375" />
+   <bsRadius value="0.5640026" />
+   <hdTextureDist value="5" />
+   <name>prop_speaker_03</name>
+   <textureDictionary>hash_057ABE3F</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_057ABE3F</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_speaker_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>prop_speaker_03</name>
+     <offsetPosition x="0" y="-0.166976929" z="0.458967" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <effectHash value="1133430269" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.127162" y="-0.110714" z="-0.209418" />
+   <bbMax x="0.12716" y="0.110714" z="0.209418" />
+   <bsCentre x="-9.983778E-07" y="0" z="0" />
+   <bsRadius value="0.2688558" />
+   <hdTextureDist value="5" />
+   <name>prop_speaker_05</name>
+   <textureDictionary>hash_057ABE3F</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_057ABE3F</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_speaker_05</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>prop_speaker_05</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <effectHash value="1133430269" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_speaker_05</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_3DEC9DA0</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.131356" y="-0.147328" z="-0.267306" />
+   <bbMax x="0.131356" y="0.147328" z="0.267306" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.3322837" />
+   <hdTextureDist value="5" />
+   <name>prop_speaker_06</name>
+   <textureDictionary>hash_057ABE3F</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_057ABE3F</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_speaker_06</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>prop_speaker_06</name>
+     <offsetPosition x="-0.002765894" y="0" z="-0.0581949949" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <effectHash value="1133430269" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.298904" y="-0.279338" z="-0.431583" />
+   <bbMax x="0.297577" y="0.279338" z="0.431583" />
+   <bsCentre x="-0.0006635189" y="0" z="0" />
+   <bsRadius value="0.5943408" />
+   <hdTextureDist value="5" />
+   <name>prop_speaker_07</name>
+   <textureDictionary>hash_057ABE3F</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_057ABE3F</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_speaker_07</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>prop_speaker_07</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <effectHash value="1133430269" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.089502" y="-0.117943" z="-0.145194" />
+   <bbMax x="0.089449" y="0.11833" z="0.344023" />
+   <bsCentre x="-2.65017152E-05" y="0.000193499029" z="0.0994145" />
+   <bsRadius value="0.285999" />
+   <hdTextureDist value="5" />
+   <name>prop_speaker_08</name>
+   <textureDictionary>hash_057ABE3F</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_057ABE3F</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_speaker_08</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>prop_speaker_08</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <effectHash value="1133430269" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="805437440" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.195291" y="-0.280894" z="-0.118971" />
+   <bbMax x="0.195291" y="0.282537" z="0.283186" />
+   <bsCentre x="0" y="0.000821501" z="0.08210749" />
+   <bsRadius value="0.3974101" />
+   <hdTextureDist value="5" />
+   <name>prop_till_01</name>
+   <textureDictionary>prop_tills_cs</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_till_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_till_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_till_01</name>
+     <offsetPosition x="0" y="0.0444335938" z="0.093726" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_sparking_wires</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.195291" y="-0.280894" z="-0.118971" />
+   <bbMax x="0.195291" y="0.282537" z="0.283186" />
+   <bsCentre x="0" y="0.000821501" z="0.08210749" />
+   <bsRadius value="0.3974101" />
+   <hdTextureDist value="5" />
+   <name>prop_till_01_dam</name>
+   <textureDictionary>prop_tills_cs</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_till_01_dam</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_till_01_dam</name>
+     <offsetPosition x="-0.0106589794" y="0.211193085" z="0.0514220074" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.3" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.18659" y="-0.219747" z="-0.060452" />
+   <bbMax x="0.18659" y="0.219747" z="0.230419" />
+   <bsCentre x="0" y="0" z="0.0849835" />
+   <bsRadius value="0.3228871" />
+   <hdTextureDist value="5" />
+   <name>prop_till_02</name>
+   <textureDictionary>prop_tills_cs</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_till_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.160829" y="-0.23136" z="0.003325" />
+   <bbMax x="0.160829" y="0.23136" z="0.34581" />
+   <bsCentre x="0" y="0" z="0.1745675" />
+   <bsRadius value="0.3297232" />
+   <hdTextureDist value="5" />
+   <name>prop_till_03</name>
+   <textureDictionary>prop_tills_cs</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_till_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.335079" y="-0.3102" z="-0.069075" />
+   <bbMax x="0.335079" y="0.094147" z="0.463165" />
+   <bsCentre x="0" y="-0.108026505" z="0.197044984" />
+   <bsRadius value="0.4732567" />
+   <hdTextureDist value="5" />
+   <name>prop_trailer_monitor_01</name>
+   <textureDictionary>hash_E067E9FE</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_E067E9FE</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_trailer_monitor_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.347119" y="-0.044554" z="-0.080843" />
+   <bbMax x="0.35028" y="0.085672" z="0.316475" />
+   <bsCentre x="0.00158050656" y="0.0205590017" z="0.117816" />
+   <bsRadius value="0.4065666" />
+   <hdTextureDist value="5" />
+   <name>prop_trev_tv_01</name>
+   <textureDictionary>prop_trev_tv_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_trev_tv_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_trev_tv_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537003040" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.252663" y="-0.004243" z="-0.003305" />
+   <bbMax x="0.25516" y="-0.003524" z="0.281516" />
+   <bsCentre x="0.00124850869" y="-0.00388350012" z="0.139105484" />
+   <bsRadius value="0.2911218" />
+   <hdTextureDist value="5" />
+   <name>prop_tt_screenstatic</name>
+   <textureDictionary>prop_trev_tv_01</textureDictionary>
+   <clipDictionary>v_electrical</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_trev_tv_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tt_screenstatic</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.29866" y="-0.192914" z="-0.217735" />
+   <bbMax x="0.29866" y="0.245796" z="0.272854" />
+   <bsCentre x="0" y="0.026440993" z="0.0275595039" />
+   <bsRadius value="0.4443915" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_01</name>
+   <textureDictionary>prop_old_telly</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_tv_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_tv_01</name>
+     <offsetPosition x="0.006526947" y="0.005660057" z="0.03377399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_tv_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_4EFE3671</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.222477" y="-0.121597" z="-0.205974" />
+   <bbMax x="0.234453" y="0.274623" z="0.205573" />
+   <bsCentre x="0.005987987" y="0.076513" z="-0.000200495124" />
+   <bsRadius value="0.3657685" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_02</name>
+   <textureDictionary>prop_old_telly</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_old_telly</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tv_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.463118" y="-0.112236" z="-0.304271" />
+   <bbMax x="0.463118" y="0.435428" z="0.274301" />
+   <bsCentre x="0" y="0.161596" z="-0.0149849951" />
+   <bsRadius value="0.6108589" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_03</name>
+   <textureDictionary>hash_DCF9B453</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_tv_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_tv_03</name>
+     <offsetPosition x="0.00481510162" y="0.01949501" z="-0.154628009" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1.2" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="549584928" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.361542" y="-0.10444" z="-0.187681" />
+   <bbMax x="0.361541" y="-0.10444" z="0.21973" />
+   <bsCentre x="-4.76837158E-07" y="-0.10444" z="0.0160245" />
+   <bsRadius value="0.4149798" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_03_overlay</name>
+   <textureDictionary>hash_DCF9B453</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_DCF9B453</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tv_03_overlay</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.274261" y="-0.226022" z="-0.242031" />
+   <bbMax x="0.377842" y="0.255643" z="0.225198" />
+   <bsCentre x="0.0517905056" y="0.0148105025" z="-0.008416489" />
+   <bsRadius value="0.4678521" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_04</name>
+   <textureDictionary>prop_old_telly</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_old_telly</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tv_04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.182795" y="-0.166904" z="-0.173269" />
+   <bbMax x="0.269131" y="0.166904" z="0.431968" />
+   <bsCentre x="0.0431679934" y="0" z="0.1293495" />
+   <bsRadius value="0.4129094" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_05</name>
+   <textureDictionary>prop_old_telly</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_old_telly</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tv_05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.420138" y="-0.091774" z="-0.253311" />
+   <bbMax x="0.414937" y="0.362503" z="0.272333" />
+   <bsCentre x="-0.002600491" y="0.135364488" z="0.009510994" />
+   <bsRadius value="0.5431435" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_06</name>
+   <textureDictionary>prop_old_telly</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_old_telly</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tv_06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.303299" y="-0.19727" z="-0.032666" />
+   <bbMax x="0.297271" y="0.252055" z="0.468724" />
+   <bsCentre x="-0.00301399827" y="0.0273924917" z="0.218029022" />
+   <bsRadius value="0.4511012" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_07</name>
+   <textureDictionary>prop_tv_07</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_tv_07</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tv_07</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.823195" y="-0.259822" z="0.000591" />
+   <bbMax x="0.823194" y="0.259822" z="0.708148" />
+   <bsCentre x="-4.76837158E-07" y="0" z="0.354369521" />
+   <bsRadius value="0.9329072" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_cabinet_03</name>
+   <textureDictionary>hash_FC3E0948</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tv_cabinet_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_tv_cabinet_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_176DA04D</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.672769" y="-0.332713" z="3.1E-05" />
+   <bbMax x="0.67207" y="0.337534" z="0.648537" />
+   <bsCentre x="-0.000349462032" y="0.00241050124" z="0.324284" />
+   <bsRadius value="0.8182883" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_cabinet_04</name>
+   <textureDictionary>hash_FC3E0948</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tv_cabinet_04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.607791" y="-0.353752" z="0" />
+   <bbMax x="0.607789" y="0.353752" z="0.756272" />
+   <bsCentre x="-1.013279E-06" y="0" z="0.378136" />
+   <bsRadius value="0.7984585" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_cabinet_05</name>
+   <textureDictionary>hash_FC3E0948</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tv_cabinet_05</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_tv_cabinet_05</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_3EC46EFA</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="549584928" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.151043" y="-0.063544" z="-0.326386" />
+   <bbMax x="1.148779" y="0.112911" z="1.148341" />
+   <bsCentre x="-0.00113201141" y="0.0246834978" z="0.410977453" />
+   <bsRadius value="1.368862" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_flat_01</name>
+   <textureDictionary>prop_tv_flat_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_tv_flat_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tv_flat_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="549584928" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.068576" y="-0.054603" z="-0.12498" />
+   <bbMax x="1.066622" y="-0.054602" z="1.072544" />
+   <bsCentre x="-0.0009769201" y="-0.0546025" z="0.473781973" />
+   <bsRadius value="1.224044" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_flat_01_screen</name>
+   <textureDictionary>prop_tv_flat_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_tv_flat_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tv_flat_01_screen</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.595827" y="-0.042725" z="-0.226063" />
+   <bbMax x="0.592982" y="0.11539" z="0.595919" />
+   <bsCentre x="-0.00142252445" y="0.0363325" z="0.184928015" />
+   <bsRadius value="0.7269666" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_flat_02</name>
+   <textureDictionary>hash_1CE59997</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_tv_flat_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_tv_flat_02</name>
+     <offsetPosition x="0" y="0.0500202179" z="0.21073401" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584928" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.594878" y="-0.042725" z="-0.226063" />
+   <bbMax x="0.591959" y="0.11539" z="0.595919" />
+   <bsCentre x="-0.00145953894" y="0.0363325" z="0.184928015" />
+   <bsRadius value="0.7261606" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_flat_02b</name>
+   <textureDictionary>prop_tv_flat_02b</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_tv_flat_02b</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tv_flat_02b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="549584928" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.366471" y="-0.031297" z="-0.08184" />
+   <bbMax x="0.366284" y="0.084526" z="0.441025" />
+   <bsCentre x="-9.34898853E-05" y="0.0266145021" z="0.17959249" />
+   <bsRadius value="0.4537986" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_flat_03</name>
+   <textureDictionary>hash_1CE59997</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1CE59997</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tv_flat_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="549584928" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.365992" y="-0.066421" z="-0.242492" />
+   <bbMax x="0.366876" y="0.00213" z="0.240728" />
+   <bsCentre x="0.000441998243" y="-0.0321455" z="-0.000881999731" />
+   <bsRadius value="0.4402546" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_flat_03b</name>
+   <textureDictionary>hash_1CE59997</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1CE59997</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tv_flat_03b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.786137" y="-0.061731" z="-0.507036" />
+   <bbMax x="0.786137" y="0.061731" z="0.507036" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.9375007" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_flat_michael</name>
+   <textureDictionary>prop_tv_flat_michael</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_tv_flat_michael</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_tv_flat_michael</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537003008" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.673358" y="-0.364203" z="-0.11819" />
+   <bbMax x="0.666614" y="0.273133" z="1.905262" />
+   <bsCentre x="-0.00337201357" y="-0.045535" z="0.893536031" />
+   <bsRadius value="1.2546" />
+   <hdTextureDist value="5" />
+   <name>prop_tv_stand_01</name>
+   <textureDictionary>prop_tv_stand_01</textureDictionary>
+   <clipDictionary>v_electrical</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_tv_stand_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_tv_stand_01</name>
+     <offsetPosition x="0.00378704071" y="-0.117310524" z="1.51279" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_tv_stand_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_3F72B0A5</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="549584928" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.320201" y="-0.214787" z="-0.070667" />
+   <bbMax x="0.334285" y="0.242076" z="0.074275" />
+   <bsCentre x="0.00704199076" y="0.0136444867" z="0.00180400163" />
+   <bsRadius value="0.4056118" />
+   <hdTextureDist value="5" />
+   <name>prop_vcr_01</name>
+   <textureDictionary>hash_47ECBD07</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_vcr_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_vcr_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_54BC2B3D</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.252006" y="-0.076123" z="-0.000466" />
+   <bbMax x="0.25313" y="0.103241" z="0.032093" />
+   <bsCentre x="0.0005620122" y="0.0135589987" z="0.0158135" />
+   <bsRadius value="0.2685116" />
+   <hdTextureDist value="5" />
+   <name>prop_white_keyboard</name>
+   <textureDictionary>to_remove</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_B496CB47</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_white_keyboard</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.555529" y="-0.36724" z="0.000386" />
+   <bbMax x="0.555529" y="0.367239" z="1.349351" />
+   <bsCentre x="0" y="-5.066395E-07" z="0.6748685" />
+   <bsRadius value="0.9478418" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_cab1</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_cab1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.455356" y="-0.317354" z="0.000386" />
+   <bbMax x="0.455702" y="0.317125" z="0.999351" />
+   <bsCentre x="0.000173002481" y="-0.000114500523" z="0.4998685" />
+   <bsRadius value="0.7467465" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_cab2</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_cab2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.256117" y="-0.206747" z="0.000418" />
+   <bbMax x="0.256219" y="0.206649" z="0.6729" />
+   <bsCentre x="5.10215759E-05" y="-4.8995018E-05" z="0.336659" />
+   <bsRadius value="0.470536" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_cab3</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_cab3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.256169" y="-0.216297" z="0.000312" />
+   <bbMax x="0.256167" y="0.206697" z="0.174738" />
+   <bsCentre x="-9.834766E-07" y="-0.004799992" z="0.087525" />
+   <bsRadius value="0.3434518" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_cabamp</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_cabamp</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.185131" y="-0.146055" z="0.000173" />
+   <bbMax x="0.185129" y="0.126056" z="0.090278" />
+   <bsCentre x="-9.983778E-07" y="-0.009999499" z="0.0452254973" />
+   <bsRadius value="0.2341238" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_eq1</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_eq1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.135263" y="-0.113055" z="0.000431" />
+   <bbMax x="0.135263" y="0.093272" z="0.092083" />
+   <bsCentre x="0" y="-0.009891503" z="0.046257" />
+   <bsRadius value="0.1761783" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_eq2</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_eq2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.178869" y="-0.295224" z="-0.40848" />
+   <bbMax x="0.333787" y="0.301236" z="1.134472" />
+   <bsCentre x="0.07745899" y="0.00300598145" z="0.362996042" />
+   <bsRadius value="0.8659217" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_micstd</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_micstd</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.338407" y="-0.331348" z="0" />
+   <bbMax x="0.338406" y="0.331344" z="1.051678" />
+   <bsCentre x="-5.066395E-07" y="-1.9967556E-06" z="0.525839" />
+   <bsRadius value="0.7076834" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_mixer1</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_mixer1</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>v_club_roc_mixer1</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_63473062</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.3918" y="-0.290148" z="-0.000208" />
+   <bbMax x="0.391801" y="0.290148" z="0.058109" />
+   <bsCentre x="5.066395E-07" y="0" z="0.0289505012" />
+   <bsRadius value="0.4884093" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_mixer2</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_mixer2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.323309" y="-0.259381" z="-0.000486" />
+   <bbMax x="0.323309" y="0.25938" z="0.380143" />
+   <bsCentre x="0" y="-4.76837158E-07" z="0.189828485" />
+   <bsRadius value="0.4560993" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_monitor</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_monitor</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.409929" y="-0.038787" z="-0.264527" />
+   <bbMax x="0.409928" y="0.038787" z="0.264527" />
+   <bsCentre x="-5.066395E-07" y="0" z="0" />
+   <bsRadius value="0.4894081" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_mscreen</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_mscreen</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.239773" y="-0.403928" z="-0.685615" />
+   <bbMax x="0.236953" y="0.166077" z="0.000436" />
+   <bsCentre x="-0.00141000748" y="-0.118925512" z="-0.3425895" />
+   <bsRadius value="0.5056776" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_spot_b</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_spot_b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.239773" y="-0.403928" z="-0.685615" />
+   <bbMax x="0.236953" y="0.166077" z="0.000436" />
+   <bsCentre x="-0.00141000748" y="-0.118925512" z="-0.3425895" />
+   <bsRadius value="0.5056776" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_spot_g</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_spot_g</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.239773" y="-0.403928" z="-0.685615" />
+   <bbMax x="0.236953" y="0.166077" z="0.000436" />
+   <bsCentre x="-0.00141000748" y="-0.118925512" z="-0.3425895" />
+   <bsRadius value="0.5056776" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_spot_off</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_spot_off</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.239773" y="-0.403928" z="-0.685615" />
+   <bbMax x="0.236953" y="0.166077" z="0.000436" />
+   <bsCentre x="-0.00141000748" y="-0.118925512" z="-0.3425895" />
+   <bsRadius value="0.5056776" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_spot_r</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_spot_r</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.239773" y="-0.403928" z="-0.685615" />
+   <bbMax x="0.236953" y="0.166077" z="0.000436" />
+   <bsCentre x="-0.00141000748" y="-0.118925512" z="-0.3425895" />
+   <bsRadius value="0.5056776" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_spot_w</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_spot_w</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.239773" y="-0.403928" z="-0.685615" />
+   <bbMax x="0.236953" y="0.166077" z="0.000436" />
+   <bsCentre x="-0.00141000748" y="-0.118925512" z="-0.3425895" />
+   <bsRadius value="0.5056776" />
+   <hdTextureDist value="5" />
+   <name>v_club_roc_spot_y</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_roc_spot_y</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.620569" y="-0.274015" z="0.000126" />
+   <bbMax x="0.620569" y="0.274014" z="0.589389" />
+   <bsCentre x="0" y="-5.066395E-07" z="0.294757515" />
+   <bsRadius value="0.7395929" />
+   <hdTextureDist value="5" />
+   <name>v_club_vu_deckcase</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_vu_deckcase</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.239619" y="-0.19195" z="0.000319" />
+   <bbMax x="0.239619" y="0.19195" z="0.442804" />
+   <bsCentre x="0" y="0" z="0.2215615" />
+   <bsRadius value="0.3784314" />
+   <hdTextureDist value="5" />
+   <name>v_club_vu_djbag</name>
+   <textureDictionary>v_electrical_club</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical_club</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_club_vu_djbag</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.238772" y="-0.086231" z="-0.020129" />
+   <bbMax x="0.238774" y="0.086235" z="0.020129" />
+   <bsCentre x="9.983778E-07" y="2.00420618E-06" z="0" />
+   <bsRadius value="0.2546642" />
+   <hdTextureDist value="5" />
+   <name>v_ind_cfkeyboard</name>
+   <textureDictionary>to_remove</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_officetech</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_ind_cfkeyboard</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.037358" y="-0.070723" z="-0.0214" />
+   <bbMax x="0.037358" y="0.066133" z="0.016559" />
+   <bsCentre x="0" y="-0.00229500234" z="-0.0024205" />
+   <bsRadius value="0.0802386" />
+   <hdTextureDist value="5" />
+   <name>v_ind_cfmouse</name>
+   <textureDictionary>to_remove</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_peripherals_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_ind_cfmouse</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.28014" y="-0.211162" z="-0.185096" />
+   <bbMax x="0.28014" y="0.214" z="0.186692" />
+   <bsCentre x="0" y="0.00141900778" z="0.0007980019" />
+   <bsRadius value="0.3977759" />
+   <hdTextureDist value="5" />
+   <name>v_ind_ss_laptop</name>
+   <textureDictionary>v_officetech</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_officetech</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_ind_ss_laptop</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.180135" y="-0.192157" z="0" />
+   <bbMax x="0.180135" y="0.186908" z="0.379967" />
+   <bsCentre x="0" y="-0.00262449682" z="0.1899835" />
+   <bsRadius value="0.3232103" />
+   <hdTextureDist value="5" />
+   <name>v_res_cctv</name>
+   <textureDictionary>v_electrical</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_cctv</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549585920" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.12752" y="-0.113555" z="-0.044911" />
+   <bbMax x="0.12752" y="0.113563" z="0.044911" />
+   <bsCentre x="0" y="4.000962E-06" z="0" />
+   <bsRadius value="0.1765616" />
+   <hdTextureDist value="5" />
+   <name>v_res_fa_radioalrm</name>
+   <textureDictionary>v_electrical</textureDictionary>
+   <clipDictionary>v_electrical</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_res_fa_radioalrm</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.077441" y="-0.109909" z="2.3E-05" />
+   <bbMax x="0.098868" y="0.09443" z="0.019791" />
+   <bsCentre x="0.0107134953" y="-0.007739499" z="0.009907" />
+   <bsRadius value="0.1353053" />
+   <hdTextureDist value="5" />
+   <name>v_res_harddrive</name>
+   <textureDictionary>v_officetech</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_officetech</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_harddrive</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.08" y="-0.059999" z="0" />
+   <bbMax x="0.08" y="0.060001" z="0.183401" />
+   <bsCentre x="0" y="1.00210309E-06" z="0.0917005" />
+   <bsRadius value="0.1356797" />
+   <hdTextureDist value="5" />
+   <name>v_res_ipoddock</name>
+   <textureDictionary>v_officetech</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_officetech</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_ipoddock</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.130938" y="-0.042224" z="4.8E-05" />
+   <bbMax x="0.130939" y="0.042224" z="0.234507" />
+   <bsCentre x="5.066395E-07" y="0" z="0.117277496" />
+   <bsRadius value="0.1807499" />
+   <hdTextureDist value="5" />
+   <name>v_res_j_radio</name>
+   <textureDictionary>v_electrical</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_j_radio</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.252006" y="-0.076123" z="-0.000466" />
+   <bbMax x="0.25313" y="0.103241" z="0.032093" />
+   <bsCentre x="0.0005620122" y="0.0135589987" z="0.0158135" />
+   <bsRadius value="0.2685116" />
+   <hdTextureDist value="5" />
+   <name>v_res_keyboard</name>
+   <textureDictionary>to_remove</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_B496CB47</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_keyboard</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.223259" y="-0.175761" z="0.005266" />
+   <bbMax x="0.223261" y="0.017497" z="0.179738" />
+   <bsCentre x="9.983778E-07" y="-0.079132" z="0.0925020054" />
+   <bsRadius value="0.2584421" />
+   <hdTextureDist value="5" />
+   <name>v_res_mm_audio</name>
+   <textureDictionary>hash_9F9E2836</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_res_mm_audio</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioEmitter">
+     <name>v_res_mm_audio</name>
+     <offsetPosition x="0.00396871567" y="-0.07156372" z="0.083354" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <effectHash value="1133430269" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_res_mm_audio</name>
+     <offsetPosition x="0" y="-0.0429153442" z="0.128722" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="34439" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.315341" y="-0.064944" z="0.000255" />
+   <bbMax x="0.315341" y="0.064936" z="0.534497" />
+   <bsCentre x="0" y="-4.000962E-06" z="0.267376" />
+   <bsRadius value="0.4183429" />
+   <hdTextureDist value="5" />
+   <name>v_res_monitor</name>
+   <textureDictionary>v_monitors</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_monitors</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_monitor</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.245199" y="-0.068062" z="-0.265639" />
+   <bbMax x="0.242498" y="0.085003" z="0.227361" />
+   <bsCentre x="-0.00135049224" y="0.008470498" z="-0.0191390067" />
+   <bsRadius value="0.3550797" />
+   <hdTextureDist value="5" />
+   <name>v_res_monitorsquare</name>
+   <textureDictionary>hash_42F17D7E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_res_monitorsquare</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_res_monitorsquare</name>
+     <offsetPosition x="-0.0172710419" y="0.0821075439" z="0.0229630172" />
+     <offsetRotation x="-0.04164802" y="0" z="0" w="0.999132335" />
+     <fxName>amb_prologue_electricals</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_res_monitorsquare</name>
+     <offsetPosition x="-0.0172710419" y="-0.030960083" z="0.0363329947" />
+     <offsetRotation x="-0.04164802" y="0" z="0" w="0.999132335" />
+     <fxName>dst_electric_crackle</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="50" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.410906" y="-0.061131" z="-0.329481" />
+   <bbMax x="0.408933" y="0.070119" z="0.329481" />
+   <bsCentre x="-0.0009864867" y="0.0044939965" z="0" />
+   <bsRadius value="0.5299985" />
+   <hdTextureDist value="5" />
+   <name>v_res_monitorwidelarge</name>
+   <textureDictionary>v_monitors</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_monitors</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_monitorwidelarge</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.291326" y="-0.238039" z="-0.150161" />
+   <bbMax x="0.26069" y="0.238039" z="0.134662" />
+   <bsCentre x="-0.0153179765" y="0" z="-0.007749498" />
+   <bsRadius value="0.3913107" />
+   <hdTextureDist value="5" />
+   <name>v_res_mountedprojector</name>
+   <textureDictionary>hash_FD7F6C05</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>v_res_mountedprojector</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>v_res_mountedprojector</name>
+     <offsetPosition x="-0.005493164" y="0.0458908081" z="-0.05343601" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electric_crackle</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.109559" y="-0.142328" z="0.000299" />
+   <bbMax x="0.109558" y="0.142328" z="0.044686" />
+   <bsCentre x="-4.991889E-07" y="0" z="0.0224925" />
+   <bsRadius value="0.1809776" />
+   <hdTextureDist value="5" />
+   <name>v_res_mousemat</name>
+   <textureDictionary>prop_peripherals_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_peripherals_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_mousemat</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.188852" y="-0.153919" z="-0.001958" />
+   <bbMax x="0.188854" y="0.153917" z="0.205873" />
+   <bsCentre x="9.983778E-07" y="-9.983778E-07" z="0.1019575" />
+   <bsRadius value="0.2648672" />
+   <hdTextureDist value="5" />
+   <name>v_res_pcheadset</name>
+   <textureDictionary>v_officetech</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_officetech</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_pcheadset</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.08" y="-0.095967" z="0.000263" />
+   <bbMax x="0.08" y="0.095966" z="0.438125" />
+   <bsCentre x="0" y="-4.991889E-07" z="0.21919401" />
+   <bsRadius value="0.2520721" />
+   <hdTextureDist value="5" />
+   <name>v_res_pcspeaker</name>
+   <textureDictionary>v_officetech</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_officetech</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_pcspeaker</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.120975" y="-0.245811" z="0.00032" />
+   <bbMax x="0.120977" y="0.245813" z="0.552626" />
+   <bsCentre x="9.983778E-07" y="9.983778E-07" z="0.276473" />
+   <bsRadius value="0.3889977" />
+   <hdTextureDist value="5" />
+   <name>v_res_pctower</name>
+   <textureDictionary>v_officetech</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_officetech</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_pctower</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.175" y="-0.176981" z="-0.000295" />
+   <bbMax x="0.175" y="0.176979" z="0.349705" />
+   <bsCentre x="0" y="-9.983778E-07" z="0.174705014" />
+   <bsRadius value="0.3042563" />
+   <hdTextureDist value="5" />
+   <name>v_res_pcwoofer</name>
+   <textureDictionary>v_officetech</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_officetech</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_pcwoofer</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.227346" y="-0.173093" z="0.007343" />
+   <bbMax x="0.227346" y="0.173093" z="0.090422" />
+   <bsCentre x="0" y="0" z="0.0488825" />
+   <bsRadius value="0.2887437" />
+   <hdTextureDist value="5" />
+   <name>v_res_tre_dvdplayer</name>
+   <textureDictionary>v_electrical</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_tre_dvdplayer</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.035663" y="-0.115128" z="0" />
+   <bbMax x="0.035662" y="0.115128" z="0.027327" />
+   <bsCentre x="-4.991889E-07" y="0" z="0.0136635" />
+   <bsRadius value="0.121297" />
+   <hdTextureDist value="5" />
+   <name>v_res_tre_remote</name>
+   <textureDictionary>v_electrical</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_tre_remote</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.041559" y="-0.106667" z="-0.010582" />
+   <bbMax x="0.041559" y="0.106667" z="0.010582" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.1149651" />
+   <hdTextureDist value="5" />
+   <name>v_res_tt_tvremote</name>
+   <textureDictionary>v_electrical</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_tt_tvremote</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.167166" y="-0.258355" z="-0.002226" />
+   <bbMax x="0.167169" y="0.258354" z="1.172628" />
+   <bsCentre x="1.50501728E-06" y="-5.066395E-07" z="0.585201" />
+   <bsRadius value="0.6631459" />
+   <hdTextureDist value="5" />
+   <name>v_res_vacuum</name>
+   <textureDictionary>v_electrical</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_vacuum</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.171139" y="-0.228173" z="-0.055332" />
+   <bbMax x="0.251592" y="0.224836" z="0.055332" />
+   <bsCentre x="0.0402265042" y="-0.00166849792" z="0" />
+   <bsRadius value="0.3147083" />
+   <hdTextureDist value="5" />
+   <name>v_res_vhsplayer</name>
+   <textureDictionary>v_electrical</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_electrical</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>v_res_vhsplayer</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>v_electrical</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

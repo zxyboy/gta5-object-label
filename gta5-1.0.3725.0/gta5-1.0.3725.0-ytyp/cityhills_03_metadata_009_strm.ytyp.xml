@@ -1,0 +1,2232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-99.5545654" y="-82.0693054" z="-0.272503" />
+   <bbMax x="81.3080444" y="93.23047" z="2.736349" />
+   <bsCentre x="-9.1232605" y="5.58058167" z="1.231923" />
+   <bsRadius value="125.9468" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_blend01</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_blend01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-61.083313" y="-125.040527" z="0.434213" />
+   <bbMax x="67.26224" y="125.040558" z="1.520684" />
+   <bsCentre x="3.08946228" y="1.52587891E-05" z="0.977448463" />
+   <bsRadius value="140.5474" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_blend02</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_blend02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-41.92984" y="-52.03296" z="-13.0376568" />
+   <bbMax x="41.97119" y="52.2159424" z="13.0376568" />
+   <bsCentre x="0.02067566" y="0.0914917" z="0" />
+   <bsRadius value="68.16733" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_clff00</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_clff00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-60.3251953" y="-89.73486" z="-18.01545" />
+   <bbMax x="60.3251953" y="89.87021" z="16.8154526" />
+   <bsCentre x="0" y="0.06767273" z="-0.5999985" />
+   <bsRadius value="109.5761" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_clff01</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_clff01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-94.10907" y="-84.81138" z="-12.9384537" />
+   <bbMax x="94.10916" y="84.75934" z="11.8745117" />
+   <bsCentre x="4.57763672E-05" y="-0.0260238647" z="-0.531971" />
+   <bsRadius value="127.2753" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_clff02</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_clff02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.748909" y="-16.7168446" z="-20.9010372" />
+   <bbMax x="14.5837793" y="17.8488884" z="15.76188" />
+   <bsCentre x="0.9174347" y="0.5660229" z="-2.56957817" />
+   <bsRadius value="28.66198" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_clff03</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_clff03</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="-18.7375488" y="-23.5025635" z="-10.8373947" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="-9.404053" y="-11.3179932" z="-10.8373947" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="0.424072266" y="-15.015625" z="-10.8373947" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="12.244873" y="-6.324707" z="-10.8373938" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="20.6501465" y="-7.71105957" z="-10.8373938" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="19.6879883" y="-0.3050537" z="-10.8373938" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="29.2102051" y="1.41345215" z="-10.8373938" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="15.3601074" y="22.1560059" z="-10.8373947" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="5.63110352" y="18.1019287" z="-10.8373938" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="2.177002" y="-13.61145" z="-10.8373947" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="6.97998047" y="-9.510742" z="-10.8373938" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="-4.897705" y="-12.5012207" z="-10.8373938" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="-12.5505371" y="-15.2967529" z="-10.8373947" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="-16.3442383" y="-20.0791016" z="-10.8373947" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="-14.51123" y="-17.84082" z="-10.8373947" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="17.5578613" y="-4.385132" z="-10.8373938" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="21.6877441" y="-6.89526367" z="-10.8373938" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="21.9868164" y="-4.91442871" z="-10.8373947" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="3.64013672" y="17.0325928" z="-10.8373938" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="15.6025391" y="4.901001" z="-10.8373938" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="11.27124" y="19.0117188" z="-10.8373938" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_clff03</name>
+     <offsetPosition x="12.9458008" y="20.847168" z="-10.8373938" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-43.15358" y="-51.8866653" z="-13.15976" />
+   <bbMax x="43.1534424" y="51.88672" z="13.1597614" />
+   <bsCentre x="-6.866455E-05" y="2.670288E-05" z="9.536743E-07" />
+   <bsRadius value="68.75779" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_coastdecs04</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_coastdecs04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-96.16763" y="-98.37711" z="-17.5838242" />
+   <bbMax x="96.16785" y="98.37712" z="17.7334557" />
+   <bsCentre x="0.000106811523" y="7.62939453E-06" z="0.07481575" />
+   <bsRadius value="138.7016" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_coastdecs05</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_coastdecs05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-145.187683" y="-92.3172" z="-17.7335854" />
+   <bbMax x="145.187744" y="93.45636" z="17.7335854" />
+   <bsCentre x="3.05175781E-05" y="0.5695801" z="0" />
+   <bsRadius value="173.2683" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_coastdecs10</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_coastdecs10</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.5443077" y="-7.834625" z="-1.975659" />
+   <bbMax x="32.6657639" y="47.69272" z="0.783504" />
+   <bsCentre x="10.0607281" y="19.9290466" z="-0.596077561" />
+   <bsRadius value="35.82893" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_coastdecs11</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_coastdecs11</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.1874809" y="-25.2457237" z="-2.404877" />
+   <bbMax x="28.46389" y="22.6336365" z="1.470984" />
+   <bsCentre x="8.138205" y="-1.30604362" z="-0.466946483" />
+   <bsRadius value="31.46422" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_coastdecs12</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_coastdecs12</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="280" />
+   <flags value="8196" />
+   <specialAttribute value="0" />
+   <bbMin x="-34.5048828" y="-50.4000244" z="-2.490276" />
+   <bbMax x="34.50464" y="52.5603027" z="3.724365" />
+   <bsCentre x="-0.000122070313" y="1.08013916" z="0.617044449" />
+   <bsRadius value="62.05192" />
+   <hdTextureDist value="5000" />
+   <name>ch3_14_foam_01</name>
+   <textureDictionary>ch3_14_foam</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_foam_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="280" />
+   <flags value="8196" />
+   <specialAttribute value="0" />
+   <bbMin x="-57.55786" y="-101.752563" z="-2.283634" />
+   <bbMax x="52.74292" y="107.148621" z="2.9256" />
+   <bsCentre x="-2.4074707" y="2.69802856" z="0.320983171" />
+   <bsRadius value="118.1451" />
+   <hdTextureDist value="5000" />
+   <name>ch3_14_foam_02</name>
+   <textureDictionary>ch3_14_foam</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_foam_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-111.124969" y="-85.39779" z="-52.1259766" />
+   <bbMax x="187.406311" y="74.4029846" z="35.1214333" />
+   <bsCentre x="38.14067" y="-5.49739838" z="-8.502274" />
+   <bsRadius value="174.8351" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_landdcal_01</name>
+   <textureDictionary>ch3_14_lnddec</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_landdcal_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-220.393311" y="-130.012375" z="-74.08094" />
+   <bbMax x="221.5791" y="129.550842" z="74.64022" />
+   <bsCentre x="0.5928955" y="-0.230758667" z="0.2796402" />
+   <bsRadius value="266.8477" />
+   <hdTextureDist value="230.9862" />
+   <name>ch3_14_landm_00</name>
+   <textureDictionary>ch3_14_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_landm_00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-118.3855" y="-156.65863" z="-45.2813225" />
+   <bbMax x="118.385254" y="156.62355" z="46.0042648" />
+   <bsCentre x="-0.000122070313" y="-0.0175476074" z="0.361469269" />
+   <bsRadius value="201.5807" />
+   <hdTextureDist value="166.65" />
+   <name>ch3_14_landm_00b</name>
+   <textureDictionary>ch3_14_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_landm_00b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-96.82031" y="-90.74548" z="-2.449952" />
+   <bbMax x="96.76281" y="85.65086" z="1.214925" />
+   <bsCentre x="-0.0287475586" y="-2.54730988" z="-0.6175134" />
+   <bsRadius value="130.9614" />
+   <hdTextureDist value="193.83" />
+   <name>ch3_14_landm_01</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_landm_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-147.603882" y="-192.4628" z="-54.16273" />
+   <bbMax x="128.564117" y="196.508209" z="53.5325623" />
+   <bsCentre x="-9.519882" y="2.022705" z="-0.31508255" />
+   <bsRadius value="244.5227" />
+   <hdTextureDist value="202.4628" />
+   <name>ch3_14_landm_02</name>
+   <textureDictionary>ch3_14_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_landm_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-179.312012" y="-157.963867" z="-85.72336" />
+   <bbMax x="179.312012" y="157.9638" z="85.7233658" />
+   <bsCentre x="0" y="-3.05175781E-05" z="0" />
+   <bsRadius value="253.8777" />
+   <hdTextureDist value="189.312" />
+   <name>ch3_14_landm_02b</name>
+   <textureDictionary>ch3_14_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_landm_02b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-127.731079" y="-133.701843" z="-51.5998077" />
+   <bbMax x="111.943848" y="144.020264" z="47.78602" />
+   <bsCentre x="-7.89361572" y="5.15921" z="-1.90689468" />
+   <bsRadius value="190.0337" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_landm_03</name>
+   <textureDictionary>ch3_14_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_landm_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-77.23096" y="-96.09656" z="-2.36578" />
+   <bbMax x="72.67987" y="119.848709" z="2.07442" />
+   <bsCentre x="-2.27554321" y="11.8760757" z="-0.145680189" />
+   <bsRadius value="131.4585" />
+   <hdTextureDist value="181.03" />
+   <name>ch3_14_landm_04</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_landm_04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-210.6478" y="-166.990967" z="-82.99402" />
+   <bbMax x="270.284332" y="167.145554" z="75.57459" />
+   <bsCentre x="29.8182678" y="0.0773010254" z="-3.7097168" />
+   <bsRadius value="303.3509" />
+   <hdTextureDist value="250.47" />
+   <name>ch3_14_landm_05</name>
+   <textureDictionary>ch3_14_land</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_landm_05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-72.4263" y="-20.4104" z="-23.2146263" />
+   <bbMax x="17.9246521" y="61.3569031" z="5.592056" />
+   <bsCentre x="-27.250824" y="20.4732513" z="-8.811285" />
+   <bsRadius value="62.60793" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_landm_05_decal</name>
+   <textureDictionary>ch3_14_lnddec</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_landm_05_decal</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-55.897625" y="-42.5850143" z="-31.5071068" />
+   <bbMax x="55.8951035" y="42.58864" z="31.5254631" />
+   <bsCentre x="-0.00126266479" y="0.0018119812" z="0.009178162" />
+   <bsRadius value="77.01505" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_lnddecs01</name>
+   <textureDictionary>ch3_14_lnddec</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_lnddecs01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-31.0694122" y="-50.4940948" z="-10.9579325" />
+   <bbMax x="31.0695" y="50.4942169" z="10.9579163" />
+   <bsCentre x="4.386902E-05" y="6.10351563E-05" z="-8.583069E-06" />
+   <bsRadius value="60.29135" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_lnddecs03</name>
+   <textureDictionary>ch3_14_lnddec</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_lnddecs03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-55.41558" y="-42.682663" z="-19.1654053" />
+   <bbMax x="55.41568" y="42.6825943" z="19.1654053" />
+   <bsCentre x="4.95910645E-05" y="-3.43322754E-05" z="0" />
+   <bsRadius value="72.52594" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_lnddecs04</name>
+   <textureDictionary>ch3_14_lnddec</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_lnddecs04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="160" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-65.38367" y="-104.466667" z="-38.7079239" />
+   <bbMax x="65.38382" y="104.466736" z="38.70793" />
+   <bsCentre x="7.62939453E-05" y="3.81469727E-05" z="3.81469727E-06" />
+   <bsRadius value="129.1767" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_lnddecs05</name>
+   <textureDictionary>ch3_14_lnddec</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_lnddecs05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-113.232254" y="-53.2550468" z="-43.411293" />
+   <bbMax x="113.23204" y="53.2550735" z="43.4113159" />
+   <bsCentre x="-0.000106811523" y="1.14440918E-05" z="1.14440918E-05" />
+   <bsRadius value="132.4468" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_lnddecs06</name>
+   <textureDictionary>ch3_14_lnddec</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_lnddecs06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="160" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-58.5208435" y="-61.3570023" z="2.609207" />
+   <bbMax x="72.42642" y="-15.6002665" z="23.21463" />
+   <bsCentre x="6.95278931" y="-38.4786339" z="12.9119186" />
+   <bsRadius value="70.11678" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_lnddecs07</name>
+   <textureDictionary>ch3_14_lnddec</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_lnddecs07</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="160" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-33.9029236" y="-59.27848" z="-26.6908417" />
+   <bbMax x="33.9029846" y="59.27846" z="26.6908569" />
+   <bsCentre x="3.05175781E-05" y="-7.62939453E-06" z="7.62939453E-06" />
+   <bsRadius value="73.3195" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_lnddecs08</name>
+   <textureDictionary>ch3_14_lnddec</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_lnddecs08</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="160" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-67.86917" y="-57.609314" z="-26.7947083" />
+   <bbMax x="67.86891" y="57.6092834" z="26.7947388" />
+   <bsCentre x="-0.0001296997" y="-1.52587891E-05" z="1.52587891E-05" />
+   <bsRadius value="92.96771" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_lnddecs10</name>
+   <textureDictionary>ch3_14_lnddec</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_lnddecs10</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-71.1588745" y="-95.70146" z="-49.3675842" />
+   <bbMax x="71.15892" y="95.70145" z="49.3675842" />
+   <bsCentre x="2.28881836E-05" y="-7.62939453E-06" z="0" />
+   <bsRadius value="129.0717" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_lnddecs11</name>
+   <textureDictionary>ch3_14_lnddec</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_lnddecs11</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-72.35821" y="-93.5555038" z="-40.1336746" />
+   <bbMax x="72.35838" y="93.55551" z="40.1336746" />
+   <bsCentre x="8.392334E-05" y="7.62939453E-06" z="0" />
+   <bsRadius value="124.8962" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_lnddecs12</name>
+   <textureDictionary>ch3_14_lnddec</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_lnddecs12</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.03713" y="-20.7691631" z="-4.144976" />
+   <bbMax x="17.2644119" y="20.5759087" z="4.137193" />
+   <bsCentre x="0.113641739" y="-0.09662819" z="-0.003891468" />
+   <bsRadius value="27.17814" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_rocks_00</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_rocks_00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.9954739" y="-14.3953915" z="-3.520065" />
+   <bbMax x="30.05525" y="19.014122" z="4.287866" />
+   <bsCentre x="0.529888153" y="2.30936623" z="0.3839004" />
+   <bsRadius value="34.14728" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_rocks_01</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_rocks_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.7951221" y="-9.021575" z="-2.675804" />
+   <bbMax x="19.3936386" y="12.0687828" z="3.09115" />
+   <bsCentre x="1.29925728" y="1.52360439" z="0.207673073" />
+   <bsRadius value="21.14053" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_rocks_015</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_rocks_015</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-29.5168152" y="-18.9934235" z="-3.605341" />
+   <bbMax x="30.1300259" y="11.3148823" z="3.145871" />
+   <bsCentre x="0.3066063" y="-3.83927059" z="-0.2297349" />
+   <bsRadius value="33.6226" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_rocks_017</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_rocks_017</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_017</name>
+     <offsetPosition x="-1.51779711" y="-14.9934778" z="-1.09816277" />
+     <offsetRotation x="0" y="0.01664801" z="0" w="0.9998614" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_017</name>
+     <offsetPosition x="1.49054408" y="-12.6234827" z="-0.9979554" />
+     <offsetRotation x="0" y="0.01664801" z="0" w="0.9998614" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_017</name>
+     <offsetPosition x="2.38116336" y="-8.971627" z="-0.968288958" />
+     <offsetRotation x="0" y="0.01664801" z="0" w="0.9998614" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_017</name>
+     <offsetPosition x="21.2391129" y="1.77513683" z="-0.34013316" />
+     <offsetRotation x="0" y="0.01664801" z="0" w="0.9998614" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_017</name>
+     <offsetPosition x="25.16955" y="2.82866454" z="-0.209210828" />
+     <offsetRotation x="0" y="0.01664801" z="0" w="0.9998614" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_017</name>
+     <offsetPosition x="29.05509" y="6.12785864" z="-0.07978399" />
+     <offsetRotation x="0" y="0.01664801" z="0" w="0.9998614" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_017</name>
+     <offsetPosition x="0.049692858" y="-15.0728846" z="-1.04594994" />
+     <offsetRotation x="0" y="0.01664801" z="0" w="0.9998614" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_017</name>
+     <offsetPosition x="0.8624745" y="-14.2961512" z="-1.01887631" />
+     <offsetRotation x="0" y="0.01664801" z="0" w="0.9998614" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_017</name>
+     <offsetPosition x="1.89559293" y="-10.6810389" z="-0.9844632" />
+     <offsetRotation x="0" y="0.01664801" z="0" w="0.9998614" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_017</name>
+     <offsetPosition x="6.84524" y="-4.794992" z="-0.819591165" />
+     <offsetRotation x="0" y="0.01664801" z="0" w="0.9998614" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_017</name>
+     <offsetPosition x="8.337333" y="-3.66681838" z="-0.7698898" />
+     <offsetRotation x="0" y="0.01664801" z="0" w="0.9998614" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_017</name>
+     <offsetPosition x="19.5047226" y="1.41399181" z="-0.397905469" />
+     <offsetRotation x="0" y="0.01664801" z="0" w="0.9998614" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_017</name>
+     <offsetPosition x="26.4881535" y="3.494497" z="-0.165288284" />
+     <offsetRotation x="0" y="0.01664801" z="0" w="0.9998614" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-23.0958633" y="-26.4843349" z="-4.726691" />
+   <bbMax x="17.2118015" y="25.2411442" z="3.562224" />
+   <bsCentre x="-2.94203186" y="-0.6215954" z="-0.5822334" />
+   <bsRadius value="33.04897" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_rocks_019</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_rocks_019</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="-1.15405273" y="-18.9300537" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="1.88696289" y="-17.7994385" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="-2.61572266" y="-22.9089355" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="21.0227051" y="-22.11792" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="23.675293" y="-21.5775146" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="25.2661133" y="-19.6378174" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="24.26587" y="-16.30371" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="8.627197" y="-12.0432129" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="9.234863" y="-13.5965576" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="6.557129" y="-5.09289551" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="6.51831055" y="-3.85559082" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="7.79418945" y="-0.491210938" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="11.9108887" y="5.41711426" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="14.4672852" y="7.36169434" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="14.3293457" y="7.89501953" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="15.6430664" y="10.5476074" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="11.755127" y="13.6052246" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="10.6052246" y="16.8841553" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_019</name>
+     <offsetPosition x="10.9707031" y="18.6829834" z="-2.413399" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-30.8991165" y="-28.4195518" z="-6.92516" />
+   <bbMax x="37.9202766" y="17.4814758" z="3.158217" />
+   <bsCentre x="3.510582" y="-5.469038" z="-1.88347149" />
+   <bsRadius value="41.6674" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_rocks_020</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_rocks_020</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_020</name>
+     <offsetPosition x="12.9111328" y="-16.9146729" z="-3.582199" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_020</name>
+     <offsetPosition x="6.95874" y="-21.6130371" z="-3.582199" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_020</name>
+     <offsetPosition x="22.125" y="-15.7481689" z="-3.582199" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_020</name>
+     <offsetPosition x="29.3056641" y="-12.4853516" z="-3.582199" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_020</name>
+     <offsetPosition x="29.4458" y="-9.195801" z="-3.582199" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_020</name>
+     <offsetPosition x="35.2915039" y="-2.340454" z="-3.582199" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_020</name>
+     <offsetPosition x="4.07373047" y="-23.0003662" z="-3.582199" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_020</name>
+     <offsetPosition x="3.14990234" y="-26.6607666" z="-3.582199" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_020</name>
+     <offsetPosition x="14.9165039" y="-16.87622" z="-3.582199" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_020</name>
+     <offsetPosition x="17.1398926" y="-16.7536621" z="-3.582199" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_020</name>
+     <offsetPosition x="26.57373" y="-14.7557373" z="-3.582199" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.7984314" y="-34.3124466" z="-4.616924" />
+   <bbMax x="25.3885689" y="34.0212326" z="4.856604" />
+   <bsCentre x="-0.204931259" y="-0.145607" z="0.119840145" />
+   <bsRadius value="42.95156" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_rocks_04</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_rocks_04</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_04</name>
+     <offsetPosition x="49.8522949" y="-55.1210938" z="-3.371147" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_04</name>
+     <offsetPosition x="48.53076" y="-52.13861" z="-3.371147" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_04</name>
+     <offsetPosition x="47.7714844" y="-48.5627441" z="-3.371147" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_04</name>
+     <offsetPosition x="46.0314941" y="-46.4258423" z="-3.371147" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_04</name>
+     <offsetPosition x="46.10254" y="-44.05255" z="-3.371147" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_04</name>
+     <offsetPosition x="45.76758" y="-41.95111" z="-3.371147" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.2911739" y="-21.2579212" z="-2.373136" />
+   <bbMax x="16.4712143" y="20.5361366" z="2.660127" />
+   <bsCentre x="0.5900202" y="-0.360891342" z="0.14349556" />
+   <bsRadius value="26.36724" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_rocks_05</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_rocks_05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.9748821" y="-26.3263054" z="-5.174639" />
+   <bbMax x="15.3717012" y="25.6460953" z="5.377152" />
+   <bsCentre x="-1.30159" y="-0.340105057" z="0.101256371" />
+   <bsRadius value="31.32278" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_rocks_06</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_rocks_06</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_06</name>
+     <offsetPosition x="-0.947998047" y="-15.8376465" z="-3.576202" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_06</name>
+     <offsetPosition x="5.85473633" y="-17.6906738" z="-3.576202" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_06</name>
+     <offsetPosition x="4.663574" y="-23.4295654" z="-3.576202" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_06</name>
+     <offsetPosition x="10.2509766" y="-14.9389648" z="-3.576202" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_06</name>
+     <offsetPosition x="14.8422852" y="-8.161621" z="-3.576202" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_06</name>
+     <offsetPosition x="14.5935059" y="-4.09777832" z="-3.576202" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_06</name>
+     <offsetPosition x="0.044921875" y="-25.13684" z="-3.576202" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_06</name>
+     <offsetPosition x="12.2436523" y="-1.46459961" z="-3.576202" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_06</name>
+     <offsetPosition x="6.241455" y="-1.62719727" z="-3.576202" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_06</name>
+     <offsetPosition x="10.0722656" y="8.4198" z="-3.576202" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_06</name>
+     <offsetPosition x="15.47168" y="4.65930176" z="-3.576202" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-31.0765419" y="-51.7347641" z="-21.1317" />
+   <bbMax x="32.0997467" y="24.5269279" z="7.596156" />
+   <bsCentre x="0.5116024" y="-13.60392" z="-6.76777267" />
+   <bsRadius value="51.55671" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_rocks_09</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_rocks_09</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.9635143" y="-19.1722431" z="-10.5441456" />
+   <bbMax x="20.5788651" y="17.8734131" z="6.302171" />
+   <bsCentre x="-1.19232368" y="-0.64941597" z="-2.120987" />
+   <bsRadius value="29.79982" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_rocks_10</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_rocks_10</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.4956913" y="-27.7554016" z="-9.358828" />
+   <bbMax x="25.5388184" y="30.4352" z="7.589639" />
+   <bsCentre x="0.5215626" y="1.33989906" z="-0.884593964" />
+   <bsRadius value="39.29646" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_rocks_11</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_rocks_11</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_11</name>
+     <offsetPosition x="-7.022217" y="2.21960449" z="4.526535" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_11</name>
+     <offsetPosition x="-6.617676" y="-1.37164307" z="4.526535" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_11</name>
+     <offsetPosition x="-5.161621" y="4.06152344" z="4.526535" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_11</name>
+     <offsetPosition x="-4.8984375" y="10.80304" z="4.526535" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_11</name>
+     <offsetPosition x="-3.64624023" y="12.6156616" z="4.526535" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_11</name>
+     <offsetPosition x="-5.093506" y="6.44891357" z="4.526535" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.399518" y="-17.1433048" z="-6.946439" />
+   <bbMax x="14.89255" y="20.5143471" z="5.648992" />
+   <bsCentre x="-0.253483772" y="1.68552208" z="-0.6487236" />
+   <bsRadius value="24.97175" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_rocks_12</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_rocks_12</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_12</name>
+     <offsetPosition x="4.975184" y="-12.0823364" z="2.37784815" />
+     <offsetRotation x="0" y="0.0463209935" z="0" w="0.99892664" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_12</name>
+     <offsetPosition x="5.22873" y="-7.99389648" z="2.4014132" />
+     <offsetRotation x="0" y="0.0463209935" z="0" w="0.99892664" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_12</name>
+     <offsetPosition x="6.102649" y="0.411315918" z="2.48263645" />
+     <offsetRotation x="0" y="0.0463209935" z="0" w="0.99892664" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_12</name>
+     <offsetPosition x="8.032807" y="2.74206543" z="2.66202784" />
+     <offsetRotation x="0" y="0.0463209935" z="0" w="0.99892664" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_12</name>
+     <offsetPosition x="11.3911371" y="4.834839" z="2.97415566" />
+     <offsetRotation x="0" y="0.0463209935" z="0" w="0.99892664" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_12</name>
+     <offsetPosition x="6.48722267" y="8.518127" z="2.51837921" />
+     <offsetRotation x="0" y="0.0463209935" z="0" w="0.99892664" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_12</name>
+     <offsetPosition x="6.002981" y="-7.38031" z="2.47337317" />
+     <offsetRotation x="0" y="0.0463209935" z="0" w="0.99892664" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_12</name>
+     <offsetPosition x="4.8164444" y="-10.0560913" z="2.36309481" />
+     <offsetRotation x="0" y="0.0463209935" z="0" w="0.99892664" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_12</name>
+     <offsetPosition x="7.740853" y="7.85876465" z="2.63489318" />
+     <offsetRotation x="0" y="0.0463209935" z="0" w="0.99892664" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_12</name>
+     <offsetPosition x="3.52318978" y="11.2525635" z="2.242898" />
+     <offsetRotation x="0" y="0.0463209935" z="0" w="0.99892664" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_12</name>
+     <offsetPosition x="11.4538546" y="5.756836" z="2.97998476" />
+     <offsetRotation x="0" y="0.0463209935" z="0" w="0.99892664" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_12</name>
+     <offsetPosition x="11.2049274" y="3.18267822" z="2.956849" />
+     <offsetRotation x="0" y="0.0463209935" z="0" w="0.99892664" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_12</name>
+     <offsetPosition x="6.254339" y="-4.39093" z="2.49673462" />
+     <offsetRotation x="0" y="0.0463209935" z="0" w="0.99892664" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.0384979" y="-17.5728531" z="-5.283878" />
+   <bbMax x="18.7956085" y="16.3396912" z="2.922289" />
+   <bsCentre x="-0.1214447" y="-0.616580963" z="-1.18079424" />
+   <bsRadius value="25.73335" />
+   <hdTextureDist value="149.5" />
+   <name>ch3_14_rocks_13</name>
+   <textureDictionary>ch3_14_coastal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ch3_14_rocks_13</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_13</name>
+     <offsetPosition x="-13.36499" y="-2.78479" z="0.992561" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_13</name>
+     <offsetPosition x="2.45385742" y="-6.681885" z="0.992561" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_13</name>
+     <offsetPosition x="5.20068359" y="-11.6517334" z="0.992561" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_13</name>
+     <offsetPosition x="8.501221" y="-10.3619385" z="0.992561" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_13</name>
+     <offsetPosition x="9.398682" y="-6.70019531" z="0.992561" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_13</name>
+     <offsetPosition x="7.02514648" y="-2.486206" z="0.992561" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_13</name>
+     <offsetPosition x="-11.4924316" y="-1.94104" z="0.992561" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_13</name>
+     <offsetPosition x="-10.8098145" y="-1.61425781" z="0.992561" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_13</name>
+     <offsetPosition x="7.595459" y="-4.26831055" z="0.992561" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_13</name>
+     <offsetPosition x="7.1484375" y="-0.89453125" z="0.992561" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_13</name>
+     <offsetPosition x="7.194824" y="0.388305664" z="0.992561" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_13</name>
+     <offsetPosition x="9.094727" y="-5.18127441" z="0.992561" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_14_rocks_13</name>
+     <offsetPosition x="9.277832" y="-8.664551" z="0.992561" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>WTR_ROCKS_WALL_SPLASH</fxName>
+     <fxType value="7" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>cityhills_03_metadata_009_strm</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

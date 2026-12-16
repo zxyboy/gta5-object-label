@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.70352" y="-3.921707" z="-0.006855" />
+   <bbMax x="0.70352" y="1.745613" z="2.632985" />
+   <bsCentre x="0" y="-1.088047" z="1.313065" />
+   <bsRadius value="3.204178" />
+   <hdTextureDist value="50" />
+   <name>sm_prop_smug_havok</name>
+   <textureDictionary>sm_prop_smug_havok</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_smug_heli</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_prop_smug_havok</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.128862" y="-8.135533" z="0.17293" />
+   <bbMax x="1.471579" y="3.76062" z="4.919212" />
+   <bsCentre x="-0.3286414" y="-2.18745661" z="2.54607081" />
+   <bsRadius value="6.652233" />
+   <hdTextureDist value="50" />
+   <name>sm_prop_smug_heli</name>
+   <textureDictionary>sm_prop_smug_heli</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_smug_heli</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_prop_smug_heli</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_smug_heli</name>
+     <offsetPosition x="-0.433414" y="1.170059" z="2.394999" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_smoke_factory</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>sm_prop_smug_heli</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

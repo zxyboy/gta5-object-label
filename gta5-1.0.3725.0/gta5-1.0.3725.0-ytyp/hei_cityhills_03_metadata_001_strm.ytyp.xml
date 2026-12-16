@@ -1,0 +1,1100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.148672" y="-29.743927" z="-0.94166" />
+   <bbMax x="5.148682" y="29.7439613" z="0.941662" />
+   <bsCentre x="4.76837158E-06" y="1.71661377E-05" z="1.013279E-06" />
+   <bsRadius value="30.20096" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_aircon</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_aircon</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.108345" y="-23.0708542" z="-1.343903" />
+   <bbMax x="0.0957" y="23.0708523" z="1.343899" />
+   <bsCentre x="-0.006322503" y="0" z="-2.026558E-06" />
+   <bsRadius value="23.11019" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_cloth_terrace_06</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_cloth_terrace_06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-43.11374" y="-57.5953369" z="-5.537138" />
+   <bbMax x="43.11374" y="57.5954056" z="6.527809" />
+   <bsCentre x="0" y="3.43322754E-05" z="0.495335579" />
+   <bsRadius value="72.19704" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_decals</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_decals</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.019272" y="-1.019272" z="-0.224998" />
+   <bbMax x="1.019264" y="1.019268" z="0.224998" />
+   <bsCentre x="-3.93390656E-06" y="-2.026558E-06" z="0" />
+   <bsRadius value="1.458918" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_fire_pit</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_fire_pit</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_E7860544</name>
+     <offsetPosition x="0" y="-3.81469727E-06" z="0.196838379" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_BARREL_FIRE</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.387454" y="-0.357119" z="-6.435288" />
+   <bbMax x="0.38754" y="0.35699" z="6.435289" />
+   <bsCentre x="4.300475E-05" y="-6.44922256E-05" z="4.76837158E-07" />
+   <bsRadius value="6.456824" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_ladder</name>
+   <textureDictionary>hei_ch3_12_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_ladder</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>hash_C0CE8BC1</name>
+     <offsetPosition x="-0.3001709" y="-0.155700684" z="5.641182" />
+     <bottom x="0.0142822266" y="-0.3378296" z="-6.108818" />
+     <top x="0.0142822266" y="-0.3378296" z="5.641182" />
+     <normal x="2.98023224E-08" y="-1" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.182493" y="-2.098328" z="-1.086378" />
+   <bbMax x="3.664413" y="2.042773" z="1.086375" />
+   <bsCentre x="-0.259040117" y="-0.0277776718" z="-1.54972076E-06" />
+   <bsRadius value="4.567371" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_new_bar</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_new_bar</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.148716" y="-5.416588" z="0.010635" />
+   <bbMax x="-0.008574" y="5.416588" z="4.108727" />
+   <bsCentre x="-0.078645" y="0" z="2.059681" />
+   <bsRadius value="5.791625" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_new_door</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_new_door</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.0005894" y="-5.416798" z="-0.383133" />
+   <bbMax x="4.635984" y="6.256092" z="4.823113" />
+   <bsCentre x="-3.18230247" y="0.41964674" z="2.21999" />
+   <bsRadius value="10.09782" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_new_door_broken</name>
+   <textureDictionary>hash_7BD35F39</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_new_door_broken</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.244209" y="-5.416683" z="0.010635" />
+   <bbMax x="0.091337" y="5.416508" z="4.108734" />
+   <bsCentre x="-0.076436" y="-8.773804E-05" z="2.05968451" />
+   <bsRadius value="5.79364" />
+   <hdTextureDist value="100" />
+   <name>hei_ch3_12_casino_new_door_replay</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_new_door_replay</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.854507" y="-21.5773659" z="-2.04064" />
+   <bbMax x="8.854463" y="21.5509129" z="2.044356" />
+   <bsCentre x="-2.28881836E-05" y="-0.0132255554" z="0.001857996" />
+   <bsRadius value="23.40055" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_new_stairs</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_new_stairs</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.6450539" y="-41.54959" z="-3.15391" />
+   <bbMax x="15.644886" y="41.54954" z="3.153916" />
+   <bsCentre x="-8.392334E-05" y="-2.28881836E-05" z="3.09944153E-06" />
+   <bsRadius value="44.50931" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_new_terrace</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_new_terrace</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.13847" y="-30.5033112" z="-3.573003" />
+   <bbMax x="12.1386433" y="45.9196625" z="2.428177" />
+   <bsCentre x="8.678436E-05" y="7.70817566" z="-0.572412968" />
+   <bsRadius value="40.2053" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_new_terrace_wood</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_new_terrace_wood</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="300" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-29.0987568" y="-46.0485649" z="-1.355867" />
+   <bbMax x="29.0988159" y="46.0485649" z="1.355868" />
+   <bsCentre x="2.861023E-05" y="0" z="4.76837158E-07" />
+   <bsRadius value="54.48897" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_parkingsign_em</name>
+   <textureDictionary>hei_ch3_12_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_parkingsign_em</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.132683" y="-3.18284" z="-0.086263" />
+   <bbMax x="0.717394" y="3.182839" z="22.5820389" />
+   <bsCentre x="-0.207644522" y="-7.15255737E-07" z="11.2478886" />
+   <bsRadius value="11.80886" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_sign</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_sign</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.892712" y="-2.938606" z="-5.038659" />
+   <bbMax x="0.068416" y="2.938598" z="6.268864" />
+   <bsCentre x="-0.412148" y="-4.053116E-06" z="0.615102768" />
+   <bsRadius value="6.389941" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_sign_em</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_sign_em</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.43637" y="-18.43898" z="-0.537315" />
+   <bbMax x="24.4363117" y="18.43898" z="0.627865" />
+   <bsCentre x="-3.05175781E-05" y="0" z="0.0452749729" />
+   <bsRadius value="30.61813" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_terrace_details</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_terrace_details</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.55369" y="-44.95539" z="-2.275939" />
+   <bbMax x="13.8947954" y="44.37828" z="5.951538" />
+   <bsCentre x="1.17055321" y="-0.288555145" z="1.83779955" />
+   <bsRadius value="46.62569" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_terrace_em</name>
+   <textureDictionary>hei_ch3_12_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_terrace_em</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-33.3222427" y="-41.1466064" z="-2.514523" />
+   <bbMax x="14.24629" y="38.9523544" z="2.465729" />
+   <bsCentre x="-9.537975" y="-1.097126" z="-0.0243968964" />
+   <bsRadius value="46.64604" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_terrace_railing</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_terrace_railing</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-23.1778259" y="-27.584259" z="-2.368711" />
+   <bbMax x="23.4831982" y="27.5842667" z="2.358706" />
+   <bsCentre x="0.152687073" y="3.81469727E-06" z="-0.00500249863" />
+   <bsRadius value="36.20486" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casino_terrace_seating</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_terrace_seating</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="1024" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.6561871" y="-0.668007" z="-1.069678" />
+   <bbMax x="12.65623" y="0.668007" z="1.069682" />
+   <bsCentre x="2.0980835E-05" y="0" z="2.026558E-06" />
+   <bsRadius value="12.71889" />
+   <hdTextureDist value="60" />
+   <name>hei_ch3_12_casino_water_foam</name>
+   <textureDictionary>hei_ch3_12_casino</textureDictionary>
+   <clipDictionary>hei_ch3_12</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_water_foam</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.230484" y="-28.9998627" z="-1.081618" />
+   <bbMax x="24.2237644" y="28.8292141" z="1.081618" />
+   <bsCentre x="-0.00336074829" y="-0.0853233337" z="0" />
+   <bsRadius value="37.73823" />
+   <hdTextureDist value="60" />
+   <name>hei_ch3_12_casino_water_jacuzzi</name>
+   <textureDictionary>hei_ch3_12_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_water_jacuzzi</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.6963634" y="-44.758522" z="-0.983136" />
+   <bbMax x="13.7045259" y="44.72837" z="1.020626" />
+   <bsCentre x="0.004081726" y="-0.0150756836" z="0.0187450051" />
+   <bsRadius value="46.80472" />
+   <hdTextureDist value="75" />
+   <name>hei_ch3_12_casino_windows</name>
+   <textureDictionary>hash_B4B09451</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_windows</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.6580133" y="-44.71688" z="-0.983136" />
+   <bbMax x="13.66361" y="44.6760178" z="1.003224" />
+   <bsCentre x="0.00279903412" y="-0.0204315186" z="0.0100440383" />
+   <bsRadius value="46.74801" />
+   <hdTextureDist value="250" />
+   <name>hei_ch3_12_casino_windows_emis</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casino_windows_emis</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.8571358" y="-21.8896942" z="-0.196534" />
+   <bbMax x="11.8572521" y="21.8897171" z="0.176485" />
+   <bsCentre x="5.81741333E-05" y="1.14440918E-05" z="-0.0100245029" />
+   <bsRadius value="24.89552" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casinofurgrass_a</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casinofurgrass_a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.1679153" y="-48.1217575" z="-0.050507" />
+   <bbMax x="12.129406" y="48.12094" z="0.050512" />
+   <bsCentre x="-0.0192546844" y="-0.0004081726" z="2.49966979E-06" />
+   <bsRadius value="49.63121" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casinofurgrass_b</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casinofurgrass_b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-43.61868" y="-58.1048126" z="-13.2876968" />
+   <bbMax x="43.61861" y="58.10483" z="13.2876873" />
+   <bsCentre x="-3.43322754E-05" y="7.62939453E-06" z="-4.76837158E-06" />
+   <bsRadius value="73.86013" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casinonew</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casinonew</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-54.56311" y="-50.6166153" z="-3.641628" />
+   <bbMax x="39.7353172" y="49.8666763" z="3.641632" />
+   <bsCentre x="-7.41389465" y="-0.374969482" z="2.14576721E-06" />
+   <bsRadius value="68.99661" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casinonew_bottom</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casinonew_bottom</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-43.7872" y="-58.1133881" z="-12.9302292" />
+   <bbMax x="43.6283569" y="58.1133232" z="12.9301844" />
+   <bsCentre x="-0.079422" y="-3.05175781E-05" z="-2.28881836E-05" />
+   <bsRadius value="73.85609" />
+   <hdTextureDist value="250" />
+   <name>hei_ch3_12_casinonew_emmisive</name>
+   <textureDictionary>hash_10EB5549</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casinonew_emmisive</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.1711559" y="-25.823246" z="-6.090389" />
+   <bbMax x="14.1709213" y="39.45146" z="6.090386" />
+   <bsCentre x="-0.000117301941" y="6.814106" z="-1.43051147E-06" />
+   <bsRadius value="36.09859" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casinonew_ivy</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casinonew_ivy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.9695473" y="-45.0231628" z="-6.054354" />
+   <bbMax x="13.9695587" y="45.0231323" z="5.993322" />
+   <bsCentre x="5.722046E-06" y="-1.52587891E-05" z="-0.0305161476" />
+   <bsRadius value="47.52388" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casinonew_penthouse</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casinonew_penthouse</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-43.7904549" y="-58.13643" z="-18.0248413" />
+   <bbMax x="43.6753845" y="58.1364975" z="12.964572" />
+   <bsCentre x="-0.05753708" y="3.43322754E-05" z="-2.5301342" />
+   <bsRadius value="74.38079" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casinonew_tiles</name>
+   <textureDictionary>hei_ch3_12_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casinonew_tiles</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="125" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.2423286" y="-4.350835" z="-7.532984" />
+   <bbMax x="36.00805" y="2.249582" z="-3.470802" />
+   <bsCentre x="3.882862" y="-1.05062628" z="-5.501893" />
+   <bsRadius value="32.35807" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casinonew_tiles_em</name>
+   <textureDictionary>hei_ch3_12_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casinonew_tiles_em</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.395769" y="-44.6812744" z="-1.414958" />
+   <bbMax x="5.395814" y="44.681282" z="1.275682" />
+   <bsCentre x="2.24113464E-05" y="3.81469727E-06" z="-0.0696380138" />
+   <bsRadius value="45.026" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_casinonew_utilityrooms</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_casinonew_utilityrooms</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="300" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.197052" y="-58.291275" z="-1.297364" />
+   <bbMax x="83.55622" y="53.98107" z="1.879153" />
+   <bsCentre x="33.1795845" y="-2.15510178" z="0.2908945" />
+   <bsRadius value="75.44268" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_cassino_groundoverlay</name>
+   <textureDictionary>hei_ch3_12_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_cassino_groundoverlay</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-20.8611" y="2.545982" z="0.247702" />
+   <bbMax x="31.7043381" y="41.5839462" z="1.407477" />
+   <bsCentre x="5.42161942" y="22.0649643" z="0.8275895" />
+   <bsRadius value="32.74306" />
+   <hdTextureDist value="20" />
+   <name>hei_ch3_12_fur_mask_04</name>
+   <textureDictionary>ch3_12_fur_grass</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_fur_mask_04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.4253922" y="-40.3336639" z="-0.514926" />
+   <bbMax x="22.42546" y="40.3336639" z="0.514929" />
+   <bsCentre x="3.43322754E-05" y="0" z="1.49011612E-06" />
+   <bsRadius value="46.15159" />
+   <hdTextureDist value="20" />
+   <name>hei_ch3_12_fur_mask_30</name>
+   <textureDictionary>ch3_12_fur_grass</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_fur_mask_30</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-44.37848" y="-49.09084" z="-1.27624" />
+   <bbMax x="58.2537842" y="40.33989" z="1.229927" />
+   <bsCentre x="6.93765259" y="-4.375477" z="-0.0231565237" />
+   <bsRadius value="68.07628" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_ground_glue_a</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_ground_glue_a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-61.55414" y="-61.55649" z="-1.1576" />
+   <bbMax x="61.55414" y="61.5564957" z="1.157593" />
+   <bsCentre x="0" y="3.81469727E-06" z="-3.4570694E-06" />
+   <bsRadius value="87.06006" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_ground_glue_b</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_ground_glue_b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-150.1424" y="-117.37365" z="-11.3911381" />
+   <bbMax x="150.14267" y="114.900696" z="11.0603333" />
+   <bsCentre x="0.0001373291" y="-1.23647308" z="-0.165402412" />
+   <bsRadius value="190.149" />
+   <hdTextureDist value="199.92" />
+   <name>hei_ch3_12_ground1</name>
+   <textureDictionary>ch3_12_ground</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_ground1</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_12_ground1</name>
+     <offsetPosition x="10.1409912" y="-12.6813469" z="5.85520935" />
+     <offsetRotation x="0" y="0" z="-0.521297932" w="0.8533748" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_12_ground1</name>
+     <offsetPosition x="11.3210449" y="-15.0373039" z="5.85520935" />
+     <offsetRotation x="0" y="0" z="-0.521297932" w="0.8533748" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_12_ground1</name>
+     <offsetPosition x="51.9759521" y="9.307114" z="5.855194" />
+     <offsetRotation x="0" y="0" z="-0.521297932" w="0.8533748" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_12_ground1</name>
+     <offsetPosition x="53.80017" y="5.72213745" z="5.855194" />
+     <offsetRotation x="0" y="0" z="-0.521297932" w="0.8533748" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="4" />
+   <specialAttribute value="0" />
+   <bbMin x="-73.7768" y="-90.91313" z="-8.751202" />
+   <bbMax x="73.77689" y="90.91313" z="8.751202" />
+   <bsCentre x="4.57763672E-05" y="0" z="0" />
+   <bsRadius value="117.4087" />
+   <hdTextureDist value="199.92" />
+   <name>hei_ch3_12_ground1_o</name>
+   <textureDictionary>ch3_12_ovly</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_ground1_o</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-143.313614" y="-123.820183" z="-6.257578" />
+   <bbMax x="144.761963" y="146.653046" z="4.434563" />
+   <bsCentre x="0.72416687" y="11.4164352" z="-0.9115076" />
+   <bsRadius value="197.6472" />
+   <hdTextureDist value="199.92" />
+   <name>hei_ch3_12_ground2</name>
+   <textureDictionary>ch3_12_ground</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_ground2</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_12_ground2</name>
+     <offsetPosition x="-87.66516" y="69.24591" z="-0.0215606689" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_12_ground2</name>
+     <offsetPosition x="-70.77014" y="93.86635" z="-0.0215606689" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_12_ground2</name>
+     <offsetPosition x="-39.57672" y="115.885178" z="-0.0215606689" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_12_ground2</name>
+     <offsetPosition x="-69.11609" y="76.9115" z="-0.0215606689" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_12_ground2</name>
+     <offsetPosition x="-29.7297363" y="113.572556" z="-0.0215606689" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>ch3_12_ground2</name>
+     <offsetPosition x="-10.1286621" y="59.13852" z="-0.0215606689" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="4" />
+   <specialAttribute value="0" />
+   <bbMin x="-61.6104126" y="-54.506073" z="-11.78809" />
+   <bbMax x="61.61045" y="54.506073" z="11.7880859" />
+   <bsCentre x="1.90734863E-05" y="0" z="-1.90734863E-06" />
+   <bsRadius value="83.10064" />
+   <hdTextureDist value="199.92" />
+   <name>hei_ch3_12_ground2_o</name>
+   <textureDictionary>ch3_12_ovly</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_ground2_o</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="140" />
+   <flags value="4" />
+   <specialAttribute value="0" />
+   <bbMin x="-51.0245361" y="-98.06005" z="-2.361944" />
+   <bbMax x="73.059494" y="61.1707954" z="1.626632" />
+   <bsCentre x="11.0174789" y="-18.4446259" z="-0.367656" />
+   <bsRadius value="100.9545" />
+   <hdTextureDist value="70" />
+   <name>hei_ch3_12_hedgetopsb</name>
+   <textureDictionary>ch3_12_ovly</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_hedgetopsb</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="110" />
+   <flags value="4" />
+   <specialAttribute value="0" />
+   <bbMin x="11.6865845" y="39.25673" z="-0.374702" />
+   <bbMax x="38.31952" y="56.9168777" z="2.159134" />
+   <bsCentre x="25.0030518" y="48.0868034" z="0.892215967" />
+   <bsRadius value="16.02821" />
+   <hdTextureDist value="55" />
+   <name>hei_ch3_12_hedgetopsc</name>
+   <textureDictionary>ch3_12_ovly</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_hedgetopsc</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="4" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.671082" y="-19.2533112" z="-0.666412" />
+   <bbMax x="4.843689" y="20.2095261" z="0.656029" />
+   <bsCentre x="-0.913696766" y="0.478107452" z="-0.005191505" />
+   <bsRadius value="20.56486" />
+   <hdTextureDist value="20" />
+   <name>hei_ch3_12_hedgetopsd</name>
+   <textureDictionary>ch3_12_ovly</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_hedgetopsd</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.85382" y="-44.7118568" z="-1.106619" />
+   <bbMax x="4.853884" y="44.71192" z="1.106614" />
+   <bsCentre x="3.24249268E-05" y="3.43322754E-05" z="-2.503395E-06" />
+   <bsRadius value="44.98819" />
+   <hdTextureDist value="75" />
+   <name>hei_ch3_12_locked_doors</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_locked_doors</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="300" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.86795" y="-2.876358" z="1E-06" />
+   <bbMax x="1.867897" y="2.962814" z="1E-06" />
+   <bsCentre x="-2.64644623E-05" y="0.04322815" z="1E-06" />
+   <bsRadius value="3.465995" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_parking_pool</name>
+   <textureDictionary>hei_ch3_12_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_parking_pool</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="175" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-70.20993" y="-86.64981" z="-5.874519" />
+   <bbMax x="62.06819" y="64.38485" z="2.042661" />
+   <bsCentre x="-4.07086945" y="-11.1324768" z="-1.91592884" />
+   <bsRadius value="100.4635" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_parking_wall</name>
+   <textureDictionary>hei_ch3_12_vw_dlc_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_parking_wall</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="125" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.74118" y="-4.857033" z="-0.566849" />
+   <bbMax x="6.74144" y="4.857033" z="0.566849" />
+   <bsCentre x="0.000130176544" y="0" z="0" />
+   <bsRadius value="8.328106" />
+   <hdTextureDist value="1000" />
+   <name>hei_ch3_12_parking_wall_em</name>
+   <textureDictionary>hei_ch3_12_casino</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_parking_wall_em</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-39.6339378" y="-54.76561" z="-21.283226" />
+   <bbMax x="39.633873" y="54.76563" z="14.3499632" />
+   <bsCentre x="-3.43322754E-05" y="7.62939453E-06" z="-3.466631" />
+   <bsRadius value="69.91102" />
+   <hdTextureDist value="250" />
+   <name>hei_ch3_12_terrace_emissives_a</name>
+   <textureDictionary>hash_10EB5549</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_terrace_emissives_a</assetName>
+   <extensions />
+   <timeFlags value="31457343" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-44.14647" y="-110.58857" z="-1.121597" />
+   <bbMax x="123.587784" y="71.8085556" z="0.978424" />
+   <bsCentre x="39.7206573" y="-19.390007" z="-0.07158649" />
+   <bsRadius value="123.9031" />
+   <hdTextureDist value="199.92" />
+   <name>hei_ch3_12_track_02</name>
+   <textureDictionary>ch3_12_ground</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_track_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.4627838" y="-7.383057" z="-1.845623" />
+   <bbMax x="13.4630127" y="13.8816147" z="1.845624" />
+   <bsCentre x="0.000114440918" y="3.24927855" z="4.76837158E-07" />
+   <bsRadius value="17.25406" />
+   <hdTextureDist value="37.5" />
+   <name>hei_ch3_12_trackfence03</name>
+   <textureDictionary>ch3_12_fizz</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_ch3_12_trackfence03</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>hei_cityhills_03_metadata_001_strm</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

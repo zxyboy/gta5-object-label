@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537133088" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.638883" y="-2.549399" z="-0.585657" />
+   <bbMax x="0.773621" y="0.276557" z="0.573512" />
+   <bsCentre x="0.0673689842" y="-1.136421" z="-0.006072521" />
+   <bsRadius value="1.682622" />
+   <hdTextureDist value="5" />
+   <name>des_jewel_cab_end</name>
+   <textureDictionary>des_jewel_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_jewel_cab</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_jewel_cab_end</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.65" y="-0.3" z="-0.750671" />
+   <bbMax x="0.65" y="0.3" z="0.599887" />
+   <bsCentre x="0" y="0" z="-0.07539201" />
+   <bsRadius value="0.9841248" />
+   <hdTextureDist value="5" />
+   <name>des_jewel_cab_root</name>
+   <textureDictionary>des_jewel_txd</textureDictionary>
+   <clipDictionary>des_jewel_cab</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_jewel_cab_root</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.628539" y="-0.304248" z="-0.750709" />
+   <bbMax x="0.629173" y="0.302394" z="0.577974" />
+   <bsCentre x="0.0003169775" y="-0.000927001238" z="-0.08636749" />
+   <bsRadius value="0.9637495" />
+   <hdTextureDist value="5" />
+   <name>des_jewel_cab_root2</name>
+   <textureDictionary>des_jewel_txd</textureDictionary>
+   <clipDictionary>des_jewel_cab</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_jewel_cab_root2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537133088" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.629177" y="-0.301058" z="0.169222" />
+   <bbMax x="0.628531" y="0.276557" z="0.573503" />
+   <bsCentre x="-0.00032299757" y="-0.012250483" z="0.3713625" />
+   <bsRadius value="0.7209216" />
+   <hdTextureDist value="5" />
+   <name>des_jewel_cab_start</name>
+   <textureDictionary>des_jewel_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_jewel_cab</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_jewel_cab_start</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_jewel_cab</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_jewel_cab</Name>
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.65" y="-2.549399" z="-0.750709" />
+   <bbMax x="0.773621" y="0.302394" z="0.599887" />
+   <bsCentre x="0.0618104935" y="-1.12350249" z="-0.07541102" />
+   <bsRadius value="1.730862" />
+   <StartModel>DES_Jewel_Cab_START</StartModel>
+   <EndModel>DES_Jewel_Cab_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName />
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_jewel_cab</AnimDict>
+     <AnimName>DES_Jewel_Cab_ROOT2</AnimName>
+     <AnimatedModel>DES_Jewel_Cab_ROOT2</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_jewel_cab</AnimDict>
+     <AnimName>DES_Jewel_Cab_ROOT</AnimName>
+     <AnimatedModel>DES_Jewel_Cab_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

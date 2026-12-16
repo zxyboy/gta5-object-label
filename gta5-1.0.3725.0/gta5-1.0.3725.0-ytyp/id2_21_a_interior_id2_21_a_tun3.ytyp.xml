@@ -1,0 +1,565 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="2048" />
+   <specialAttribute value="0" />
+   <bbMin x="-63.0079651" y="-87.64392" z="-9.587357" />
+   <bbMax x="33.5635757" y="85.62657" z="9.227009" />
+   <bsCentre x="-14.7221947" y="-1.00867462" z="-0.180173874" />
+   <bsRadius value="99.62769" />
+   <hdTextureDist value="180" />
+   <name>id2_21_a_shadowblocker03</name>
+   <textureDictionary />
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>id2_21_a_shadowblocker03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="280.919" y="-195.442551" z="4.689695" />
+   <bbMax x="316.418884" y="-96.71307" z="9.023347" />
+   <bsCentre x="298.668945" y="-146.07782" z="6.85652065" />
+   <bsRadius value="52.50365" />
+   <hdTextureDist value="60" />
+   <name>id2_21_a_tunnelol_04</name>
+   <textureDictionary>id2_21_a_id2_tun_int</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>id2_21_a_tunnelol_04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="237.0098" y="-104.711761" z="3.30372" />
+   <bbMax x="289.349854" y="-46.40518" z="5.258505" />
+   <bsCentre x="263.1798" y="-75.55847" z="4.28111267" />
+   <bsRadius value="39.18852" />
+   <hdTextureDist value="60" />
+   <name>id2_21_a_tunnelol_05</name>
+   <textureDictionary>id2_21_a_id2_tun_int</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>id2_21_a_tunnelol_05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="360" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-49.4611473" y="-74.59635" z="-7.201086" />
+   <bbMax x="30.3492622" y="74.6823044" z="7.402429" />
+   <bsCentre x="-9.555943" y="0.04297638" z="0.100671768" />
+   <bsRadius value="84.95158" />
+   <hdTextureDist value="130" />
+   <name>id2_21_a_tunnelsh3</name>
+   <textureDictionary>id2_21_a_id2_tun_int</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>id2_21_a_tunnelsh3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-50.89727" y="-74.4038239" z="-7.288946" />
+   <bbMax x="28.57875" y="74.5259857" z="8.161587" />
+   <bsCentre x="-11.15926" y="0.0610809326" z="0.4363203" />
+   <bsRadius value="84.75737" />
+   <hdTextureDist value="5" />
+   <name>id2_21_a_tunnelstuff3</name>
+   <textureDictionary>id2_21_a_id2_tun_int</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>id2_21_a_tunnelstuff3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CMloArchetypeDef">
+   <lodDist value="220" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="0" y="0" z="0" />
+   <bbMax x="0" y="0" z="0" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0" />
+   <hdTextureDist value="5" />
+   <name>id2_21_a_tun3</name>
+   <textureDictionary />
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>id2_21_a_tun3</physicsDictionary>
+   <assetType>ASSET_TYPE_ASSETLESS</assetType>
+   <assetName>id2_21_a_tun3</assetName>
+   <extensions />
+   <mloFlags value="1024" />
+   <entities>
+    <Item type="CEntityDef">
+     <archetypeName>prop_elecbox_22</archetypeName>
+     <flags value="1572864" />
+     <guid value="2058330508" />
+     <position x="-37.6469727" y="59.7542725" z="3.00350952" />
+     <rotation x="-0.304305047" y="0.121099032" z="0.281177074" w="0.9020382" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_OPTIONAL_HIGH</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572865" />
+     <guid value="1907458381" />
+     <position x="-42.3776855" y="53.1932373" z="2.75665283" />
+     <rotation x="0.09359399" y="0.268538952" z="0.908173859" w="-0.30715996" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572865" />
+     <guid value="3135508522" />
+     <position x="-22.3928223" y="46.38806" z="3.41278076" />
+     <rotation x="-0.243350014" y="0.156022012" z="0.428980023" w="0.855811954" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_elecbox_23</archetypeName>
+     <flags value="1572864" />
+     <guid value="4102900643" />
+     <position x="-0.562744141" y="18.1569824" z="-1.17798615" />
+     <rotation x="0.0157289989" y="0.00644499855" z="0.515574932" w="0.856675863" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_OPTIONAL_HIGH</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572865" />
+     <guid value="3611652337" />
+     <position x="15.0166016" y="-26.512085" z="5.967041" />
+     <rotation x="-0.209475949" y="0.164595962" z="0.5657139" w="0.7803818" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_elecbox_22</archetypeName>
+     <flags value="1572864" />
+     <guid value="2854799328" />
+     <position x="7.06201172" y="-28.7738037" z="5.32113647" />
+     <rotation x="0.144433036" y="0.20387204" z="0.7645752" w="-0.5941381" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_OPTIONAL_HIGH</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_elecbox_04a</archetypeName>
+     <flags value="1572865" />
+     <guid value="686916955" />
+     <position x="22.5313721" y="-48.8338623" z="-0.06770325" />
+     <rotation x="-0.00848799851" y="0.0133989975" z="0.635114849" w="0.7722548" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="50" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_OPTIONAL_HIGH</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_elecbox_04a</archetypeName>
+     <flags value="1572865" />
+     <guid value="1765933063" />
+     <position x="22.9199219" y="-50.7444458" z="-0.0424194336" />
+     <rotation x="-0.008324001" y="0.0166170038" z="0.6377031" w="0.770058036" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="50" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_OPTIONAL_HIGH</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_elecbox_25</archetypeName>
+     <flags value="1572868" />
+     <guid value="3815507247" />
+     <position x="23.6052246" y="-55.60388" z="0.008514404" />
+     <rotation x="-0.000514999556" y="0.0155179948" z="0.634258747" w="0.7729649" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="60" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>id2_21_a_tunnelstuff3</archetypeName>
+     <flags value="1572864" />
+     <guid value="1309189797" />
+     <position x="-0.8730469" y="-7.50268555" z="3.95381927" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="200" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_weeds_nxg04b</archetypeName>
+     <flags value="1572866" />
+     <guid value="254245073" />
+     <position x="-35.18506" y="59.1912842" z="-3.91721344" />
+     <rotation x="-0.04279298" y="0.0131569952" z="0.319497883" w="0.9465288" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_weeds_nxg04b</archetypeName>
+     <flags value="1572866" />
+     <guid value="1826854909" />
+     <position x="-33.0214844" y="44.23633" z="-3.5270462" />
+     <rotation x="-0.009724999" y="0.0448289961" z="0.9314009" w="-0.361092985" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_weeds_nxg04b</archetypeName>
+     <flags value="1572866" />
+     <guid value="3303674174" />
+     <position x="2.45410156" y="10.4926758" z="-2.53113556" />
+     <rotation x="-0.00352500123" y="0.0151420059" z="0.5272252" w="0.8495833" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_weeds_nxg04b</archetypeName>
+     <flags value="1572866" />
+     <guid value="2124459142" />
+     <position x="-6.96459961" y="6.9375" z="-2.49456787" />
+     <rotation x="-0.00093600055" y="0.0323019959" z="0.8530969" w="-0.52075094" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_weeds_nxg04b</archetypeName>
+     <flags value="1572866" />
+     <guid value="3682207508" />
+     <position x="15.1235352" y="-66.7166748" z="0.497398376" />
+     <rotation x="-0.0207560137" y="0.008891006" z="0.7748495" w="-0.631742358" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_weeds_nxg04b</archetypeName>
+     <flags value="1572866" />
+     <guid value="1277323457" />
+     <position x="24.3747559" y="-62.4615479" z="0.312515259" />
+     <rotation x="0.00524000032" y="0.0170070026" z="0.6387011" w="0.769249141" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>id2_21_a_tunnelsh3</archetypeName>
+     <flags value="1572864" />
+     <guid value="348884230" />
+     <position x="-2.43286133" y="-7.4730835" z="2.97781372" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="360" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>id2_21_a_tunnelol_05</archetypeName>
+     <flags value="18350080" />
+     <guid value="3715343003" />
+     <position x="-288.742981" y="113.413177" z="-7.44619751" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="120" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>id2_21_a_tunnelol_04</archetypeName>
+     <flags value="18350080" />
+     <guid value="4200976544" />
+     <position x="-288.742981" y="113.413177" z="-7.44619751" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="120" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>id2_21_a_shadowblocker03</archetypeName>
+     <flags value="1572864" />
+     <guid value="2532516765" />
+     <position x="-2.43286133" y="-7.47290039" z="2.977974" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="400" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+   </entities>
+   <rooms itemType="CMloRoomDef">
+    <Item>
+     <name>limbo</name>
+     <bbMin x="-65.44083" y="-95.11682" z="-6.60938263" />
+     <bbMax x="31.1307144" y="78.15367" z="12.2049828" />
+     <blend value="1" />
+     <timecycleName />
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="2" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects>16 17 18 19</attachedObjects>
+    </Item>
+    <Item>
+     <name>GtaMloRoom008</name>
+     <bbMin x="-54.1221237" y="-82.78529" z="-3.99259043" />
+     <bbMax x="25.3538971" y="66.144516" z="12.115406" />
+     <blend value="1" />
+     <timecycleName>hash_1D8DB72F</timecycleName>
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="2" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects>
+      0 1 2 3 4 5 6 7 8 9
+      10 11 12 13 14 15
+     </attachedObjects>
+    </Item>
+   </rooms>
+   <portals itemType="CMloPortalDef">
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="2" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>13.7659025, -82.39651, -0.413030148, NaN</Item>
+      <Item>31.7255535, -79.44846, -0.413030148, NaN</Item>
+      <Item>31.7255535, -79.44846, 10.78697, NaN</Item>
+      <Item>13.7659025, -82.39651, 10.78697, NaN</Item>
+     </corners>
+     <attachedObjects />
+    </Item>
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="2" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>-44.25958, 70.26654, -5.27450752, NaN</Item>
+      <Item>-54.0336342, 54.9137573, -5.27450752, NaN</Item>
+      <Item>-54.0336342, 54.9137573, 5.92549324, NaN</Item>
+      <Item>-44.25958, 70.26654, 5.92549324, NaN</Item>
+     </corners>
+     <attachedObjects />
+    </Item>
+   </portals>
+   <entitySets itemType="CMloEntitySet" />
+   <timeCycleModifiers itemType="CMloTimeCycleModifier" />
+  </Item>
+ </archetypes>
+ <name>id2_21_a_interior_id2_21_a_tun3</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

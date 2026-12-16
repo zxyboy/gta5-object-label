@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.113457" y="-0.115336" z="0" />
+   <bbMax x="8.103219" y="0.090291" z="1.591262" />
+   <bsCentre x="3.994881" y="-0.0125225037" z="0.795631" />
+   <bsRadius value="4.185934" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_fence_01a_sf</name>
+   <textureDictionary>xs_prop_arena_fence_01a_sf</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>xs_prop_arena_fence_01a_sf</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_57B45A76</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_metal_frag</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_57B45A76</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>xs_prop_arena_fences_scifi</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

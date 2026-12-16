@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="3199" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-87" y="-50" z="-33" />
+   <bbMax x="80" y="52" z="56" />
+   <bsCentre x="-3.5" y="1" z="11.5" />
+   <bsRadius value="107.4872" />
+   <hdTextureDist value="5" />
+   <name>m23_1_prop_m31_barge_01</name>
+   <textureDictionary>m23_1_prop_m31_barge_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m23_1_barge</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m23_1_prop_m31_barge_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_C5F140A8</name>
+     <offsetPosition x="-11.4991474" y="2.561327" z="9.65681" />
+     <offsetRotation x="0.0615379848" y="0" z="0.998104751" w="0" />
+     <fxName>amb_smoke_factory</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF7D7D7D" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_C5F140A8</name>
+     <offsetPosition x="-11.4961472" y="-3.596111" z="9.657071" />
+     <offsetRotation x="0.0615379848" y="0" z="0.998104751" w="0" />
+     <fxName>amb_smoke_factory</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF7C7C7C" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_C5F140A8</name>
+     <offsetPosition x="-8.919838" y="-2.676511" z="2.461583" />
+     <offsetRotation x="0.399199158" y="0" z="0.916864336" w="0" />
+     <fxName>amb_steam_vent_open_lgt</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF7D7D7D" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_C5F140A8</name>
+     <offsetPosition x="-21.840065" y="4.728212" z="2.461583" />
+     <offsetRotation x="0.44461" y="0.435463" z="0.583148" w="-0.522142" />
+     <fxName>amb_steam_vent_open_lgt</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF7D7D7D" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-87" y="-50" z="-33" />
+   <bbMax x="80" y="52" z="56" />
+   <bsCentre x="-3.5" y="1" z="11.5" />
+   <bsRadius value="107.4872" />
+   <hdTextureDist value="5" />
+   <name>m23_1_prop_m31_barge_col_01</name>
+   <textureDictionary>m23_1_prop_m31_barge_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m23_1_barge</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m23_1_prop_m31_barge_col_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-87" y="-50" z="-33" />
+   <bbMax x="80" y="52" z="56" />
+   <bsCentre x="-3.5" y="1" z="11.5" />
+   <bsRadius value="107.4872" />
+   <hdTextureDist value="5" />
+   <name>m23_1_prop_m31_barge_col_02</name>
+   <textureDictionary>m23_1_prop_m31_barge_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m23_1_barge</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m23_1_prop_m31_barge_col_02</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>m23_1_prop_m23_1_barge</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

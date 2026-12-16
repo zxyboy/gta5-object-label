@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.652887" y="-9.252878" z="-15.3699" />
+   <bbMax x="7.055543" y="9.311351" z="2.394105" />
+   <bsCentre x="-0.2986722" y="0.02923584" z="-6.487898" />
+   <bsRadius value="14.80311" />
+   <hdTextureDist value="5" />
+   <name>des_biotech_end</name>
+   <textureDictionary>des_biotech</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_heli_biotech</physicsDictionary>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.043345" y="-9.240599" z="-2.71733" />
+   <bbMax x="7.043478" y="9.240457" z="2.717397" />
+   <bsCentre x="6.6280365E-05" y="-7.05719E-05" z="3.33786E-05" />
+   <bsRadius value="11.93235" />
+   <hdTextureDist value="5" />
+   <name>des_biotech_skin_root</name>
+   <textureDictionary>des_biotech</textureDictionary>
+   <clipDictionary>des_heli_biotech</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_biotech_skin_root</name>
+     <offsetPosition x="0.272910357" y="0.8047539" z="-0.04876449" />
+     <offsetRotation x="-0.395966738" y="-0.05050434" z="-0.12131314" w="0.908813953" />
+     <fxName>RAY_BIOLAB_IMPACT</fxName>
+     <fxType value="6" />
+     <boneTag value="15400" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_biotech_skin_root</name>
+     <offsetPosition x="0.189641669" y="0.240865439" z="-0.8948154" />
+     <offsetRotation x="-3.908009E-07" y="-1.8664791E-07" z="-4.98125871E-07" w="0.99999994" />
+     <fxName>RAY_BIOLAB_PAINT_CHIPS</fxName>
+     <fxType value="6" />
+     <boneTag value="15399" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_biotech_skin_root</name>
+     <offsetPosition x="0.1286473" y="0.461182475" z="-0.639010131" />
+     <offsetRotation x="-3.908009E-07" y="-1.8664791E-07" z="-4.98125871E-07" w="0.99999994" />
+     <fxName>RAY_BIOLAB_PAINT_CHIPS</fxName>
+     <fxType value="6" />
+     <boneTag value="15280" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_biotech_skin_root</name>
+     <offsetPosition x="-0.4455268" y="2.55454159" z="1.76437855" />
+     <offsetRotation x="-3.908009E-07" y="-1.8664791E-07" z="-4.98125871E-07" w="0.99999994" />
+     <fxName>RAY_BIOLAB_PAINT_CHIPS</fxName>
+     <fxType value="6" />
+     <boneTag value="15398" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_biotech_skin_root</name>
+     <offsetPosition x="0.03725459" y="0.655030549" z="-0.241549581" />
+     <offsetRotation x="-3.908009E-07" y="-1.8664791E-07" z="-4.98125871E-07" w="0.99999994" />
+     <fxName>RAY_BIOLAB_PAINT_CHIPS</fxName>
+     <fxType value="6" />
+     <boneTag value="15400" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_biotech_skin_root</name>
+     <offsetPosition x="0.7834615" y="-1.30641854" z="0.138290018" />
+     <offsetRotation x="1.37288578E-06" y="2.86089374E-07" z="-0.7071067" w="0.707107" />
+     <fxName>RAY_BIOLAB_SMALL_DUST</fxName>
+     <fxType value="6" />
+     <boneTag value="15401" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_biotech_skin_root</name>
+     <offsetPosition x="-0.293548852" y="1.61746025" z="1.16821325" />
+     <offsetRotation x="-3.908009E-07" y="-1.8664791E-07" z="-4.98125871E-07" w="0.99999994" />
+     <fxName>RAY_BIOLAB_SMALL_DUST</fxName>
+     <fxType value="6" />
+     <boneTag value="15392" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_biotech_skin_root</name>
+     <offsetPosition x="-0.000110957859" y="0.00115765212" z="-0.0007064892" />
+     <offsetRotation x="-3.908009E-07" y="-1.8664791E-07" z="-4.98125871E-07" w="0.99999994" />
+     <fxName>RAY_BIOLAB_SMALL_DUST</fxName>
+     <fxType value="6" />
+     <boneTag value="15280" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_biotech_skin_root</name>
+     <offsetPosition x="5.082535E-05" y="-0.000123980324" z="-4.77785143E-05" />
+     <offsetRotation x="-3.908009E-07" y="-1.8664791E-07" z="-4.98125871E-07" w="0.99999994" />
+     <fxName>RAY_BIOLAB_SMALL_DUST</fxName>
+     <fxType value="6" />
+     <boneTag value="15399" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.043588" y="-9.240598" z="-2.717341" />
+   <bbMax x="7.043723" y="9.240457" z="2.717343" />
+   <bsCentre x="6.723404E-05" y="-7.05719E-05" z="9.536743E-07" />
+   <bsRadius value="11.93249" />
+   <hdTextureDist value="5" />
+   <name>des_biotech_start</name>
+   <textureDictionary>des_biotech</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_heli_biotech</physicsDictionary>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_heli_biotech</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>DES_biotech001</Name>
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.652887" y="-9.252878" z="-15.3699" />
+   <bbMax x="7.055543" y="9.311351" z="2.717397" />
+   <bsCentre x="-0.2986722" y="0.02923584" z="-6.326251" />
+   <bsRadius value="14.90066" />
+   <StartModel>DES_biotech_START</StartModel>
+   <EndModel>DES_biotech_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName>des_heli_biotech</PtFxAssetName>
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_heli_biotech</AnimDict>
+     <AnimName>DES_biotech_skin_ROOT</AnimName>
+     <AnimatedModel>DES_biotech_skin_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="2.016578" y="-7.978611E-05" z="-0.0001514751" />
+       <fxOffsetRot x="-3.908009E-07" y="-1.866479E-07" z="-4.981259E-07" w="0.9999999" />
+       <boneTag value="15392" />
+       <startPhase value="0.11" />
+       <endPhase value="0.11" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_BIOLAB_SMALL_DUST</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="3.135623" y="-0.0662463" z="0.0002349262" />
+       <fxOffsetRot x="-3.908009E-07" y="-1.866479E-07" z="-4.981259E-07" w="0.9999999" />
+       <boneTag value="15398" />
+       <startPhase value="0.09" />
+       <endPhase value="0.09" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_BIOLAB_PAINT_CHIPS</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.529511" y="-0.0006412585" z="-0.0001928653" />
+       <fxOffsetRot x="1.372886E-06" y="2.860894E-07" z="-0.7071067" w="0.707107" />
+       <boneTag value="15401" />
+       <startPhase value="0.09" />
+       <endPhase value="0.09" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_BIOLAB_SMALL_DUST</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.5774398" y="-0.5615675" z="0.2747982" />
+       <fxOffsetRot x="-0.3959667" y="-0.05050434" z="-0.1213131" w="0.908814" />
+       <boneTag value="15400" />
+       <startPhase value="0.09" />
+       <endPhase value="0.09" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_BIOLAB_IMPACT</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.3799679" y="-0.5867658" z="4.978525E-05" />
+       <fxOffsetRot x="-3.908009E-07" y="-1.866479E-07" z="-4.981259E-07" w="0.9999999" />
+       <boneTag value="15400" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_BIOLAB_PAINT_CHIPS</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.000239507" y="5.623933E-05" z="3.284187E-05" />
+       <fxOffsetRot x="-3.908009E-07" y="-1.866479E-07" z="-4.981259E-07" w="0.9999999" />
+       <boneTag value="15399" />
+       <startPhase value="0.105" />
+       <endPhase value="0.105" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_BIOLAB_SMALL_DUST</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.3528073" y="-0.8776258" z="3.406331E-05" />
+       <fxOffsetRot x="-3.908009E-07" y="-1.866479E-07" z="-4.981259E-07" w="0.9999999" />
+       <boneTag value="15399" />
+       <startPhase value="0.09" />
+       <endPhase value="0.09" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_BIOLAB_PAINT_CHIPS</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.0007872717" y="-0.001380317" z="-0.0002381479" />
+       <fxOffsetRot x="-3.908009E-07" y="-1.866479E-07" z="-4.981259E-07" w="0.9999999" />
+       <boneTag value="15280" />
+       <startPhase value="0.095" />
+       <endPhase value="0.095" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_BIOLAB_SMALL_DUST</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.0186954" y="-0.7984082" z="0.0001062762" />
+       <fxOffsetRot x="-3.908009E-07" y="-1.866479E-07" z="-4.981259E-07" w="0.9999999" />
+       <boneTag value="15280" />
+       <startPhase value="0.09" />
+       <endPhase value="0.09" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_BIOLAB_PAINT_CHIPS</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

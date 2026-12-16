@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.112871" y="-4.639847" z="-0.083849" />
+   <bbMax x="8.544567" y="2.57868" z="3.785892" />
+   <bsCentre x="1.215848" y="-1.03058338" z="1.85102153" />
+   <bsRadius value="8.395274" />
+   <hdTextureDist value="5" />
+   <name>des_tankercrash_01</name>
+   <textureDictionary>des_tankercrash</textureDictionary>
+   <clipDictionary>des_tankercrash</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_tankercrash_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_tankercrash_01</name>
+     <offsetPosition x="-5.728686" y="0.214030817" z="1.307976" />
+     <offsetRotation x="0.706433833" y="-0.0308432989" z="0.0308432989" w="-0.706433833" />
+     <fxName>ray_finale1_petrol_spray</fxName>
+     <fxType value="6" />
+     <boneTag value="12901" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>des_tankercrash</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_tankercrash</Name>
+   <lodDist value="-1" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.112871" y="-4.639847" z="-0.083849" />
+   <bbMax x="8.544567" y="2.57868" z="3.785892" />
+   <bsCentre x="1.215848" y="-1.03058338" z="1.85102153" />
+   <bsRadius value="8.395274" />
+   <StartModel></StartModel>
+   <EndModel></EndModel>
+   <StartImapFile>tankercrash_grp1</StartImapFile>
+   <EndImapFile>tankercrash_grp2</EndImapFile>
+   <PtFxAssetName>des_tanker_crash</PtFxAssetName>
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_tankercrash</AnimDict>
+     <AnimName>DES_tankercrash_01</AnimName>
+     <AnimatedModel>DES_tankercrash_01</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-5.604489" y="1.205544" z="1.307976" />
+       <fxOffsetRot x="0.7064338" y="-0.0308433" z="0.0308433" w="-0.7064338" />
+       <boneTag value="12901" />
+       <startPhase value="0.07692308" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>ray_finale1_petrol_spray</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

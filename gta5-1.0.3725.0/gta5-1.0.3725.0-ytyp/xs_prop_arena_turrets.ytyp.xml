@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="805437472" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.210238" y="-8.209745" z="-2E-06" />
+   <bbMax x="8.210238" y="8.210232" z="23.5263233" />
+   <bsCentre x="0" y="0.000243186951" z="11.7631607" />
+   <bsRadius value="16.52828" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_turret_01a</name>
+   <textureDictionary>xs_prop_arena_turret_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_turrets</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_turret_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>hash_BDE67DA5</name>
+     <offsetPosition x="5.686561" y="-4.330351" z="19.9457016" />
+     <bottom x="5.686561" y="-4.330351" z="14.6957016" />
+     <top x="5.686561" y="-4.330351" z="19.9457016" />
+     <normal x="0.773010552" y="-0.634393156" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>hash_5BBEB3AE</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.525481" y="-2.553583" z="0.00617" />
+   <bbMax x="2.530563" y="2.530569" z="16.2818012" />
+   <bsCentre x="0.00254106522" y="-0.0115067959" z="8.143986" />
+   <bsRadius value="8.892529" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_turret_post_01a</name>
+   <textureDictionary>xs_prop_arena_turret_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_turrets</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_turret_post_01a</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>xs_prop_arena_turrets</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

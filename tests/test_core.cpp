@@ -239,10 +239,19 @@ void TestConfig(const std::filesystem::path& dir) {
     const Settings& settings = config::Get();
     Expect(!settings.enabled, "enabled parses no");
     Expect(settings.distance == 1.0f, "distance clamps to 1");
-    Expect(settings.maxLabels == 30, "max labels clamps to 30");
+    Expect(settings.maxLabels == 99, "max labels keeps the configured count");
     Expect(settings.filter == 0, "bad filter falls back to props");
     Expect(!settings.showModelId && !settings.showDistance && !settings.showUnknown,
            "bool flags parse off");
+
+    WriteFile(dir / "ObjectLabel.ini",
+              "distance=80\n"
+              "max_distance=40\n"
+              "max_labels=99\n"
+              "max_labels_limit=20\n");
+    config::Load(Wide(dir));
+    Expect(config::Get().distance == 40.0f, "distance respects max_distance");
+    Expect(config::Get().maxLabels == 20, "max labels respects max_labels_limit");
 
     config::Get().enabled = true;
     config::Get().distance = 12.5f;

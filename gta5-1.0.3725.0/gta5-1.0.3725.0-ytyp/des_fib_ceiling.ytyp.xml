@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="0.071184" y="-0.772241" z="0.129418" />
+   <bbMax x="0.173644" y="1.293185" z="0.208908" />
+   <bsCentre x="0.122414008" y="0.26047194" z="0.169163" />
+   <bsRadius value="1.034746" />
+   <hdTextureDist value="5" />
+   <name>cable1_root</name>
+   <textureDictionary>des_fib_light_txd</textureDictionary>
+   <clipDictionary>des_fib_ceiling</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cable1_root</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.036329" y="-0.883744" z="0.176666" />
+   <bbMax x="0.056624" y="0.852464" z="0.215903" />
+   <bsCentre x="0.0101474971" y="-0.01564002" z="0.1962845" />
+   <bsRadius value="0.8695686" />
+   <hdTextureDist value="5" />
+   <name>cable2_root</name>
+   <textureDictionary>des_fib_light_txd</textureDictionary>
+   <clipDictionary>des_fib_ceiling</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cable2_root</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.164691" y="-1.174416" z="0.211844" />
+   <bbMax x="-0.048164" y="1.097704" z="0.272225" />
+   <bsCentre x="-0.1064275" y="-0.0383559465" z="0.2420345" />
+   <bsRadius value="1.137954" />
+   <hdTextureDist value="5" />
+   <name>cable3_root</name>
+   <textureDictionary>des_fib_light_txd</textureDictionary>
+   <clipDictionary>des_fib_ceiling</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cable3_root</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="131584" />
+   <specialAttribute value="0" />
+   <bbMin x="0.142895" y="-6.575003" z="4.480876" />
+   <bbMax x="0.662701" y="3.541456" z="4.609794" />
+   <bsCentre x="0.402798" y="-1.5167737" z="4.545335" />
+   <bsRadius value="5.065312" />
+   <hdTextureDist value="5" />
+   <name>des_cables_root</name>
+   <textureDictionary>v_des_ceil_txd</textureDictionary>
+   <clipDictionary>des_fib_ceiling</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_cables_root</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.850046" y="-6.575003" z="0.959583" />
+   <bbMax x="4.594737" y="5.489414" z="4.7856" />
+   <bsCentre x="0.8723457" y="-0.5427947" z="2.8725915" />
+   <bsRadius value="7.341889" />
+   <hdTextureDist value="10" />
+   <name>des_fib_ceil_end</name>
+   <textureDictionary>v_des_ceil_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_fib_ceiling</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_fib_ceil_end</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fib_ceil_end</name>
+     <offsetPosition x="2.166853" y="-5.098385" z="1.05147" />
+     <offsetRotation x="0.342668027" y="-0.582806051" z="0.640773058" w="-0.363766044" />
+     <fxName>ray_fbi5a_ceiling_wires</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fib_ceil_end</name>
+     <offsetPosition x="2.71940231" y="1.43811607" z="1.127862" />
+     <offsetRotation x="0.7925982" y="0.0294690076" z="-0.0321600065" w="-0.608182132" />
+     <fxName>ray_fbi5a_ceiling_wires</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="512" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.860741" y="-5.22764969" z="0.959931" />
+   <bbMax x="3.529919" y="3.11306" z="4.77284861" />
+   <bsCentre x="0.8345889" y="-1.05729485" z="2.86638975" />
+   <bsRadius value="5.318952" />
+   <hdTextureDist value="5" />
+   <name>des_fib_ceil_root</name>
+   <textureDictionary>v_des_ceil_txd</textureDictionary>
+   <clipDictionary>des_fib_ceiling</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>des_fib_ceiling</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_fib_ceil_root</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fib_ceil_root</name>
+     <offsetPosition x="0" y="0" z="4.431491" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>ray_fbi5a_ceiling_debris</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fib_ceil_root</name>
+     <offsetPosition x="1.76145554" y="-0.7109413" z="2.121575" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fbi5a_ceiling_impacts</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fib_ceil_root</name>
+     <offsetPosition x="2.22673416" y="-4.227543" z="1.03066993" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fbi5a_ceiling_impacts</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fib_ceil_root</name>
+     <offsetPosition x="1.10598373" y="-0.0584087372" z="2.172028" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_fbi5a_ceiling_impacts</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="131584" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.850046" y="-6.440969" z="-0.007123" />
+   <bbMax x="3.529992" y="5.489414" z="4.772839" />
+   <bsCentre x="0.3399732" y="-0.475777149" z="2.382858" />
+   <bsRadius value="7.174381" />
+   <hdTextureDist value="5" />
+   <name>des_fib_ceil_rootb</name>
+   <textureDictionary>v_des_ceil_txd</textureDictionary>
+   <clipDictionary>des_fib_ceiling</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_fib_ceil_rootb</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fib_ceil_rootb</name>
+     <offsetPosition x="2.19947269E-05" y="-0.364623278" z="0.000109816523" />
+     <offsetRotation x="0.7071068" y="-3.81219E-07" z="3.39505959E-07" w="0.7071067" />
+     <fxName>ray_fbi5a_ceiling_wires</fxName>
+     <fxType value="6" />
+     <boneTag value="6671" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_fib_ceil_rootb</name>
+     <offsetPosition x="-7.62939453E-06" y="0.2869835" z="1.90734863E-06" />
+     <offsetRotation x="0.0123349968" y="0.714693844" z="0.6992198" w="0.0123349968" />
+     <fxName>ray_fbi5a_ceiling_wires</fxName>
+     <fxType value="6" />
+     <boneTag value="6688" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.85031" y="-6.440968" z="4.237034" />
+   <bbMax x="3.529697" y="5.489391" z="4.390889" />
+   <bsCentre x="0.3396933" y="-0.4757886" z="4.31396151" />
+   <bsRadius value="6.765013" />
+   <hdTextureDist value="10" />
+   <name>des_fib_ceil_start</name>
+   <textureDictionary>v_des_ceil_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_fib_ceiling</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_fib_ceil_start</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.068846" y="-4.642012" z="-3.232228" />
+   <bbMax x="5.276565" y="5.563633" z="0.697557" />
+   <bsCentre x="0.103859425" y="0.460810184" z="-1.26733553" />
+   <bsRadius value="7.52705" />
+   <hdTextureDist value="5" />
+   <name>des_fib_ceil2_end</name>
+   <textureDictionary>des_fib_ceiling2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_fib_ceiling</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_fib_ceil2_end</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537002496" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.068846" y="-4.642012" z="-0.5085797" />
+   <bbMax x="5.300192" y="4.64201" z="0.6673689" />
+   <bsCentre x="0.115672588" y="-9.536743E-07" z="0.07939464" />
+   <bsRadius value="6.983782" />
+   <hdTextureDist value="5" />
+   <name>des_fib_ceil2_root</name>
+   <textureDictionary>des_fib_ceiling2</textureDictionary>
+   <clipDictionary>des_fib_ceiling</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_fib_ceil2_root</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.068846" y="-4.642012" z="-0.508052" />
+   <bbMax x="5.068845" y="5.072093" z="0.412638" />
+   <bsCentre x="-4.76837158E-07" y="0.215040684" z="-0.04770699" />
+   <bsRadius value="7.035345" />
+   <hdTextureDist value="5" />
+   <name>des_fib_ceil2_start</name>
+   <textureDictionary>des_fib_ceiling2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_fib_ceil2_start</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.758368" y="-1.169136" z="-3.308571" />
+   <bbMax x="1.993726" y="3.867697" z="0.272225" />
+   <bsCentre x="0.617679" y="1.34928036" z="-1.5181731" />
+   <bsRadius value="3.382521" />
+   <hdTextureDist value="5" />
+   <name>des_light_panel_end</name>
+   <textureDictionary>des_fib_light_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_light_panel_end</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.5539936" y="-0.772241056" z="-0.007621392" />
+   <bbMax x="0.5540092" y="1.07235193" z="0.573074639" />
+   <bsCentre x="7.80820847E-06" y="0.150055468" z="0.282726645" />
+   <bsRadius value="1.114383" />
+   <hdTextureDist value="5" />
+   <name>des_light_panel_root</name>
+   <textureDictionary>des_fib_light_txd</textureDictionary>
+   <clipDictionary>des_fib_ceiling</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_light_panel_root</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.554001" y="-0.554003" z="-0.007621" />
+   <bbMax x="0.554001" y="0.554003" z="0.007621" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.7835142" />
+   <hdTextureDist value="5" />
+   <name>des_light_panel_start</name>
+   <textureDictionary>des_fib_light_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_light_panel_start</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.956787" y="-0.679903" z="0.100064" />
+   <bbMax x="4.876397" y="4.493074" z="0.228982" />
+   <bsCentre x="0.459805" y="1.90658545" z="0.164523" />
+   <bsRadius value="5.118629" />
+   <hdTextureDist value="5" />
+   <name>fib_cl2_cbl_root</name>
+   <textureDictionary>des_fib_ceiling2</textureDictionary>
+   <clipDictionary>des_fib_ceiling</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>fib_cl2_cbl_root</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.187547" y="-0.834093" z="0.171024" />
+   <bbMax x="4.743059" y="3.813898" z="0.215689" />
+   <bsCentre x="0.777756" y="1.48990262" z="0.1933565" />
+   <bsRadius value="4.596203" />
+   <hdTextureDist value="5" />
+   <name>fib_cl2_cbl2_root</name>
+   <textureDictionary>des_fib_ceiling2</textureDictionary>
+   <clipDictionary>des_fib_ceiling</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>fib_cl2_cbl2_root</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.086582" y="-1.378009" z="-0.005983" />
+   <bbMax x="5.068756" y="4.666627" z="0.07456" />
+   <bsCentre x="0.49108696" y="1.64430892" z="0.0342885032" />
+   <bsRadius value="5.485534" />
+   <hdTextureDist value="5" />
+   <name>fib_cl2_frm_root</name>
+   <textureDictionary>des_fib_ceiling2</textureDictionary>
+   <clipDictionary>des_fib_ceiling</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>fib_cl2_frm_root</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.462944" y="-1.54182" z="0.142281" />
+   <bbMax x="3.685448" y="5.072093" z="0.412636" />
+   <bsCentre x="1.11125183" y="1.76513648" z="0.2774585" />
+   <bsRadius value="4.192937" />
+   <hdTextureDist value="5" />
+   <name>fib_cl2_vent_root</name>
+   <textureDictionary>des_fib_ceiling2</textureDictionary>
+   <clipDictionary>des_fib_ceiling</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>fib_cl2_vent_root</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_fib_ceiling</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_fib_ceil</Name>
+   <lodDist value="100" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.85031" y="-6.575003" z="-0.007123" />
+   <bbMax x="4.594737" y="5.489414" z="4.7856" />
+   <bsCentre x="0.8722136" y="-0.5427947" z="2.3892386" />
+   <bsRadius value="7.482464" />
+   <StartModel>DES_FIB_Ceil_START</StartModel>
+   <EndModel>DES_FIB_Ceil_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName>des_fib_ceiling</PtFxAssetName>
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_fib_ceiling</AnimDict>
+     <AnimName>DES_FIB_Ceil_ROOT</AnimName>
+     <AnimatedModel>DES_FIB_Ceil_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="0" z="4.431491" />
+       <fxOffsetRot x="0" y="0" z="0.7071068" w="-0.7071068" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_ceiling_debris</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.761456" y="-0.7109413" z="2.121575" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0.306383" />
+       <endPhase value="0.306383" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_ceiling_impacts</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="2.226734" y="-4.227543" z="1.03067" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0.3446808" />
+       <endPhase value="0.3446808" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_ceiling_impacts</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.105984" y="-0.05840874" z="2.172028" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="0" />
+       <startPhase value="0.09361702" />
+       <endPhase value="0.09361702" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fbi5a_ceiling_impacts</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_fib_ceiling</AnimDict>
+     <AnimName>DES_FIB_Ceil_ROOTb</AnimName>
+     <AnimatedModel>DES_FIB_Ceil_ROOTb</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-2.370005E-06" y="-0.3646235" z="4.301768E-07" />
+       <fxOffsetRot x="0.7071068" y="-3.81219E-07" z="3.39506E-07" w="0.7071067" />
+       <boneTag value="6671" />
+       <startPhase value="0" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>ray_fbi5a_ceiling_wires</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-7.629395E-06" y="0.2869835" z="1.907349E-06" />
+       <fxOffsetRot x="0.012335" y="0.7146938" z="0.6992198" w="0.012335" />
+       <boneTag value="6688" />
+       <startPhase value="0" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>ray_fbi5a_ceiling_wires</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_fib_ceiling</AnimDict>
+     <AnimName>DES_Cables_ROOT</AnimName>
+     <AnimatedModel>DES_Cables_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+  <Item>
+   <Name>des_fib_light</Name>
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.758368" y="-1.174416" z="-3.308571" />
+   <bbMax x="1.993726" y="3.867697" z="0.573074639" />
+   <bsCentre x="0.617679" y="1.34664047" z="-1.36774826" />
+   <bsRadius value="3.466414" />
+   <StartModel>DES_light_panel_START</StartModel>
+   <EndModel>DES_light_panel_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName />
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_fib_ceiling</AnimDict>
+     <AnimName>Cable3_ROOT</AnimName>
+     <AnimatedModel>Cable3_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_fib_ceiling</AnimDict>
+     <AnimName>Cable1_ROOT</AnimName>
+     <AnimatedModel>Cable1_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_fib_ceiling</AnimDict>
+     <AnimName>Cable2_ROOT</AnimName>
+     <AnimatedModel>Cable2_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_fib_ceiling</AnimDict>
+     <AnimName>DES_light_panel_ROOT</AnimName>
+     <AnimatedModel>DES_light_panel_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+  <Item>
+   <Name>des_fib_ceiling2</Name>
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.068846" y="-4.642012" z="-3.232228" />
+   <bbMax x="5.300192" y="5.563633" z="0.697557" />
+   <bsCentre x="0.115672588" y="0.460810184" z="-1.26733553" />
+   <bsRadius value="7.535173" />
+   <StartModel>DES_FIB_ceil2_START</StartModel>
+   <EndModel>DES_FIB_ceil2_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName />
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_fib_ceiling</AnimDict>
+     <AnimName>FIB_Cl2_Cbl2_ROOT</AnimName>
+     <AnimatedModel>FIB_Cl2_Cbl2_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_fib_ceiling</AnimDict>
+     <AnimName>FIB_Cl2_Cbl_ROOT</AnimName>
+     <AnimatedModel>FIB_Cl2_Cbl_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_fib_ceiling</AnimDict>
+     <AnimName>FIB_Cl2_frm_ROOT</AnimName>
+     <AnimatedModel>FIB_Cl2_frm_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_fib_ceiling</AnimDict>
+     <AnimName>FIB_Cl2_Vent_ROOT</AnimName>
+     <AnimatedModel>FIB_Cl2_Vent_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_fib_ceiling</AnimDict>
+     <AnimName>DES_FIB_ceil2_ROOT</AnimName>
+     <AnimatedModel>DES_FIB_ceil2_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

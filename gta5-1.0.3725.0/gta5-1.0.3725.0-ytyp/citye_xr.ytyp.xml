@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.6054821" y="-12.60548" z="-0.250708" />
+   <bbMax x="12.60548" y="12.6054792" z="17.3516922" />
+   <bsCentre x="-9.536743E-07" y="0" z="8.550492" />
+   <bsRadius value="19.88108" />
+   <hdTextureDist value="5" />
+   <name>ce_xr_ctr2</name>
+   <textureDictionary>hash_70767FB8</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>ce_xr_ctr2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ce_xr_ctr2</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>ce_xr_ctr2</name>
+     <offsetPosition x="8.750107" y="-7.737411" z="16.276207" />
+     <bottom x="8.750107" y="-7.737411" z="8.776207" />
+     <top x="8.750107" y="-7.737411" z="16.276207" />
+     <normal x="-0.726500452" y="-0.687166" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+    <Item type="CExtensionDefLadder">
+     <name>ce_xr_ctr2</name>
+     <offsetPosition x="7.93305969" y="-9.134971" z="8.570124" />
+     <bottom x="7.93305969" y="-9.134971" z="0.07012367" />
+     <top x="7.93305969" y="-9.134971" z="8.570124" />
+     <normal x="0.699548066" y="-0.714585543" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>citye_xr</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

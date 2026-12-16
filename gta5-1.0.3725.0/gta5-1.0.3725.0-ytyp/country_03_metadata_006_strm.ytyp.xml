@@ -1,0 +1,2413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-83.44197" y="-43.5384064" z="-37.6710434" />
+   <bbMax x="83.44194" y="43.53842" z="37.6710434" />
+   <bsCentre x="-1.52587891E-05" y="7.62939453E-06" z="0" />
+   <bsRadius value="101.3768" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03__decal001</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03__decal001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.4960938" y="-80.60257" z="-50.9096336" />
+   <bbMax x="20.9024048" y="92.5731049" z="46.8391" />
+   <bsCentre x="1.20315552" y="5.98526764" z="-2.03526688" />
+   <bsRadius value="101.3618" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03__decal002</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03__decal002</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="122" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.13089" y="-20.1339226" z="-3.354894" />
+   <bbMax x="24.13094" y="20.1342773" z="3.462674" />
+   <bsCentre x="2.47955322E-05" y="0.000177383423" z="0.05388999" />
+   <bsRadius value="31.61175" />
+   <hdTextureDist value="61" />
+   <name>cs3_03_bwall_01</name>
+   <textureDictionary>cs3_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_bwall_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="92" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.7159424" y="-9.094727" z="-3.211071" />
+   <bbMax x="12.7159729" y="9.094238" z="3.211071" />
+   <bsCentre x="1.52587891E-05" y="-0.000244140625" z="0" />
+   <bsRadius value="15.95983" />
+   <hdTextureDist value="46" />
+   <name>cs3_03_bwall_02</name>
+   <textureDictionary>cs3_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_bwall_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-80.33313" y="-21.9220657" z="-8.802632" />
+   <bbMax x="80.22127" y="21.62915" z="8.856822" />
+   <bsCentre x="-0.05593109" y="-0.146457672" z="0.027094841" />
+   <bsRadius value="83.6455" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_ctrack01</name>
+   <textureDictionary>cs3_03_track</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_ctrack01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack01</name>
+     <offsetPosition x="-60.5157471" y="3.255371" z="-7.60975075" />
+     <offsetRotation x="0" y="0" z="-0.0830290243" w="0.9965471" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack01</name>
+     <offsetPosition x="-22.8259888" y="15.1166992" z="-5.36414528" />
+     <offsetRotation x="0" y="0" z="0.09313099" w="0.995653868" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack01</name>
+     <offsetPosition x="9.855347" y="10.9873047" z="-2.9117527" />
+     <offsetRotation x="0" y="0" z="-0.263877064" w="0.964556336" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack01</name>
+     <offsetPosition x="57.7562866" y="-14.6254883" z="7.06041527" />
+     <offsetRotation x="0" y="0" z="-0.181360945" w="0.9834166" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-68.5075" y="-14.92131" z="-16.33356" />
+   <bbMax x="68.50746" y="14.92113" z="16.3335648" />
+   <bsCentre x="-2.28881836E-05" y="-8.96453857E-05" z="1.90734863E-06" />
+   <bsRadius value="71.99099" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_ctrack02</name>
+   <textureDictionary>cs3_03_track</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_ctrack02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack02</name>
+     <offsetPosition x="-25.6661987" y="2.73925781" z="-1.65605164" />
+     <offsetRotation x="0" y="0" z="-0.181360945" w="0.9834166" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack02</name>
+     <offsetPosition x="36.2991333" y="-9.995605" z="17.2765656" />
+     <offsetRotation x="0" y="0" z="0.102209993" w="0.994762838" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-68.4433" y="-47.6639023" z="-9.875256" />
+   <bbMax x="68.4433" y="47.66388" z="9.875252" />
+   <bsCentre x="0" y="-1.14440918E-05" z="-1.90734863E-06" />
+   <bsRadius value="83.98721" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_ctrack03</name>
+   <textureDictionary>cs3_03_track</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_ctrack03</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack03</name>
+     <offsetPosition x="-61.83542" y="39.7714844" z="9.374901" />
+     <offsetRotation x="0" y="0" z="-0.236757979" w="0.971568644" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack03</name>
+     <offsetPosition x="-14.0710754" y="8.152832" z="3.71602631" />
+     <offsetRotation x="0" y="0" z="-0.266223133" w="0.9639114" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack03</name>
+     <offsetPosition x="-37.7461243" y="24.47461" z="5.84658051" />
+     <offsetRotation x="0" y="0" z="-0.266223133" w="0.9639114" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack03</name>
+     <offsetPosition x="11.3804932" y="-16.59375" z="1.96828461" />
+     <offsetRotation x="0.005138" y="-0.0256680027" z="-0.334661037" w="0.941974938" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack03</name>
+     <offsetPosition x="47.6016541" y="-30.2202148" z="-3.366066" />
+     <offsetRotation x="0" y="0" z="-0.266223133" w="0.9639114" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-95.652504" y="-38.6912422" z="-3.165966" />
+   <bbMax x="95.65253" y="38.6913528" z="3.165963" />
+   <bsCentre x="7.62939453E-06" y="5.722046E-05" z="-1.43051147E-06" />
+   <bsRadius value="103.23" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_ctrack04</name>
+   <textureDictionary>cs3_03_track</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_ctrack04</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack04</name>
+     <offsetPosition x="-83.86981" y="27.8623047" z="2.14208221" />
+     <offsetRotation x="0" y="0" z="-0.224396989" w="0.9744978" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack04</name>
+     <offsetPosition x="-38.88867" y="-3.02880859" z="-1.43992615" />
+     <offsetRotation x="0" y="0" z="-0.292263955" w="0.9563377" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack04</name>
+     <offsetPosition x="-5.11352539" y="-17.4301758" z="-1.85224915" />
+     <offsetRotation x="0" y="0" z="0.0327260159" w="0.9994644" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack04</name>
+     <offsetPosition x="60.30429" y="-13.6982422" z="-0.358524323" />
+     <offsetRotation x="0" y="0" z="-0.116844051" w="0.993150234" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack04</name>
+     <offsetPosition x="30.5367126" y="-9.98291" z="0.0550994873" />
+     <offsetRotation x="0" y="0" z="-0.116844051" w="0.993150234" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-78.1084" y="-36.441803" z="-5.047225" />
+   <bbMax x="78.1084" y="36.44199" z="5.047225" />
+   <bsCentre x="0" y="9.15527344E-05" z="0" />
+   <bsRadius value="86.33891" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_ctrack05</name>
+   <textureDictionary>cs3_03_track</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_ctrack05</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack05</name>
+     <offsetPosition x="-56.6760254" y="-23.60498" z="-2.02453232" />
+     <offsetRotation x="0" y="0" z="0.220481068" w="0.975391269" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack05</name>
+     <offsetPosition x="-14.4157715" y="-3.35839844" z="2.819706" />
+     <offsetRotation x="0" y="0" z="0.220481068" w="0.975391269" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack05</name>
+     <offsetPosition x="32.7052" y="22.7094727" z="4.894657" />
+     <offsetRotation x="0" y="0" z="0.220481068" w="0.975391269" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_ctrack05</name>
+     <offsetPosition x="66.06262" y="31.29834" z="3.77038956" />
+     <offsetRotation x="0" y="0" z="0.00154499989" w="0.9999988" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.1884155" y="-26.36119" z="-16.0086021" />
+   <bbMax x="28.1883774" y="26.3610077" z="16.0086212" />
+   <bsCentre x="-1.90734863E-05" y="-9.15527344E-05" z="9.536743E-06" />
+   <bsRadius value="41.7824" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec00</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.1075211" y="-11.8361759" z="-8.885635" />
+   <bbMax x="14.1075268" y="11.8360481" z="8.885635" />
+   <bsCentre x="2.861023E-06" y="-6.389618E-05" z="0" />
+   <bsRadius value="20.44677" />
+   <hdTextureDist value="30" />
+   <name>cs3_03_dec02</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.70503" y="-24.197176" z="-14.42626" />
+   <bbMax x="28.7049656" y="24.19703" z="14.4262314" />
+   <bsCentre x="-3.24249268E-05" y="-7.43866E-05" z="-1.43051147E-05" />
+   <bsRadius value="40.21931" />
+   <hdTextureDist value="30" />
+   <name>cs3_03_dec03</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.8308105" y="-20.17154" z="-5.672127" />
+   <bbMax x="14.8308105" y="20.17157" z="5.672136" />
+   <bsCentre x="0" y="1.52587891E-05" z="4.76837158E-06" />
+   <bsRadius value="25.67134" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec07</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec07</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-29.5076447" y="-13.4509277" z="-10.98851" />
+   <bbMax x="29.5076752" y="13.4506073" z="10.9885139" />
+   <bsCentre x="1.52587891E-05" y="-0.000160217285" z="1.90734863E-06" />
+   <bsRadius value="34.23993" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec08</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec08</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.032852" y="-5.312332" z="-0.191738" />
+   <bbMax x="3.032852" y="5.312569" z="0.191734" />
+   <bsCentre x="0" y="0.000118255615" z="-1.9967556E-06" />
+   <bsRadius value="6.120219" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec0829</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec0829</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.4110718" y="-46.9219055" z="-14.8115273" />
+   <bbMax x="25.4110413" y="46.9220657" z="14.8115234" />
+   <bsCentre x="-1.52587891E-05" y="8.010864E-05" z="-1.90734863E-06" />
+   <bsRadius value="55.37848" />
+   <hdTextureDist value="30" />
+   <name>cs3_03_dec088</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec088</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-50.0768661" y="-22.721077" z="-20.1891975" />
+   <bbMax x="50.076828" y="22.7206573" z="20.7102814" />
+   <bsCentre x="-1.90734863E-05" y="-0.00020980835" z="0.260541916" />
+   <bsRadius value="58.66959" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec1</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-48.3053131" y="-35.7718353" z="-28.5075855" />
+   <bbMax x="48.30533" y="35.77173" z="28.5075684" />
+   <bsCentre x="7.62939453E-06" y="-5.340576E-05" z="-9.536743E-06" />
+   <bsRadius value="66.52599" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec10</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec10</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.5114021" y="-15.01358" z="-7.48246" />
+   <bbMax x="24.5114059" y="15.01387" z="7.482445" />
+   <bsCentre x="1.90734863E-06" y="0.0001449585" z="-7.62939453E-06" />
+   <bsRadius value="29.70199" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec11</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec11</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-33.029068" y="-15.3539124" z="-10.4347706" />
+   <bbMax x="33.0290451" y="15.354126" z="10.4347649" />
+   <bsCentre x="-1.14440918E-05" y="0.000106811523" z="-2.861023E-06" />
+   <bsRadius value="37.88864" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec12</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec12</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.4671631" y="-64.4778442" z="-17.4335117" />
+   <bbMax x="16.4671478" y="64.47757" z="17.43351" />
+   <bsCentre x="-7.62939453E-06" y="-0.0001373291" z="-1.90734863E-06" />
+   <bsRadius value="68.79295" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec13</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec13</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-52.04956" y="-29.41504" z="-16.260128" />
+   <bbMax x="52.0495" y="29.41513" z="16.2601318" />
+   <bsCentre x="-3.05175781E-05" y="4.57763672E-05" z="1.90734863E-06" />
+   <bsRadius value="61.95799" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec15</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec15</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-48.0490341" y="-64.99646" z="-25.54969" />
+   <bbMax x="48.04895" y="64.99655" z="25.5496979" />
+   <bsCentre x="-4.196167E-05" y="4.57763672E-05" z="3.81469727E-06" />
+   <bsRadius value="84.7705" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec17</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec17</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.6834564" y="-10.4436264" z="-15.0984459" />
+   <bbMax x="22.6834869" y="10.44384" z="15.0984545" />
+   <bsCentre x="1.52587891E-05" y="0.000106811523" z="3.81469727E-06" />
+   <bsRadius value="29.18175" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec2</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.50528" y="-17.8728638" z="-14.8535233" />
+   <bbMax x="16.5052948" y="17.87326" z="14.853508" />
+   <bsCentre x="7.62939453E-06" y="0.000198364258" z="-7.62939453E-06" />
+   <bsRadius value="28.50435" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec23</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec23</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.13913" y="-22.495966" z="-10.0218811" />
+   <bbMax x="21.13913" y="22.4972076" z="10.0218811" />
+   <bsCentre x="0" y="0.0006198883" z="0" />
+   <bsRadius value="32.45608" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec24</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec24</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.9944458" y="-51.6174774" z="-23.4978027" />
+   <bbMax x="28.9943886" y="51.61718" z="23.497818" />
+   <bsCentre x="-2.861023E-05" y="-0.0001487732" z="7.62939453E-06" />
+   <bsRadius value="63.69593" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec25</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec25</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-41.20462" y="-31.93866" z="-10.1969147" />
+   <bbMax x="41.20465" y="31.9388733" z="10.1638575" />
+   <bsCentre x="1.52587891E-05" y="0.000106811523" z="-0.0165290833" />
+   <bsRadius value="53.11824" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec26</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec26</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.9807281" y="-64.6453552" z="-25.5281525" />
+   <bbMax x="21.9807014" y="64.6453247" z="25.5281563" />
+   <bsCentre x="-1.335144E-05" y="-1.52587891E-05" z="1.90734863E-06" />
+   <bsRadius value="72.89622" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec27</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec27</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-54.0838852" y="-30.7021484" z="-13.626503" />
+   <bbMax x="54.083847" y="30.7022858" z="13.6265106" />
+   <bsCentre x="-1.90734863E-05" y="6.866455E-05" z="3.81469727E-06" />
+   <bsRadius value="63.6661" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec28</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec28</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.6405029" y="-17.757946" z="-15.517458" />
+   <bbMax x="11.6405029" y="17.7576866" z="15.5174561" />
+   <bsCentre x="0" y="-0.0001296997" z="-9.536743E-07" />
+   <bsRadius value="26.29891" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec30</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec30</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.282288" y="-5.196762" z="-2.416939" />
+   <bbMax x="8.282326" y="5.196545" z="2.416916" />
+   <bsCentre x="1.90734863E-05" y="-0.000108718872" z="-1.168251E-05" />
+   <bsRadius value="10.07191" />
+   <hdTextureDist value="30" />
+   <name>cs3_03_dec31</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec31</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-27.6582413" y="-30.3556824" z="-17.39133" />
+   <bbMax x="27.6581879" y="30.35535" z="17.3913345" />
+   <bsCentre x="-2.670288E-05" y="-0.000165939331" z="1.90734863E-06" />
+   <bsRadius value="44.597" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec32</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec32</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.606529" y="-13.1285248" z="-2.360245" />
+   <bbMax x="7.606598" y="13.128479" z="2.360237" />
+   <bsCentre x="3.43322754E-05" y="-2.28881836E-05" z="-4.053116E-06" />
+   <bsRadius value="15.35539" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_dec33</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_dec33</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-54.6452026" y="-19.7504654" z="-45.26268" />
+   <bbMax x="50.8202362" y="31.479187" z="32.29852" />
+   <bsCentre x="-1.91248322" y="5.864361" z="-6.48207855" />
+   <bsRadius value="70.29078" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_decal005</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_decal005</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.824249" y="-7.901569" z="-25.2779427" />
+   <bbMax x="7.824188" y="7.901352" z="25.2779388" />
+   <bsCentre x="-3.0040741E-05" y="-0.000108242035" z="-1.90734863E-06" />
+   <bsRadius value="27.61568" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_decal008</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_decal008</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-51.86729" y="-38.45739" z="-52.49189" />
+   <bbMax x="51.8673172" y="38.4574623" z="52.0982666" />
+   <bsCentre x="1.14440918E-05" y="3.81469727E-05" z="-0.196811676" />
+   <bsRadius value="83.09011" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_deco01</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_deco01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-92.642395" y="-68.94122" z="-40.1671448" />
+   <bbMax x="108.651917" y="68.9389343" z="40.2007561" />
+   <bsCentre x="8.004761" y="-0.00114440918" z="0.0168075562" />
+   <bsRadius value="128.4419" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_deco02</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_deco02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-64.29475" y="-42.97596" z="-21.9801865" />
+   <bbMax x="64.29472" y="42.9725" z="21.9801941" />
+   <bsCentre x="-7.62939453E-06" y="-0.00173187256" z="3.81469727E-06" />
+   <bsRadius value="80.3973" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_deco03</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_deco03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-142.211273" y="-46.1498871" z="-44.8530846" />
+   <bbMax x="142.2113" y="45.1743" z="44.85309" />
+   <bsCentre x="1.52587891E-05" y="-0.487792969" z="3.81469727E-06" />
+   <bsRadius value="155.9515" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_deco04</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_deco04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-40.69976" y="-44.31167" z="-57.3478241" />
+   <bbMax x="40.6997833" y="39.7496948" z="57.3478165" />
+   <bsCentre x="1.14440918E-05" y="-2.28098679" z="-3.81469727E-06" />
+   <bsRadius value="81.92571" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_deco05</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_deco05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-23.59002" y="-55.7981262" z="-34.2103958" />
+   <bbMax x="23.5899963" y="55.798233" z="34.2103958" />
+   <bsCentre x="-1.14440918E-05" y="5.340576E-05" z="0" />
+   <bsRadius value="69.5721" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_deco05a</name>
+   <textureDictionary>cs3_03_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_deco05a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-91.3051758" y="-58.8602676" z="-17.68213" />
+   <bbMax x="91.30519" y="58.8602066" z="17.6821327" />
+   <bsCentre x="7.62939453E-06" y="-3.05175781E-05" z="1.90734863E-06" />
+   <bsRadius value="110.0628" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_decw_01</name>
+   <textureDictionary>cs3_03_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_decw_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-90.7218" y="-85.0941238" z="-8.318931" />
+   <bbMax x="90.72181" y="85.09441" z="8.318935" />
+   <bsCentre x="0" y="0.0001449585" z="2.861023E-06" />
+   <bsRadius value="124.6623" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_decy_02</name>
+   <textureDictionary>cs3_03_riverbed</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_decy_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="175" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.859299" y="-4.772041" z="-1.71455" />
+   <bbMax x="4.070732" y="4.383301" z="0.722557" />
+   <bsCentre x="0.605716467" y="-0.1943698" z="-0.495996475" />
+   <bsRadius value="5.869095" />
+   <hdTextureDist value="87.5" />
+   <name>cs3_03_overlooka</name>
+   <textureDictionary>cs3_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_overlooka</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.99514" y="-4.602249" z="-0.249687" />
+   <bbMax x="3.930305" y="4.874794" z="1.714554" />
+   <bsCentre x="-0.0324175358" y="0.13627243" z="0.732433438" />
+   <bsRadius value="6.254704" />
+   <hdTextureDist value="87.5" />
+   <name>cs3_03_overlooka_rl</name>
+   <textureDictionary>cs3_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_overlooka_rl</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="175" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.943261" y="-1.133499" z="-0.605811" />
+   <bbMax x="0.944392" y="1.133408" z="0.60582" />
+   <bsCentre x="0.00056552887" y="-4.553795E-05" z="4.529953E-06" />
+   <bsRadius value="1.594534" />
+   <hdTextureDist value="87.5" />
+   <name>cs3_03_overlookasign</name>
+   <textureDictionary>cs3_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_overlookasign</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="175" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.224808" y="-3.912651" z="-1.71455" />
+   <bbMax x="4.168655" y="4.674095" z="0.722557" />
+   <bsCentre x="-0.0280766487" y="0.380722046" z="-0.495996475" />
+   <bsRadius value="6.126213" />
+   <hdTextureDist value="87.5" />
+   <name>cs3_03_overlookb</name>
+   <textureDictionary>cs3_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_overlookb</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.084862" y="-4.673653" z="-0.249687" />
+   <bbMax x="4.224777" y="4.541" z="1.714554" />
+   <bsCentre x="0.06995726" y="-0.06632662" z="0.732433438" />
+   <bsRadius value="6.281285" />
+   <hdTextureDist value="87.5" />
+   <name>cs3_03_overlookb_rl</name>
+   <textureDictionary>cs3_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_overlookb_rl</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="175" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.090868" y="-1.109577" z="-0.605811" />
+   <bbMax x="1.090892" y="1.109111" z="0.60582" />
+   <bsCentre x="1.1920929E-05" y="-0.000232934952" z="4.529953E-06" />
+   <bsRadius value="1.669633" />
+   <hdTextureDist value="87.5" />
+   <name>cs3_03_overlookbsign</name>
+   <textureDictionary>cs3_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_overlookbsign</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="10" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1" y="-1" z="0" />
+   <bbMax x="1" y="1" z="2" />
+   <bsCentre x="0" y="0" z="1" />
+   <bsRadius value="1.732051" />
+   <hdTextureDist value="5" />
+   <name>cs3_03_refprox1_ch</name>
+   <textureDictionary>cs3_03_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_refprox1_ch</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="10" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1" y="-1" z="0" />
+   <bbMax x="1" y="1" z="2" />
+   <bsCentre x="0" y="0" z="1" />
+   <bsRadius value="1.732051" />
+   <hdTextureDist value="5" />
+   <name>cs3_03_refprox2_ch</name>
+   <textureDictionary>cs3_03_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_refprox2_ch</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="10" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1" y="-1" z="0" />
+   <bbMax x="1" y="1" z="2" />
+   <bsCentre x="0" y="0" z="1" />
+   <bsRadius value="1.732051" />
+   <hdTextureDist value="5" />
+   <name>cs3_03_refprox3_ch</name>
+   <textureDictionary>cs3_03_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_refprox3_ch</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-162.190018" y="-109.228561" z="-18.6599865" />
+   <bbMax x="162.189941" y="108.574783" z="22.2807941" />
+   <bsCentre x="-4.57763672E-05" y="-0.326889038" z="1.81040382" />
+   <bsRadius value="196.4286" />
+   <hdTextureDist value="172.2" />
+   <name>cs3_03_rivside1</name>
+   <textureDictionary>cs3_03_riverbed</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_rivside1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-115.154861" y="-100.9619" z="-14.7859221" />
+   <bbMax x="152.984512" y="86.7699661" z="-11.5057755" />
+   <bsCentre x="18.9148254" y="-7.09596252" z="-13.1458492" />
+   <bsRadius value="163.671" />
+   <hdTextureDist value="172.2" />
+   <name>cs3_03_rivside1_wetness</name>
+   <textureDictionary>cs3_03_riverbed</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_rivside1_wetness</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-123.548843" y="-171.650879" z="-62.495575" />
+   <bbMax x="123.548828" y="171.6509" z="62.495575" />
+   <bsCentre x="-7.62939453E-06" y="0" z="0" />
+   <bsRadius value="220.5313" />
+   <hdTextureDist value="181.66" />
+   <name>cs3_03_terr01</name>
+   <textureDictionary>cs3_03_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_terr01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-87.78627" y="-101.280212" z="-37.0389938" />
+   <bbMax x="87.7862244" y="101.184456" z="37.5349655" />
+   <bsCentre x="-2.28881836E-05" y="-0.04788208" z="0.24798584" />
+   <bsRadius value="139.0853" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_terr02</name>
+   <textureDictionary>cs3_03_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_terr02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-157.837341" y="-131.429779" z="-94.20954" />
+   <bbMax x="157.83728" y="147.8169" z="81.2048645" />
+   <bsCentre x="-3.05175781E-05" y="8.193558" z="-6.502342" />
+   <bsRadius value="228.2539" />
+   <hdTextureDist value="167.84" />
+   <name>cs3_03_terr03</name>
+   <textureDictionary>cs3_03_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_terr03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-131.8399" y="-105.205444" z="-70.61554" />
+   <bbMax x="131.794678" y="105.109665" z="70.51613" />
+   <bsCentre x="-0.0226135254" y="-0.04788971" z="-0.0497055054" />
+   <bsRadius value="182.7935" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_terr04</name>
+   <textureDictionary>cs3_03_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_terr04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-92.23743" y="-59.56833" z="-50.1250076" />
+   <bbMax x="92.01068" y="59.56836" z="50.1250153" />
+   <bsCentre x="-0.1133728" y="1.52587891E-05" z="3.81469727E-06" />
+   <bsRadius value="120.614" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_terr05</name>
+   <textureDictionary>cs3_03_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_terr05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-90.27002" y="-65.9991455" z="-31.8133545" />
+   <bbMax x="90.18643" y="65.902916" z="31.7139435" />
+   <bsCentre x="-0.0417938232" y="-0.0481109619" z="-0.0497055054" />
+   <bsRadius value="116.1878" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_terr06</name>
+   <textureDictionary>cs3_03_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_terr06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-92.21776" y="-85.31554" z="-72.72747" />
+   <bbMax x="92.2178345" y="85.3159" z="72.72746" />
+   <bsCentre x="3.81469727E-05" y="0.000183105469" z="-7.62939453E-06" />
+   <bsRadius value="145.1626" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_terr07</name>
+   <textureDictionary>cs3_03_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_terr07</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-86.06189" y="-146.23584" z="-101.26461" />
+   <bbMax x="86.06183" y="146.1399" z="101.26461" />
+   <bsCentre x="-3.05175781E-05" y="-0.0479736328" z="0" />
+   <bsRadius value="197.5653" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_terr07a</name>
+   <textureDictionary>cs3_03_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_terr07a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-74.01978" y="-95.82647" z="-6.255337" />
+   <bbMax x="74.0197754" y="95.82651" z="6.255337" />
+   <bsCentre x="-7.62939453E-06" y="2.28881836E-05" z="0" />
+   <bsRadius value="121.2467" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_track02</name>
+   <textureDictionary>cs3_03_track</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_track02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track02</name>
+     <offsetPosition x="-62.28778" y="83.5002441" z="4.83356476" />
+     <offsetRotation x="0" y="0" z="0.2127151" w="0.97711426" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track02</name>
+     <offsetPosition x="-16.3209534" y="70.03735" z="0.634101868" />
+     <offsetRotation x="0" y="0" z="-0.37104708" w="0.9286141" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track02</name>
+     <offsetPosition x="8.493713" y="36.3930664" z="-0.1271286" />
+     <offsetRotation x="0" y="0" z="-0.37104708" w="0.9286141" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track02</name>
+     <offsetPosition x="48.09494" y="-14.229248" z="-4.52251434" />
+     <offsetRotation x="0" y="0" z="-0.37104708" w="0.9286141" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-79.9186859" y="-31.5460968" z="-20.0477619" />
+   <bbMax x="79.9186859" y="31.5462341" z="20.025589" />
+   <bsCentre x="0" y="6.866455E-05" z="-0.0110874176" />
+   <bsRadius value="88.22486" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_track03</name>
+   <textureDictionary>cs3_03_track</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_track03</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track03</name>
+     <offsetPosition x="-70.50754" y="-7.935547" z="17.5827026" />
+     <offsetRotation x="0" y="0" z="0.15151906" w="0.988454342" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track03</name>
+     <offsetPosition x="-24.0497742" y="-0.294677734" z="3.926941" />
+     <offsetRotation x="0" y="0" z="-0.331497133" w="0.943456233" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track03</name>
+     <offsetPosition x="8.759399" y="-24.9428711" z="-1.95367432" />
+     <offsetRotation x="0" y="0" z="-0.033289" w="0.999445736" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track03</name>
+     <offsetPosition x="42.33963" y="-13.0664063" z="-9.040951" />
+     <offsetRotation x="0" y="0" z="0.300965965" w="0.953634858" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track03</name>
+     <offsetPosition x="61.07672" y="13.3254395" z="-16.36847" />
+     <offsetRotation x="0" y="0" z="0.373020142" w="0.927823246" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-86.7745361" y="-34.5299225" z="-20.9400749" />
+   <bbMax x="86.7745056" y="34.52999" z="20.9194946" />
+   <bsCentre x="-1.52587891E-05" y="3.43322754E-05" z="-0.0102901459" />
+   <bsRadius value="95.70889" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_track04</name>
+   <textureDictionary>cs3_03_track</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_track04</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track04</name>
+     <offsetPosition x="-76.88629" y="29.83545" z="20.4636383" />
+     <offsetRotation x="0" y="0" z="0.0357279927" w="0.9993616" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track04</name>
+     <offsetPosition x="-41.8162231" y="27.4008789" z="15.6892242" />
+     <offsetRotation x="0" y="0" z="-0.323219121" w="0.94632417" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track04</name>
+     <offsetPosition x="-21.9057617" y="5.491455" z="11.69191" />
+     <offsetRotation x="0" y="0" z="-0.323219121" w="0.94632417" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track04</name>
+     <offsetPosition x="7.757141" y="-11.3464355" z="5.57472229" />
+     <offsetRotation x="0" y="0" z="0.0307669882" w="0.99952656" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track04</name>
+     <offsetPosition x="58.36133" y="-29.7539063" z="-11.5175629" />
+     <offsetRotation x="0" y="0" z="0.0307669882" w="0.99952656" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-40.4924927" y="-25.1666565" z="-11.0785618" />
+   <bbMax x="40.55481" y="25.1665649" z="10.953537" />
+   <bsCentre x="0.0311584473" y="-4.57763672E-05" z="-0.0625124" />
+   <bsRadius value="48.95792" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_track05</name>
+   <textureDictionary>cs3_03_track</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_track05</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track05</name>
+     <offsetPosition x="-35.8876953" y="18.33545" z="10.1446533" />
+     <offsetRotation x="0" y="0" z="-0.395565033" w="0.918437958" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track05</name>
+     <offsetPosition x="-7.602295" y="0.225585938" z="2.37146" />
+     <offsetRotation x="0" y="0" z="-0.395565033" w="0.918437958" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track05</name>
+     <offsetPosition x="16.6427612" y="-15.32373" z="-6.43688965" />
+     <offsetRotation x="0" y="0" z="-0.196759969" w="0.9804517" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-110.769592" y="-55.48013" z="-19.6639557" />
+   <bbMax x="110.769531" y="55.4800644" z="19.6639557" />
+   <bsCentre x="-3.05175781E-05" y="-3.43322754E-05" z="0" />
+   <bsRadius value="125.4377" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_03_track06</name>
+   <textureDictionary>cs3_03_track</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_track06</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track06</name>
+     <offsetPosition x="-92.23804" y="44.6157227" z="-9.891251" />
+     <offsetRotation x="0" y="0" z="0.126189038" w="0.9920062" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track06</name>
+     <offsetPosition x="-48.9230957" y="31.5830078" z="9.06163" />
+     <offsetRotation x="0" y="0" z="-0.378348947" w="0.925663054" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track06</name>
+     <offsetPosition x="-17.8922119" y="-1.89697266" z="19.21251" />
+     <offsetRotation x="0" y="0" z="-0.291565" w="0.956551" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track06</name>
+     <offsetPosition x="19.7001953" y="-19.68457" z="19.399765" />
+     <offsetRotation x="0" y="0" z="-0.291565" w="0.956551" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>cs3_03_track06</name>
+     <offsetPosition x="71.36963" y="-50.0722656" z="16.4852142" />
+     <offsetRotation x="0" y="0" z="0.0415510237" w="0.9991364" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="48" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.901555" y="-1.008634" z="-7.500846" />
+   <bbMax x="6.901514" y="1.008175" z="7.500844" />
+   <bsCentre x="-2.05039978E-05" y="-0.000229477882" z="-9.536743E-07" />
+   <bsRadius value="10.24259" />
+   <hdTextureDist value="30" />
+   <name>cs3_03_tunn_ent_004</name>
+   <textureDictionary>cs3_03_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_tunn_ent_004</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="48" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.913562" y="-1.012842" z="-7.379699" />
+   <bbMax x="6.913533" y="1.013085" z="7.379694" />
+   <bsCentre x="-1.43051147E-05" y="0.000121474266" z="-2.38418579E-06" />
+   <bsRadius value="10.16283" />
+   <hdTextureDist value="30" />
+   <name>cs3_03_tunn_entdc_002</name>
+   <textureDictionary>cs3_03_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_tunn_entdc_002</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="48" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.67569" y="-3.882202" z="-5.037998" />
+   <bbMax x="9.38707" y="3.704346" z="5.022015" />
+   <bsCentre x="-0.14431" y="-0.0889279842" z="-0.007991791" />
+   <bsRadius value="11.42528" />
+   <hdTextureDist value="24" />
+   <name>cs3_03_tunnold_01</name>
+   <textureDictionary>cs3_03_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_tunnold_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="67.31" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.5101023" y="3.443596" z="-3.545532" />
+   <bbMax x="-2.87207" y="7.36264" z="2.430344" />
+   <bsCentre x="-7.19108629" y="5.403118" z="-0.557594061" />
+   <bsRadius value="5.605479" />
+   <hdTextureDist value="33.66" />
+   <name>cs3_03_waltmp</name>
+   <textureDictionary>cs3_03_waltmp</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_03_waltmp</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-41.80864" y="-60.2825623" z="-46.73763" />
+   <bbMax x="41.8086243" y="60.28247" z="46.7376251" />
+   <bsCentre x="-7.62939453E-06" y="-4.57763672E-05" z="-3.81469727E-06" />
+   <bsRadius value="86.98476" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decbuf_01</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decbuf_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-59.6776581" y="-142.816727" z="-89.57005" />
+   <bbMax x="59.6776581" y="142.817017" z="89.57005" />
+   <bsCentre x="0" y="0.0001373291" z="0" />
+   <bsRadius value="178.832" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decbuf_02</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decbuf_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-77.07344" y="-61.89895" z="-80.1881561" />
+   <bbMax x="77.07337" y="61.8991165" z="80.1881561" />
+   <bsCentre x="-3.05175781E-05" y="8.392334E-05" z="0" />
+   <bsRadius value="127.2868" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_deci1</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_deci1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-50.2877655" y="-39.8873749" z="-18.2504883" />
+   <bbMax x="37.00768" y="22.8828449" z="58.3412743" />
+   <bsCentre x="-6.640045" y="-8.502266" z="20.0453949" />
+   <bsRadius value="66.00548" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_deci2</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_deci2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-31.7522964" y="-13.5744457" z="-18.4439564" />
+   <bbMax x="31.7539558" y="13.3433876" z="18.4439564" />
+   <bsCentre x="0.000829696655" y="-0.11552906" z="0" />
+   <bsRadius value="39.10988" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_deci6a</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_deci6a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-91.17871" y="-65.9406738" z="-38.1253967" />
+   <bbMax x="91.17871" y="65.94396" z="38.12538" />
+   <bsCentre x="0" y="0.00164794922" z="-7.62939453E-06" />
+   <bsRadius value="118.8086" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_deci8</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_deci8</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-145.043732" y="-66.45886" z="-95.23586" />
+   <bbMax x="145.043854" y="66.45892" z="95.23587" />
+   <bsCentre x="6.10351563E-05" y="3.05175781E-05" z="7.62939453E-06" />
+   <bsRadius value="185.8073" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decl01</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decl01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.2477312" y="-143.279144" z="-144.1808" />
+   <bbMax x="14.2475414" y="143.278824" z="144.180786" />
+   <bsCentre x="-9.441376E-05" y="-0.000152587891" z="-1.52587891E-05" />
+   <bsRadius value="203.7645" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decl02</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decl02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-88.45653" y="-86.3823853" z="-128.169861" />
+   <bbMax x="88.45656" y="86.38243" z="128.169861" />
+   <bsCentre x="1.52587891E-05" y="2.28881836E-05" z="0" />
+   <bsRadius value="178.0842" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decl08</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decl08</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-61.9213181" y="-39.0441132" z="-57.1233749" />
+   <bbMax x="61.921402" y="39.04418" z="57.12343" />
+   <bsCentre x="4.196167E-05" y="3.43322754E-05" z="2.670288E-05" />
+   <bsRadius value="92.85356" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decl08r</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decl08r</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.583252" y="-49.0481873" z="-38.969696" />
+   <bbMax x="10.5832672" y="49.04763" z="38.969696" />
+   <bsCentre x="7.62939453E-06" y="-0.0002784729" z="0" />
+   <bsRadius value="63.5322" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decl09</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decl09</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.0588379" y="-60.07486" z="-68.5758057" />
+   <bbMax x="34.4888763" y="60.0748749" z="68.5758057" />
+   <bsCentre x="8.215019" y="7.62939453E-06" z="0" />
+   <bsRadius value="94.87859" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decl10</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decl10</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-41.1779747" y="-54.18518" z="-55.2598267" />
+   <bbMax x="41.17801" y="54.1853943" z="55.2597961" />
+   <bsCentre x="1.90734863E-05" y="0.000106811523" z="-1.52587891E-05" />
+   <bsRadius value="87.66595" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decrs01</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decrs01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-37.556778" y="-59.3343353" z="-73.52579" />
+   <bbMax x="51.8335876" y="59.3342743" z="38.4722443" />
+   <bsCentre x="7.138405" y="-3.05175781E-05" z="-17.5267715" />
+   <bsRadius value="93.02747" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decrs01t</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decrs01t</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-52.1051025" y="-57.4493866" z="-38.0166168" />
+   <bbMax x="52.1051025" y="57.44931" z="38.0166245" />
+   <bsCentre x="0" y="-3.81469727E-05" z="3.81469727E-06" />
+   <bsRadius value="86.37495" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decrs02</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decrs02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-26.2609634" y="-26.6868839" z="-28.2305584" />
+   <bbMax x="26.243494" y="26.8153038" z="29.7603168" />
+   <bsCentre x="-0.008735657" y="0.06421089" z="0.7648792" />
+   <bsRadius value="47.38708" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decrs04</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decrs04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-43.5111771" y="-29.8881073" z="-27.3779526" />
+   <bbMax x="43.5979538" y="29.8881454" z="27.37796" />
+   <bsCentre x="0.0433883667" y="1.90734863E-05" z="3.81469727E-06" />
+   <bsRadius value="59.49666" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decrs06</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decrs06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.3223753" y="-16.4185638" z="-11.2095833" />
+   <bbMax x="12.3224287" y="17.95619" z="11.2119293" />
+   <bsCentre x="2.670288E-05" y="0.7688141" z="0.00117301941" />
+   <bsRadius value="23.93593" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decrs07</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decrs07</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-48.5139771" y="-45.602005" z="-32.6534576" />
+   <bbMax x="48.513916" y="48.01434" z="32.6534729" />
+   <bsCentre x="-3.05175781E-05" y="1.20616913" z="7.62939453E-06" />
+   <bsRadius value="74.90565" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decz01</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decz01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-47.2377" y="-97.36836" z="-57.4852448" />
+   <bbMax x="47.2377319" y="97.3688354" z="57.4852371" />
+   <bsCentre x="1.52587891E-05" y="0.00023651123" z="-3.81469727E-06" />
+   <bsRadius value="122.5422" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decz04</name>
+   <textureDictionary>hash_1B70DDB9</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decz04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-62.4506836" y="-110.976257" z="-111.140533" />
+   <bbMax x="62.45056" y="110.814117" z="111.140549" />
+   <bsCentre x="-6.10351563E-05" y="-0.08106995" z="7.62939453E-06" />
+   <bsRadius value="168.9676" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decz05</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decz05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-98.0769348" y="-65.15877" z="-44.0333939" />
+   <bbMax x="98.08611" y="65.69236" z="44.0334" />
+   <bsCentre x="0.00459289551" y="0.266799927" z="3.81469727E-06" />
+   <bsRadius value="125.8548" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decz06</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decz06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-34.7517128" y="-95.63884" z="-48.8029556" />
+   <bbMax x="34.7516632" y="95.6390152" z="48.802906" />
+   <bsCentre x="-2.670288E-05" y="9.15527344E-05" z="-2.28881836E-05" />
+   <bsRadius value="112.8548" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decz1a</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decz1a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.4787979" y="-11.0390015" z="-17.3892918" />
+   <bbMax x="25.4838867" y="11.0416336" z="17.4085369" />
+   <bsCentre x="0.002544403" y="0.00131607056" z="0.009622574" />
+   <bsRadius value="32.77056" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decz2a</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decz2a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.42202" y="-52.0760269" z="-27.7257919" />
+   <bbMax x="11.4220734" y="52.0760269" z="27.7258129" />
+   <bsCentre x="2.670288E-05" y="0" z="1.14440918E-05" />
+   <bsRadius value="60.0924" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_decz44x</name>
+   <textureDictionary>cs3_08b_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_decz44x</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-151.682922" y="-162.371826" z="-135.282562" />
+   <bbMax x="151.933167" y="162.722656" z="134.91" />
+   <bsCentre x="0.12512207" y="0.175415039" z="-0.1862793" />
+   <bsRadius value="260.2274" />
+   <hdTextureDist value="172.3718" />
+   <name>cs3_08b_terr00</name>
+   <textureDictionary>cs3_08b_terrain</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_terr00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-125.507568" y="-167.646973" z="-85.4825745" />
+   <bbMax x="125.507568" y="167.646729" z="85.482605" />
+   <bsCentre x="0" y="-0.000122070313" z="1.52587891E-05" />
+   <bsRadius value="226.1966" />
+   <hdTextureDist value="5000" />
+   <name>cs3_08b_terr01</name>
+   <textureDictionary>cs3_08b_terrain</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_terr01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-136.68811" y="-162.3899" z="-116.731888" />
+   <bbMax x="136.688049" y="162.3899" z="116.7319" />
+   <bsCentre x="-3.05175781E-05" y="0" z="7.62939453E-06" />
+   <bsRadius value="242.2405" />
+   <hdTextureDist value="172.39" />
+   <name>cs3_08b_terr02</name>
+   <textureDictionary>cs3_08b_terrain</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_terr02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-140.505951" y="-160.446533" z="-170.523773" />
+   <bbMax x="140.505981" y="168.256836" z="170.2669" />
+   <bsCentre x="1.52587891E-05" y="3.90515137" z="-0.128433228" />
+   <bsRadius value="275.2962" />
+   <hdTextureDist value="180.3953" />
+   <name>cs3_08b_terr03</name>
+   <textureDictionary>cs3_08b_terrain</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_terr03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-126.693726" y="-97.38336" z="-127.305145" />
+   <bbMax x="143.1919" y="97.46167" z="127.193359" />
+   <bsCentre x="8.249084" y="0.0391540527" z="-0.0558929443" />
+   <bsRadius value="209.5068" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_terr04</name>
+   <textureDictionary>cs3_08b_terrain</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_terr04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-79.73172" y="-149.005417" z="-147.480865" />
+   <bbMax x="79.73193" y="149.005341" z="147.480865" />
+   <bsCentre x="0.000106811523" y="-4.57763672E-05" z="0" />
+   <bsRadius value="224.2997" />
+   <hdTextureDist value="149.5" />
+   <name>cs3_08b_terr05</name>
+   <textureDictionary>cs3_08b_terrain</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_terr05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-99.55847" y="-150.3899" z="-158.934128" />
+   <bbMax x="99.55847" y="150.389465" z="158.934219" />
+   <bsCentre x="0" y="-0.000213623047" z="4.57763672E-05" />
+   <bsRadius value="240.3935" />
+   <hdTextureDist value="168.9342" />
+   <name>cs3_08b_terr06</name>
+   <textureDictionary>cs3_08b_terrain</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_terr06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-123.766418" y="-164.588135" z="-135.828491" />
+   <bbMax x="124.6463" y="164.588348" z="135.828491" />
+   <bsCentre x="0.4399414" y="0.000106811523" z="0" />
+   <bsRadius value="246.9127" />
+   <hdTextureDist value="172.39" />
+   <name>cs3_08b_terr07</name>
+   <textureDictionary>cs3_08b_terr07</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_08b_terr07</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>country_03_metadata_006_strm</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

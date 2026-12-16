@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="131072" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.985924" y="-0.002008" z="0.001769" />
+   <bbMax x="1.962571" y="8.019814" z="3.131998" />
+   <bsCentre x="-0.01167655" y="4.008903" z="1.56688344" />
+   <bsRadius value="4.736522" />
+   <hdTextureDist value="50" />
+   <name>m24_2_prop_int_mfh</name>
+   <textureDictionary>m24_2_prop_int_mfh</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m24_2_dronecabin_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m24_2_prop_int_mfh</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.048593" y="-0.056563" z="-0.02394" />
+   <bbMax x="0.048593" y="0.056563" z="0.02282" />
+   <bsCentre x="0" y="0" z="-0.000560000539" />
+   <bsRadius value="0.07814907" />
+   <hdTextureDist value="5" />
+   <name>m24_2_prop_m42_battle_drone_01a</name>
+   <textureDictionary>m24_2_prop_m42_battle_drone_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m24_2_dronecabin_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m24_2_prop_m42_battle_drone_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.344405" y="-2.811302" z="0" />
+   <bbMax x="5.207376" y="2.814563" z="4.866375" />
+   <bsCentre x="-0.0685148239" y="0.00163054466" z="2.43318748" />
+   <bsRadius value="6.455076" />
+   <hdTextureDist value="15" />
+   <name>m24_2_prop_m42_cabin_01a</name>
+   <textureDictionary>m24_2_prop_m42_cabin_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m24_2_dronecabin_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m24_2_prop_m42_cabin_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537526784" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.399563" y="-0.447188" z="-0.14364" />
+   <bbMax x="0.399575" y="0.447228" z="0.13692" />
+   <bsCentre x="5.990267E-06" y="1.99973583E-05" z="-0.00335998833" />
+   <bsRadius value="0.6158968" />
+   <hdTextureDist value="5" />
+   <name>m24_2_prop_m42_drone_01a</name>
+   <textureDictionary>m24_2_prop_m42_drone_01a</textureDictionary>
+   <clipDictionary>m24_2_prop_m24_2_dronecabin_01</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m24_2_prop_m42_drone_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_225668EC</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electric_crackle</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.305184" y="-0.291501" z="-0.143639" />
+   <bbMax x="0.350568" y="0.302869" z="0.158398" />
+   <bsCentre x="0.0226919949" y="0.005684018" z="0.007379502" />
+   <bsRadius value="0.4675769" />
+   <hdTextureDist value="5" />
+   <name>m24_2_prop_m42_drone_brk_01a</name>
+   <textureDictionary>m24_2_prop_m42_drone_brk_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m24_2_dronecabin_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m24_2_prop_m42_drone_brk_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_F688E239</name>
+     <offsetPosition x="0" y="-0.0996170044" z="0.0352700055" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_fbi_spark_live_wires</fxName>
+     <fxType value="0" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="300" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.75" y="-0.771561" z="0.00043" />
+   <bbMax x="0.75" y="0.749891" z="0.506103" />
+   <bsCentre x="0" y="-0.0108350515" z="0.253266484" />
+   <bsRadius value="1.097784" />
+   <hdTextureDist value="5" />
+   <name>m24_2_prop_m42_drone_station_01a</name>
+   <textureDictionary>m24_2_prop_m42_drone_station_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m24_2_dronecabin_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m24_2_prop_m42_drone_station_01a</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>m24_2_prop_m24_2_dronecabin_01</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

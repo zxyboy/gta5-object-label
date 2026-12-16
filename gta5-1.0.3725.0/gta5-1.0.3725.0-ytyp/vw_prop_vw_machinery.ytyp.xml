@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.85607" y="-0.605215" z="-0.008632" />
+   <bbMax x="0.856379" y="0.607215" z="1.7837" />
+   <bsCentre x="0.000154495239" y="0.0009999871" z="0.887533963" />
+   <bsRadius value="1.379757" />
+   <hdTextureDist value="5" />
+   <name>vw_prop_vw_chipsmachine_01a</name>
+   <textureDictionary>vw_prop_vw_chipsmachine_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>vw_prop_vw_chipsmachine_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_FD29F156</name>
+     <offsetPosition x="0.0197982788" y="0.0379579961" z="-0.867688" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_fbi_spark_live_wires</fxName>
+     <fxType value="0" />
+     <boneTag value="-1" />
+     <scale value="5" />
+     <probability value="100" />
+     <flags value="9" />
+     <color value="0xFF8E7766" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_FD29F156</name>
+     <offsetPosition x="0.28845787" y="-0.313451" z="0.154414058" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_metal_frag</fxName>
+     <fxType value="4" />
+     <boneTag value="40830" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="300" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.923695" y="-0.611431" z="-0.001572" />
+   <bbMax x="1.031074" y="0.608179" z="1.166158" />
+   <bsCentre x="0.05368954" y="-0.00162601471" z="0.582293" />
+   <bsRadius value="1.291527" />
+   <hdTextureDist value="15" />
+   <name>vw_prop_vw_elecbox_01a</name>
+   <textureDictionary>vw_prop_elecbox_14</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_AE8A02E0</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>vw_prop_vw_elecbox_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="549584928" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.597246" y="-1.530568" z="-0.004759" />
+   <bbMax x="1.523228" y="1.138746" z="13.3801212" />
+   <bsCentre x="-0.037009" y="-0.19591105" z="6.687681" />
+   <bsRadius value="7.000314" />
+   <hdTextureDist value="12.5" />
+   <name>vw_prop_vw_radiomast_01a</name>
+   <textureDictionary>vw_prop_vw_radiomast_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_vw_machinery</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>vw_prop_vw_radiomast_01a</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>vw_prop_vw_machinery</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

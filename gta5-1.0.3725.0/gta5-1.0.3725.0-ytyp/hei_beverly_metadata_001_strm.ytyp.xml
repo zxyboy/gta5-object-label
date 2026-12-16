@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="121" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.257839" y="0.331146" z="-2.608879" />
+   <bbMax x="60.7541656" y="36.81032" z="97.5603561" />
+   <bsCentre x="27.2481651" y="18.570734" z="47.47574" />
+   <bsRadius value="62.95875" />
+   <hdTextureDist value="60.5" />
+   <name>hei_bh1_08_bld2</name>
+   <textureDictionary>hei_bh1_08_dlc</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_08_bld2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="121" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.636997" y="-8.305922" z="-3.323967" />
+   <bbMax x="6.637037" y="8.305918" z="3.323971" />
+   <bsCentre x="2.002716E-05" y="-1.90734863E-06" z="1.90734863E-06" />
+   <bsRadius value="11.13944" />
+   <hdTextureDist value="60.5" />
+   <name>hei_bh1_08_bld2_pillars</name>
+   <textureDictionary>hei_bh1_08_dlc</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_08_bld2_pillars</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-45.73806" y="-39.9169235" z="-5.858868" />
+   <bbMax x="45.73804" y="38.2040634" z="5.858871" />
+   <bsCentre x="-7.62939453E-06" y="-0.856430054" z="1.43051147E-06" />
+   <bsRadius value="60.43193" />
+   <hdTextureDist value="60" />
+   <name>hei_bh1_08_details2</name>
+   <textureDictionary>bh1_08_details</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_08_details2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.12069" y="-37.88846" z="-2.606178" />
+   <bbMax x="21.1750965" y="34.41414" z="1.41938" />
+   <bsCentre x="-1.97279739" y="-1.73715973" z="-0.593399048" />
+   <bsRadius value="42.97432" />
+   <hdTextureDist value="60" />
+   <name>hei_bh1_08_details4</name>
+   <textureDictionary>bh1_08_details</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_08_details4</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>bh1_08_details4</name>
+     <offsetPosition x="7.194702" y="-7.25915527" z="2.541607" />
+     <offsetRotation x="0" y="0" z="0.8541147" w="0.5200848" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>bh1_08_details4</name>
+     <offsetPosition x="8.853638" y="-10.4992065" z="2.541607" />
+     <offsetRotation x="0" y="0" z="0.8541147" w="0.5200848" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>bh1_08_details4</name>
+     <offsetPosition x="11.8806152" y="-16.4419556" z="2.541607" />
+     <offsetRotation x="0" y="0" z="0.8541147" w="0.5200848" />
+     <fxName>AMB_WATER_ROOF_DRIPS</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="74" />
+   <flags value="4" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.943512" y="0.010904" z="-0.003124" />
+   <bbMax x="18.73737" y="11.9769421" z="-0.003124" />
+   <bsCentre x="3.39692879" y="5.99392271" z="-0.003124" />
+   <bsRadius value="16.46589" />
+   <hdTextureDist value="50" />
+   <name>hei_bh1_08_details4_em</name>
+   <textureDictionary>hei_bh1_08_em</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_08_details4_em</assetName>
+   <extensions />
+   <timeFlags value="16777215" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-27.3915634" y="-33.7738647" z="-0.5742" />
+   <bbMax x="19.487402" y="-1.24652" z="-0.5742" />
+   <bsCentre x="-3.95207977" y="-17.5101929" z="-0.5742" />
+   <bsRadius value="28.52922" />
+   <hdTextureDist value="50" />
+   <name>hei_bh1_08_details4_em_night</name>
+   <textureDictionary>hei_bh1_08_em</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_08_details4_em_night</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-74.58696" y="-54.5985146" z="-1.23942" />
+   <bbMax x="13.1885376" y="36.2004242" z="1.400949" />
+   <bsCentre x="-30.6992111" y="-9.199047" z="0.08076441" />
+   <bsRadius value="63.15844" />
+   <hdTextureDist value="60" />
+   <name>hei_bh1_08_glue</name>
+   <textureDictionary>bh1_08_details</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_08_glue</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-80.9501343" y="-56.30691" z="-4.136022" />
+   <bbMax x="77.36286" y="54.93339" z="4.740042" />
+   <bsCentre x="-1.79364014" y="-0.686759949" z="0.302010059" />
+   <bsRadius value="96.84548" />
+   <hdTextureDist value="86.5" />
+   <name>hei_bh1_08_grnd</name>
+   <textureDictionary>bh1_08</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_08_grnd</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>bh1_08_grnd</name>
+     <offsetPosition x="-9.038452" y="22.9836121" z="0.321670532" />
+     <offsetRotation x="0" y="0" z="0.956711233" w="0.29103905" />
+     <fxName>AMB_WIND_DUST_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>bh1_08_grnd</name>
+     <offsetPosition x="31.3607178" y="23.9347229" z="0.321670532" />
+     <offsetRotation x="0" y="0" z="0.956711233" w="0.29103905" />
+     <fxName>AMB_WIND_DUST_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>bh1_08_grnd</name>
+     <offsetPosition x="-40.5327759" y="19.27951" z="0.321670532" />
+     <offsetRotation x="0" y="0" z="0.956711233" w="0.29103905" />
+     <fxName>AMB_WIND_DUST_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>bh1_08_grnd</name>
+     <offsetPosition x="-34.66107" y="-24.3274536" z="0.329616547" />
+     <offsetRotation x="0" y="0" z="0.956711233" w="0.29103905" />
+     <fxName>AMB_WIND_DUST_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>bh1_08_grnd</name>
+     <offsetPosition x="35.6954956" y="6.21246338" z="0.321670532" />
+     <offsetRotation x="0" y="0" z="0.956711233" w="0.29103905" />
+     <fxName>AMB_WIND_LITTER_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="2" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.301701" y="-0.374042" z="-0.040275" />
+   <bbMax x="0.301689" y="0.374042" z="0.04027" />
+   <bsCentre x="-6.020069E-06" y="0" z="-2.49966979E-06" />
+   <bsRadius value="0.4822335" />
+   <hdTextureDist value="86.5" />
+   <name>hei_bh1_08_reflect</name>
+   <textureDictionary>bh1_08</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_08_reflect</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="4" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.406336" y="-4.724277" z="-1.22319" />
+   <bbMax x="2.406277" y="4.724252" z="1.22319" />
+   <bsCentre x="-2.95639038E-05" y="-1.23977661E-05" z="0" />
+   <bsRadius value="5.441064" />
+   <hdTextureDist value="15" />
+   <name>hei_bh1_08_windcla</name>
+   <textureDictionary>hei_bh1_08_windcl</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_08_windcla</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="33" />
+   <flags value="4" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.161228" y="-1.260302" z="-0.097057" />
+   <bbMax x="8.16128" y="1.26032" z="0.097061" />
+   <bsCentre x="2.57492065E-05" y="8.940697E-06" z="1.9967556E-06" />
+   <bsRadius value="8.258563" />
+   <hdTextureDist value="16.5" />
+   <name>hei_bh1_08_windclb</name>
+   <textureDictionary>hei_bh1_08_windcl</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_08_windclb</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="32" />
+   <flags value="4" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.864831" y="-3.493226" z="-0.101498" />
+   <bbMax x="6.864862" y="3.493215" z="0.101501" />
+   <bsCentre x="1.52587891E-05" y="-5.48362732E-06" z="1.4975667E-06" />
+   <bsRadius value="7.703182" />
+   <hdTextureDist value="16" />
+   <name>hei_bh1_08_windclc</name>
+   <textureDictionary>hei_bh1_08_windcl</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_08_windclc</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="185" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-32.57756" y="-26.82683" z="-67.54204" />
+   <bbMax x="32.7569733" y="27.0533524" z="67.5420456" />
+   <bsCentre x="0.08970642" y="0.113260269" z="0" />
+   <bsRadius value="79.71729" />
+   <hdTextureDist value="75" />
+   <name>hei_bh1_09_bld_01</name>
+   <textureDictionary>hei_bh1_09_plaza</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_09_bld_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="185" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.6163635" y="-16.3229713" z="-1.126335" />
+   <bbMax x="10.6163063" y="16.322979" z="1.126335" />
+   <bsCentre x="-2.861023E-05" y="3.81469727E-06" z="0" />
+   <bsRadius value="19.50422" />
+   <hdTextureDist value="75" />
+   <name>hei_bh1_09_bld_01_canopy</name>
+   <textureDictionary>hei_bh1_09_plaza</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_09_bld_01_canopy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="144" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-74.26886" y="-54.3411827" z="-9.24255" />
+   <bbMax x="74.2688446" y="54.3243637" z="4.574321" />
+   <bsCentre x="-7.62939453E-06" y="-0.00841140747" z="-2.33411455" />
+   <bsRadius value="92.28022" />
+   <hdTextureDist value="84.26" />
+   <name>hei_bh1_09_details1</name>
+   <textureDictionary>bh1_09_details</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_09_details1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.036535" y="-6.321993" z="-1.516149" />
+   <bbMax x="4.973021" y="6.321993" z="1.520304" />
+   <bsCentre x="-0.0317568779" y="0" z="0.00207746029" />
+   <bsRadius value="8.204902" />
+   <hdTextureDist value="10" />
+   <name>hei_bh1_09_fizzy_rails</name>
+   <textureDictionary>hash_FD54E55B</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_09_fizzy_rails</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="180" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-73.5999756" y="-54.8816757" z="-8.433262" />
+   <bbMax x="73.59993" y="63.8946075" z="8.433266" />
+   <bsCentre x="-2.28881836E-05" y="4.506466" z="1.90734863E-06" />
+   <bsRadius value="94.94748" />
+   <hdTextureDist value="90" />
+   <name>hei_bh1_09_grnd_03_structures</name>
+   <textureDictionary>bh1_09_ground</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_09_grnd_03_structures</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>bh1_09_grnd_03_structures</name>
+     <offsetPosition x="-34.3793945" y="-40.6654663" z="-1.2929306" />
+     <offsetRotation x="0" y="0" z="0.5373001" w="0.8433911" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>bh1_09_grnd_03_structures</name>
+     <offsetPosition x="-21.7662354" y="-34.4112854" z="-1.2929306" />
+     <offsetRotation x="0" y="0" z="0.5373001" w="0.8433911" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>bh1_09_grnd_03_structures</name>
+     <offsetPosition x="-13.987793" y="-30.3867188" z="-1.2929306" />
+     <offsetRotation x="0" y="0" z="0.5373001" w="0.8433911" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>bh1_09_grnd_03_structures</name>
+     <offsetPosition x="-10.3421631" y="-28.44925" z="-1.2929306" />
+     <offsetRotation x="0" y="0" z="0.9537169" w="0.300705969" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>bh1_09_grnd_03_structures</name>
+     <offsetPosition x="0.06958008" y="-23.24118" z="-1.26136017" />
+     <offsetRotation x="0" y="0" z="0.9537169" w="0.300705969" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>bh1_09_grnd_03_structures</name>
+     <offsetPosition x="57.5994873" y="19.5068665" z="2.43017578" />
+     <offsetRotation x="-0.6031429" y="0.369078" z="-0.369078" w="0.603143" />
+     <fxName>AMB_STEAM_VENT_PRISON</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>bh1_09_grnd_03_structures</name>
+     <offsetPosition x="59.46704" y="15.8366089" z="2.37471771" />
+     <offsetRotation x="-0.6031429" y="0.369078" z="-0.369078" w="0.603143" />
+     <fxName>AMB_STEAM_VENT_PRISON</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>bh1_09_grnd_03_structures</name>
+     <offsetPosition x="48.76239" y="30.2142029" z="2.28498077" />
+     <offsetRotation x="-0.687463939" y="-0.165509" z="0.165509" w="0.687464058" />
+     <fxName>AMB_STEAM_VENT_PRISON</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="185" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.120866" y="-5.259294" z="-1.872475" />
+   <bbMax x="3.120499" y="5.258103" z="1.421799" />
+   <bsCentre x="-0.0001835823" y="-0.0005955696" z="-0.2253381" />
+   <bsRadius value="6.332901" />
+   <hdTextureDist value="75" />
+   <name>hei_bh1_09_lightfitting</name>
+   <textureDictionary>hei_bh1_09_plaza</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_09_lightfitting</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.488914" y="-0.522695" z="-0.064335" />
+   <bbMax x="0.488903" y="0.522717" z="0.064336" />
+   <bsCentre x="-5.51342964E-06" y="1.10268593E-05" z="4.991889E-07" />
+   <bsRadius value="0.7186043" />
+   <hdTextureDist value="90" />
+   <name>hei_bh1_09_reflect</name>
+   <textureDictionary>hei_bh1_09_ground</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_bh1_09_reflect</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>hei_beverly_metadata_001_strm</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

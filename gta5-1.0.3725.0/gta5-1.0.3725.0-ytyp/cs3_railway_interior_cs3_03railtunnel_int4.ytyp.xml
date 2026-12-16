@@ -1,0 +1,693 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.892504" y="-2.430725" z="-0.569879" />
+   <bbMax x="3.892525" y="2.430542" z="0.569886" />
+   <bsCentre x="1.04904175E-05" y="-9.15527344E-05" z="3.516674E-06" />
+   <bsRadius value="4.624329" />
+   <hdTextureDist value="50" />
+   <name>cs3_railway_des_railing_int</name>
+   <textureDictionary>cs3_railway_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_railway_des_railing_int</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.049746" y="-3.208496" z="-1.332451" />
+   <bbMax x="5.020779" y="3.297011" z="1.33244" />
+   <bsCentre x="-0.0144834518" y="0.0442574024" z="-5.48362732E-06" />
+   <bsRadius value="6.140821" />
+   <hdTextureDist value="100" />
+   <name>cs3_railway_endint</name>
+   <textureDictionary>cs3_railway_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_railway_endint</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.704695" y="-2.377716" z="-0.667316" />
+   <bbMax x="3.704693" y="2.377327" z="0.667313" />
+   <bsCentre x="-9.536743E-07" y="-0.000194549561" z="-1.49011612E-06" />
+   <bsRadius value="4.452266" />
+   <hdTextureDist value="50" />
+   <name>cs3_railway_railstuffint</name>
+   <textureDictionary>cs3_railway_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_railway_railstuffint</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.1349449" y="-37.6175537" z="-0.464117" />
+   <bbMax x="12.2612267" y="37.5817871" z="0.429512" />
+   <bsCentre x="0.06314087" y="-0.0178833" z="-0.0173025131" />
+   <bsRadius value="39.53136" />
+   <hdTextureDist value="100" />
+   <name>cs3_railway_railtrack_int4</name>
+   <textureDictionary>cs3_railway</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_railway_railtrack_int4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.12191" y="-35.9082031" z="-0.273422" />
+   <bbMax x="10.6870117" y="38.8181572" z="0.273489" />
+   <bsCentre x="-0.217449188" y="1.454979" z="3.349781E-05" />
+   <bsRadius value="38.92286" />
+   <hdTextureDist value="50" />
+   <name>cs3_railway_railtrack_intdec4</name>
+   <textureDictionary>cs3_railway_decals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_railway_railtrack_intdec4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.0962725" y="-37.58503" z="-4.38217" />
+   <bbMax x="11.9856186" y="37.58429" z="4.380142" />
+   <bsCentre x="-0.0553274155" y="-0.000370025635" z="-0.00101423264" />
+   <bsRadius value="39.70876" />
+   <hdTextureDist value="50" />
+   <name>cs3_railway_tunnel_int_dc4</name>
+   <textureDictionary>cs3_railway_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_railway_tunnel_int_dc4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.11199" y="-37.90042" z="-4.486088" />
+   <bbMax x="12.4027443" y="37.6062622" z="4.436116" />
+   <bsCentre x="0.145377159" y="-0.147079468" z="-0.02498579" />
+   <bsRadius value="39.9432" />
+   <hdTextureDist value="100" />
+   <name>cs3_railway_tunnel_int_shell4</name>
+   <textureDictionary>cs3_railway_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_railway_tunnel_int_shell4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.68792" y="-0.499592" z="-7.364425" />
+   <bbMax x="4.626853" y="0.54441" z="3.294422" />
+   <bsCentre x="-0.0305333138" y="0.0224090219" z="-2.03500175" />
+   <bsRadius value="7.096935" />
+   <hdTextureDist value="100" />
+   <name>cs3_railway_tunnelend1</name>
+   <textureDictionary>cs3_railway_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_railway_tunnelend1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.695549" y="-0.502441" z="-7.498304" />
+   <bbMax x="4.639121" y="0.539529" z="2.692327" />
+   <bsCentre x="-0.0282139778" y="0.0185440183" z="-2.40298843" />
+   <bsRadius value="6.929479" />
+   <hdTextureDist value="100" />
+   <name>cs3_railway_tunnelend2</name>
+   <textureDictionary>cs3_railway_terr</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs3_railway_tunnelend2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CMloArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="0" y="0" z="0" />
+   <bbMax x="0" y="0" z="0" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0" />
+   <hdTextureDist value="5" />
+   <name>cs3_03railtunnel_int4</name>
+   <textureDictionary />
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>cs3_03railtunnel_int4</physicsDictionary>
+   <assetType>ASSET_TYPE_ASSETLESS</assetType>
+   <assetName>cs3_03railtunnel_int4</assetName>
+   <extensions />
+   <mloFlags value="1024" />
+   <entities>
+    <Item type="CEntityDef">
+     <archetypeName>cs3_railway_tunnel_int_dc4</archetypeName>
+     <flags value="1572864" />
+     <guid value="1463115627" />
+     <position x="0.7786865" y="3.21484375" z="2.635254" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="100" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>cs3_railway_railtrack_intdec4</archetypeName>
+     <flags value="1572864" />
+     <guid value="4169572481" />
+     <position x="0.9365845" y="1.79296875" z="-1.47672272" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="100" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>cs3_railway_railstuffint</archetypeName>
+     <flags value="1572864" />
+     <guid value="4005560484" />
+     <position x="-6.48535156" y="38.1572266" z="-0.959518433" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="100" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>cs3_railway_des_railing_int</archetypeName>
+     <flags value="1572864" />
+     <guid value="2949267355" />
+     <position x="-6.412628" y="38.10742" z="0.262443542" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="100" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>cs3_railway_tunnelend2</archetypeName>
+     <flags value="1572864" />
+     <guid value="514497307" />
+     <position x="-6.691101" y="39.71582" z="4.318817" />
+     <rotation x="0" y="0" z="0.997310638" w="0.0732909739" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="200" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>cs3_railway_tunnelend1</archetypeName>
+     <flags value="1572864" />
+     <guid value="3890169545" />
+     <position x="-6.69396973" y="39.7197266" z="3.70747375" />
+     <rotation x="0" y="0" z="0.997310638" w="0.0732909739" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="200" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>cs3_railway_endint</archetypeName>
+     <flags value="1572864" />
+     <guid value="1043758231" />
+     <position x="-6.27355957" y="37.39258" z="-1.43963623" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="200" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572864" />
+     <guid value="486655886" />
+     <position x="-8.294189" y="21.5800781" z="2.80165863" />
+     <rotation x="0" y="0" z="0.7700855" w="-0.637940645" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>0.008085354 -0.0375816 0.01599884</posn>
+         <colour>255 255 255</colour>
+         <flashiness value="0" />
+         <intensity value="8" />
+         <flags value="16777600" />
+         <boneTag value="0" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="16777151" />
+         <falloff value="11" />
+         <falloffExponent value="70" />
+         <cullingPlane>-9.778313E-07 1 5.960464E-08 11</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="28" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0.3" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="30" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="0.1" />
+         <coronaZBias value="0.1" />
+         <direction>9.778313E-07 -1 -5.960464E-08</direction>
+         <tangent>-1 -8.607037E-07 0</tangent>
+         <coneInnerAngle value="9.1" />
+         <coneOuterAngle value="87.5" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="2840223893" />
+        </Item>
+        <Item>
+         <posn>0.008263523 -0.2098428 0.01599884</posn>
+         <colour>249 231 191</colour>
+         <flashiness value="0" />
+         <intensity value="10" />
+         <flags value="384" />
+         <boneTag value="0" />
+         <lightType value="1" />
+         <groupId value="0" />
+         <timeFlags value="15728767" />
+         <falloff value="10" />
+         <falloffExponent value="30" />
+         <cullingPlane>-9.192676E-07 4.851356E-08 -1 10</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="10" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="20" />
+         <shadowFadeDistance value="10" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="1" />
+         <coronaZBias value="0.1" />
+         <direction>9.778313E-07 -1 -5.960464E-08</direction>
+         <tangent>-1 -8.607037E-07 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="90" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="0" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_02a</archetypeName>
+     <flags value="1572864" />
+     <guid value="2863817441" />
+     <position x="-4.189331" y="1.24853516" z="2.73390961" />
+     <rotation x="0" y="0" z="0.777483" w="-0.628904" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>-0.0002022629 -0.1969063 0.04401398</posn>
+         <colour>133 182 255</colour>
+         <flashiness value="0" />
+         <intensity value="5" />
+         <flags value="16777600" />
+         <boneTag value="0" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="16777151" />
+         <falloff value="8" />
+         <falloffExponent value="30" />
+         <cullingPlane>1.574103E-07 -0.8870102 -0.4617496 8</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="2" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="133" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="1.5" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="30" />
+         <specularFadeDistance value="40" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="1" />
+         <coronaZBias value="0.1" />
+         <direction>1.076678E-06 -0.8870103 -0.4617497</direction>
+         <tangent>-1 -1.565329E-06 4.428468E-07</tangent>
+         <coneInnerAngle value="50" />
+         <coneOuterAngle value="75" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="166058393" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>prop_wall_light_01a</archetypeName>
+     <flags value="1572864" />
+     <guid value="2387490348" />
+     <position x="0.48739624" y="-20.2089844" z="2.57549286" />
+     <rotation x="0" y="0" z="0.7862991" w="-0.6178461" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="-1" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions>
+      <Item type="CExtensionDefLightEffect">
+       <name />
+       <offsetPosition x="0" y="0" z="0" />
+       <instances itemType="CLightAttrDef">
+        <Item>
+         <posn>0.00813814 -0.03763932 0.01599554</posn>
+         <colour>255 255 255</colour>
+         <flashiness value="0" />
+         <intensity value="8" />
+         <flags value="16777600" />
+         <boneTag value="0" />
+         <lightType value="2" />
+         <groupId value="0" />
+         <timeFlags value="16777151" />
+         <falloff value="11" />
+         <falloffExponent value="70" />
+         <cullingPlane>6.732668E-08 -0.4617496 0.8870103 11</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="28" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0.3" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="0" />
+         <shadowFadeDistance value="30" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="0.1" />
+         <coronaZBias value="0.1" />
+         <direction>-4.175919E-07 -0.9999999 1.192093E-07</direction>
+         <tangent>-1 2.583304E-07 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="87.5" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="2840223893" />
+        </Item>
+        <Item>
+         <posn>0.007958628 -0.2097161 0.01599554</posn>
+         <colour>249 231 191</colour>
+         <flashiness value="0" />
+         <intensity value="10" />
+         <flags value="384" />
+         <boneTag value="0" />
+         <lightType value="1" />
+         <groupId value="0" />
+         <timeFlags value="15728767" />
+         <falloff value="10" />
+         <falloffExponent value="30" />
+         <cullingPlane>4.912179E-07 0.8870103 0.4617496 10</cullingPlane>
+         <shadowBlur value="0" />
+         <padding1 value="0" />
+         <padding2 value="0" />
+         <padding3 value="0" />
+         <volIntensity value="1" />
+         <volSizeScale value="1" />
+         <volOuterColour>255 255 255</volOuterColour>
+         <lightHash value="10" />
+         <volOuterIntensity value="0" />
+         <coronaSize value="0" />
+         <volOuterExponent value="1" />
+         <lightFadeDistance value="20" />
+         <shadowFadeDistance value="10" />
+         <specularFadeDistance value="0" />
+         <volumetricFadeDistance value="0" />
+         <shadowNearClip value="0.01" />
+         <coronaIntensity value="1" />
+         <coronaZBias value="0.1" />
+         <direction>-4.175919E-07 -0.9999999 1.192093E-07</direction>
+         <tangent>-1 2.583304E-07 0</tangent>
+         <coneInnerAngle value="10" />
+         <coneOuterAngle value="90" />
+         <extents>1 0 0</extents>
+         <projectedTextureKey value="0" />
+        </Item>
+       </instances>
+      </Item>
+     </extensions>
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>cs3_railway_tunnel_int_shell4</archetypeName>
+     <flags value="1572864" />
+     <guid value="1609736028" />
+     <position x="0.776062" y="3.1953125" z="2.5849762" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="200" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>cs3_railway_railtrack_int4</archetypeName>
+     <flags value="1572864" />
+     <guid value="1307594772" />
+     <position x="0.813659668" y="3.24414063" z="-1.32063293" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="200" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+   </entities>
+   <rooms itemType="CMloRoomDef">
+    <Item>
+     <name>limbo</name>
+     <bbMin x="-11.335928" y="-34.70511" z="-1.9011116" />
+     <bbMax x="13.1788063" y="40.8259277" z="7.02109241" />
+     <blend value="1" />
+     <timecycleName />
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="2" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects>10 11</attachedObjects>
+    </Item>
+    <Item>
+     <name>GtaMloRoom001</name>
+     <bbMin x="-11.8975258" y="-34.5235062" z="-3.99191236" />
+     <bbMax x="12.2260361" y="40.645813" z="6.680435" />
+     <blend value="1" />
+     <timecycleName>hash_B8FC3634</timecycleName>
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="2" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects>0 1 2 3 4 5 6 7 8 9</attachedObjects>
+    </Item>
+   </rooms>
+   <portals itemType="CMloPortalDef">
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="66" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>1.957954, -34.7599678, 7.9893446, NaN</Item>
+      <Item>1.957954, -34.75997, -4.210658, NaN</Item>
+      <Item>13.8555222, -32.0603447, -4.210658, NaN</Item>
+      <Item>13.8555222, -32.06034, 7.9893446, NaN</Item>
+     </corners>
+     <attachedObjects />
+    </Item>
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="64" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>-1.68177438, 40.8291855, 7.823446, NaN</Item>
+      <Item>-1.68177438, 40.8291855, -1.97340918, NaN</Item>
+      <Item>-11.7572517, 39.3153458, -1.97340918, NaN</Item>
+      <Item>-11.7572517, 39.3153458, 7.823446, NaN</Item>
+     </corners>
+     <attachedObjects />
+    </Item>
+   </portals>
+   <entitySets itemType="CMloEntitySet" />
+   <timeCycleModifiers itemType="CMloTimeCycleModifier" />
+  </Item>
+ </archetypes>
+ <name>cs3_railway_interior_cs3_03railtunnel_int4</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

@@ -1,0 +1,1629 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes name="prop_carrier_defense_02">
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.071434" y="-0.2053" z="-0.343136" />
+   <bbMax x="0.071434" y="0.106156" z="0.012208" />
+   <bsCentre x="0" y="-0.0495720059" z="-0.165464014" />
+   <bsRadius value="0.2468225" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_bank_cctv_01</name>
+   <textureDictionary>hash_1501A558</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_bank_cctv_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_132CE21B</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="1" y="0" z="0" w="0" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="45108" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_132CE21B</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="33660" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>hei_prop_bank_cctv_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>mod_hei_prop_bank_cctv_01</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.157526" y="-0.157526" z="-0.20487" />
+   <bbMax x="0.157526" y="0.157526" z="0" />
+   <bsCentre x="0" y="0" z="-0.102435" />
+   <bsRadius value="0.2451975" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_bank_cctv_02</name>
+   <textureDictionary>hash_1501A558</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_bank_cctv_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_DC55F46E</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electrical</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>hei_prop_bank_cctv_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>mod_hei_prop_bank_cctv_02</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="131072" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.050724" y="-1.050724" z="-5.826921" />
+   <bbMax x="1.050724" y="1.050725" z="0.000268" />
+   <bsCentre x="0" y="4.76837158E-07" z="-2.9133265" />
+   <bsRadius value="3.270638" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_bank_ornatelamp</name>
+   <textureDictionary>hash_8C5B4FA6</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_bank_ornatelamp</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.178321" y="-0.175613" z="0" />
+   <bbMax x="0.178321" y="0.175614" z="9.954124" />
+   <bsCentre x="0" y="4.917383E-07" z="4.977062" />
+   <bsRadius value="4.983351" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_carrier_aerial_1</name>
+   <textureDictionary>hei_prop_carrier_misc</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_carrier_aerial_1</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_D5E5E23D</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="18718" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.178321" y="-0.175613" z="0" />
+   <bbMax x="0.178321" y="0.175614" z="6.255638" />
+   <bsCentre x="0" y="4.917383E-07" z="3.127819" />
+   <bsRadius value="3.137816" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_carrier_aerial_2</name>
+   <textureDictionary>hei_prop_carrier_misc</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_carrier_aerial_2</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_CBFECE6F</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="18719" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="4" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.989359" y="-0.805166" z="0.001089" />
+   <bbMax x="0.968611" y="0.801187" z="1.192275" />
+   <bsCentre x="-0.01037401" y="-0.00198948383" z="0.596682" />
+   <bsRadius value="1.39937" />
+   <hdTextureDist value="12" />
+   <name>hei_prop_carrier_bombs_1</name>
+   <textureDictionary>hash_C94CF851</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_C94CF851</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_bombs_1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.711107" y="-1.088186" z="-0.007204" />
+   <bbMax x="1.719933" y="1.082278" z="2.498976" />
+   <bsCentre x="0.00441300869" y="-0.0029540062" z="1.245886" />
+   <bsRadius value="2.385576" />
+   <hdTextureDist value="10" />
+   <name>hei_prop_carrier_cargo_01a</name>
+   <textureDictionary>hash_0ED097A0</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD9AAE46</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_cargo_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.246005" y="-1.234274" z="-0.000377" />
+   <bbMax x="1.239536" y="1.245352" z="2.271461" />
+   <bsCentre x="-0.00323450565" y="0.00553905964" z="1.13554192" />
+   <bsRadius value="2.090915" />
+   <hdTextureDist value="10" />
+   <name>hei_prop_carrier_cargo_02a</name>
+   <textureDictionary>hash_0ED097A0</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD9AAE46</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_cargo_02a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.277105" y="-1.254503" z="-0.000377" />
+   <bbMax x="1.239536" y="1.245352" z="2.21023" />
+   <bsCentre x="-0.0187844038" y="-0.004575491" z="1.10492647" />
+   <bsRadius value="2.089829" />
+   <hdTextureDist value="10" />
+   <name>hei_prop_carrier_cargo_03a</name>
+   <textureDictionary>hash_0ED097A0</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_carrier_cargo_03a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_1DF10AF0</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="50" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.966274" y="-1.195652" z="-0.003818" />
+   <bbMax x="1.074856" y="1.192047" z="1.63524" />
+   <bsCentre x="0.05429101" y="-0.00180244446" z="0.815711" />
+   <bsRadius value="1.771569" />
+   <hdTextureDist value="10" />
+   <name>hei_prop_carrier_cargo_04a</name>
+   <textureDictionary>hash_0ED097A0</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD9AAE46</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_cargo_04a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.917809" y="-0.793218" z="0.002806" />
+   <bbMax x="0.918028" y="0.80119" z="2.094205" />
+   <bsCentre x="0.000109493732" y="0.003986001" z="1.04850543" />
+   <bsRadius value="1.60362" />
+   <hdTextureDist value="10" />
+   <name>hei_prop_carrier_cargo_04b</name>
+   <textureDictionary>hash_0ED097A0</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD9AAE46</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_cargo_04b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.917809" y="-0.793218" z="0.002806" />
+   <bbMax x="0.918028" y="0.80119" z="2.094205" />
+   <bsCentre x="0.000109493732" y="0.003986001" z="1.04850543" />
+   <bsRadius value="1.60362" />
+   <hdTextureDist value="10" />
+   <name>hei_prop_carrier_cargo_04b_s</name>
+   <textureDictionary>hash_0278609C</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD9AAE46</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_cargo_04b_s</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.221635" y="-1.436308" z="0.01863" />
+   <bbMax x="1.285744" y="1.447408" z="2.131946" />
+   <bsCentre x="0.0320545435" y="0.005550027" z="1.075288" />
+   <bsRadius value="2.183396" />
+   <hdTextureDist value="10" />
+   <name>hei_prop_carrier_cargo_04c</name>
+   <textureDictionary>hash_0ED097A0</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD9AAE46</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_cargo_04c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.827963" y="-0.675035" z="0" />
+   <bbMax x="0.828903" y="0.674913" z="1.531033" />
+   <bsCentre x="0.000470042229" y="-6.10351563E-05" z="0.7655165" />
+   <bsRadius value="1.314499" />
+   <hdTextureDist value="10" />
+   <name>hei_prop_carrier_cargo_05a</name>
+   <textureDictionary>hash_0ED097A0</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD9AAE46</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_cargo_05a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.827963" y="-0.675035" z="0" />
+   <bbMax x="0.828903" y="0.674913" z="1.531033" />
+   <bsCentre x="0.000470042229" y="-6.10351563E-05" z="0.7655165" />
+   <bsRadius value="1.314499" />
+   <hdTextureDist value="10" />
+   <name>hei_prop_carrier_cargo_05a_s</name>
+   <textureDictionary>hash_0278609C</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD9AAE46</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_cargo_05a_s</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.667128" y="-1.362016" z="0" />
+   <bbMax x="1.688038" y="1.365274" z="1.531033" />
+   <bsCentre x="0.0104550123" y="0.00162899494" z="0.7655165" />
+   <bsRadius value="2.293432" />
+   <hdTextureDist value="10" />
+   <name>hei_prop_carrier_cargo_05b</name>
+   <textureDictionary>hash_0ED097A0</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD9AAE46</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_cargo_05b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.667128" y="-1.362016" z="0" />
+   <bbMax x="1.688038" y="1.365274" z="1.531033" />
+   <bsCentre x="0.0104550123" y="0.00162899494" z="0.7655165" />
+   <bsRadius value="2.293432" />
+   <hdTextureDist value="10" />
+   <name>hei_prop_carrier_cargo_05b_s</name>
+   <textureDictionary>hash_0278609C</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD9AAE46</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_cargo_05b_s</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.729401" y="-0.432953" z="0" />
+   <bbMax x="0.729401" y="0.425312" z="0.588779" />
+   <bsCentre x="0" y="-0.003820479" z="0.2943895" />
+   <bsRadius value="0.8960166" />
+   <hdTextureDist value="10" />
+   <name>hei_prop_carrier_crate_01a</name>
+   <textureDictionary>hash_0ED097A0</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD9AAE46</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_crate_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.729401" y="-0.432953" z="0" />
+   <bbMax x="0.729401" y="0.425312" z="0.588779" />
+   <bsCentre x="0" y="-0.003820479" z="0.2943895" />
+   <bsRadius value="0.8960166" />
+   <hdTextureDist value="10" />
+   <name>hei_prop_carrier_crate_01a_s</name>
+   <textureDictionary>hash_0278609C</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD9AAE46</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_crate_01a_s</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.729401" y="-0.425102" z="0" />
+   <bbMax x="0.729401" y="2.164188" z="1.176943" />
+   <bsCentre x="0" y="0.869542956" z="0.5884715" />
+   <bsRadius value="1.598258" />
+   <hdTextureDist value="10" />
+   <name>hei_prop_carrier_crate_01b</name>
+   <textureDictionary>hash_0ED097A0</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD9AAE46</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_crate_01b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.729401" y="-0.425102" z="0" />
+   <bbMax x="0.729401" y="2.164188" z="1.176943" />
+   <bsCentre x="0" y="0.869542956" z="0.5884715" />
+   <bsRadius value="1.598258" />
+   <hdTextureDist value="10" />
+   <name>hei_prop_carrier_crate_01b_s</name>
+   <textureDictionary>hash_0278609C</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD9AAE46</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_crate_01b_s</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.325708" y="-1.456864" z="-0.005556" />
+   <bbMax x="1.330135" y="1.366773" z="3.304734" />
+   <bsCentre x="0.002213478" y="-0.045045495" z="1.64958906" />
+   <bsRadius value="2.548747" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_carrier_defense_01</name>
+   <textureDictionary>hei_prop_carrier_defense</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_carrier_defense_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefExpression">
+     <name>prop_carrier_defense_01</name>
+     <offsetPosition x="0" y="9.983778E-07" z="0" />
+     <expressionDictionaryName>prop_carrier_defense_01</expressionDictionaryName>
+     <expressionName>prop_carrier_defense_01</expressionName>
+     <creatureMetadataName />
+     <initialiseOnCollision value="false" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.325708" y="-2.006782" z="-0.005556" />
+   <bbMax x="1.330135" y="1.330019" z="4.752375" />
+   <bsCentre x="0.002213478" y="-0.338381529" z="2.37340951" />
+   <bsRadius value="3.194748" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_carrier_defense_02</name>
+   <textureDictionary>hei_prop_carrier_defense</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_carrier_defense_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefExpression">
+     <name>prop_carrier_defense_02</name>
+     <offsetPosition x="0" y="9.983778E-07" z="0" />
+     <expressionDictionaryName>prop_carrier_defense_02</expressionDictionaryName>
+     <expressionName>prop_carrier_defense_02</expressionName>
+     <creatureMetadataName />
+     <initialiseOnCollision value="false" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="818020384" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.148791" y="-0.13032" z="0.000134" />
+   <bbMax x="0.131343" y="11.247592" z="0.239324" />
+   <bsCentre x="-0.008723989" y="5.55863571" z="0.119729" />
+   <bsRadius value="5.691936" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_carrier_docklight_01</name>
+   <textureDictionary>hash_3630C96F</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_645970A0</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_docklight_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="818020384" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.624648" y="-0.13032" z="-0.032473" />
+   <bbMax x="0.14059" y="20.520731" z="0.239324" />
+   <bsCentre x="-4.242029" y="10.1952057" z="0.1034255" />
+   <bsRadius value="11.21795" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_carrier_docklight_02</name>
+   <textureDictionary>hash_3630C96F</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_645970A0</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_docklight_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.706497" y="-1.312174" z="-0.000456" />
+   <bbMax x="0.697573" y="1.735627" z="1.416099" />
+   <bsCentre x="-0.00446200371" y="0.211726546" z="0.7078215" />
+   <bsRadius value="1.821204" />
+   <hdTextureDist value="12" />
+   <name>hei_prop_carrier_gasbogey_01</name>
+   <textureDictionary>hash_22821759</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_carrier_gasbogey_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_B510C7AF</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_dir_flame_explode</explosionName>
+     <boneTag value="54177" />
+     <explosionTag value="0" />
+     <explosionType value="0" />
+     <flags value="2" />
+    </Item>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_B510C7AF</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_dir_flame_explode</explosionName>
+     <boneTag value="54176" />
+     <explosionTag value="0" />
+     <explosionType value="0" />
+     <flags value="6" />
+    </Item>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_B510C7AF</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_dir_flame_explode</explosionName>
+     <boneTag value="54175" />
+     <explosionTag value="0" />
+     <explosionType value="0" />
+     <flags value="2" />
+    </Item>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_B510C7AF</name>
+     <offsetPosition x="-0.00998497" y="-0.0480499268" z="-0.115060985" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_tanker</explosionName>
+     <boneTag value="25218" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="4" />
+    </Item>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_B510C7AF</name>
+     <offsetPosition x="0" y="0" z="-0.0151360035" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_hi_octane</explosionName>
+     <boneTag value="54175" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="0" />
+    </Item>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_B510C7AF</name>
+     <offsetPosition x="0" y="0" z="-0.0151370168" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_hi_octane</explosionName>
+     <boneTag value="54176" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="0" />
+    </Item>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_B510C7AF</name>
+     <offsetPosition x="0" y="0" z="-0.0151370168" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_hi_octane</explosionName>
+     <boneTag value="54177" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="0" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_B510C7AF</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_metal_canister</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.686857" y="-6.736968" z="-1.519309" />
+   <bbMax x="4.686857" y="8.637262" z="2.581322" />
+   <bsCentre x="0" y="0.950147152" z="0.531006336" />
+   <bsRadius value="9.233751" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_carrier_jet</name>
+   <textureDictionary>hei_prop_carrier_jet</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_heist1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_jet</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="299" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.7942756" y="-0.926463664" z="-1.480801" />
+   <bbMax x="0.8083394" y="0.09977698" z="0.458960921" />
+   <bsCentre x="0.00703191757" y="-0.41334337" z="-0.510920048" />
+   <bsRadius value="1.358696" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_carrier_liferafts</name>
+   <textureDictionary>hei_prop_carrier_misc</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_carrier_liferafts</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.262811661" y="-0.454048038" z="-0.064097" />
+   <bbMax x="0.264338344" y="0.287221968" z="0.6836519" />
+   <bsCentre x="0.0007633567" y="-0.0834130347" z="0.309777439" />
+   <bsRadius value="0.588748" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_carrier_light_01</name>
+   <textureDictionary>hei_prop_carrier_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_carrier_light_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_58E5FC83</name>
+     <offsetPosition x="0" y="0.1303711" z="-0.309692919" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_58E5FC83</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.084472" y="-0.477316648" z="-0.009256" />
+   <bbMax x="2.01397228" y="0.274887353" z="1.01407993" />
+   <bsCentre x="-0.03524995" y="-0.101214647" z="0.502411962" />
+   <bsRadius value="2.14536" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_carrier_lightset_1</name>
+   <textureDictionary>hei_prop_carrier_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_carrier_lightset_1</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_E15398E7</name>
+     <offsetPosition x="0.0483398438" y="0.08630419" z="-0.27947998" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_sparking_wires</fxName>
+     <fxType value="3" />
+     <boneTag value="-1" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_E15398E7</name>
+     <offsetPosition x="0.0180397034" y="0.0338888168" z="-0.061793983" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_E15398E7</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_E15398E7</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_E15398E7</name>
+     <offsetPosition x="0" y="-9.536743E-07" z="0" />
+     <offsetRotation x="0" y="0" z="-0.642788053" w="0.7660441" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_E15398E7</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_glass_bulb</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.597639" y="-0.686289" z="0.002835" />
+   <bbMax x="1.597635" y="0.68626" z="1.934839" />
+   <bsCentre x="-2.026558E-06" y="-1.44839287E-05" z="0.968836963" />
+   <bsRadius value="1.989114" />
+   <hdTextureDist value="12" />
+   <name>hei_prop_carrier_ord_01</name>
+   <textureDictionary>hash_0ED097A0</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FD9AAE46</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_ord_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.98769724" y="-0.296732247" z="-0.0146" />
+   <bbMax x="1.54604733" y="0.515851259" z="1.0886" />
+   <bsCentre x="-0.220824957" y="0.109559506" z="0.53700006" />
+   <bsRadius value="1.895039" />
+   <hdTextureDist value="12" />
+   <name>hei_prop_carrier_ord_03</name>
+   <textureDictionary>hash_22821759</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_carrier_ord_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_06BCE213</name>
+     <offsetPosition x="-0.7278433" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_tanker</explosionName>
+     <boneTag value="37849" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="4" />
+    </Item>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_06BCE213</name>
+     <offsetPosition x="0.6275034" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_tanker</explosionName>
+     <boneTag value="37849" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="4" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_06BCE213</name>
+     <offsetPosition x="0.9637461" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_metal_frag</fxName>
+     <fxType value="4" />
+     <boneTag value="37849" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_06BCE213</name>
+     <offsetPosition x="-0.0970459" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_metal_frag</fxName>
+     <fxType value="4" />
+     <boneTag value="37849" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_06BCE213</name>
+     <offsetPosition x="-1.17321777" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_metal_frag</fxName>
+     <fxType value="4" />
+     <boneTag value="37849" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.708413" y="-0.105512" z="-0.971184" />
+   <bbMax x="0.697573" y="0.120226" z="0.971184" />
+   <bsCentre x="-0.00541996956" y="0.0073570013" z="0" />
+   <bsRadius value="1.204216" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_carrier_panel_1</name>
+   <textureDictionary>hei_prop_carrier_panel</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_carrier_panel_1</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_22E43DC0</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_electric_crackle</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.097932" y="-0.077874" z="-0.447718" />
+   <bbMax x="1.099245" y="0.104702" z="0.447716" />
+   <bsCentre x="0.000656485558" y="0.013414003" z="-9.834766E-07" />
+   <bsRadius value="1.189824" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_carrier_panel_2</name>
+   <textureDictionary>hei_prop_carrier_panel</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_carrier_panel_2</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_341C6030</name>
+     <offsetPosition x="-0.04626465" y="-0.0241599083" z="0.132092953" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_electric_crackle</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.22754312" y="-0.07810281" z="-0.648664" />
+   <bbMax x="1.2275424" y="0.078455" z="0.648498058" />
+   <bsCentre x="-3.57627869E-07" y="0.000176094472" z="-8.29696655E-05" />
+   <bsRadius value="1.390556" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_carrier_panel_3</name>
+   <textureDictionary>hei_prop_carrier_panel</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_carrier_panel_3</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_7F7A76EB</name>
+     <offsetPosition x="-0.0413475037" y="-0.009703159" z="-0.0711680651" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_electric_crackle</fxName>
+     <fxType value="0" />
+     <boneTag value="43984" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_7F7A76EB</name>
+     <offsetPosition x="0.09890747" y="-0.0241599083" z="-0.07116902" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_electric_crackle</fxName>
+     <fxType value="0" />
+     <boneTag value="43985" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_7F7A76EB</name>
+     <offsetPosition x="-0.0294494629" y="-0.009704113" z="0.0115129948" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_electric_crackle</fxName>
+     <fxType value="0" />
+     <boneTag value="43986" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.823875" y="-0.105516" z="-0.552007" />
+   <bbMax x="0.823875" y="0.120226" z="0.552008" />
+   <bsCentre x="0" y="0.00735500455" z="4.76837158E-07" />
+   <bsRadius value="0.9981093" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_carrier_panel_4</name>
+   <textureDictionary>hei_prop_carrier_panel</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_carrier_panel_4</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_103C9871</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_electric_crackle</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.186238" y="-0.305131" z="-0.301698" />
+   <bbMax x="0.207626" y="0.004292" z="0.301696" />
+   <bsCentre x="0.0106939971" y="-0.150419489" z="-9.834766E-07" />
+   <bsRadius value="0.3920956" />
+   <hdTextureDist value="12" />
+   <name>hei_prop_carrier_phone_01</name>
+   <textureDictionary>hash_3EFA30A2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_EDF41FAA</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_phone_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.186238" y="-0.247378" z="-0.301698" />
+   <bbMax x="0.207626" y="0.004292" z="0.301696" />
+   <bsCentre x="0.0106939971" y="-0.121543005" z="-9.834766E-07" />
+   <bsRadius value="0.3816251" />
+   <hdTextureDist value="12" />
+   <name>hei_prop_carrier_phone_02</name>
+   <textureDictionary>hash_3EFA30A2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_EDF41FAA</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_phone_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="13238784" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.040814" y="-2.025608" z="-0.025076" />
+   <bbMax x="4.011386" y="0.33535" z="3.297476" />
+   <bsCentre x="-0.0147137642" y="-0.845129" z="1.6362" />
+   <bsRadius value="4.512522" />
+   <hdTextureDist value="75" />
+   <name>hei_prop_carrier_radar_1</name>
+   <textureDictionary>hash_3E33A7C7</textureDictionary>
+   <clipDictionary>hei_v_heist1</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_carrier_radar_1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="13107712" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.040814" y="-2.025608" z="-0.025076" />
+   <bbMax x="4.011386" y="0.33535" z="3.297476" />
+   <bsCentre x="-0.0147137642" y="-0.845129" z="1.6362" />
+   <bsRadius value="4.512522" />
+   <hdTextureDist value="75" />
+   <name>hei_prop_carrier_radar_1_l1</name>
+   <textureDictionary>hash_D00B9412</textureDictionary>
+   <clipDictionary>hei_v_heist1</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>v_heist1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_radar_1_l1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.447003" y="-2.447003" z="-0.013135" />
+   <bbMax x="3.014637" y="2.524689" z="4.7919" />
+   <bsCentre x="0.283817053" y="0.0388431549" z="2.3893826" />
+   <bsRadius value="4.405553" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_carrier_radar_2</name>
+   <textureDictionary>hei_prop_carrier_radars</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_carrier_radar_2</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_446754F1</name>
+     <offsetPosition x="0" y="0" z="1.749004" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_smoke_foundry</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="549584928" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.684506" y="-1.080123" z="0.003931" />
+   <bbMax x="4.544518" y="1.261402" z="4.736431" />
+   <bsCentre x="0.430006027" y="0.09063959" z="2.370181" />
+   <bsRadius value="4.888664" />
+   <hdTextureDist value="15" />
+   <name>hei_prop_carrier_stair_01a</name>
+   <textureDictionary>hei_prop_h_mil_stair</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_331FF170</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_stair_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="549584928" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.378644" y="-1.08017" z="0.003931" />
+   <bbMax x="4.228506" y="1.259452" z="2.677025" />
+   <bsCentre x="-0.07506895" y="0.089640975" z="1.34047806" />
+   <bsRadius value="4.655704" />
+   <hdTextureDist value="15" />
+   <name>hei_prop_carrier_stair_01b</name>
+   <textureDictionary>hei_prop_h_mil_stair</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_331FF170</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_stair_01b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.949878" y="-2.22758" z="-0.98625" />
+   <bbMax x="0.953765" y="1.164652" z="0.819763" />
+   <bsCentre x="0.001943469" y="-0.5314641" z="-0.08324349" />
+   <bsRadius value="2.14434" />
+   <hdTextureDist value="12" />
+   <name>hei_prop_carrier_trailer_01</name>
+   <textureDictionary>hash_081FBAE9</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_heist1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_carrier_trailer_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.056689" y="-0.703125" z="-0.543637" />
+   <bbMax x="0.056691" y="0.703125" z="0.543637" />
+   <bsCentre x="9.983778E-07" y="0" z="0" />
+   <bsRadius value="0.8905839" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_cc_metalcover_01</name>
+   <textureDictionary>hei_prop_cc_metalcover_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_heist1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_cc_metalcover_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.575744" y="-0.772171" z="-0.537747" />
+   <bbMax x="0.575744" y="0.772171" z="0.537747" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="1.103132" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_crate_stack_01</name>
+   <textureDictionary>hash_A38A11E2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_heist1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_crate_stack_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.036388" y="-0.112394" z="-1.059324" />
+   <bbMax x="1.372991" y="0.050299" z="1.059324" />
+   <bsCentre x="0.6683015" y="-0.0310475" z="0" />
+   <bsRadius value="1.274901" />
+   <hdTextureDist value="15" />
+   <name>hei_prop_heist_carrierdoorl</name>
+   <textureDictionary>hash_66642C73</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_6276C166</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_heist_carrierdoorl</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.036388" y="-0.050079" z="-1.059324" />
+   <bbMax x="1.372991" y="0.112079" z="1.059324" />
+   <bsCentre x="0.6683015" y="0.031" z="0" />
+   <bsRadius value="1.274884" />
+   <hdTextureDist value="15" />
+   <name>hei_prop_heist_carrierdoorr</name>
+   <textureDictionary>hash_0B08128A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_0B08128A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_heist_carrierdoorr</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="604110848" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.544012" y="-0.117422" z="-0.009466" />
+   <bbMax x="0.0574" y="0.075009" z="3.114595" />
+   <bsCentre x="-2.743306" y="-0.0212064981" z="1.55256438" />
+   <bsRadius value="3.208294" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_station_gate</name>
+   <textureDictionary>hash_15A3B2BE</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_15A3B2BE</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_station_gate</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.649054" y="-1E-06" z="-0.60825" />
+   <bbMax x="0.649054" y="1E-06" z="0.60825" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.8895162" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_glass_01</name>
+   <textureDictionary>hei_prop_yah_glass</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_yah_glass_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.432355" y="-0.000566" z="-0.740573" />
+   <bbMax x="0.432355" y="0.000567" z="0.740573" />
+   <bsCentre x="0" y="5.000038E-07" z="0" />
+   <bsRadius value="0.8575427" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_glass_02</name>
+   <textureDictionary>hei_prop_yah_glass</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_yah_glass_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.618393" y="-1.4E-05" z="-0.69179" />
+   <bbMax x="0.618393" y="1.4E-05" z="0.691789" />
+   <bsCentre x="0" y="0" z="-4.76837158E-07" />
+   <bsRadius value="0.9278915" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_glass_03</name>
+   <textureDictionary>hei_prop_yah_glass</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_yah_glass_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.519284" y="-0.000404" z="-0.474795" />
+   <bbMax x="0.519282" y="0.000404" z="0.474795" />
+   <bsCentre x="-1.013279E-06" y="0" z="0" />
+   <bsRadius value="0.703623" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_glass_04</name>
+   <textureDictionary>hei_prop_yah_glass</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_yah_glass_04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.906246" y="-1.9E-05" z="-1.732784" />
+   <bbMax x="0.906246" y="1.8E-05" z="1.732784" />
+   <bsCentre x="0" y="-5.00000169E-07" z="0" />
+   <bsRadius value="1.95546" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_glass_05</name>
+   <textureDictionary>hei_prop_yah_glass</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_yah_glass_05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.794135" y="-0.000101" z="-2.254451" />
+   <bbMax x="0.794136" y="0.0001" z="2.254451" />
+   <bsCentre x="4.76837158E-07" y="-5.000038E-07" z="0" />
+   <bsRadius value="2.39023" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_glass_06</name>
+   <textureDictionary>hei_prop_yah_glass</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_yah_glass_06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.450781" y="-5.2E-05" z="-0.673542" />
+   <bbMax x="0.450781" y="5.3E-05" z="0.673541" />
+   <bsCentre x="0" y="5.00000169E-07" z="-4.76837158E-07" />
+   <bsRadius value="0.81047" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_glass_07</name>
+   <textureDictionary>hei_prop_yah_glass</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_yah_glass_07</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.732896" y="0" z="-0.680622" />
+   <bbMax x="1.732896" y="0" z="0.680624" />
+   <bsCentre x="0" y="0" z="1.013279E-06" />
+   <bsRadius value="1.861767" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_glass_08</name>
+   <textureDictionary>hei_prop_yah_glass</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_yah_glass_08</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.61877" y="-0.001154" z="-1.015456" />
+   <bbMax x="0.618781" y="0.00115" z="1.015455" />
+   <bsCentre x="5.48362732E-06" y="-2.00001523E-06" z="-4.76837158E-07" />
+   <bsRadius value="1.189132" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_glass_09</name>
+   <textureDictionary>hei_prop_yah_glass</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_yah_glass_09</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.452481" y="-8E-06" z="-1.015456" />
+   <bbMax x="0.452468" y="1.1E-05" z="1.015455" />
+   <bsCentre x="-6.49690628E-06" y="1.4999996E-06" z="-4.76837158E-07" />
+   <bsRadius value="1.111703" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_glass_10</name>
+   <textureDictionary>hei_prop_yah_glass</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>hei_prop_yah_glass_10</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.40596" y="-1.19605" z="0.001666" />
+   <bbMax x="0.40596" y="1.196051" z="0.927113" />
+   <bsCentre x="0" y="4.76837158E-07" z="0.4643895" />
+   <bsRadius value="1.345159" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_lounger</name>
+   <textureDictionary>hei_prop_yah_furniture</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_heist1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_yah_lounger</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.336765" y="-0.402621" z="0.00193" />
+   <bbMax x="0.336765" y="0.402618" z="1.310507" />
+   <bsCentre x="0" y="-1.51991844E-06" z="0.6562185" />
+   <bsRadius value="0.8388126" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_seat_01</name>
+   <textureDictionary>hei_prop_yah_furniture</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_heist1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_yah_seat_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.493195" y="-0.44594" z="0.007336" />
+   <bbMax x="0.493196" y="0.44594" z="1.069013" />
+   <bsCentre x="5.066395E-07" y="0" z="0.5381745" />
+   <bsRadius value="0.8508195" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_seat_02</name>
+   <textureDictionary>hei_prop_yah_furniture</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_heist1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_yah_seat_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.833302" y="-0.446382" z="0.006534" />
+   <bbMax x="0.833303" y="0.446381" z="1.077271" />
+   <bsCentre x="4.76837158E-07" y="-4.76837158E-07" z="0.5419025" />
+   <bsRadius value="1.086402" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_seat_03</name>
+   <textureDictionary>hei_prop_yah_furniture</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_heist1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_yah_seat_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.251221" y="-0.235256" z="-0.000268" />
+   <bbMax x="0.251221" y="0.235256" z="0.45933" />
+   <bsCentre x="0" y="0" z="0.229531" />
+   <bsRadius value="0.4138417" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_table_01</name>
+   <textureDictionary>hei_prop_yah_furniture</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_heist1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_yah_table_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.708555" y="-0.326936" z="-0.002986" />
+   <bbMax x="0.708553" y="0.326936" z="0.456611" />
+   <bsCentre x="-9.536743E-07" y="0" z="0.226812512" />
+   <bsRadius value="0.8134761" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_table_02</name>
+   <textureDictionary>hei_prop_yah_furniture</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_heist1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_yah_table_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.000002" y="-0.605933" z="-0.000467" />
+   <bbMax x="1.000002" y="0.605933" z="0.930017" />
+   <bsCentre x="0" y="0" z="0.464775" />
+   <bsRadius value="1.258415" />
+   <hdTextureDist value="5" />
+   <name>hei_prop_yah_table_03</name>
+   <textureDictionary>hei_prop_yah_furniture</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_heist1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_prop_yah_table_03</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>hei_v_heist1</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

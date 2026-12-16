@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.105517" y="-1.549093" z="0.002803" />
+   <bbMax x="0.750272" y="1.550587" z="2.982909" />
+   <bsCentre x="-0.177622557" y="0.0007469654" z="1.49285591" />
+   <bsRadius value="2.341634" />
+   <hdTextureDist value="5" />
+   <name>des_frenchdoors_end</name>
+   <textureDictionary>des_frenchdoors</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_frenchdoors_end</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="512" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.051994" y="-1.051432" z="0.002803" />
+   <bbMax x="0.141268" y="1.050416" z="2.982909" />
+   <bsCentre x="0.044637" y="-0.0005079508" z="1.49285591" />
+   <bsRadius value="1.825935" />
+   <hdTextureDist value="5" />
+   <name>des_frenchdoors_root</name>
+   <textureDictionary>des_frenchdoors_txd</textureDictionary>
+   <clipDictionary>des_frenchdoors</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_frenchdoors_root</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_frenchdoors_root</name>
+     <offsetPosition x="0.298858643" y="0" z="1.52044725" />
+     <offsetRotation x="0" y="0" z="0.675590336" w="0.737277269" />
+     <fxName>ray_fam3_glass_break</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="512" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.041515" y="-0.986933053" z="-0.08911" />
+   <bbMax x="0.130939" y="0.147666" z="2.91765833" />
+   <bsCentre x="0.044712" y="-0.4196335" z="1.4142741" />
+   <bsRadius value="1.60917" />
+   <hdTextureDist value="5" />
+   <name>des_frenchdoors_rootb</name>
+   <textureDictionary>des_frenchdoors_txd</textureDictionary>
+   <clipDictionary>des_frenchdoors</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_frenchdoors_rootb</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.051994" y="-1.051432" z="-0.073574" />
+   <bbMax x="0.141268" y="1.050416" z="2.982909" />
+   <bsCentre x="0.044637" y="-0.0005079508" z="1.45466757" />
+   <bsRadius value="1.857229" />
+   <hdTextureDist value="5" />
+   <name>des_frenchdoors_start</name>
+   <textureDictionary>des_frenchdoors</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_frenchdoors_start</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_frenchdoors</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_frenchdoor</Name>
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.105517" y="-1.549093" z="-0.08911" />
+   <bbMax x="0.750272" y="1.550587" z="2.982909" />
+   <bsCentre x="-0.177622557" y="0.0007469654" z="1.44689941" />
+   <bsRadius value="2.371143" />
+   <StartModel>DES_Frenchdoors_START</StartModel>
+   <EndModel>DES_Frenchdoors_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName>des_french_doors</PtFxAssetName>
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_frenchdoors</AnimDict>
+     <AnimName>DES_Frenchdoors_ROOT</AnimName>
+     <AnimatedModel>DES_Frenchdoors_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.2988586" y="0" z="1.520447" />
+       <fxOffsetRot x="0" y="0" z="0.6755903" w="0.7372773" />
+       <boneTag value="0" />
+       <startPhase value="0" />
+       <endPhase value="0" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_fam3_glass_break</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_frenchdoors</AnimDict>
+     <AnimName>DES_Frenchdoors_ROOTb</AnimName>
+     <AnimatedModel>DES_Frenchdoors_ROOTb</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.0763054" y="-27.5788345" z="-3.267153" />
+   <bbMax x="16.9531689" y="34.4868774" z="3.267155" />
+   <bsCentre x="0.4384308" y="3.45402145" z="9.536743E-07" />
+   <bsRadius value="35.30508" />
+   <hdTextureDist value="50" />
+   <name>hei_sm_15_garage</name>
+   <textureDictionary>hash_4DD0BB73</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_sm_15_garage</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-23.7609062" y="-11.6415939" z="-3.264111" />
+   <bbMax x="29.5528088" y="12.0340443" z="4.231012" />
+   <bsCentre x="2.89595032" y="0.196225166" z="0.4834504" />
+   <bsRadius value="29.40691" />
+   <hdTextureDist value="25" />
+   <name>hei_sm_15_garage_detail</name>
+   <textureDictionary>hei_sm_15_garage_detail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>hei_sm_15_garage_detail</assetName>
+   <extensions />
+  </Item>
+  <Item type="CMloArchetypeDef">
+   <lodDist value="200" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="0" y="0" z="0" />
+   <bbMax x="0" y="0" z="0" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0" />
+   <hdTextureDist value="5" />
+   <name>hei_sm_15_carpark</name>
+   <textureDictionary />
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_4644BB3C</physicsDictionary>
+   <assetType>ASSET_TYPE_ASSETLESS</assetType>
+   <assetName>hei_sm_15_carpark</assetName>
+   <extensions />
+   <mloFlags value="0" />
+   <entities>
+    <Item type="CEntityDef">
+     <archetypeName>hei_sm_15_garage</archetypeName>
+     <flags value="1572864" />
+     <guid value="3839696078" />
+     <position x="-3.3581543" y="-0.000122070313" z="-0.05789566" />
+     <rotation x="0" y="0" z="0.651437" w="0.7587028" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="100" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+    <Item type="CEntityDef">
+     <archetypeName>hei_sm_15_garage_detail</archetypeName>
+     <flags value="1572864" />
+     <guid value="1777302171" />
+     <position x="0" y="0" z="0" />
+     <rotation x="0" y="0" z="0" w="1" />
+     <scaleXY value="1" />
+     <scaleZ value="1" />
+     <parentIndex value="-1" />
+     <lodDist value="50" />
+     <childLodDist value="0" />
+     <lodLevel>LODTYPES_DEPTH_ORPHANHD</lodLevel>
+     <numChildren value="0" />
+     <priorityLevel>PRI_REQUIRED</priorityLevel>
+     <extensions />
+     <ambientOcclusionMultiplier value="255" />
+     <artificialAmbientOcclusion value="255" />
+     <tintValue value="0" />
+    </Item>
+   </entities>
+   <rooms itemType="CMloRoomDef">
+    <Item>
+     <name>limbo</name>
+     <bbMin x="3.40282347E+38" y="3.40282347E+38" z="3.40282347E+38" />
+     <bbMax x="-3.40282347E+38" y="-3.40282347E+38" z="-3.40282347E+38" />
+     <blend value="1" />
+     <timecycleName />
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="1" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects />
+    </Item>
+    <Item>
+     <name>GtaMloRoom002</name>
+     <bbMin x="-34.8838959" y="-20.0630264" z="-3.32504869" />
+     <bbMax x="29.5528088" y="21.9744663" z="4.231012" />
+     <blend value="1" />
+     <timecycleName>hash_A3810B89</timecycleName>
+     <secondaryTimecycleName />
+     <flags value="96" />
+     <portalCount value="1" />
+     <floorId value="0" />
+     <exteriorVisibiltyDepth value="-1" />
+     <attachedObjects>0 1</attachedObjects>
+    </Item>
+   </rooms>
+   <portals itemType="CMloPortalDef">
+    <Item>
+     <roomFrom value="1" />
+     <roomTo value="0" />
+     <flags value="8256" />
+     <mirrorPriority value="0" />
+     <opacity value="0" />
+     <audioOcclusion value="0" />
+     <corners>
+      <Item>-24.7748146, -4.728545, 2.79874587, NaN</Item>
+      <Item>-28.9195271, 1.54592633, 2.79874253, NaN</Item>
+      <Item>-28.9195213, 1.54592824, -1.51442885, NaN</Item>
+      <Item>-24.7748089, -4.72854328, -1.51442552, NaN</Item>
+     </corners>
+     <attachedObjects />
+    </Item>
+   </portals>
+   <entitySets itemType="CMloEntitySet" />
+   <timeCycleModifiers itemType="CMloTimeCycleModifier" />
+  </Item>
+ </archetypes>
+ <name>hei_sm_15_interior_0_sm_15_carpark</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

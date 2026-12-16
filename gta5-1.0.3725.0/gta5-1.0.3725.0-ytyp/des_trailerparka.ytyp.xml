@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-89.7766647" y="-103.433548" z="-38.2694473" />
+   <bbMax x="98.93336" y="88.704834" z="7.689297" />
+   <bsCentre x="4.57834625" y="-7.364357" z="-15.2900753" />
+   <bsRadius value="136.6024" />
+   <hdTextureDist value="5" />
+   <name>des_trailerparka_01</name>
+   <textureDictionary>des_trailerparka</textureDictionary>
+   <clipDictionary>des_trailerparka</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_trailerparka_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_trailerparka_01</name>
+     <offsetPosition x="0.310126781" y="0.4140696" z="0.329960316" />
+     <offsetRotation x="0.572080553" y="0.738881469" z="-0.102708109" w="0.340924" />
+     <fxName>ray_trailerpark_dust</fxName>
+     <fxType value="6" />
+     <boneTag value="7945" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_trailerparka_01</name>
+     <offsetPosition x="0.106532685" y="2.45170188" z="-0.208533525" />
+     <offsetRotation x="-0.2637672" y="-0.61463964" z="0.6813318" w="-0.297375351" />
+     <fxName>ray_trailerpark_dust</fxName>
+     <fxType value="6" />
+     <boneTag value="7896" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_trailerparka_01</name>
+     <offsetPosition x="-1.70141149" y="-2.45539379" z="-0.290940762" />
+     <offsetRotation x="0.5028838" y="0.751509249" z="0.383502" w="-0.187797055" />
+     <fxName>ray_trailerpark_dust</fxName>
+     <fxType value="6" />
+     <boneTag value="7941" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_trailerparka_01</name>
+     <offsetPosition x="-0.139435768" y="0.057356704" z="1.10414541" />
+     <offsetRotation x="0.886502862" y="-0.412353635" z="0.161397666" w="0.13426879" />
+     <fxName>ray_trailerpark_dust</fxName>
+     <fxType value="6" />
+     <boneTag value="7928" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-26.00597" y="-16.64502" z="-29.633873" />
+   <bbMax x="29.01474" y="26.5124512" z="5.383125" />
+   <bsCentre x="1.504385" y="4.933716" z="-12.1253738" />
+   <bsRadius value="39.10254" />
+   <hdTextureDist value="5" />
+   <name>des_trailerparka_02</name>
+   <textureDictionary>des_trailerparka</textureDictionary>
+   <clipDictionary>des_trailerparka</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_trailerparka_02</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_trailerparka</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_trailerparka</Name>
+   <lodDist value="-1" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-89.7766647" y="-103.433548" z="-38.2694473" />
+   <bbMax x="98.93336" y="88.704834" z="7.689297" />
+   <bsCentre x="4.57834625" y="-7.364357" z="-15.2900753" />
+   <bsRadius value="136.6024" />
+   <StartModel></StartModel>
+   <EndModel></EndModel>
+   <StartImapFile>trailerparka_grp1</StartImapFile>
+   <EndImapFile>trailerparka_grp2</EndImapFile>
+   <PtFxAssetName>des_trailerpark</PtFxAssetName>
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_trailerparka</AnimDict>
+     <AnimName>DES_trailerparkA_01</AnimName>
+     <AnimatedModel>DES_trailerparkA_01</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.1065329" y="2.451627" z="-0.2085405" />
+       <fxOffsetRot x="-0.2637672" y="-0.6146396" z="0.6813318" w="-0.2973754" />
+       <boneTag value="7896" />
+       <startPhase value="0.33" />
+       <endPhase value="0.33" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_trailerpark_dust</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-1.701465" y="-2.455346" z="-0.2910067" />
+       <fxOffsetRot x="0.5028838" y="0.7515092" z="0.383502" w="-0.1877971" />
+       <boneTag value="7941" />
+       <startPhase value="0.24" />
+       <endPhase value="0.24" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_trailerpark_dust</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.3101862" y="0.4140548" z="0.3299599" />
+       <fxOffsetRot x="0.5720806" y="0.7388815" z="-0.1027081" w="0.340924" />
+       <boneTag value="7945" />
+       <startPhase value="0.255" />
+       <endPhase value="0.255" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_trailerpark_dust</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.06650834" y="-0.08080956" z="-1.109433" />
+       <fxOffsetRot x="0.8865029" y="-0.4123536" z="0.1613977" w="0.1342688" />
+       <boneTag value="7928" />
+       <startPhase value="0.38" />
+       <endPhase value="0.38" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_trailerpark_dust</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_trailerparka</AnimDict>
+     <AnimName>DES_trailerparkA_02</AnimName>
+     <AnimatedModel>DES_trailerparkA_02</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

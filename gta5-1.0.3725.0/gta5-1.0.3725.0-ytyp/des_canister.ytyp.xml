@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-8" y="-6.5" z="-0.8" />
+   <bbMax x="9" y="142" z="3.6" />
+   <bsCentre x="0.5" y="67.75" z="1.4000001" />
+   <bsRadius value="74.76732" />
+   <hdTextureDist value="5" />
+   <name>des_gas_cage_root</name>
+   <textureDictionary>des_canisters</textureDictionary>
+   <clipDictionary>des_canister</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-8" y="-6.5" z="-1" />
+   <bbMax x="9" y="142" z="3.5" />
+   <bsCentre x="0.5" y="67.75" z="1.25" />
+   <bsRadius value="74.76881" />
+   <hdTextureDist value="5" />
+   <name>des_gas_can_root</name>
+   <textureDictionary>des_canisters</textureDictionary>
+   <clipDictionary>des_canister</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_gas_can_root</name>
+     <offsetPosition x="-1.104991" y="-2.95377612" z="-0.579187" />
+     <offsetRotation x="4.99999942E-06" y="-8.999999E-06" z="0.749352932" w="-0.662170947" />
+     <fxName>RAY_FAM4_CAN_IMPACT</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_gas_can_root</name>
+     <offsetPosition x="0.950904965" y="0.135541916" z="-0.579147" />
+     <offsetRotation x="-3.999999E-06" y="6.99999828E-06" z="-0.556748867" w="0.830680847" />
+     <fxName>RAY_FAM4_CAN_IMPACT</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_gas_can_root</name>
+     <offsetPosition x="1.20159006" y="2.898855" z="-0.579077959" />
+     <offsetRotation x="-4.000001E-06" y="7.000002E-06" z="-0.5533931" w="0.8329202" />
+     <fxName>RAY_FAM4_CAN_IMPACT</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_gas_can_root</name>
+     <offsetPosition x="-1.219422" y="-0.347494125" z="-0.579122961" />
+     <offsetRotation x="-4.00000226E-06" y="7.00000373E-06" z="-0.584395349" w="0.811469138" />
+     <fxName>RAY_FAM4_CAN_IMPACT</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_gas_can_root</name>
+     <offsetPosition x="2.524797" y="2.6514647" z="-0.579094" />
+     <offsetRotation x="-4.000002E-06" y="6.000003E-06" z="-0.121304058" w="0.9926154" />
+     <fxName>RAY_FAM4_CAN_IMPACT</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_gas_can_root</name>
+     <offsetPosition x="3.101173" y="1.207289" z="-0.579135954" />
+     <offsetRotation x="-4.00000135E-06" y="7.00000328E-06" z="-0.461015165" w="0.8873923" />
+     <fxName>RAY_FAM4_CAN_IMPACT</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_gas_can_root</name>
+     <offsetPosition x="1.081215" y="-4.19872" z="-0.579241" />
+     <offsetRotation x="-4.000001E-06" y="7.000002E-06" z="-0.552030146" w="0.833824158" />
+     <fxName>RAY_FAM4_CAN_IMPACT</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_gas_can_root</name>
+     <offsetPosition x="0.761037946" y="-5.14883327" z="-0.579247952" />
+     <offsetRotation x="-4.000001E-06" y="7.000002E-06" z="-0.552030146" w="0.833824158" />
+     <fxName>RAY_FAM4_CAN_IMPACT</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_gas_can_root</name>
+     <offsetPosition x="3.733736" y="3.935984" z="-0.579135954" />
+     <offsetRotation x="-4.000002E-06" y="6.000003E-06" z="-0.121304058" w="0.9926154" />
+     <fxName>RAY_FAM4_CAN_IMPACT</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-8" y="-6.5" z="-1" />
+   <bbMax x="9" y="142" z="3.4" />
+   <bsCentre x="0.5" y="67.75" z="1.2" />
+   <bsRadius value="74.76732" />
+   <hdTextureDist value="5" />
+   <name>des_gas_doors_root</name>
+   <textureDictionary>des_canisters</textureDictionary>
+   <clipDictionary>des_canister</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_canister</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>DES_Canister</Name>
+   <lodDist value="-1" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-8" y="-6.5" z="-1" />
+   <bbMax x="9" y="142" z="3.6" />
+   <bsCentre x="0.5" y="67.75" z="1.3" />
+   <bsRadius value="74.77033" />
+   <StartModel></StartModel>
+   <EndModel></EndModel>
+   <StartImapFile>hash_DFE9F9BC</StartImapFile>
+   <EndImapFile>hash_D3A0B643</EndImapFile>
+   <PtFxAssetName>des_canister</PtFxAssetName>
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_canister</AnimDict>
+     <AnimName>DES_Gas_cage_ROOT</AnimName>
+     <AnimatedModel>DES_Gas_cage_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_canister</AnimDict>
+     <AnimName>DES_Gas_can_ROOT</AnimName>
+     <AnimatedModel>DES_Gas_can_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-1.104991" y="-2.953776" z="-0.579187" />
+       <fxOffsetRot x="4.999999E-06" y="-8.999999E-06" z="0.7493529" w="-0.6621709" />
+       <boneTag value="0" />
+       <startPhase value="0.5928571" />
+       <endPhase value="0.5928571" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_FAM4_CAN_IMPACT</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.950905" y="0.1355419" z="-0.579147" />
+       <fxOffsetRot x="-3.999999E-06" y="6.999998E-06" z="-0.5567489" w="0.8306808" />
+       <boneTag value="0" />
+       <startPhase value="0.5671428" />
+       <endPhase value="0.5671428" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_FAM4_CAN_IMPACT</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.20159" y="2.898855" z="-0.579078" />
+       <fxOffsetRot x="-4.000001E-06" y="7.000002E-06" z="-0.5533931" w="0.8329202" />
+       <boneTag value="0" />
+       <startPhase value="0.5657143" />
+       <endPhase value="0.5657143" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_FAM4_CAN_IMPACT</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-1.219422" y="-0.3474941" z="-0.579123" />
+       <fxOffsetRot x="-4.000002E-06" y="7.000004E-06" z="-0.5843953" w="0.8114691" />
+       <boneTag value="0" />
+       <startPhase value="0.5771428" />
+       <endPhase value="0.5771428" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_FAM4_CAN_IMPACT</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="2.524797" y="2.651465" z="-0.579094" />
+       <fxOffsetRot x="-4.000002E-06" y="6.000003E-06" z="-0.1213041" w="0.9926154" />
+       <boneTag value="0" />
+       <startPhase value="0.5871429" />
+       <endPhase value="0.5871429" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_FAM4_CAN_IMPACT</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="3.101173" y="1.207289" z="-0.579136" />
+       <fxOffsetRot x="-4.000001E-06" y="7.000003E-06" z="-0.4610152" w="0.8873923" />
+       <boneTag value="0" />
+       <startPhase value="0.5757143" />
+       <endPhase value="0.5757143" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_FAM4_CAN_IMPACT</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.081215" y="-4.19872" z="-0.579241" />
+       <fxOffsetRot x="-4.000001E-06" y="7.000002E-06" z="-0.5520301" w="0.8338242" />
+       <boneTag value="0" />
+       <startPhase value="0.6242857" />
+       <endPhase value="0.6242857" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_FAM4_CAN_IMPACT</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.7610379" y="-5.148833" z="-0.579248" />
+       <fxOffsetRot x="-4.000001E-06" y="7.000002E-06" z="-0.5520301" w="0.8338242" />
+       <boneTag value="0" />
+       <startPhase value="0.6157143" />
+       <endPhase value="0.6157143" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_FAM4_CAN_IMPACT</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="3.733736" y="3.935984" z="-0.579136" />
+       <fxOffsetRot x="-4.000002E-06" y="6.000003E-06" z="-0.1213041" w="0.9926154" />
+       <boneTag value="0" />
+       <startPhase value="0.5942857" />
+       <endPhase value="0.5942857" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>RAY_FAM4_CAN_IMPACT</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_canister</AnimDict>
+     <AnimName>DES_Gas_doors_ROOT</AnimName>
+     <AnimatedModel>DES_Gas_doors_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

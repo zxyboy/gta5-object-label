@@ -1,0 +1,750 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.139583" y="-0.09037" z="-0.846087" />
+   <bbMax x="0.054071" y="0.01824" z="0.846087" />
+   <bsCentre x="-0.542756" y="-0.036065" z="0" />
+   <bsRadius value="1.036829" />
+   <hdTextureDist value="5" />
+   <name>m24_1_prop_m41_corkerssafedoor_01a</name>
+   <textureDictionary>m24_1_prop_m41_corkerswallsafe_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m24_1_lev_des</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m24_1_prop_m41_corkerssafedoor_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.671471" y="-1.000216" z="-5.3E-05" />
+   <bbMax x="0" y="1.000217" z="3.338623" />
+   <bsCentre x="-0.3357355" y="4.76837158E-07" z="1.66928494" />
+   <bsRadius value="1.974801" />
+   <hdTextureDist value="5" />
+   <name>m24_1_prop_m41_corkerswallsafe_01a</name>
+   <textureDictionary>m24_1_prop_m41_corkerswallsafe_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m24_1_lev_des</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m24_1_prop_m41_corkerswallsafe_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.335211" y="-0.09231" z="-0.00333" />
+   <bbMax x="0.335162" y="0.516487" z="2.513616" />
+   <bsCentre x="-2.4497509E-05" y="0.21208851" z="1.255143" />
+   <bsRadius value="1.337446" />
+   <hdTextureDist value="5" />
+   <name>m24_1_prop_m41_electricbox_01a</name>
+   <textureDictionary>m24_1_prop_m41_electricbox_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m24_1_lev_des</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m24_1_prop_m41_electricbox_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.478111" y="-0.468197" z="-0.257774" />
+   <bbMax x="0.239899" y="2.5E-05" z="0.257774" />
+   <bsCentre x="-0.119105995" y="-0.234085992" z="0" />
+   <bsRadius value="0.50014" />
+   <hdTextureDist value="12.5" />
+   <name>m24_1_prop_m41_fuse_box_01a</name>
+   <textureDictionary>m24_1_prop_m41_fuse_box_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m24_1_prop_m41_fuse_box_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.35944" y="-0.393585" z="0.002586" />
+   <bbMax x="0.355182" y="0.402743" z="2.057271" />
+   <bsCentre x="-0.0021289885" y="0.00457900763" z="1.02992857" />
+   <bsRadius value="1.158291" />
+   <hdTextureDist value="5" />
+   <name>m24_1_prop_m41_jammer_01a</name>
+   <textureDictionary>m24_1_prop_m41_jammer_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m24_1_prop_m41_jammer_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_DD3840D7</name>
+     <offsetPosition x="0" y="0" z="0.160416" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_gas_canister</explosionName>
+     <boneTag value="0" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="0" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_DD3840D7</name>
+     <offsetPosition x="0" y="0" z="0.181168" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electric_crackle</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_DD3840D7</name>
+     <offsetPosition x="0" y="0" z="0.265884" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_metal_frag</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.395041466" y="-1.29737" z="-0.002501" />
+   <bbMax x="0.3944621" y="0.755211" z="0.895404" />
+   <bsCentre x="-0.000289678574" y="-0.27107954" z="0.4464515" />
+   <bsRadius value="1.187712" />
+   <hdTextureDist value="15" />
+   <name>m24_1_prop_m41_lounger_01a</name>
+   <textureDictionary>m24_1_prop_m41_lounger_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m24_1_prop_m41_lounger_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_05B4149D</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_splinter</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_05B4149D</name>
+     <offsetPosition x="-0.00136995316" y="-0.0117169991" z="0.0173189938" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_splinter</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_05B4149D</name>
+     <offsetPosition x="-0.003458023" y="0.00141300261" z="-0.025049001" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_splinter</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_05B4149D</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_splinter</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_05B4149D</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_splinter</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.222575784" y="-0.222575039" z="-0.15836" />
+   <bbMax x="0.2225751" y="0.222575009" z="0.158359" />
+   <bsCentre x="-3.427267E-07" y="-1.49011612E-08" z="-5.066395E-07" />
+   <bsRadius value="0.3523595" />
+   <hdTextureDist value="15" />
+   <name>m24_1_prop_m41_loungertable_01a</name>
+   <textureDictionary>m24_1_prop_m41_loungertable_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m24_1_prop_m41_loungertable_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_183DE29C</name>
+     <offsetPosition x="0.192235" y="-0.201825976" z="-0.09200901" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_splinter</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_183DE29C</name>
+     <offsetPosition x="0.1998539" y="-0.20655" z="0.133877" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_splinter</fxName>
+     <fxType value="4" />
+     <boneTag value="32097" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_183DE29C</name>
+     <offsetPosition x="-0.006258011" y="0.0019659996" z="0.15835999" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_splinter</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.348681" y="-1.288276" z="-0.003275" />
+   <bbMax x="1.354296" y="1.458778" z="3.876625" />
+   <bsCentre x="0.002807498" y="0.08525109" z="1.936675" />
+   <bsRadius value="2.73432" />
+   <hdTextureDist value="5" />
+   <name>m24_1_prop_m41_militarytech_01a</name>
+   <textureDictionary>m24_1_prop_m41_militarytech_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m24_1_prop_m41_militarytech_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.597238" y="-1.524047" z="-0.004759" />
+   <bbMax x="1.520758" y="1.138746" z="13.3801212" />
+   <bsCentre x="-0.0382399559" y="-0.192650437" z="6.687681" />
+   <bsRadius value="6.999417" />
+   <hdTextureDist value="12.5" />
+   <name>m24_1_prop_m41_radiomast_01a</name>
+   <textureDictionary>m24_1_prop_m41_radiomast_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m24_1_lev_des</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m24_1_prop_m41_radiomast_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.4229" y="-0.5584" z="0" />
+   <bbMax x="0.3771" y="0.4808" z="2.0085" />
+   <bsCentre x="-0.0229000151" y="-0.0388" z="1.00425" />
+   <bsRadius value="1.199376" />
+   <hdTextureDist value="5" />
+   <name>m24_1_prop_m41_statue_01a</name>
+   <textureDictionary>m24_1_prop_m41_statue_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m24_1_prop_m41_statue_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="-0.11256" y="-0.448100984" z="1.532658" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="53384" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="-0.2131" y="-0.228924" z="1.507512" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="30360" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="-0.262356" y="-0.439861983" z="1.351262" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="20860" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="-0.076321" y="-0.486493" z="1.351262" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="20005" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="0.162586" y="0.235171989" z="0.242985" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="47992" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="0.150867" y="0.035953" z="0.511174" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="20999" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="0.1124" y="0.404743016" z="1.952672" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="29726" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="0.046177" y="0.155414" z="1.777013" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="23517" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="-0.00909" y="-0.055157" z="1.641865" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="36840" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="-0.11256" y="-0.448986" z="1.532658" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="53384" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="-0.2131" y="-0.229809" z="1.507512" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="30360" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="-0.262356" y="-0.440747" z="1.351262" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="20860" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="-0.076321" y="-0.487378" z="1.351262" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="20005" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="0.162586" y="0.234286979" z="0.242985" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="47992" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="0.150867" y="0.0350679979" z="0.511174" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="20999" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="0.1124" y="0.403858" z="1.952672" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="29726" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="0.046177" y="0.15452899" z="1.777013" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="23517" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_00D08A0F</name>
+     <offsetPosition x="-0.00909" y="-0.056042" z="1.641865" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="36840" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.504265" y="-0.474804" z="0" />
+   <bbMax x="0.513735" y="0.348696" z="1.5509" />
+   <bsCentre x="0.004734993" y="-0.0630539954" z="0.77545" />
+   <bsRadius value="1.014861" />
+   <hdTextureDist value="5" />
+   <name>m24_1_prop_m41_statue_02a</name>
+   <textureDictionary>m24_1_prop_m41_statue_02a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m24_1_prop_m41_statue_02a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_80AA9AB5</name>
+     <offsetPosition x="-0.214660168" y="-0.185104" z="0.70844" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="7020" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_80AA9AB5</name>
+     <offsetPosition x="0.182544947" y="-0.294197977" z="1.146889" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="24111" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_80AA9AB5</name>
+     <offsetPosition x="0.0716760159" y="-0.326686978" z="1.196782" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="12782" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_80AA9AB5</name>
+     <offsetPosition x="-0.0107541084" y="-0.369630039" z="1.435002" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="53384" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_80AA9AB5</name>
+     <offsetPosition x="0.266816854" y="-0.244984016" z="0.921574" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="23517" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_80AA9AB5</name>
+     <offsetPosition x="-0.264595032" y="-0.260012984" z="0.961232" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="23608" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_80AA9AB5</name>
+     <offsetPosition x="-0.197277069" y="-0.320258975" z="1.192998" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="32674" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_80AA9AB5</name>
+     <offsetPosition x="-0.0108129978" y="-0.22829" z="1.025853" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>brk_concrete</fxName>
+     <fxType value="3" />
+     <boneTag value="50745" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_80AA9AB5</name>
+     <offsetPosition x="-0.214660168" y="-0.185989" z="0.70844" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="7020" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_80AA9AB5</name>
+     <offsetPosition x="0.0716760159" y="-0.327892" z="1.196782" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="12782" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_80AA9AB5</name>
+     <offsetPosition x="0.182544947" y="-0.295404017" z="1.146889" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="24111" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_80AA9AB5</name>
+     <offsetPosition x="-0.0107541084" y="-0.370515" z="1.435002" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="53384" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_80AA9AB5</name>
+     <offsetPosition x="0.266816854" y="-0.245869" z="0.921574" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="23517" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_80AA9AB5</name>
+     <offsetPosition x="-0.264595032" y="-0.260898" z="0.961232" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="23608" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_80AA9AB5</name>
+     <offsetPosition x="-0.197277069" y="-0.321143985" z="1.192998" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="32674" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_80AA9AB5</name>
+     <offsetPosition x="-0.0108129978" y="-0.229495987" z="1.025853" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_concrete_large</fxName>
+     <fxType value="4" />
+     <boneTag value="50745" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>m24_1_prop_m24_1_lev_des</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

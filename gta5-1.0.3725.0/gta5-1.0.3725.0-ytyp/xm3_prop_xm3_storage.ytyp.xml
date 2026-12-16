@@ -1,0 +1,463 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.300294" y="-0.299736" z="0" />
+   <bbMax x="0.298861" y="0.299418" z="0.886737" />
+   <bsCentre x="-0.000716507435" y="-0.00015899539" z="0.4433685" />
+   <bsRadius value="0.6132444" />
+   <hdTextureDist value="7.5" />
+   <name>xm3_prop_xm3_barrel_01a</name>
+   <textureDictionary>xm3_prop_xm3_barrel_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_barrel_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.509906" y="-0.53481" z="-0.442507" />
+   <bbMax x="0.460597" y="0.442586" z="0.44423" />
+   <bsCentre x="-0.0246545076" y="-0.046112" z="0.000861495733" />
+   <bsRadius value="0.8190668" />
+   <hdTextureDist value="7.5" />
+   <name>xm3_prop_xm3_barrel_02a</name>
+   <textureDictionary>xm3_prop_xm3_barrel_02a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>xm3_prop_xm3_barrel_02a</assetName>
+   <extensions>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_0337A643</name>
+     <offsetPosition x="0" y="0" z="-0.402084" />
+     <offsetRotation x="0" y="0" z="0.30070594" w="0.953716934" />
+     <explosionName>exp_tag_barrel</explosionName>
+     <boneTag value="0" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="6" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_0337A643</name>
+     <offsetPosition x="0" y="0" z="-0.402084" />
+     <offsetRotation x="0" y="0" z="-0.30070594" w="0.953716934" />
+     <fxName>sht_petrol</fxName>
+     <fxType value="2" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="6" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.599323" y="-0.589896" z="-0.000206" />
+   <bbMax x="0.599325" y="0.650289" z="0.890894" />
+   <bsCentre x="1.013279E-06" y="0.0301964879" z="0.445344" />
+   <bsRadius value="0.9706795" />
+   <hdTextureDist value="5" />
+   <name>xm3_prop_xm3_bdl_meth_01a</name>
+   <textureDictionary>xm3_prop_xm3_bdl_meth_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_bdl_meth_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.463539" y="-0.326453" z="0.000438" />
+   <bbMax x="0.463504" y="0.326453" z="0.407674" />
+   <bsCentre x="-1.75237656E-05" y="0" z="0.20405601" />
+   <bsRadius value="0.6023986" />
+   <hdTextureDist value="5" />
+   <name>xm3_prop_xm3_box_pspt_01a</name>
+   <textureDictionary>xm3_prop_xm3_box_pspt_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_box_pspt_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="16" />
+   <bbMin x="-1.024397" y="-0.497981" z="0.000121" />
+   <bbMax x="0.995158" y="0.557456" z="0.664193" />
+   <bsCentre x="-0.01461947" y="0.0297375321" z="0.332157" />
+   <bsRadius value="1.186754" />
+   <hdTextureDist value="15" />
+   <name>xm3_prop_xm3_box_wood02a</name>
+   <textureDictionary>hash_10CB8D58</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_box_wood02a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.578394" y="-0.576962" z="-0.006719" />
+   <bbMax x="0.587541" y="0.577097" z="1.147523" />
+   <bsCentre x="0.004573524" y="6.747246E-05" z="0.570402" />
+   <bsRadius value="1.002937" />
+   <hdTextureDist value="15" />
+   <name>xm3_prop_xm3_box_wood03a</name>
+   <textureDictionary>hash_8BC0039A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_box_wood03a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="300" />
+   <flags value="537001984" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.753155" y="-0.489209" z="0" />
+   <bbMax x="0.753155" y="0.48921" z="0.893197" />
+   <bsCentre x="0" y="5.066395E-07" z="0.4465985" />
+   <bsRadius value="1.003005" />
+   <hdTextureDist value="10" />
+   <name>xm3_prop_xm3_boxwood_01a</name>
+   <textureDictionary>xm3_prop_xm3_boxwood_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>xm3_prop_xm3_boxwood_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_840C02AF</name>
+     <offsetPosition x="-0.00128936768" y="-0.0153239965" z="0.148651" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_grenade</explosionName>
+     <boneTag value="0" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="0" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_840C02AF</name>
+     <offsetPosition x="-0.00116729736" y="-0.010537982" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_splinter</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_840C02AF</name>
+     <offsetPosition x="-0.00116729736" y="-0.010537982" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_structures</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.403949" y="-0.271641" z="0" />
+   <bbMax x="0.403947" y="0.271641" z="0.471757" />
+   <bsCentre x="-9.834766E-07" y="0" z="0.2358785" />
+   <bsRadius value="0.5409265" />
+   <hdTextureDist value="5" />
+   <name>xm3_prop_xm3_cont_delu_01a</name>
+   <textureDictionary>xm3_prop_xm3_cont_delu_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_cont_delu_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.584364" y="-0.741359" z="-0.011459" />
+   <bbMax x="0.605359" y="0.808481" z="0.621662" />
+   <bsCentre x="0.01049751" y="0.03356099" z="0.3051015" />
+   <bsRadius value="1.026923" />
+   <hdTextureDist value="5" />
+   <name>xm3_prop_xm3_drug_stack_01a</name>
+   <textureDictionary>xm3_prop_xm3_drug_stack_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_drug_stack_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.437227" y="-3.249004" z="0.690246" />
+   <bbMax x="1.437227" y="2.520012" z="1.777841" />
+   <bsCentre x="0" y="-0.364496" z="1.23404348" />
+   <bsRadius value="3.268291" />
+   <hdTextureDist value="5" />
+   <name>xm3_prop_xm3_grain_trailer_01a</name>
+   <textureDictionary>xm3_prop_xm3_grain_trailer_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_grain_trailer_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.17319" y="-0.0609" z="-0.231013" />
+   <bbMax x="0.16891" y="0.0897" z="0.232787" />
+   <bsCentre x="-0.00214000046" y="0.0144000016" z="0.0008870065" />
+   <bsRadius value="0.2978352" />
+   <hdTextureDist value="5" />
+   <name>xm3_prop_xm3_jerrycan_bl</name>
+   <textureDictionary>xm3_w_ch_jerrycan</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_jerrycan_bl</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.16954" y="-0.074889" z="-0.231285" />
+   <bbMax x="0.172634" y="0.075577" z="0.232463" />
+   <bsCentre x="0.00154699385" y="0.000344000757" z="0.0005889982" />
+   <bsRadius value="0.2978193" />
+   <hdTextureDist value="5" />
+   <name>xm3_prop_xm3_jerrycan_or</name>
+   <textureDictionary>xm3_w_ch_jerrycan</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_jerrycan_or</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="130" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.926245" y="-0.791203" z="-0.123643" />
+   <bbMax x="0.923137" y="0.805371" z="1.325464" />
+   <bsCentre x="-0.0015540123" y="0.007084012" z="0.600910544" />
+   <bsRadius value="1.420315" />
+   <hdTextureDist value="10" />
+   <name>xm3_prop_xm3_pallet_ch_01a</name>
+   <textureDictionary>xm3_prop_xm3_pallet_ch_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>xm3_prop_xm3_pallet_ch_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="200" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.928933" y="-0.791203" z="-0.123643" />
+   <bbMax x="0.938725" y="0.770444" z="0.755151" />
+   <bsCentre x="0.004895985" y="-0.0103795528" z="0.315753967" />
+   <bsRadius value="1.294137" />
+   <hdTextureDist value="10" />
+   <name>xm3_prop_xm3_pallet_ch_02a</name>
+   <textureDictionary>xm3_prop_xm3_pallet_ch_02a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>xm3_prop_xm3_pallet_ch_02a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.6042" y="-0.7627" z="-0.0014" />
+   <bbMax x="0.6047" y="0.744" z="0.9177" />
+   <bsCentre x="0.00024998188" y="-0.009350002" z="0.45815" />
+   <bsRadius value="1.069618" />
+   <hdTextureDist value="5" />
+   <name>xm3_prop_xm3_sacks_grain_01a</name>
+   <textureDictionary>xm3_prop_xm3_sacks_grain_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_sacks_grain_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.3047" y="-0.3047" z="0" />
+   <bbMax x="0.3047" y="0.3047" z="0.6301" />
+   <bsCentre x="0" y="0" z="0.31505" />
+   <bsRadius value="0.5337983" />
+   <hdTextureDist value="5" />
+   <name>xm3_prop_xm3_spool_copp_01a</name>
+   <textureDictionary>xm3_prop_xm3_spool_copp_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_spool_copp_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.857614" y="-1.112251" z="-0.026183" />
+   <bbMax x="0.85762" y="1.113883" z="0.604626" />
+   <bsCentre x="3.03983688E-06" y="0.0008159876" z="0.2892215" />
+   <bsRadius value="1.440106" />
+   <hdTextureDist value="5" />
+   <name>xm3_prop_xm3_spool_copp_02a</name>
+   <textureDictionary>xm3_prop_xm3_spool_copp_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_spool_copp_02a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.466053" y="-0.256313" z="-0.006737" />
+   <bbMax x="1.448349" y="0.204782" z="0.233596" />
+   <bsCentre x="-0.008852005" y="-0.0257655084" z="0.113429494" />
+   <bsRadius value="1.480212" />
+   <hdTextureDist value="5" />
+   <name>xm3_prop_xm3_tarp_roll_01a</name>
+   <textureDictionary>xm3_prop_xm3_tarp_roll_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_tarp_roll_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.311013" y="-2.76725" z="-0.008204" />
+   <bbMax x="1.340842" y="2.592361" z="1.110222" />
+   <bsCentre x="0.0149145126" y="-0.0874445438" z="0.551009" />
+   <bsRadius value="3.041736" />
+   <hdTextureDist value="5" />
+   <name>xm3_prop_xm3_tarpcrate_01a</name>
+   <textureDictionary>xm3_prop_reh_tarpcrate_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_tarpcrate_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.254143" y="-4.119906" z="-0.002921" />
+   <bbMax x="1.972765" y="3.470757" z="9.892864" />
+   <bsCentre x="-0.140689135" y="-0.324574471" z="4.94497156" />
+   <bsRadius value="6.58429" />
+   <hdTextureDist value="10" />
+   <name>xm3_prop_xm3_whshelf_01a</name>
+   <textureDictionary>xm3_prop_warehseshelf</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_whshelf_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.254143" y="-2.059953" z="-0.002921" />
+   <bbMax x="1.972765" y="2.059953" z="9.892864" />
+   <bsCentre x="-0.140689135" y="0" z="4.94497156" />
+   <bsRadius value="5.761227" />
+   <hdTextureDist value="10" />
+   <name>xm3_prop_xm3_whshelf_02a</name>
+   <textureDictionary>xm3_prop_warehseshelf</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_whshelf_02a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="140" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.820994" y="-1.725977" z="-0.002448" />
+   <bbMax x="1.729762" y="1.725976" z="4.250845" />
+   <bsCentre x="-0.04561603" y="-4.76837158E-07" z="2.12419844" />
+   <bsRadius value="3.263983" />
+   <hdTextureDist value="7.5" />
+   <name>xm3_prop_xm3_whshelf_03a</name>
+   <textureDictionary>xm3_prop_warehseshelf</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_xm3_storage</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm3_prop_xm3_whshelf_03a</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>xm3_prop_xm3_storage</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

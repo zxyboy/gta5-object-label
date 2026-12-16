@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="2500" />
+   <flags value="0" />
+   <specialAttribute value="6" />
+   <bbMin x="-741.1883" y="-499.444824" z="-41.2527962" />
+   <bbMax x="753.0694" y="499.4453" z="55.9325333" />
+   <bsCentre x="5.94055176" y="0.000244140625" z="7.33987045" />
+   <bsRadius value="900.0045" />
+   <hdTextureDist value="1250" />
+   <name>cs1_lod2_01_7_slod2</name>
+   <textureDictionary>cs1_lod2_slod2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>cs1_lod2_01_7_slod3_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>cs1_lod2_01_7_slod2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="15000" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-741.364136" y="-499.818359" z="-41.2527962" />
+   <bbMax x="751.362061" y="499.818359" z="55.9325333" />
+   <bsCentre x="4.9989624" y="0" z="7.33987045" />
+   <bsRadius value="899.5763" />
+   <hdTextureDist value="4000" />
+   <name>cs1_lod2_01_7_slod3</name>
+   <textureDictionary>cs1_lod2_slod3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs1_lod2_01_7_slod3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="2500" />
+   <flags value="0" />
+   <specialAttribute value="6" />
+   <bbMin x="-885.3951" y="-634.0073" z="-25.6120434" />
+   <bbMax x="892.185242" y="595.097168" z="55.4519577" />
+   <bsCentre x="3.39508057" y="-19.4550781" z="14.9199581" />
+   <bsRadius value="1081.326" />
+   <hdTextureDist value="1250" />
+   <name>cs1_lod2_09_slod2</name>
+   <textureDictionary>cs1_lod2_slod2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>cs1_lod2_09_slod3_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>cs1_lod2_09_slod2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="15000" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-941.9975" y="-419.148773" z="-28.6022911" />
+   <bbMax x="828.033752" y="809.707764" z="52.4617081" />
+   <bsCentre x="-56.9818726" y="195.27951" z="11.9297066" />
+   <bsRadius value="1078.155" />
+   <hdTextureDist value="4000" />
+   <name>cs1_lod2_09_slod3</name>
+   <textureDictionary>cs1_lod2_slod3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs1_lod2_09_slod3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="7996" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.5" y="-1.5" z="0" />
+   <bbMax x="1.5" y="1.5" z="0" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="2.12132" />
+   <hdTextureDist value="750" />
+   <name>cs1_lod2_emissive_dummy</name>
+   <textureDictionary>hash_ECAFBDD7</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary>cs1_lod2_emissive_slod3_children</drawableDictionary>
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLEDICTIONARY</assetType>
+   <assetName>cs1_lod2_emissive_dummy</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="15000" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-303.1153" y="-301.452759" z="-16.9961586" />
+   <bbMax x="303.115326" y="301.4525" z="16.99614" />
+   <bsCentre x="0" y="-0.000122070313" z="-9.536743E-06" />
+   <bsRadius value="427.8334" />
+   <hdTextureDist value="800" />
+   <name>cs1_lod2_emissive_slod3</name>
+   <textureDictionary>cs1_lod2_slod3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>cs1_lod2_emissive_slod3</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+ </archetypes>
+ <name>cs1_lod2</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

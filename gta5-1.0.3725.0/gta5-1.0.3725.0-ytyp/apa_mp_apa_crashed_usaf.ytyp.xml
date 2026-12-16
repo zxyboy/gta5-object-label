@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.901917" y="-11.1279688" z="-1.182177" />
+   <bbMax x="3.592772" y="9.033175" z="3.205511" />
+   <bsCentre x="-1.65457249" y="-1.04739666" z="1.01166713" />
+   <bsRadius value="11.57435" />
+   <hdTextureDist value="50" />
+   <name>apa_mp_apa_crashed_usaf_01a</name>
+   <textureDictionary>apa_mp_apa_crashed_usaf_crashed_usaf_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_FDAC23F2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>apa_mp_apa_crashed_usaf_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefSpawnPoint">
+     <name>hash_DD3B78B8</name>
+     <offsetPosition x="-0.4023285" y="5.70918274" z="0.08696401" />
+     <offsetRotation x="0" y="0" z="0.021815002" w="0.999762058" />
+     <spawnType>prop_human_seat_chair</spawnType>
+     <pedType>hash_DF3407B5</pedType>
+     <group />
+     <interior />
+     <requiredImap />
+     <availableInMpSp>kBoth</availableInMpSp>
+     <probability value="0" />
+     <timeTillPedLeaves value="0" />
+     <radius value="0" />
+     <start value="0" />
+     <end value="0" />
+     <flags />
+     <highPri value="false" />
+     <extendedRange value="false" />
+     <shortRange value="false" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_DD3B78B8</name>
+     <offsetPosition x="-1.4742775" y="-9.771347" z="2.86627483" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>amb_electric_crackle</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_DD3B78B8</name>
+     <offsetPosition x="-0.005273819" y="6.31123352" z="0.347783923" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>amb_electric_crackle</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>apa_mp_apa_crashed_usaf</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

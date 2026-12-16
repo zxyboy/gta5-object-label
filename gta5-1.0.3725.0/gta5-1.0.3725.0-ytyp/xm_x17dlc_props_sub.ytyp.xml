@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="300" />
+   <flags value="131104" />
+   <specialAttribute value="0" />
+   <bbMin x="-73.47274" y="-18.5913811" z="-16.9221725" />
+   <bbMax x="72.68878" y="18.5913773" z="20.2670937" />
+   <bsCentre x="-0.3919754" y="-1.90734863E-06" z="1.67246056" />
+   <bsRadius value="77.66723" />
+   <hdTextureDist value="5" />
+   <name>xm_prop_x17_sub</name>
+   <textureDictionary>xm_prop_x17_sub</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>x17dlc_props_sub</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm_prop_x17_sub</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549585440" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.057073" y="-0.057073" z="-0.094306" />
+   <bbMax x="0.057073" y="0.057073" z="0" />
+   <bsCentre x="0" y="0" z="-0.047153" />
+   <bsRadius value="0.09347759" />
+   <hdTextureDist value="5" />
+   <name>xm_prop_x17_sub_al_lamp_off</name>
+   <textureDictionary>xm_prop_x17_sub</textureDictionary>
+   <clipDictionary>xm_x17dlc_props_sub</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_E021ABCD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm_prop_x17_sub_al_lamp_off</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="550109728" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.046846" y="-6.05" z="-5.998964" />
+   <bbMax x="6.050665" y="6.050641" z="0.562255" />
+   <bsCentre x="0.00190973282" y="0.00032043457" z="-2.71835446" />
+   <bsRadius value="9.162763" />
+   <hdTextureDist value="5" />
+   <name>xm_prop_x17_sub_al_lamp_on</name>
+   <textureDictionary>xm_prop_x17_sub</textureDictionary>
+   <clipDictionary>xm_x17dlc_props_sub</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_E021ABCD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm_prop_x17_sub_al_lamp_on</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549454336" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.046846" y="-6.05" z="-5.998964" />
+   <bbMax x="6.050665" y="6.050641" z="0.562255" />
+   <bsCentre x="0.00190973282" y="0.00032043457" z="-2.71835446" />
+   <bsRadius value="9.162763" />
+   <hdTextureDist value="5" />
+   <name>xm_prop_x17_sub_alarm_lamp</name>
+   <textureDictionary>xm_prop_x17_sub</textureDictionary>
+   <clipDictionary>xm_x17dlc_props_sub</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>hash_E021ABCD</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm_prop_x17_sub_alarm_lamp</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="300" />
+   <flags value="131104" />
+   <specialAttribute value="0" />
+   <bbMin x="-73.47274" y="-18.5913811" z="-16.9221725" />
+   <bbMax x="72.68878" y="18.5913773" z="20.0639534" />
+   <bsCentre x="-0.3919754" y="-1.90734863E-06" z="1.57089043" />
+   <bsRadius value="77.64297" />
+   <hdTextureDist value="5" />
+   <name>xm_prop_x17_sub_damage</name>
+   <textureDictionary>xm_prop_x17_sub</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>x17dlc_props_sub</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm_prop_x17_sub_damage</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="36.79296" y="-8.690689" z="-0.5110893" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="43.40396" y="-5.06417465" z="1.15356445" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="26.45549" y="-12.80991" z="-7.815502" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="55.34503" y="-8.64455" z="-0.5110893" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="67.51404" y="0.006603241" z="-0.102054596" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="67.51325" y="-6.92184448" z="-1.492096" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="72.14038" y="-0.0488777161" z="-4.772068" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="71.7566452" y="-4.281616" z="-5.42822266" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="55.34503" y="8.64454651" z="-0.5110893" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="59.3680077" y="11.8965759" z="-2.08744431" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="33.49909" y="8.601337" z="-0.5129051" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="19.4651566" y="12.8414" z="-7.815502" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="-11.0113354" y="3.81469727E-06" z="11.2886086" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="-22.41453" y="0" z="3.32527161" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="-31.678009" y="-5.365608" z="0.95425415" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="2.60043716" y="-2.69509125" z="4.66535568" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="-46.18889" y="8.976192" z="-3.03307724" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="-37.4976044" y="-0.0248374939" z="0.38331604" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="-57.95308" y="0" z="7.24161148" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_bubble_stream</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="-35.93132" y="-4.622902" z="1.13217926" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_fbi_smoke_linger_hvy</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="26.43112" y="3.444481" z="1.15451813" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_smoke_scrapyard</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="16.7195721" y="4.15566254" z="1.15451813" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_smoke_scrapyard</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="21.7504559" y="-3.483986" z="1.15451813" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_smoke_scrapyard</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="-9.799868" y="0.05102539" z="11.411232" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_smoke_scrapyard</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="5.60121441" y="1.511631" z="8.804642" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_smoke_scrapyard</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="2.126833" y="0.604976654" z="15.3173466" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_smoke_scrapyard</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="0.8554311" y="-0.5427246" z="17.99566" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_smoke_scrapyard</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="-56.53543" y="-0.3964615" z="5.11996841" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_smoke_scrapyard</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="-16.1141682" y="1.58157349" z="8.746071" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_smoke_scrapyard</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_422FE07B</name>
+     <offsetPosition x="-67.9182739" y="-8.063946" z="-4.28601456" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_smoke_scrapyard</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="300" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="0" y="-0.137251" z="-0.153183" />
+   <bbMax x="0.0001" y="0.137246" z="0.153183" />
+   <bsCentre x="5E-05" y="-2.503395E-06" z="0" />
+   <bsRadius value="0.2056749" />
+   <hdTextureDist value="5" />
+   <name>xm_prop_x17_sub_extra</name>
+   <textureDictionary>xm_prop_x17_sub</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>x17dlc_props_sub</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm_prop_x17_sub_extra</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.106249" y="-0.633362" z="-0.140528" />
+   <bbMax x="0.106249" y="0.633358" z="0" />
+   <bsCentre x="0" y="-1.96695328E-06" z="-0.070264" />
+   <bsRadius value="0.6460424" />
+   <hdTextureDist value="5" />
+   <name>xm_prop_x17_sub_lampa_large_blue</name>
+   <textureDictionary>xm_prop_x17_sub</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>x17dlc_props_sub</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm_prop_x17_sub_lampa_large_blue</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.106249" y="-0.633362" z="-0.140528" />
+   <bbMax x="0.106249" y="0.633358" z="0" />
+   <bsCentre x="0" y="-1.96695328E-06" z="-0.070264" />
+   <bsRadius value="0.6460424" />
+   <hdTextureDist value="5" />
+   <name>xm_prop_x17_sub_lampa_large_white</name>
+   <textureDictionary>xm_prop_x17_sub</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>x17dlc_props_sub</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm_prop_x17_sub_lampa_large_white</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.106249" y="-0.633362" z="-0.140528" />
+   <bbMax x="0.106249" y="0.633358" z="0" />
+   <bsCentre x="0" y="-1.96695328E-06" z="-0.070264" />
+   <bsRadius value="0.6460424" />
+   <hdTextureDist value="5" />
+   <name>xm_prop_x17_sub_lampa_large_yel</name>
+   <textureDictionary>xm_prop_x17_sub</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>x17dlc_props_sub</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm_prop_x17_sub_lampa_large_yel</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.106249" y="-0.316586" z="-0.140528" />
+   <bbMax x="0.106249" y="0.316589" z="0" />
+   <bsCentre x="0" y="1.51991844E-06" z="-0.070264" />
+   <bsRadius value="0.3412529" />
+   <hdTextureDist value="5" />
+   <name>xm_prop_x17_sub_lampa_small_blue</name>
+   <textureDictionary>xm_prop_x17_sub</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>x17dlc_props_sub</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm_prop_x17_sub_lampa_small_blue</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.106249" y="-0.316586" z="-0.140528" />
+   <bbMax x="0.106249" y="0.316589" z="0" />
+   <bsCentre x="0" y="1.51991844E-06" z="-0.070264" />
+   <bsRadius value="0.3412529" />
+   <hdTextureDist value="5" />
+   <name>xm_prop_x17_sub_lampa_small_white</name>
+   <textureDictionary>xm_prop_x17_sub</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>x17dlc_props_sub</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm_prop_x17_sub_lampa_small_white</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.106249" y="-0.316586" z="-0.140528" />
+   <bbMax x="0.106249" y="0.316589" z="0" />
+   <bsCentre x="0" y="1.51991844E-06" z="-0.070264" />
+   <bsRadius value="0.3412529" />
+   <hdTextureDist value="5" />
+   <name>xm_prop_x17_sub_lampa_small_yel</name>
+   <textureDictionary>xm_prop_x17_sub</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>x17dlc_props_sub</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xm_prop_x17_sub_lampa_small_yel</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>xm_x17dlc_props_sub</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

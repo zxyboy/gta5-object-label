@@ -1,0 +1,869 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-19.0852985" y="-1.144124" z="0" />
+   <bbMax x="19.08525" y="1.144194" z="1.853327" />
+   <bsCentre x="-2.47955322E-05" y="3.504753E-05" z="0.9266635" />
+   <bsRadius value="19.14198" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_long_barrier_05d</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_long_barrier_05d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-18.9189034" y="-2.792133" z="0" />
+   <bbMax x="18.9188843" y="2.792164" z="1.853327" />
+   <bsCentre x="-9.536743E-06" y="1.54972076E-05" z="0.9266635" />
+   <bsRadius value="19.14626" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_long_barrier_15d</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_long_barrier_15d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-18.3133278" y="-5.177274" z="-1E-06" />
+   <bbMax x="18.3131981" y="5.177277" z="1.853326" />
+   <bsCentre x="-6.484985E-05" y="1.43051147E-06" z="0.926662445" />
+   <bsRadius value="19.05357" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_long_barrier_30d</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_long_barrier_30d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-17.3027267" y="-7.387687" z="0" />
+   <bbMax x="17.3026447" y="7.387634" z="1.853326" />
+   <bsCentre x="-4.196167E-05" y="-2.670288E-05" z="0.926663" />
+   <bsRadius value="18.83664" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_long_barrier_45d</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_long_barrier_45d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-7.433435" y="-7.433366" z="0" />
+   <bbMax x="17.19229" y="17.19235" z="1.853328" />
+   <bsCentre x="4.87942743" y="4.87949276" z="0.926664" />
+   <bsRadius value="17.43765" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_long_barrier_90d</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_long_barrier_90d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="160" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.610303" y="-0.118107" z="0" />
+   <bbMax x="0.610303" y="0.120898" z="0.938927" />
+   <bsCentre x="0" y="0.0013955012" z="0.4694635" />
+   <bsRadius value="0.7791961" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_pit_sign_left</name>
+   <textureDictionary>sum_prop_ac_pit_sign_left</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>sum_prop_ac_pit_sign_left</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_241CAB23</name>
+     <offsetPosition x="0.235961914" y="0" z="0.452164" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_polystyrene</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1.75" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFE2CC2A" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_241CAB23</name>
+     <offsetPosition x="-0.2086792" y="0" z="0.845986" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_polystyrene</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFE2CC2A" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="160" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.610303" y="-0.118107" z="0" />
+   <bbMax x="0.610303" y="0.120898" z="0.938927" />
+   <bsCentre x="0" y="0.0013955012" z="0.4694635" />
+   <bsRadius value="0.7791961" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_pit_sign_right</name>
+   <textureDictionary>sum_prop_ac_pit_sign_left</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>sum_prop_ac_pit_sign_right</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_6C896730</name>
+     <offsetPosition x="-0.189086914" y="0" z="0.845986" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_polystyrene</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFE2CC2A" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_6C896730</name>
+     <offsetPosition x="0.2555542" y="0" z="0.452164" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_polystyrene</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1.75" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFFE2CC2A" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-7.149914" y="-0.467758" z="0" />
+   <bbMax x="7.136316" y="0.777749" z="1.853327" />
+   <bsCentre x="-0.006798744" y="0.1549955" z="0.9266635" />
+   <bsRadius value="7.229842" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_short_barrier_05d</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_short_barrier_05d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-7.100332" y="-0.823107" z="0" />
+   <bbMax x="7.095051" y="1.648609" z="1.853327" />
+   <bsCentre x="-0.00264024734" y="0.412750959" z="0.9266635" />
+   <bsRadius value="7.263834" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_short_barrier_15d</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_short_barrier_15d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-6.732389" y="-1.241222" z="0" />
+   <bbMax x="7.057315" y="2.994225" z="1.853327" />
+   <bsCentre x="0.162462711" y="0.876501441" z="0.9266635" />
+   <bsRadius value="7.272031" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_short_barrier_30d</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_short_barrier_30d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-6.118098" y="-1.695801" z="0" />
+   <bbMax x="6.956514" y="4.161203" z="1.853327" />
+   <bsCentre x="0.41920805" y="1.23270106" z="0.9266635" />
+   <bsRadius value="7.222963" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_short_barrier_45d</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_short_barrier_45d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-1.935826" y="-1.935825" z="0" />
+   <bbMax x="6.342011" y="6.342011" z="1.853327" />
+   <bsCentre x="2.20309258" y="2.203093" z="0.9266635" />
+   <bsRadius value="5.926212" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_short_barrier_90d</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_short_barrier_90d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.679032" y="-0.504151" z="-0.000654" />
+   <bbMax x="1.674867" y="0.531249" z="6.309739" />
+   <bsCentre x="-0.002082467" y="0.01354897" z="3.15454268" />
+   <bsRadius value="3.610462" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_tyre_wall_lit_01</name>
+   <textureDictionary>hash_44801CA3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_tyre_wall_lit_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.679032" y="-0.504151" z="-0.000654" />
+   <bbMax x="1.674867" y="0.531249" z="6.309739" />
+   <bsCentre x="-0.002082467" y="0.01354897" z="3.15454268" />
+   <bsRadius value="3.610462" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_tyre_wall_lit_0l1</name>
+   <textureDictionary>hash_44801CA3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_tyre_wall_lit_0l1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.679032" y="-0.504151" z="-0.000654" />
+   <bbMax x="1.674867" y="0.531249" z="6.309739" />
+   <bsCentre x="-0.002082467" y="0.01354897" z="3.15454268" />
+   <bsRadius value="3.610462" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_tyre_wall_lit_0r1</name>
+   <textureDictionary>hash_44801CA3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_tyre_wall_lit_0r1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.679032" y="-0.504151" z="-0.000654" />
+   <bbMax x="1.674867" y="0.531249" z="6.309739" />
+   <bsCentre x="-0.002082467" y="0.01354897" z="3.15454268" />
+   <bsRadius value="3.610462" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_tyre_wall_pit_l</name>
+   <textureDictionary>hash_44801CA3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_tyre_wall_pit_l</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.679032" y="-0.504151" z="-0.000654" />
+   <bbMax x="1.674867" y="0.531249" z="6.309739" />
+   <bsCentre x="-0.002082467" y="0.01354897" z="3.15454268" />
+   <bsRadius value="3.610462" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_tyre_wall_pit_r</name>
+   <textureDictionary>hash_44801CA3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_tyre_wall_pit_r</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.679032" y="-0.504151" z="-0.000654" />
+   <bbMax x="1.674867" y="0.531249" z="6.309739" />
+   <bsCentre x="-0.002082467" y="0.01354897" z="3.15454268" />
+   <bsRadius value="3.610462" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_tyre_wall_u_l</name>
+   <textureDictionary>hash_44801CA3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_tyre_wall_u_l</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.679032" y="-0.504151" z="-0.000654" />
+   <bbMax x="1.674867" y="0.531249" z="6.309739" />
+   <bsCentre x="-0.002082467" y="0.01354897" z="3.15454268" />
+   <bsRadius value="3.610462" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_tyre_wall_u_r</name>
+   <textureDictionary>hash_44801CA3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_tyre_wall_u_r</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.52225" y="-0.053291" z="-2.347171" />
+   <bbMax x="1.52225" y="0.126205" z="2.347171" />
+   <bsCentre x="0" y="0.0364569947" z="0" />
+   <bsRadius value="2.79902" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_wall_sign_01</name>
+   <textureDictionary>hash_44801CA3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_wall_sign_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.122592" y="-0.184445" z="-2.2713" />
+   <bbMax x="3.122574" y="-1E-06" z="2.2713" />
+   <bsCentre x="-9.059906E-06" y="-0.0922229961" z="0" />
+   <bsRadius value="3.862361" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_wall_sign_02</name>
+   <textureDictionary>hash_44801CA3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_wall_sign_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.122592" y="-0.184445" z="-2.2713" />
+   <bbMax x="3.122574" y="-1E-06" z="2.2713" />
+   <bsCentre x="-9.059906E-06" y="-0.0922229961" z="0" />
+   <bsRadius value="3.862361" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_wall_sign_03</name>
+   <textureDictionary>hash_44801CA3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_wall_sign_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.347622" y="-0.162993" z="-2.239631" />
+   <bbMax x="6.347638" y="2E-06" z="2.239631" />
+   <bsCentre x="8.106232E-06" y="-0.0814955" z="0" />
+   <bsRadius value="6.731641" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_wall_sign_04</name>
+   <textureDictionary>hash_44801CA3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_wall_sign_04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.347622" y="-0.179824" z="-2.239631" />
+   <bbMax x="6.347638" y="2E-06" z="2.239631" />
+   <bsCentre x="8.106232E-06" y="-0.089911" z="0" />
+   <bsRadius value="6.731749" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_wall_sign_05</name>
+   <textureDictionary>hash_44801CA3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_wall_sign_05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.52225" y="-0.053291" z="-2.347171" />
+   <bbMax x="1.52225" y="0.126205" z="2.347171" />
+   <bsCentre x="0" y="0.0364569947" z="0" />
+   <bsRadius value="2.79902" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_wall_sign_0l1</name>
+   <textureDictionary>hash_44801CA3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_wall_sign_0l1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.52225" y="-0.053291" z="-2.347171" />
+   <bbMax x="1.52225" y="0.126205" z="2.347171" />
+   <bsCentre x="0" y="0.0364569947" z="0" />
+   <bsRadius value="2.79902" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_ac_wall_sign_0r1</name>
+   <textureDictionary>hash_44801CA3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_ac_wall_sign_0r1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.501099" y="-1.266365" z="-0.032854" />
+   <bbMax x="20.995266" y="1.255512" z="9.724655" />
+   <bsCentre x="9.747084" y="-0.005426526" z="4.84590054" />
+   <bsRadius value="12.32533" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_archway_01</name>
+   <textureDictionary>sum_prop_ac_track_archway</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_archway_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.3131466" y="-4.256532" z="-0.004015" />
+   <bbMax x="17.3131447" y="4.256532" z="13.8464794" />
+   <bsCentre x="-1.90734863E-06" y="0" z="6.921232" />
+   <bsRadius value="19.12648" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_archway_02</name>
+   <textureDictionary>sum_prop_ac_track_archway</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_archway_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="5000" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.187088" y="-1.339243" z="-0.061455" />
+   <bbMax x="18.18709" y="1.339238" z="7.624597" />
+   <bsCentre x="0" y="-2.503395E-06" z="3.781571" />
+   <bsRadius value="18.63686" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_archway_03</name>
+   <textureDictionary>sum_prop_ac_track_archway</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_archway_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-2.696452" y="-1.077203" z="0" />
+   <bbMax x="2.705435" y="1.308913" z="1.853327" />
+   <bsCentre x="0.00449156761" y="0.115854979" z="0.9266635" />
+   <bsRadius value="3.094703" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_barrier_ac_bend_05d</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_barrier_ac_bend_05d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-2.730229" y="-1.591274" z="0" />
+   <bbMax x="2.730245" y="1.59128" z="1.853327" />
+   <bsCentre x="8.106232E-06" y="2.98023224E-06" z="0.9266635" />
+   <bsRadius value="3.293184" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_barrier_ac_bend_15d</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_barrier_ac_bend_15d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-2.609335" y="-1.494457" z="0" />
+   <bbMax x="2.9291" y="2.758794" z="1.853327" />
+   <bsCentre x="0.159882545" y="0.632168531" z="0.9266635" />
+   <bsRadius value="3.612452" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_barrier_ac_bend_30d</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_barrier_ac_bend_30d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-2.532593" y="-1.645208" z="0" />
+   <bbMax x="3.091185" y="3.24726" z="1.853327" />
+   <bsCentre x="0.27929616" y="0.801026" z="0.9266635" />
+   <bsRadius value="3.840506" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_barrier_ac_bend_45d</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_barrier_ac_bend_45d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-2.936707" y="-2.930393" z="-0.000571" />
+   <bbMax x="2.936767" y="2.930393" z="1.853327" />
+   <bsCentre x="3.0040741E-05" y="0" z="0.926378" />
+   <bsRadius value="4.250984" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_barrier_ac_bend_90d</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_barrier_ac_bend_90d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-2.386963" y="-0.312061" z="-0.00495" />
+   <bbMax x="2.387012" y="0.312074" z="1.848377" />
+   <bsCentre x="2.45571136E-05" y="6.49690628E-06" z="0.921713531" />
+   <bsRadius value="2.579496" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_race_barrier_01_sec</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_race_barrier_01_sec</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-4.773971" y="-0.312064" z="0" />
+   <bbMax x="4.773979" y="0.312072" z="1.853328" />
+   <bsCentre x="4.29153442E-06" y="3.993511E-06" z="0.926664" />
+   <bsRadius value="4.873083" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_race_barrier_02_sec</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_race_barrier_02_sec</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-9.525575" y="-0.312065" z="0" />
+   <bbMax x="9.525546" y="0.312065" z="1.853327" />
+   <bsCentre x="-1.43051147E-05" y="0" z="0.9266635" />
+   <bsRadius value="9.575614" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_race_barrier_04_sec</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_race_barrier_04_sec</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-19.0741577" y="-0.312069" z="0" />
+   <bbMax x="19.0741463" y="0.312067" z="1.853327" />
+   <bsCentre x="-5.722046E-06" y="-1.013279E-06" z="0.9266635" />
+   <bsRadius value="19.0992" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_race_barrier_08_sec</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_race_barrier_08_sec</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="537002016" />
+   <specialAttribute value="1" />
+   <bbMin x="-38.1483231" y="-0.312077" z="0" />
+   <bbMax x="38.1483078" y="0.312065" z="1.853327" />
+   <bsCentre x="-7.62939453E-06" y="-5.990267E-06" z="0.9266635" />
+   <bsRadius value="38.16084" />
+   <hdTextureDist value="5" />
+   <name>sum_prop_race_barrier_16_sec</name>
+   <textureDictionary>sum_prop_ac_race_barrier</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_race_barrier_16_sec</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="268574752" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.6303844" y="-0.068206" z="-0.000446" />
+   <bbMax x="18.6304169" y="8.012944" z="2.003339" />
+   <bsCentre x="1.71661377E-05" y="3.972369" z="1.0014466" />
+   <bsRadius value="19.08984" />
+   <hdTextureDist value="5000" />
+   <name>sum_prop_track_ac_bend_bar_l_b</name>
+   <textureDictionary>sum_prop_track_ac_bend_bar</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_track_ac_bend_bar_l_b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="268574752" />
+   <specialAttribute value="0" />
+   <bbMin x="-34.3272934" y="-13.9148464" z="-0.058169" />
+   <bbMax x="34.32724" y="0.300318" z="2.008868" />
+   <bsCentre x="-2.670288E-05" y="-6.80726433" z="0.9753494" />
+   <bsRadius value="35.0706" />
+   <hdTextureDist value="5000" />
+   <name>sum_prop_track_ac_bend_bar_l_out</name>
+   <textureDictionary>sum_prop_track_ac_bend_bar</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_track_ac_bend_bar_l_out</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="268574752" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.2017632" y="-0.161165" z="-0.070415" />
+   <bbMax x="10.201767" y="3.135776" z="1.967358" />
+   <bsCentre x="1.90734863E-06" y="1.48730552" z="0.9484714" />
+   <bsRadius value="10.3842" />
+   <hdTextureDist value="5000" />
+   <name>sum_prop_track_ac_bend_bar_m_in</name>
+   <textureDictionary>sum_prop_track_ac_bend_bar</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_track_ac_bend_bar_m_in</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="268574752" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.6373024" y="-4.414245" z="-0.058286" />
+   <bbMax x="18.74559" y="0.289359" z="1.992541" />
+   <bsCentre x="0.0541439056" y="-2.062443" z="0.9671275" />
+   <bsRadius value="18.86671" />
+   <hdTextureDist value="5000" />
+   <name>sum_prop_track_ac_bend_bar_m_out</name>
+   <textureDictionary>sum_prop_track_ac_bend_bar</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_track_ac_bend_bar_m_out</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="268574752" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.688416" y="-0.235039" z="-0.098561" />
+   <bbMax x="8.688452" y="0.235039" z="1.955863" />
+   <bsCentre x="1.8119812E-05" y="0" z="0.928651035" />
+   <bsRadius value="8.752102" />
+   <hdTextureDist value="5000" />
+   <name>sum_prop_track_ac_straight_bar_s</name>
+   <textureDictionary>sum_prop_track_ac_bend_bar</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_track_ac_straight_bar_s</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="1800" />
+   <flags value="268574752" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.186707" y="-0.235039" z="-0.050423" />
+   <bbMax x="5.186613" y="0.235039" z="1.930623" />
+   <bsCentre x="-4.720688E-05" y="0" z="0.9401" />
+   <bsRadius value="5.285624" />
+   <hdTextureDist value="5000" />
+   <name>sum_prop_track_ac_straight_bar_s_s</name>
+   <textureDictionary>sum_prop_track_ac_bend_bar</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_sum_track_hoardings</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sum_prop_track_ac_straight_bar_s_s</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>sum_prop_sum_track_hoardings</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

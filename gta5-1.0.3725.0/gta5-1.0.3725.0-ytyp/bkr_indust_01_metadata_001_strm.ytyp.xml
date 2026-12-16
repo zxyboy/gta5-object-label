@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.9193916" y="-27.88253" z="-17.31972" />
+   <bbMax x="16.919342" y="27.8824768" z="17.3197212" />
+   <bsCentre x="-2.47955322E-05" y="-2.670288E-05" z="1.90734863E-06" />
+   <bsRadius value="36.92793" />
+   <hdTextureDist value="62.5" />
+   <name>bkr_id1_06_watertower</name>
+   <textureDictionary>id1_06_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>bkr_id1_06_watertower</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.2057533" y="-30.6884079" z="-6.408117" />
+   <bbMax x="12.8175888" y="22.5460472" z="6.063313" />
+   <bsCentre x="-1.69408226" y="-4.07118034" z="-0.1724019" />
+   <bsRadius value="30.95076" />
+   <hdTextureDist value="60" />
+   <name>bkr_id1_23_mp1</name>
+   <textureDictionary>id1_23_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>bkr_id1_23_mp1</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>id1_23_mp1</name>
+     <offsetPosition x="-9.338501" y="22.060791" z="-1.257225" />
+     <bottom x="-9.338501" y="22.060791" z="-6.007225" />
+     <top x="-9.338501" y="22.060791" z="-1.257225" />
+     <normal x="0.08715501" y="0.9961948" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>id1_23_mp1</name>
+     <offsetPosition x="-12.7879028" y="11.664917" z="0.6835365" />
+     <offsetRotation x="0.6559732" y="0.6336822" z="-0.244199067" w="-0.3294131" />
+     <fxName>AMB_STEAM_PIPE_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>id1_23_mp1</name>
+     <offsetPosition x="3.84405518" y="10.1793213" z="3.63971329" />
+     <offsetRotation x="0.283971965" y="0.174644992" z="0.32624796" w="0.8845458" />
+     <fxName>AMB_STEAM_PIPE_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.001" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>id1_23_mp1</name>
+     <offsetPosition x="-8.043274" y="18.4290771" z="0.9091263" />
+     <offsetRotation x="0.5387211" y="0.4644391" z="-0.478178054" w="-0.5151911" />
+     <fxName>AMB_STEAM_VENT_ROUND</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.7" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.110812" y="17.7180061" z="-5.962284" />
+   <bbMax x="6.194826" y="20.1641884" z="-1.954055" />
+   <bsCentre x="0.542006969" y="18.9410973" z="-3.95816946" />
+   <bsRadius value="6.121012" />
+   <hdTextureDist value="60" />
+   <name>bkr_id1_23_mp1_doors</name>
+   <textureDictionary>id1_23_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>bkr_id1_23_mp1_doors</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>bkr_indust_01_metadata_001_strm</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

@@ -3,6 +3,7 @@
 
 #include "gloss.hpp"
 
+#include "config.hpp"
 #include "dict.hpp"
 #include "fav.hpp"
 
@@ -108,6 +109,12 @@ std::string Card(const std::string& title) {
     return out;
 }
 
+ULONGLONG WordHideAt() {
+    const int seconds = config::Get().wordSeconds;
+    if (seconds <= 0) return 0;
+    return GetTickCount64() + static_cast<ULONGLONG>(seconds) * 1000ULL;
+}
+
 void Publish(const std::string& title, bool speak) {
     const std::wstring card = Widen(Card(title));
     {
@@ -116,7 +123,7 @@ void Publish(const std::string& title, bool speak) {
         g_text = card;
         g_speak = speak ? Widen(title) : std::wstring();
         g_visible = true;
-        if (speak) g_hideAt = GetTickCount64() + 30000;
+        if (speak) g_hideAt = WordHideAt();
     }
     if (g_hwnd) PostMessageW(g_hwnd, kShow, 0, 0);
 }
@@ -323,7 +330,7 @@ void Show(const std::string& title) {
 
 void ResetTimer() {
     std::lock_guard<std::mutex> lock(g_mu);
-    if (g_visible) g_hideAt = GetTickCount64() + 30000;
+    if (g_visible) g_hideAt = WordHideAt();
 }
 
 int Favorite() {

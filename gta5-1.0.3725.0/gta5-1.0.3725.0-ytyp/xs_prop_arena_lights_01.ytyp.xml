@@ -1,0 +1,873 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-360.395447" y="-219.080231" z="0" />
+   <bbMax x="331.236755" y="265.3588" z="73.050415" />
+   <bsCentre x="-14.5793457" y="23.1392822" z="36.5252075" />
+   <bsRadius value="423.7843" />
+   <hdTextureDist value="5" />
+   <name>xs_arenalights_arenastruc</name>
+   <textureDictionary>hash_61980DCC</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_arenalights_arenastruc</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.04319" y="-0.043856" z="-0.057916" />
+   <bbMax x="0.04319" y="0.041211" z="2.152906" />
+   <bsCentre x="0" y="-0.00132249668" z="1.04749489" />
+   <bsRadius value="1.107072" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_lights_ceiling_l_a</name>
+   <textureDictionary>xs_prop_arena_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_lights_ceiling_l_a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.248958" y="-0.248958" z="-0.127746" />
+   <bbMax x="0.248958" y="0.248957" z="2.152906" />
+   <bsCentre x="0" y="-5.066395E-07" z="1.01258" />
+   <bsRadius value="1.193442" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_lights_ceiling_l_c</name>
+   <textureDictionary>xs_prop_arena_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_lights_ceiling_l_c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.033263" y="-0.133641" z="-0.829117" />
+   <bbMax x="0.033258" y="0.033261" z="0.824871" />
+   <bsCentre x="-2.49966979E-06" y="-0.05019" z="-0.00212299824" />
+   <bsRadius value="0.831859" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_lights_tube_l_a</name>
+   <textureDictionary>xs_prop_arena_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_lights_tube_l_a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.033263" y="-0.13313" z="-1.104444" />
+   <bbMax x="0.033258" y="0.033261" z="1.104445" />
+   <bsCentre x="-2.49966979E-06" y="-0.0499345" z="4.76837158E-07" />
+   <bsRadius value="1.108073" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_lights_tube_l_b</name>
+   <textureDictionary>xs_prop_arena_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_lights_tube_l_b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.050001" y="-0.172173" z="-0.10188" />
+   <bbMax x="0.049999" y="0" z="0.05" />
+   <bsCentre x="-1.00210309E-06" y="-0.0860865" z="-0.025940001" />
+   <bsRadius value="0.1252109" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_lights_wall_l_a</name>
+   <textureDictionary>xs_prop_arena_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_lights_wall_l_a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.087264" y="-0.207018" z="-0.120015" />
+   <bbMax x="0.087264" y="0" z="0.023581" />
+   <bsCentre x="0" y="-0.103509" z="-0.048217" />
+   <bsRadius value="0.1532451" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_lights_wall_l_c</name>
+   <textureDictionary>xs_prop_arena_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_lights_wall_l_c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.070264" y="-0.158686" z="-0.024651" />
+   <bbMax x="0.07056" y="0.022761" z="0.064547" />
+   <bsCentre x="0.000147998333" y="-0.0679625" z="0.019948" />
+   <bsRadius value="0.1231977" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_lights_wall_l_d</name>
+   <textureDictionary>xs_prop_arena_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_lights_wall_l_d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-361.428131" y="-231.852356" z="0" />
+   <bbMax x="380.571777" y="341.070557" z="1" />
+   <bsCentre x="9.571808" y="54.6091" z="0.5" />
+   <bsRadius value="468.7231" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_scifi_01_lights_set</name>
+   <textureDictionary>hash_7EC81123</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_scifi_01_lights_set</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-338.809479" y="-231.852356" z="0" />
+   <bbMax x="403.19043" y="373.662964" z="1" />
+   <bsCentre x="32.19046" y="70.905304" z="0.5" />
+   <bsRadius value="478.8564" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_scifi_02_lights_</name>
+   <textureDictionary>hash_B9E7AB93</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_scifi_02_lights_</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-299.717346" y="-231.852356" z="0" />
+   <bbMax x="313.156067" y="361.2884" z="1" />
+   <bsCentre x="6.71936035" y="64.71802" z="0.5" />
+   <bsRadius value="426.4478" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_scifi_03_lights_set</name>
+   <textureDictionary>hash_F860CF64</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_scifi_03_lights_set</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-350.7302" y="-231.852356" z="0" />
+   <bbMax x="391.2697" y="333.976563" z="34.3416367" />
+   <bsCentre x="20.2697449" y="51.0621033" z="17.1708183" />
+   <bsRadius value="466.8794" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_scifi_04_lights_set</name>
+   <textureDictionary>hash_FC6177FA</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_scifi_04_lights_set</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-339.924683" y="-231.852356" z="0" />
+   <bbMax x="416.219727" y="385.3789" z="1" />
+   <bsCentre x="38.147522" y="76.7632751" z="0.5" />
+   <bsRadius value="488.0394" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_scifi_05_lights_set</name>
+   <textureDictionary>hash_EE413178</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_scifi_05_lights_set</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-350.740326" y="-231.852356" z="0" />
+   <bbMax x="391.259583" y="393.2081" z="1" />
+   <bsCentre x="20.259613" y="80.67786" z="0.5" />
+   <bsRadius value="485.0941" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_scifi_06_lights_set</name>
+   <textureDictionary>hash_15335CB5</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_scifi_06_lights_set</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-335.968872" y="-231.852356" z="0" />
+   <bbMax x="406.031036" y="393.208069" z="1" />
+   <bsCentre x="35.0310669" y="80.67786" z="0.5" />
+   <bsRadius value="485.0941" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_scifi_07_lights_set</name>
+   <textureDictionary>hash_C905A624</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_scifi_07_lights_set</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-377.2556" y="-231.852356" z="0" />
+   <bbMax x="364.744324" y="416.787384" z="49.7324181" />
+   <bsCentre x="-6.25564575" y="92.46753" z="24.866209" />
+   <bsRadius value="493.3991" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_scifi_08_lights_set</name>
+   <textureDictionary>hash_A38DD4CA</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_scifi_08_lights_set</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-349.2724" y="-231.852356" z="0" />
+   <bbMax x="392.727539" y="435.9628" z="1" />
+   <bsCentre x="21.72757" y="102.055237" z="0.5" />
+   <bsRadius value="499.1348" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_scifi_09_lights_set</name>
+   <textureDictionary>hash_F5AD958B</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_scifi_09_lights_set</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-383.127472" y="-231.852356" z="0" />
+   <bbMax x="358.872437" y="437.430725" z="1" />
+   <bsCentre x="-12.127533" y="102.789185" z="0.5" />
+   <bsRadius value="499.626" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_scifi_10_lights_set</name>
+   <textureDictionary>hash_CEB5F16B</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_scifi_10_lights_set</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-378.723541" y="-231.852356" z="0" />
+   <bbMax x="363.276367" y="422.68988" z="1" />
+   <bsCentre x="-7.72360229" y="95.41876" z="0.5" />
+   <bsRadius value="494.7197" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_scifi_11_lights_set</name>
+   <textureDictionary>hash_25F02161</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_scifi_11_lights_set</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-341.7796" y="-231.852356" z="0" />
+   <bbMax x="400.2203" y="407.948975" z="1" />
+   <bsCentre x="29.2203369" y="88.04831" z="0.5" />
+   <bsRadius value="489.8751" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_scifi_12_lights_set</name>
+   <textureDictionary>hash_17AEEC21</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_scifi_12_lights_set</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-390.5285" y="-231.852356" z="0" />
+   <bbMax x="351.4714" y="424.1578" z="1" />
+   <bsCentre x="-19.5285645" y="96.15271" z="0.5" />
+   <bsRadius value="495.2055" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_scifi_13_lights_set</name>
+   <textureDictionary>hash_B9ACC2FB</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_scifi_13_lights_set</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-352.2083" y="-231.852356" z="0" />
+   <bbMax x="389.791565" y="440.3667" z="1" />
+   <bsCentre x="18.791626" y="104.257172" z="0.5" />
+   <bsRadius value="500.6104" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_scifi_14_lights_set</name>
+   <textureDictionary>hash_BCF58260</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_scifi_14_lights_set</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-406.706757" y="-231.852356" z="0" />
+   <bbMax x="335.293152" y="452.171661" z="1" />
+   <bsCentre x="-35.7068176" y="110.159668" z="0.5" />
+   <bsRadius value="504.5923" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_scifi_15_lights_set</name>
+   <textureDictionary>hash_12FD2EFC</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_scifi_15_lights_set</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-371.3531" y="-231.852356" z="0" />
+   <bbMax x="370.64682" y="415.3194" z="1" />
+   <bsCentre x="-0.3531494" y="91.73352" z="0.5" />
+   <bsRadius value="492.2896" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_scifi_16_lights_set</name>
+   <textureDictionary>hash_0A673B64</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_scifi_16_lights_set</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.056592" y="-0.055733" z="-0.009919" />
+   <bbMax x="0.056592" y="0.055733" z="0.065189" />
+   <bsCentre x="0" y="0" z="0.027635" />
+   <bsRadius value="0.08785855" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_vipl_lights_ceiling_l_d</name>
+   <textureDictionary>xs_prop_battle_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_vipl_lights_ceiling_l_d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.056558" y="-0.055699" z="-0.005347" />
+   <bbMax x="0.056558" y="0.055699" z="1.780682" />
+   <bsCentre x="0" y="0" z="0.8876675" />
+   <bsRadius value="0.8965356" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_vipl_lights_ceiling_l_e</name>
+   <textureDictionary>xs_prop_arena_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_vipl_lights_ceiling_l_e</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.05377" y="-0.052953" z="-0.038855" />
+   <bbMax x="0.05377" y="0.052953" z="0.011765" />
+   <bsCentre x="0" y="0" z="-0.0135450009" />
+   <bsRadius value="0.07959792" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_vipl_lights_floor</name>
+   <textureDictionary>xs_prop_arena_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_vipl_lights_floor</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-261.495361" y="-231.852356" z="0" />
+   <bbMax x="304.886719" y="331.935" z="39.43795" />
+   <bsCentre x="21.6956787" y="50.04132" z="19.7189751" />
+   <bsRadius value="400.0626" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_waste_10_lightset</name>
+   <textureDictionary>hash_2CA98778</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_waste_10_lightset</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-261.495361" y="-231.852356" z="0" />
+   <bbMax x="304.886719" y="268.399078" z="62.5928345" />
+   <bsCentre x="21.6956787" y="18.2733612" z="31.2964172" />
+   <bsRadius value="379.1299" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_wastel_01_lightset</name>
+   <textureDictionary>hash_FF94DA3A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_wastel_01_lightset</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-261.495361" y="-231.852356" z="0" />
+   <bbMax x="304.886719" y="277.001862" z="43.31477" />
+   <bsCentre x="21.6956787" y="22.5747528" z="21.6573849" />
+   <bsRadius value="381.3127" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_wastel_02_lightset</name>
+   <textureDictionary>hash_DE7CC6EB</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_wastel_02_lightset</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-261.495361" y="-231.852356" z="-1.16095" />
+   <bbMax x="304.886719" y="370.185" z="63.2697" />
+   <bsCentre x="21.6956787" y="69.16632" z="31.0543747" />
+   <bsRadius value="414.5446" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_wastel_03_lightset</name>
+   <textureDictionary>hash_35AB246D</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_wastel_03_lightset</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-261.495361" y="-231.852356" z="0" />
+   <bbMax x="304.886719" y="295.611847" z="44.3264961" />
+   <bsCentre x="21.6956787" y="31.87976" z="22.1632481" />
+   <bsRadius value="387.6119" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_wastel_04_lightset</name>
+   <textureDictionary>hash_A9BEB10E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_wastel_04_lightset</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-261.495361" y="-231.5037" z="-1.369598" />
+   <bbMax x="304.886719" y="304.2984" z="48.8796425" />
+   <bsCentre x="21.6956787" y="36.39737" z="23.755022" />
+   <bsRadius value="390.6397" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_wastel_05_lightset</name>
+   <textureDictionary>hash_0130FB79</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_wastel_05_lightset</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-261.495361" y="-231.852356" z="-0.883865" />
+   <bbMax x="304.886719" y="313.7724" z="38.2009926" />
+   <bsCentre x="21.6956787" y="40.960022" z="18.6585636" />
+   <bsRadius value="393.7076" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_wastel_06_lightset</name>
+   <textureDictionary>hash_DB06B2C7</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_wastel_06_lightset</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-261.495361" y="-231.852356" z="0" />
+   <bbMax x="304.886719" y="323.2303" z="54.4294357" />
+   <bsCentre x="21.6956787" y="45.6889648" z="27.2147179" />
+   <bsRadius value="397.4506" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_wastel_07_lightset</name>
+   <textureDictionary>hash_DAA9B424</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_wastel_07_lightset</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-261.495361" y="-231.852356" z="0" />
+   <bbMax x="304.886719" y="349.106354" z="49.32072" />
+   <bsCentre x="21.6956787" y="58.6270142" z="24.66036" />
+   <bsRadius value="406.4278" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_wastel_08_lightset</name>
+   <textureDictionary>hash_0A0ABEEA</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_wastel_08_lightset</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-261.495361" y="-231.852356" z="0" />
+   <bbMax x="304.886719" y="340.5048" z="79.4767151" />
+   <bsCentre x="21.6956787" y="54.3262329" z="39.7383575" />
+   <bsRadius value="404.567" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_wastel_09_lightset</name>
+   <textureDictionary>hash_45F7A2D0</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_wastel_09_lightset</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.145611" y="-0.278043" z="-0.204122" />
+   <bbMax x="0.145611" y="0.278044" z="0" />
+   <bsCentre x="0" y="5.066395E-07" z="-0.102061" />
+   <bsRadius value="0.3300412" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_x18_hangar_lamp_led_a</name>
+   <textureDictionary>xs_prop_x18_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_x18_hangar_lamp_led_a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="0" y="-0.278043" z="-0.152712" />
+   <bbMax x="0.284857" y="0.278044" z="0.091214" />
+   <bsCentre x="0.1424285" y="5.066395E-07" z="-0.030749" />
+   <bsRadius value="0.335364" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_x18_hangar_lamp_led_b</name>
+   <textureDictionary>xs_prop_x18_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_x18_hangar_lamp_led_b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.259759" y="-0.156976" z="-0.117377" />
+   <bbMax x="0.259759" y="0" z="0.01" />
+   <bsCentre x="0" y="-0.078488" z="-0.0536884964" />
+   <bsRadius value="0.2787316" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_x18_hangar_lamp_wall_a</name>
+   <textureDictionary>xs_prop_x18_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_x18_hangar_lamp_wall_a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.313377" y="-0.139483" z="-0.034505" />
+   <bbMax x="0.306646" y="0" z="0.003305" />
+   <bsCentre x="-0.00336548686" y="-0.0697415" z="-0.0156" />
+   <bsRadius value="0.3183212" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_x18_hangar_lamp_wall_b</name>
+   <textureDictionary>xs_prop_x18_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_x18_hangar_lamp_wall_b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.451936" y="-0.451635" z="-0.591659" />
+   <bbMax x="0.456595" y="0.453027" z="0.014962" />
+   <bsCentre x="0.00232949853" y="0.000696003437" z="-0.2883485" />
+   <bsRadius value="0.7091951" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_x18_hangar_light_a</name>
+   <textureDictionary>xs_prop_x18_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_x18_hangar_light_a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="15" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.361699" y="-0.361699" z="-0.707289" />
+   <bbMax x="0.361699" y="0.361699" z="0.010866" />
+   <bsCentre x="0" y="0" z="-0.3482115" />
+   <bsRadius value="0.6249712" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_x18_hangar_light_b</name>
+   <textureDictionary>xs_prop_x18_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_x18_hangar_light_b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.350948" y="-0.351463" z="-0.707289" />
+   <bbMax x="0.350948" y="0.350433" z="-0.00305" />
+   <bsCentre x="0" y="-0.000515013933" z="-0.3551695" />
+   <bsRadius value="0.6085368" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_x18_hangar_light_b_l1</name>
+   <textureDictionary>xs_prop_x18_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_x18_hangar_light_b_l1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.410102" y="-0.336555" z="-0.42621" />
+   <bbMax x="0.410102" y="0.336554" z="0" />
+   <bsCentre x="0" y="-5.066395E-07" z="-0.213105" />
+   <bsRadius value="0.5717222" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_x18_hangar_light_c</name>
+   <textureDictionary>xs_prop_x18_lights</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_lights_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_x18_hangar_light_c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.000351" y="-2.289085" z="-0.051769" />
+   <bbMax x="9.999656" y="2E-06" z="4.635889" />
+   <bsCentre x="-0.000347137451" y="-1.1445415" z="2.29206" />
+   <bsRadius value="10.33458" />
+   <hdTextureDist value="5" />
+   <name>xs_propintarena_lamps_01a</name>
+   <textureDictionary>hash_E7E4A711</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_propintarena_lamps_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.000351" y="-2.289085" z="-0.051769" />
+   <bbMax x="9.999656" y="2E-06" z="4.635889" />
+   <bsCentre x="-0.000347137451" y="-1.1445415" z="2.29206" />
+   <bsRadius value="10.33458" />
+   <hdTextureDist value="5" />
+   <name>xs_propintarena_lamps_01b</name>
+   <textureDictionary>hash_76518DA5</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_propintarena_lamps_01b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="32" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.000351" y="-2.289085" z="-0.051769" />
+   <bbMax x="9.999656" y="2E-06" z="4.635889" />
+   <bsCentre x="-0.000347137451" y="-1.1445415" z="2.29206" />
+   <bsRadius value="10.33458" />
+   <hdTextureDist value="5" />
+   <name>xs_propintarena_lamps_01c</name>
+   <textureDictionary>hash_20BE35D5</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_propintarena_lamps_01c</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>xs_prop_arena_lights_01</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.017512" y="-0.01746" z="-1.256659" />
+   <bbMax x="1.294087" y="0.072165" z="1.239741" />
+   <bsCentre x="0.6382875" y="0.0273525" z="-0.008459091" />
+   <bsRadius value="1.410703" />
+   <hdTextureDist value="125" />
+   <name>m23_1_prop_m31_cntrdoor_ld_l</name>
+   <textureDictionary>m23_1_prop_m31_container_03a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m23_1_containers</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m23_1_prop_m31_cntrdoor_ld_l</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="400" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.361448" y="-0.01746" z="-1.262274" />
+   <bbMax x="0.013052" y="0.072165" z="1.234126" />
+   <bsCentre x="-0.674198031" y="0.0273525" z="-0.0140740871" />
+   <bsRadius value="1.425596" />
+   <hdTextureDist value="125" />
+   <name>m23_1_prop_m31_cntrdoor_ld_r</name>
+   <textureDictionary>m23_1_prop_m31_container_03a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m23_1_containers</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m23_1_prop_m31_cntrdoor_ld_r</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537264128" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.183942" y="-5" z="0" />
+   <bbMax x="2.185782" y="3.837774" z="2.813576" />
+   <bsCentre x="0.0009200573" y="-0.581112862" z="1.406788" />
+   <bsRadius value="5.126328" />
+   <hdTextureDist value="20" />
+   <name>m23_1_prop_m31_container_01a</name>
+   <textureDictionary>m23_1_prop_m31_container_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m23_1_containers</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m23_1_prop_m31_container_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="537264128" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.183942" y="-5" z="0" />
+   <bbMax x="2.185782" y="3.837774" z="2.813576" />
+   <bsCentre x="0.0009200573" y="-0.581112862" z="1.406788" />
+   <bsRadius value="5.126328" />
+   <hdTextureDist value="20" />
+   <name>m23_1_prop_m31_container_01b</name>
+   <textureDictionary>m23_1_prop_m31_container_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m23_1_containers</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m23_1_prop_m31_container_01b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="350" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.36815894" y="-2.188997" z="0.001476" />
+   <bbMax x="1.39212" y="1.841681" z="2.826819" />
+   <bsCentre x="0.0119805336" y="-0.173658133" z="1.4141475" />
+   <bsRadius value="2.821704" />
+   <hdTextureDist value="15" />
+   <name>m23_1_prop_m31_container_02a</name>
+   <textureDictionary>m23_1_prop_m31_container_02a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m23_1_prop_m31_container_02a</assetName>
+   <extensions>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_C982F144</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_tanker</explosionName>
+     <boneTag value="0" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="0" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_C982F144</name>
+     <offsetPosition x="0.015007019" y="0" z="1.581204" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_generator_smoke</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_C982F144</name>
+     <offsetPosition x="0.015007019" y="0" z="1.438672" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_metal_frag</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1.6" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF324932" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="2000" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.085049" y="-6.219911" z="0" />
+   <bbMax x="2.085532" y="6.1939" z="2.9076" />
+   <bsCentre x="0.000241518021" y="-0.0130057335" z="1.4538" />
+   <bsRadius value="6.707283" />
+   <hdTextureDist value="20" />
+   <name>m23_1_prop_m31_container_03a</name>
+   <textureDictionary>m23_1_prop_m31_container_03a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m23_1_containers</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m23_1_prop_m31_container_03a</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>m23_1_prop_m23_1_containers</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

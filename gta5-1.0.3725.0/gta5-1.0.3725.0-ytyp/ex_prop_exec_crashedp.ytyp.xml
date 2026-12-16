@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.901917" y="-11.1279688" z="-1.182177" />
+   <bbMax x="3.592772" y="9.033175" z="3.205511" />
+   <bsCentre x="-1.65457249" y="-1.04739666" z="1.01166713" />
+   <bsRadius value="11.57435" />
+   <hdTextureDist value="50" />
+   <name>ex_prop_exec_crashedp</name>
+   <textureDictionary>prop_exec_crashedp</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_exec_crashedp</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>ex_prop_exec_crashedp</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_exec_crashedp</name>
+     <offsetPosition x="-1.4742775" y="-9.771347" z="2.86627483" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>amb_electric_crackle</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="25" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_exec_crashedp</name>
+     <offsetPosition x="-0.005273819" y="6.31123352" z="0.347783923" />
+     <offsetRotation x="0" y="0" z="0.7071068" w="-0.707106769" />
+     <fxName>amb_electric_crackle</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.5" />
+     <probability value="25" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>ex_prop_exec_crashedp</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

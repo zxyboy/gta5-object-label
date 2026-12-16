@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="175" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.902437" y="-0.444231" z="-0.299532" />
+   <bbMax x="0.907244" y="0.444231" z="0.813667" />
+   <bsCentre x="0.0024034977" y="0" z="0.2570675" />
+   <bsRadius value="1.151469" />
+   <hdTextureDist value="5" />
+   <name>imp_prop_groupbarrel_01</name>
+   <textureDictionary>imp_prop_groupbarrel</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>imp_prop_groupbarrel_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_FAD74623</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0.30070594" w="0.953716934" />
+     <explosionName>exp_tag_barrel</explosionName>
+     <boneTag value="-1" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="6" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_FAD74623</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="-0.30070594" w="0.953716934" />
+     <fxName>sht_petrol</fxName>
+     <fxType value="2" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="6" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="175" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.902438" y="-0.845978" z="-0.444231" />
+   <bbMax x="0.907244" y="0.303916" z="1.34358" />
+   <bsCentre x="0.00240302086" y="-0.271031022" z="0.449674517" />
+   <bsRadius value="1.39584" />
+   <hdTextureDist value="5" />
+   <name>imp_prop_groupbarrel_02</name>
+   <textureDictionary>imp_prop_groupbarrel</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>imp_prop_groupbarrel_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_82CFD60A</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_barrel</explosionName>
+     <boneTag value="-1" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="6" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_82CFD60A</name>
+     <offsetPosition x="-9.536743E-07" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="-0.30070594" w="0.953716934" />
+     <fxName>sht_petrol</fxName>
+     <fxType value="2" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="6" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="175" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.902437" y="-0.813667" z="-0.444231" />
+   <bbMax x="0.907244" y="0.818378" z="2.215067" />
+   <bsCentre x="0.0024034977" y="0.002355516" z="0.885417938" />
+   <bsRadius value="1.803495" />
+   <hdTextureDist value="5" />
+   <name>imp_prop_groupbarrel_03</name>
+   <textureDictionary>imp_prop_groupbarrel</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>imp_prop_groupbarrel_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_91867377</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_barrel</explosionName>
+     <boneTag value="-1" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="6" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_91867377</name>
+     <offsetPosition x="1.1920929E-06" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="-0.30070594" w="0.953716934" />
+     <fxName>sht_petrol</fxName>
+     <fxType value="2" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="6" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>imp_prop_groupbarrel</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="600" />
+   <flags value="537002016" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.525574" y="-1.716947" z="-0.000782" />
+   <bbMax x="2.728077" y="1.716947" z="3.00167" />
+   <bsCentre x="0.101251364" y="0" z="1.50044394" />
+   <bsRadius value="3.478764" />
+   <hdTextureDist value="5" />
+   <name>reh_prop_reh_cabine_01a</name>
+   <textureDictionary>reh_prop_reh_cabine_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_reh_cabin</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>reh_prop_reh_cabine_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.35944" y="-0.393585" z="0.002586" />
+   <bbMax x="0.355182" y="0.402743" z="2.057271" />
+   <bsCentre x="-0.0021289885" y="0.00457900763" z="1.02992857" />
+   <bsRadius value="1.158291" />
+   <hdTextureDist value="5" />
+   <name>reh_prop_reh_jammer_01a</name>
+   <textureDictionary>reh_prop_reh_jammer_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>reh_prop_reh_jammer_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_31557F1A</name>
+     <offsetPosition x="0" y="0" z="0.160416" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_barrel</explosionName>
+     <boneTag value="0" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="0" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_31557F1A</name>
+     <offsetPosition x="0" y="0" z="0.181168" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_electric_crackle</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_31557F1A</name>
+     <offsetPosition x="0" y="0" z="0.265884" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_metal_frag</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="8" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="500" />
+   <flags value="131072" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.370703" y="-2.857598" z="-1.223905" />
+   <bbMax x="4.445592" y="2.238137" z="5.079999" />
+   <bsCentre x="0.03744459" y="-0.30973053" z="1.92804706" />
+   <bsRadius value="5.988172" />
+   <hdTextureDist value="149.5" />
+   <name>reh_prop_reh_platform_b_01a</name>
+   <textureDictionary>reh_prop_reh_platform_b_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_reh_cabin</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>reh_prop_reh_platform_b_01a</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>reh_prop_reh_cabin</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

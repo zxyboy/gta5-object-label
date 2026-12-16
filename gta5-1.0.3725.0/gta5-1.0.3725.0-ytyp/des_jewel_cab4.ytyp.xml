@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537133088" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.276121" y="-2.044699" z="-0.603715" />
+   <bbMax x="2.315796" y="0.773621" z="0.573498" />
+   <bsCentre x="1.01983738" y="-0.635538936" z="-0.0151085258" />
+   <bsRadius value="2.002922" />
+   <hdTextureDist value="5" />
+   <name>des_jewel_cab4_end</name>
+   <textureDictionary>des_jewel4_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_jewel_cab4</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_jewel_cab4_end</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537133568" />
+   <specialAttribute value="0" />
+   <bbMin x="-1" y="-1" z="-1" />
+   <bbMax x="1" y="1" z="1" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="1.732051" />
+   <hdTextureDist value="5" />
+   <name>des_jewel_cab4_root</name>
+   <textureDictionary>des_jewel4_txd</textureDictionary>
+   <clipDictionary>des_jewel_cab4</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_jewel_cab4_root</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537133568" />
+   <specialAttribute value="0" />
+   <bbMin x="-1" y="-1" z="-1" />
+   <bbMax x="1" y="1" z="1" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="1.732051" />
+   <hdTextureDist value="5" />
+   <name>des_jewel_cab4_rootb</name>
+   <textureDictionary>des_jewel4_txd</textureDictionary>
+   <clipDictionary>des_jewel_cab4</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_jewel_cab4_rootb</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537133088" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.261289" y="-0.629177" z="0.137373" />
+   <bbMax x="0.311328" y="0.628532" z="0.573503" />
+   <bsCentre x="0.0250194967" y="-0.000322461128" z="0.355438" />
+   <bsRadius value="0.724557" />
+   <hdTextureDist value="5" />
+   <name>des_jewel_cab4_start</name>
+   <textureDictionary>des_jewel4_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_jewel_cab4</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_jewel_cab4_start</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_jewel_cab4</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_jewel_cab4</Name>
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-1" y="-2.044699" z="-1" />
+   <bbMax x="2.315796" y="1" z="1" />
+   <bsCentre x="0.657897949" y="-0.5223495" z="0" />
+   <bsRadius value="2.46296" />
+   <StartModel>DES_Jewel_Cab4_START</StartModel>
+   <EndModel>DES_Jewel_Cab4_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName />
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_jewel_cab4</AnimDict>
+     <AnimName>DES_Jewel_Cab4_ROOTb</AnimName>
+     <AnimatedModel>DES_Jewel_Cab4_ROOTb</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+    <Item>
+     <AnimDict>des_jewel_cab4</AnimDict>
+     <AnimName>DES_Jewel_Cab4_ROOT</AnimName>
+     <AnimatedModel>DES_Jewel_Cab4_ROOT</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData" />
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

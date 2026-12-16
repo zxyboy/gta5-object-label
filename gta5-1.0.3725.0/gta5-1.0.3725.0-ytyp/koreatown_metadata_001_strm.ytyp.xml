@@ -1,0 +1,3166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="93" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-34.271637" y="-49.6387329" z="-1.288385" />
+   <bbMax x="39.4476051" y="52.14274" z="1.288386" />
+   <bsCentre x="2.58798218" y="1.25200272" z="4.76837158E-07" />
+   <bsRadius value="62.85028" />
+   <hdTextureDist value="60.9" />
+   <name>kt1_rd_02_r1a</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r1a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="61" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="4.508728" y="-34.29889" z="-0.836751" />
+   <bbMax x="31.6781311" y="40.6533432" z="0.845018" />
+   <bsCentre x="18.09343" y="3.177227" z="0.00413352251" />
+   <bsRadius value="39.87117" />
+   <hdTextureDist value="30" />
+   <name>kt1_rd_02_r1a_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r1a_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="54" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.7385254" y="-33.6837769" z="-1.357577" />
+   <bbMax x="13.7385559" y="33.6837769" z="1.36657" />
+   <bsCentre x="1.52587891E-05" y="0" z="0.004496455" />
+   <bsRadius value="36.40329" />
+   <hdTextureDist value="43.69" />
+   <name>kt1_rd_02_r1b_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r1b_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="125" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-52.51245" y="-56.1504974" z="-1.948385" />
+   <bbMax x="52.6136971" y="56.1505127" z="1.946995" />
+   <bsCentre x="0.0506210327" y="7.62939453E-06" z="-0.000694990158" />
+   <bsRadius value="76.93861" />
+   <hdTextureDist value="66.17" />
+   <name>kt1_rd_02_r1d</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r1d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="68" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-47.4942627" y="-47.4591675" z="-1.835884" />
+   <bbMax x="47.4942627" y="47.45923" z="1.835885" />
+   <bsCentre x="0" y="3.05175781E-05" z="5.96046448E-07" />
+   <bsRadius value="67.16734" />
+   <hdTextureDist value="57.5" />
+   <name>kt1_rd_02_r1d_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r1d_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="235" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-56.33365" y="-37.7309265" z="-3.975278" />
+   <bbMax x="56.33365" y="37.73091" z="3.975281" />
+   <bsCentre x="0" y="-7.62939453E-06" z="1.43051147E-06" />
+   <bsRadius value="67.91837" />
+   <hdTextureDist value="126.5" />
+   <name>kt1_rd_02_r1e</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r1e</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_rd_02_r1e</name>
+     <offsetPosition x="-35.2791138" y="30.230896" z="0.139514923" />
+     <offsetRotation x="0" y="0" z="0.856251" w="-0.51656" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.373749" y="-19.0133057" z="-0.67675" />
+   <bbMax x="1.75513" y="18.4983635" z="0.638211" />
+   <bsCentre x="-0.309309483" y="-0.257471085" z="-0.019269526" />
+   <bsRadius value="18.88056" />
+   <hdTextureDist value="20" />
+   <name>kt1_rd_02_r1e_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r1e_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="125" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-56.402832" y="-50.430912" z="-1.697857" />
+   <bbMax x="56.4028625" y="51.6322479" z="1.266643" />
+   <bsCentre x="1.52587891E-05" y="0.600666046" z="-0.215607047" />
+   <bsRadius value="76.07693" />
+   <hdTextureDist value="126.5" />
+   <name>kt1_rd_02_r1f</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r1f</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-61.1695862" y="-55.03206" z="-2.235074" />
+   <bbMax x="61.1696167" y="55.0320435" z="2.045317" />
+   <bsCentre x="1.52587891E-05" y="-7.62939453E-06" z="-0.09487867" />
+   <bsRadius value="82.30934" />
+   <hdTextureDist value="71.17" />
+   <name>kt1_rd_02_r1f_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r1f_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="95" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-54.8882866" y="-35.67117" z="-2.244906" />
+   <bbMax x="54.2981071" y="36.0492859" z="2.244907" />
+   <bsCentre x="-0.295089722" y="0.189060211" z="4.76837158E-07" />
+   <bsRadius value="65.35605" />
+   <hdTextureDist value="64.81" />
+   <name>kt1_rd_02_r1g</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r1g</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="68" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-47.0338135" y="-25.6418457" z="-2.085214" />
+   <bbMax x="47.03369" y="25.64183" z="2.110222" />
+   <bsCentre x="-6.10351563E-05" y="-7.62939453E-06" z="0.0125041008" />
+   <bsRadius value="53.61043" />
+   <hdTextureDist value="57.04" />
+   <name>kt1_rd_02_r1g_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r1g_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="97" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-53.6599121" y="-27.2695" z="-2.080595" />
+   <bbMax x="56.6395569" y="31.9704876" z="2.080596" />
+   <bsCentre x="1.48982239" y="2.35049438" z="4.76837158E-07" />
+   <bsRadius value="62.63518" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_02_r1h</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r1h</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="76" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-55.86615" y="-6.501419" z="-1.837646" />
+   <bbMax x="55.86618" y="28.1081543" z="2.113127" />
+   <bsCentre x="1.52587891E-05" y="10.8033676" z="0.1377405" />
+   <bsRadius value="58.51825" />
+   <hdTextureDist value="65.88" />
+   <name>kt1_rd_02_r1h_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r1h_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="98" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-47.3516235" y="-36.88678" z="-0.381929" />
+   <bbMax x="47.351593" y="40.4213867" z="0.447449" />
+   <bsCentre x="-1.52587891E-05" y="1.76730347" z="0.0327599943" />
+   <bsRadius value="61.12679" />
+   <hdTextureDist value="57.36" />
+   <name>kt1_rd_02_r1i</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r1i</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="57" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-30.570343" y="-22.6013489" z="-0.314903" />
+   <bbMax x="30.5703125" y="36.6868744" z="0.346128" />
+   <bsCentre x="-1.52587891E-05" y="7.04276276" z="0.0156125128" />
+   <bsRadius value="42.58436" />
+   <hdTextureDist value="40.59" />
+   <name>kt1_rd_02_r1i_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r1i_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="140" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-75.13794" y="-79.30728" z="-2.750883" />
+   <bbMax x="74.82486" y="43.5238228" z="1.341131" />
+   <bsCentre x="-0.156539917" y="-17.8917313" z="-0.704875946" />
+   <bsRadius value="96.94466" />
+   <hdTextureDist value="126.5" />
+   <name>kt1_rd_02_r2a</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r2a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_rd_02_r2a</name>
+     <offsetPosition x="-53.170105" y="17.380127" z="-0.118267059" />
+     <offsetRotation x="0" y="0" z="-0.456978828" w="0.889477551" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="96" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-75.23596" y="-35.7919922" z="-1.365575" />
+   <bbMax x="75.23592" y="35.79196" z="1.365573" />
+   <bsCentre x="-1.52587891E-05" y="-1.52587891E-05" z="-9.536743E-07" />
+   <bsRadius value="83.32693" />
+   <hdTextureDist value="85.24" />
+   <name>kt1_rd_02_r2a_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r2a_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-55.3148651" y="-29.255249" z="-1.360832" />
+   <bbMax x="55.3148422" y="28.9427948" z="1.360833" />
+   <bsCentre x="-1.14440918E-05" y="-0.156227112" z="4.76837158E-07" />
+   <bsRadius value="62.5167" />
+   <hdTextureDist value="60" />
+   <name>kt1_rd_02_r2b</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r2b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="69" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-48.10565" y="-25.4285679" z="-1.21016" />
+   <bbMax x="48.1057" y="25.0158386" z="1.074234" />
+   <bsCentre x="2.28881836E-05" y="-0.206365585" z="-0.0679630041" />
+   <bsRadius value="54.32882" />
+   <hdTextureDist value="58.11" />
+   <name>kt1_rd_02_r2b_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r2b_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="81" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-58.2663269" y="-45.4682465" z="-3.5209" />
+   <bbMax x="49.6963654" y="45.4683075" z="3.304968" />
+   <bsCentre x="-4.284981" y="3.05175781E-05" z="-0.107965946" />
+   <bsRadius value="70.66115" />
+   <hdTextureDist value="63.99" />
+   <name>kt1_rd_02_r2c</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r2c</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_rd_02_r2c</name>
+     <offsetPosition x="-16.2630615" y="-8.819702" z="1.28632736" />
+     <offsetRotation x="0" y="0" z="0.999941647" w="0.0108019961" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="54" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-33.6039124" y="-9.109833" z="-1.439049" />
+   <bbMax x="33.6038666" y="9.109863" z="1.439049" />
+   <bsCentre x="-2.28881836E-05" y="1.52587891E-05" z="0" />
+   <bsRadius value="34.84654" />
+   <hdTextureDist value="43.61" />
+   <name>kt1_rd_02_r2c_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r2c_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="102" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.4080992" y="-61.85434" z="-3.605595" />
+   <bbMax x="12.0496368" y="61.90326" z="3.480558" />
+   <bsCentre x="-0.17923069" y="0.0244598389" z="-0.0625186" />
+   <bsRadius value="63.17503" />
+   <hdTextureDist value="71.88" />
+   <name>kt1_rd_02_r2d</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r2d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="74" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.0492945" y="-53.74887" z="-2.757455" />
+   <bbMax x="10.0493317" y="53.74887" z="2.787403" />
+   <bsCentre x="1.8119812E-05" y="0" z="0.0149738789" />
+   <bsRadius value="54.75049" />
+   <hdTextureDist value="63.75" />
+   <name>kt1_rd_02_r2d_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r2d_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="107" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.5308723" y="-72.4477539" z="-4.575331" />
+   <bbMax x="12.26432" y="66.2717" z="4.56465" />
+   <bsCentre x="-4.633276" y="-3.088028" z="-0.005340576" />
+   <bsRadius value="71.5345" />
+   <hdTextureDist value="76.28" />
+   <name>kt1_rd_02_r2e</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r2e</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_rd_02_r2e</name>
+     <offsetPosition x="56.8222046" y="-28.208313" z="-1.70961761" />
+     <offsetRotation x="0" y="0" z="0.959322631" w="0.282311916" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_rd_02_r2e</name>
+     <offsetPosition x="63.5298462" y="-57.7160034" z="-2.54632187" />
+     <offsetRotation x="0" y="0" z="0.99612236" w="0.0879790261" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="88" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.878967" y="-67.67963" z="-4.342738" />
+   <bbMax x="8.878998" y="67.67963" z="4.342738" />
+   <bsCentre x="1.52587891E-05" y="0" z="0" />
+   <bsRadius value="68.39757" />
+   <hdTextureDist value="77.68" />
+   <name>kt1_rd_02_r2e_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r2e_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="115" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-40.5775375" y="-36.5372925" z="-1.208551" />
+   <bbMax x="2.282827" y="36.53735" z="2.594802" />
+   <bsCentre x="-19.147356" y="3.05175781E-05" z="0.693125367" />
+   <bsRadius value="42.401" />
+   <hdTextureDist value="64.5" />
+   <name>kt1_rd_02_r2f</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r2f</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="45" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.229172" y="-24.31128" z="-0.090755" />
+   <bbMax x="9.229134" y="24.31131" z="0.090755" />
+   <bsCentre x="-1.90734863E-05" y="1.52587891E-05" z="0" />
+   <bsRadius value="26.00432" />
+   <hdTextureDist value="34.32" />
+   <name>kt1_rd_02_r2f_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r2f_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="115" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-52.4580841" y="-23.64453" z="-0.825656" />
+   <bbMax x="48.0658379" y="20.2352161" z="0.714779" />
+   <bsCentre x="-2.19612122" y="-1.7046566" z="-0.05543846" />
+   <bsRadius value="54.84721" />
+   <hdTextureDist value="63.2" />
+   <name>kt1_rd_02_r2g</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r2g</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="69" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-48.19883" y="-18.1730347" z="-0.783385" />
+   <bbMax x="48.1988678" y="18.1730042" z="0.783386" />
+   <bsCentre x="1.90734863E-05" y="-1.52587891E-05" z="5.364418E-07" />
+   <bsRadius value="51.517" />
+   <hdTextureDist value="58.2" />
+   <name>kt1_rd_02_r2g_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r2g_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="253" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-40.92267" y="-84.86995" z="-4.937815" />
+   <bbMax x="40.92269" y="59.467514" z="3.789497" />
+   <bsCentre x="1.14440918E-05" y="-12.7012177" z="-0.574159145" />
+   <bsRadius value="83.07848" />
+   <hdTextureDist value="126.5" />
+   <name>kt1_rd_02_r2h</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r2h</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-40.215744" y="-23.987215" z="-2.05264" />
+   <bbMax x="21.80613" y="66.9678345" z="4.564269" />
+   <bsCentre x="-9.204807" y="21.4903088" z="1.25581455" />
+   <bsRadius value="55.14371" />
+   <hdTextureDist value="55.48" />
+   <name>kt1_rd_02_r2h_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r2h_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="98" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.4213638" y="-58.7279472" z="-2.181003" />
+   <bbMax x="24.91431" y="57.5280457" z="2.095525" />
+   <bsCentre x="-0.2535267" y="-0.5999489" z="-0.0427389145" />
+   <bsRadius value="63.37867" />
+   <hdTextureDist value="5000" />
+   <name>kt1_rd_02_r3a</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r3a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="72" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-26.0431747" y="-51.5491638" z="-1.768343" />
+   <bbMax x="26.0431519" y="51.5491028" z="1.768343" />
+   <bsCentre x="-1.14440918E-05" y="-3.05175781E-05" z="0" />
+   <bsRadius value="57.78137" />
+   <hdTextureDist value="61.55" />
+   <name>kt1_rd_02_r3a_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r3a_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="109" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-38.7944031" y="-68.26608" z="-2.36509" />
+   <bbMax x="38.7944336" y="68.26611" z="1.536938" />
+   <bsCentre x="1.52587891E-05" y="1.52587891E-05" z="-0.414075971" />
+   <bsRadius value="78.54345" />
+   <hdTextureDist value="78.27" />
+   <name>kt1_rd_02_r3b</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r3b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_rd_02_r3b</name>
+     <offsetPosition x="-11.1035156" y="12.05127" z="0.8814964" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="83" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-37.4599457" y="-62.06082" z="-1.400354" />
+   <bbMax x="37.45996" y="62.0608521" z="1.400355" />
+   <bsCentre x="7.62939453E-06" y="1.52587891E-05" z="4.76837158E-07" />
+   <bsRadius value="72.50349" />
+   <hdTextureDist value="72.07" />
+   <name>kt1_rd_02_r3b_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r3b_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="106" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-65.68787" y="-27.4672756" z="-0.96951" />
+   <bbMax x="64.04721" y="26.4440155" z="0.919513" />
+   <bsCentre x="-0.820327759" y="-0.5116291" z="-0.024998486" />
+   <bsRadius value="70.25166" />
+   <hdTextureDist value="74.67" />
+   <name>kt1_rd_02_r3d</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r3d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="83" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-62.6133423" y="-22.1002235" z="-0.821976" />
+   <bbMax x="46.1347351" y="24.7025452" z="0.687192" />
+   <bsCentre x="-8.239304" y="1.30116081" z="-0.06739199" />
+   <bsRadius value="59.20076" />
+   <hdTextureDist value="64.38" />
+   <name>kt1_rd_02_r3d_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r3d_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-34.17227" y="-30.1922455" z="-3.329132" />
+   <bbMax x="32.545784" y="30.1922" z="3.119634" />
+   <bsCentre x="-0.813243866" y="-2.28881836E-05" z="-0.1047492" />
+   <bsRadius value="45.10867" />
+   <hdTextureDist value="36.5" />
+   <name>kt1_rd_02_r3e</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r3e</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_rd_02_r3e</name>
+     <offsetPosition x="-4.249817" y="33.98352" z="-2.22343826" />
+     <offsetRotation x="0" y="0" z="0.9475802" w="-0.319518119" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_rd_02_r3e</name>
+     <offsetPosition x="31.8469849" y="29.977478" z="-0.623874664" />
+     <offsetRotation x="0" y="0" z="0.8182763" w="-0.5748251" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="94" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.50737" y="-53.82335" z="-3.199232" />
+   <bbMax x="17.530838" y="53.91253" z="3.199233" />
+   <bsCentre x="0.0117340088" y="0.0445899963" z="4.76837158E-07" />
+   <bsRadius value="56.73543" />
+   <hdTextureDist value="63.87" />
+   <name>kt1_rd_02_r3f</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r3f</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="61" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.7923946" y="-40.1150665" z="-2.652251" />
+   <bbMax x="18.7924042" y="40.1151428" z="2.652249" />
+   <bsCentre x="5.722046E-06" y="3.81469727E-05" z="-9.536743E-07" />
+   <bsRadius value="44.37804" />
+   <hdTextureDist value="50.12" />
+   <name>kt1_rd_02_r3f_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r3f_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="101" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-60.9532776" y="-21.0442352" z="-2.428505" />
+   <bbMax x="61.6636" y="21.0442429" z="1.141416" />
+   <bsCentre x="0.355163574" y="3.81469727E-06" z="-0.643544436" />
+   <bsRadius value="64.84421" />
+   <hdTextureDist value="70.96" />
+   <name>kt1_rd_02_r3g</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r3g</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="79" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-58.7160645" y="-18.7215576" z="-2.149954" />
+   <bbMax x="54.82242" y="15.3208008" z="1.42326" />
+   <bsCentre x="-1.94682312" y="-1.70037842" z="-0.363347054" />
+   <bsRadius value="59.293" />
+   <hdTextureDist value="66.77" />
+   <name>kt1_rd_02_r3g_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r3g_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="87" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-46.6383972" y="-20.91217" z="-1.106124" />
+   <bbMax x="46.638443" y="21.1421356" z="1.119496" />
+   <bsCentre x="2.28881836E-05" y="0.114982605" z="0.006685972" />
+   <bsRadius value="51.17149" />
+   <hdTextureDist value="56.64" />
+   <name>kt1_rd_02_r3h</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r3h</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="95" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-38.9783936" y="-18.3632813" z="-0.895713" />
+   <bbMax x="38.9784546" y="18.3633118" z="0.895713" />
+   <bsCentre x="3.05175781E-05" y="1.52587891E-05" z="0" />
+   <bsRadius value="43.09676" />
+   <hdTextureDist value="4897" />
+   <name>kt1_rd_02_r3h_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r3h_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="88" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-33.5968475" y="-73.48047" z="-3.516703" />
+   <bbMax x="33.596817" y="47.3761139" z="3.498774" />
+   <bsCentre x="-1.52587891E-05" y="-13.0521774" z="-0.0089643" />
+   <bsRadius value="69.22882" />
+   <hdTextureDist value="57.38" />
+   <name>kt1_rd_02_r4a</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r4a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_rd_02_r4a</name>
+     <offsetPosition x="9.302795" y="-28.8436279" z="-2.18373871" />
+     <offsetRotation x="0" y="0" z="-0.4561309" w="0.8899127" />
+     <fxName>AMB_WIND_DUST_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="3" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="42" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.5070419" y="-21.401886" z="-1.673367" />
+   <bbMax x="19.50708" y="21.4018555" z="1.673367" />
+   <bsCentre x="1.90734863E-05" y="-1.52587891E-05" z="0" />
+   <bsRadius value="29.0063" />
+   <hdTextureDist value="31.41" />
+   <name>kt1_rd_02_r4a_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r4a_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="91" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-68.9021759" y="-32.8837357" z="-2.777723" />
+   <bbMax x="75.51593" y="32.883728" z="3.147659" />
+   <bsCentre x="3.30687714" y="-3.81469727E-06" z="0.184968" />
+   <bsRadius value="79.3994" />
+   <hdTextureDist value="82.21" />
+   <name>kt1_rd_02_r4b_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r4b_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-76.70969" y="-49.0968628" z="-3.165961" />
+   <bbMax x="76.70969" y="49.0968" z="3.16596" />
+   <bsCentre x="0" y="-3.05175781E-05" z="-4.76837158E-07" />
+   <bsRadius value="91.13122" />
+   <hdTextureDist value="60" />
+   <name>kt1_rd_02_r4d</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r4d</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="64" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.4361706" y="-43.80413" z="-1.758085" />
+   <bbMax x="15.4361649" y="44.9673767" z="1.758085" />
+   <bsCentre x="-2.861023E-06" y="0.5816231" z="0" />
+   <bsRadius value="47.02618" />
+   <hdTextureDist value="54.39" />
+   <name>kt1_rd_02_r4d_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r4d_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-23.4037285" y="-47.9053955" z="-2.322338" />
+   <bbMax x="23.4036827" y="47.9053879" z="2.32234" />
+   <bsCentre x="-2.28881836E-05" y="-3.81469727E-06" z="9.536743E-07" />
+   <bsRadius value="53.36715" />
+   <hdTextureDist value="60" />
+   <name>kt1_rd_02_r4d1</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r4d1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="89" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-47.19116" y="-21.0751648" z="-1.312681" />
+   <bbMax x="47.191185" y="21.0751343" z="1.31268" />
+   <bsCentre x="1.14440918E-05" y="-1.52587891E-05" z="-4.76837158E-07" />
+   <bsRadius value="51.70002" />
+   <hdTextureDist value="57.2" />
+   <name>kt1_rd_02_r4e</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r4e</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_rd_02_r4e</name>
+     <offsetPosition x="-14.588501" y="18.828064" z="1.09959793" />
+     <offsetRotation x="0" y="0" z="0.726227" w="-0.687455" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="61" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-57.6889954" y="-11.7401543" z="-1.209569" />
+   <bbMax x="40.0760727" y="16.2357254" z="0.969977" />
+   <bsCentre x="-8.806461" y="2.24778557" z="-0.119796038" />
+   <bsRadius value="50.85619" />
+   <hdTextureDist value="58.89" />
+   <name>kt1_rd_02_r4e_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r4e_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="81" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-40.2872467" y="-38.0980225" z="-2.509686" />
+   <bbMax x="40.2872849" y="38.09796" z="2.509686" />
+   <bsCentre x="1.90734863E-05" y="-3.05175781E-05" z="0" />
+   <bsRadius value="55.50513" />
+   <hdTextureDist value="40.5" />
+   <name>kt1_rd_02_r4f</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r4f</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_rd_02_r4f</name>
+     <offsetPosition x="28.7127075" y="32.61084" z="3.91782" />
+     <offsetRotation x="0" y="0" z="0.09922797" w="0.995064735" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="44" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.1138916" y="-23.2761383" z="-1.424931" />
+   <bbMax x="13.1139135" y="-4.433289" z="-0.032572" />
+   <bsCentre x="1.14440918E-05" y="-13.8547134" z="-0.72875154" />
+   <bsRadius value="16.16237" />
+   <hdTextureDist value="22" />
+   <name>kt1_rd_02_r4f_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r4f_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="91" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.2459564" y="-50.4403038" z="-3.206753" />
+   <bbMax x="17.2459259" y="50.44033" z="3.206753" />
+   <bsCentre x="-1.52587891E-05" y="1.14440918E-05" z="0" />
+   <bsRadius value="53.40347" />
+   <hdTextureDist value="60.45" />
+   <name>kt1_rd_02_r4g</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r4g</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="55" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.571312" y="-34.21436" z="-2.067101" />
+   <bbMax x="13.5713577" y="34.2143631" z="2.176077" />
+   <bsCentre x="2.28881836E-05" y="3.81469727E-06" z="0.0544879436" />
+   <bsRadius value="36.86875" />
+   <hdTextureDist value="44.22" />
+   <name>kt1_rd_02_r4g_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r4g_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="83" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-42.8267822" y="-15.2540817" z="-2.472583" />
+   <bbMax x="42.82673" y="15.3101292" z="2.476276" />
+   <bsCentre x="-2.670288E-05" y="0.02802372" z="0.0018465519" />
+   <bsRadius value="45.53896" />
+   <hdTextureDist value="52.83" />
+   <name>kt1_rd_02_r4h</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r4h</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-39.82334" y="-6.590714" z="-1.967599" />
+   <bbMax x="39.823288" y="6.590769" z="1.967598" />
+   <bsCentre x="-2.670288E-05" y="2.7179718E-05" z="-5.96046448E-07" />
+   <bsRadius value="40.41294" />
+   <hdTextureDist value="49.83" />
+   <name>kt1_rd_02_r4h_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r4h_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-66.178894" y="-87.37695" z="-5.559275" />
+   <bbMax x="66.66455" y="87.37691" z="5.559274" />
+   <bsCentre x="0.242828369" y="-2.28881836E-05" z="-4.76837158E-07" />
+   <bsRadius value="109.8976" />
+   <hdTextureDist value="5000" />
+   <name>kt1_rd_02_r5a</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r5a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_rd_02_r5a</name>
+     <offsetPosition x="-18.2961731" y="-14.5302734" z="-3.69330215" />
+     <offsetRotation x="0" y="0" z="-0.4561309" w="0.8899127" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-45.3654175" y="-52.1561279" z="-1.731372" />
+   <bbMax x="79.00598" y="112.506378" z="8.993061" />
+   <bsCentre x="16.820282" y="30.1751251" z="3.63084459" />
+   <bsRadius value="103.3163" />
+   <hdTextureDist value="92.34" />
+   <name>kt1_rd_02_r5a_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r5a_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="87" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-42.394577" y="-46.9962769" z="-3.688551" />
+   <bbMax x="42.3945847" y="46.9962" z="3.68855" />
+   <bsCentre x="3.81469727E-06" y="-3.81469727E-05" z="-4.76837158E-07" />
+   <bsRadius value="63.39994" />
+   <hdTextureDist value="5000" />
+   <name>kt1_rd_02_r5b</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r5b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="68" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-38.5013428" y="-47.34839" z="-3.773685" />
+   <bbMax x="38.5013657" y="47.34839" z="3.766736" />
+   <bsCentre x="1.14440918E-05" y="0" z="-0.003474474" />
+   <bsRadius value="61.14277" />
+   <hdTextureDist value="57.35" />
+   <name>kt1_rd_02_r5b_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r5b_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.5253353" y="-34.0334167" z="-0.463598" />
+   <bbMax x="18.5755043" y="34.0336761" z="0.455154" />
+   <bsCentre x="0.0250835419" y="0.0001296997" z="-0.00422200561" />
+   <bsRadius value="38.76353" />
+   <hdTextureDist value="37.5" />
+   <name>kt1_rd_02_r5c</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r5c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-48.732193" y="-54.18723" z="-0.227316" />
+   <bbMax x="48.732193" y="54.1873322" z="0.227316" />
+   <bsCentre x="0" y="4.95910645E-05" z="0" />
+   <bsRadius value="72.87756" />
+   <hdTextureDist value="64.19" />
+   <name>kt1_rd_02_r6a</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r6a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="62" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-41.7311859" y="-39.414032" z="-0.113916" />
+   <bbMax x="41.7312" y="39.41417" z="0.113916" />
+   <bsCentre x="7.62939453E-06" y="6.866455E-05" z="0" />
+   <bsRadius value="57.40189" />
+   <hdTextureDist value="51.74" />
+   <name>kt1_rd_02_r6a_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r6a_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-42.3359833" y="-54.3943939" z="-4.153482" />
+   <bbMax x="42.335968" y="54.3728943" z="4.155327" />
+   <bsCentre x="-7.62939453E-06" y="-0.0107498169" z="0.0009226799" />
+   <bsRadius value="69.04473" />
+   <hdTextureDist value="5000" />
+   <name>kt1_rd_02_r6e</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r6e</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.3345966" y="-54.4023438" z="-3.428489" />
+   <bbMax x="33.4815865" y="58.09542" z="3.090018" />
+   <bsCentre x="4.073496" y="1.84653854" z="-0.169235468" />
+   <bsRadius value="63.55624" />
+   <hdTextureDist value="66.25" />
+   <name>kt1_rd_02_r6e_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r6e_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-73.4390259" y="-49.11782" z="-2.995666" />
+   <bbMax x="73.24498" y="49.14093" z="2.995665" />
+   <bsCentre x="-0.09702301" y="0.011554718" z="-4.76837158E-07" />
+   <bsRadius value="88.32734" />
+   <hdTextureDist value="83.25" />
+   <name>kt1_rd_02_r6f</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r6f</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="76" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-55.33824" y="-40.1052551" z="-2.093113" />
+   <bbMax x="55.338253" y="40.1051559" z="2.093114" />
+   <bsCentre x="7.62939453E-06" y="-4.95910645E-05" z="4.76837158E-07" />
+   <bsRadius value="68.37492" />
+   <hdTextureDist value="65.34" />
+   <name>kt1_rd_02_r6f_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r6f_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-38.9686127" y="-56.6399536" z="-1.606046" />
+   <bbMax x="38.9685669" y="56.6399231" z="1.606046" />
+   <bsCentre x="-2.28881836E-05" y="-1.52587891E-05" z="0" />
+   <bsRadius value="68.76927" />
+   <hdTextureDist value="66.64" />
+   <name>kt1_rd_02_r6g</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r6g</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="67" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-34.1607971" y="-46.60063" z="-1.45613" />
+   <bbMax x="34.16078" y="46.6006927" z="1.456129" />
+   <bsCentre x="-7.62939453E-06" y="3.05175781E-05" z="-4.76837158E-07" />
+   <bsRadius value="57.79881" />
+   <hdTextureDist value="56.61" />
+   <name>kt1_rd_02_r6g_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r6g_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="160" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-34.3405151" y="-61.5021667" z="-4.700703" />
+   <bbMax x="34.3404846" y="61.5021973" z="3.87492" />
+   <bsCentre x="-1.52587891E-05" y="1.52587891E-05" z="-0.412891865" />
+   <bsRadius value="70.57034" />
+   <hdTextureDist value="80" />
+   <name>kt1_rd_02_r7a</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r7a</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_rd_02_r7a</name>
+     <offsetPosition x="8.196167" y="-36.8105469" z="2.255947" />
+     <offsetRotation x="0" y="0" z="0.859914" w="0.510439" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="73" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.9400024" y="-52.90857" z="-4.294513" />
+   <bbMax x="25.9402885" y="52.90854" z="3.471138" />
+   <bsCentre x="0.000143051147" y="-1.52587891E-05" z="-0.4116876" />
+   <bsRadius value="59.05322" />
+   <hdTextureDist value="62.91" />
+   <name>kt1_rd_02_r7a_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r7a_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="160" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-50.84088" y="-58.6988373" z="-0.335188" />
+   <bbMax x="51.6889038" y="59.5128174" z="0.33519" />
+   <bsCentre x="0.42401123" y="0.406990051" z="9.834766E-07" />
+   <bsRadius value="78.24129" />
+   <hdTextureDist value="80" />
+   <name>kt1_rd_02_r7b</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r7b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_rd_02_r7b</name>
+     <offsetPosition x="-0.5104065" y="-2.51477051" z="0.988163" />
+     <offsetRotation x="0" y="0" z="-0.6958119" w="0.718224" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="81" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-51.643692" y="-60.5544128" z="-0.214168" />
+   <bbMax x="44.7527924" y="60.5544434" z="0.199961" />
+   <bsCentre x="-3.44544983" y="1.52587891E-05" z="-0.007103488" />
+   <bsRadius value="77.39478" />
+   <hdTextureDist value="70.56" />
+   <name>kt1_rd_02_r7b_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r7b_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.1083126" y="-32.87447" z="-0.238314" />
+   <bbMax x="20.8357544" y="66.93469" z="0.290286" />
+   <bsCentre x="0.863721848" y="17.03011" z="0.025985986" />
+   <bsRadius value="53.75331" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_02_r7c</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r7c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="81" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.509865" y="0.442749" z="-0.056091" />
+   <bbMax x="3.933777" y="60.24057" z="0.111448" />
+   <bsCentre x="-1.788044" y="30.34166" z="0.0276785" />
+   <bsRadius value="30.4416" />
+   <hdTextureDist value="40" />
+   <name>kt1_rd_02_r7c_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r7c_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-60.5616074" y="-92.1927" z="-0.801714" />
+   <bbMax x="60.5615921" y="92.19278" z="0.801714" />
+   <bsCentre x="-7.62939453E-06" y="3.81469727E-05" z="0" />
+   <bsRadius value="110.308" />
+   <hdTextureDist value="60" />
+   <name>kt1_rd_02_r7d</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r7d</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_rd_02_r7d</name>
+     <offsetPosition x="5.014221" y="6.658203" z="-0.249019623" />
+     <offsetRotation x="0" y="0" z="-0.4561309" w="0.8899127" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>kt1_rd_02_r7d</name>
+     <offsetPosition x="-3.26507568" y="-13.7601318" z="-0.333334923" />
+     <offsetRotation x="0" y="0" z="0.8367267" w="0.547620833" />
+     <fxName>AMB_WIND_LEAVES_SWIRL</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="2.5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="91" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-42.41803" y="-70.38196" z="-0.730227" />
+   <bbMax x="42.41799" y="70.382" z="0.730226" />
+   <bsCentre x="-1.90734863E-05" y="2.28881836E-05" z="-4.76837158E-07" />
+   <bsRadius value="82.17934" />
+   <hdTextureDist value="80.39" />
+   <name>kt1_rd_02_r7d_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_r7d_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="73" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.4406128" y="-38.9995422" z="-3.357796" />
+   <bbMax x="49.9839935" y="102.066521" z="0.969931" />
+   <bsCentre x="16.27169" y="31.533493" z="-1.19393253" />
+   <bsRadius value="78.20557" />
+   <hdTextureDist value="62.91" />
+   <name>kt1_rd_02_tramstn_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_02_tramstn_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="125" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.5671387" y="-4.752258" z="-0.51168" />
+   <bbMax x="10.5671415" y="4.752234" z="0.51168" />
+   <bsCentre x="1.90734863E-06" y="-1.1920929E-05" z="0" />
+   <bsRadius value="11.59785" />
+   <hdTextureDist value="4897" />
+   <name>kt1_rd_08_ovly01</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_08_ovly01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.77124" y="-12.9107666" z="-2.038771" />
+   <bbMax x="10.77124" y="12.9107666" z="2.038771" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="16.93706" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18452_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18452_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.1074829" y="-12.295166" z="-2.04353" />
+   <bbMax x="12.1074829" y="12.295166" z="2.043528" />
+   <bsCentre x="0" y="0" z="-9.536743E-07" />
+   <bsRadius value="17.37637" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18453_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18453_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.3869629" y="-8.504761" z="-1.554754" />
+   <bbMax x="11.3870239" y="8.504761" z="1.554756" />
+   <bsCentre x="3.05175781E-05" y="0" z="9.536743E-07" />
+   <bsRadius value="14.29727" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18466_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18466_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.0236206" y="-8.585815" z="-1.261213" />
+   <bbMax x="11.0236816" y="8.585815" z="1.685081" />
+   <bsCentre x="3.05175781E-05" y="0" z="0.21193397" />
+   <bsRadius value="14.05017" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18467_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18467_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.403259" y="-18.9384766" z="-2.481415" />
+   <bbMax x="7.403259" y="18.9383545" z="2.481415" />
+   <bsCentre x="0" y="-6.10351563E-05" z="0" />
+   <bsRadius value="20.48485" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18477_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18477_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.203613" y="-18.8654785" z="-3.334143" />
+   <bbMax x="9.203552" y="18.8654785" z="2.437611" />
+   <bsCentre x="-3.05175781E-05" y="0" z="-0.4482658" />
+   <bsRadius value="21.18822" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18478_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18478_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.9395142" y="-9.679688" z="-2.528887" />
+   <bbMax x="16.9395752" y="9.679688" z="2.528885" />
+   <bsCentre x="3.05175781E-05" y="0" z="-1.1920929E-06" />
+   <bsRadius value="19.67333" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18490_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18490_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.5897827" y="-9.291016" z="-1.484976" />
+   <bbMax x="16.5897827" y="9.291016" z="2.532917" />
+   <bsCentre x="0" y="0" z="0.523970366" />
+   <bsRadius value="19.12014" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18491_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18491_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.050293" y="-8.711304" z="-1.696768" />
+   <bbMax x="14.050293" y="8.711426" z="2.253845" />
+   <bsCentre x="0" y="6.10351563E-05" z="0.278538465" />
+   <bsRadius value="16.64934" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18502_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18502_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.642395" y="-15.5679932" z="-1.202972" />
+   <bbMax x="3.642334" y="15.5681152" z="1.997185" />
+   <bsCentre x="-3.05175781E-05" y="6.10351563E-05" z="0.397106528" />
+   <bsRadius value="16.06833" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18507_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18507_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.766663" y="-15.9232178" z="-2.068064" />
+   <bbMax x="2.766663" y="15.9230957" z="1.721918" />
+   <bsCentre x="0" y="-6.10351563E-05" z="-0.173073053" />
+   <bsRadius value="16.27244" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18512_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18512_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.9953" y="-18.8789063" z="-3.373121" />
+   <bbMax x="14.9953613" y="18.8788452" z="3.571436" />
+   <bsCentre x="3.05175781E-05" y="-3.05175781E-05" z="0.09915757" />
+   <bsRadius value="24.35834" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18524_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18524_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.9707031" y="-18.7443848" z="-3.650291" />
+   <bbMax x="14.9706421" y="18.7444458" z="3.650291" />
+   <bsCentre x="-3.05175781E-05" y="3.05175781E-05" z="0" />
+   <bsRadius value="24.26518" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18529_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18529_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.256897" y="-5.48291" z="-1.493092" />
+   <bbMax x="12.256897" y="5.48291" z="1.493092" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="13.51011" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18534_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18534_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.8834229" y="-5.301208" z="-2.051304" />
+   <bbMax x="11.8833618" y="5.301147" z="1.449644" />
+   <bsCentre x="-3.05175781E-05" y="-3.05175781E-05" z="-0.300830126" />
+   <bsRadius value="13.12942" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18539_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18539_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.64685" y="-15.572998" z="-4.055466" />
+   <bbMax x="18.64679" y="15.572998" z="3.03245" />
+   <bsCentre x="-3.05175781E-05" y="0" z="-0.511508" />
+   <bsRadius value="24.55161" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18548_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18548_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.9450684" y="-15.0939331" z="-2.924389" />
+   <bbMax x="17.9450684" y="15.0939331" z="2.924389" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="23.63058" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18553_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18553_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.2207642" y="-18.5724487" z="-3.042856" />
+   <bbMax x="14.2207031" y="18.5724487" z="3.042854" />
+   <bsCentre x="-3.05175781E-05" y="0" z="-9.536743E-07" />
+   <bsRadius value="23.58864" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh18554_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh18554_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.007019" y="-3.387268" z="-1.689388" />
+   <bbMax x="14.007019" y="3.387329" z="1.689388" />
+   <bsCentre x="0" y="3.05175781E-05" z="0" />
+   <bsRadius value="14.50946" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh23835_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh23835_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.890259" y="-7.921021" z="-3.762515" />
+   <bbMax x="7.890198" y="7.921021" z="3.762514" />
+   <bsCentre x="-3.05175781E-05" y="0" z="-4.76837158E-07" />
+   <bsRadius value="11.79639" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh44451_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh44451_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.774353" y="-5.107178" z="-4.085752" />
+   <bbMax x="12.7744141" y="5.1073" z="4.085752" />
+   <bsCentre x="3.05175781E-05" y="6.055832E-05" z="0" />
+   <bsRadius value="14.35138" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh44457_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh44457_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.756042" y="-4.384766" z="-4.022847" />
+   <bbMax x="7.756104" y="4.384766" z="4.022848" />
+   <bsCentre x="3.09944153E-05" y="0" z="4.76837158E-07" />
+   <bsRadius value="9.775794" />
+   <hdTextureDist value="50" />
+   <name>kt1_rd_cablemesh44463_thvy</name>
+   <textureDictionary>hash_7E485615</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_cablemesh44463_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="110" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="5.6234" y="17.9882565" z="-3.79483" />
+   <bbMax x="15.2003117" y="29.58025" z="1.662637" />
+   <bsCentre x="10.4118557" y="23.7842522" z="-1.06609654" />
+   <bsRadius value="7.998055" />
+   <hdTextureDist value="48" />
+   <name>kt1_rd_fizza</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_fizza</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.562832" y="-18.8654327" z="-0.288315" />
+   <bbMax x="8.562784" y="18.8654633" z="0.288315" />
+   <bsCentre x="-2.38418579E-05" y="1.52587891E-05" z="0" />
+   <bsRadius value="20.7198" />
+   <hdTextureDist value="78.06" />
+   <name>kt1_rd_fizza1_00</name>
+   <textureDictionary>kt1_rd_tram</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_fizza1_00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.903824" y="-21.9104919" z="-1.23984" />
+   <bbMax x="9.903835" y="21.9105" z="1.23984" />
+   <bsCentre x="5.722046E-06" y="3.81469727E-06" z="0" />
+   <bsRadius value="24.07681" />
+   <hdTextureDist value="78.06" />
+   <name>kt1_rd_fizza1_01</name>
+   <textureDictionary>kt1_rd_tram</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_fizza1_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.06091" y="-20.5907135" z="-1.272236" />
+   <bbMax x="19.060936" y="20.59053" z="1.272236" />
+   <bsCentre x="1.335144E-05" y="-9.15527344E-05" z="0" />
+   <bsRadius value="28.08756" />
+   <hdTextureDist value="78.06" />
+   <name>kt1_rd_fizza1_02</name>
+   <textureDictionary>kt1_rd_tram</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_fizza1_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-32.5350037" y="-8.17363" z="-1.031163" />
+   <bbMax x="32.53501" y="8.173569" z="1.031164" />
+   <bsCentre x="3.81469727E-06" y="-3.05175781E-05" z="4.76837158E-07" />
+   <bsRadius value="33.56185" />
+   <hdTextureDist value="78.06" />
+   <name>kt1_rd_fizza1_03</name>
+   <textureDictionary>kt1_rd_tram</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_fizza1_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="110" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.670947" y="-5.641031" z="-0.929718" />
+   <bbMax x="4.680613" y="5.645445" z="0.92972" />
+   <bsCentre x="0.00483322144" y="0.00220727921" z="9.536743E-07" />
+   <bsRadius value="7.387383" />
+   <hdTextureDist value="48" />
+   <name>kt1_rd_fizzb</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_fizzb</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.3918247" y="-26.65172" z="-3.772468" />
+   <bbMax x="-3.461966" y="-11.6735229" z="1.662637" />
+   <bsCentre x="-7.926895" y="-19.16262" z="-1.05491543" />
+   <bsRadius value="9.132759" />
+   <hdTextureDist value="48" />
+   <name>kt1_rd_fizzc</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_fizzc</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.2059231" y="-29.3980331" z="-3.672469" />
+   <bbMax x="-3.515186" y="-11.7916384" z="-1.612269" />
+   <bsCentre x="-9.360555" y="-20.5948353" z="-2.642369" />
+   <bsRadius value="10.61724" />
+   <hdTextureDist value="48" />
+   <name>kt1_rd_fizzd</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_fizzd</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.96399" y="-1.898161" z="-0.748003" />
+   <bbMax x="17.9639473" y="1.898114" z="0.748005" />
+   <bsCentre x="-2.0980835E-05" y="-2.348423E-05" z="9.536743E-07" />
+   <bsRadius value="18.07945" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_00</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-26.7615089" y="-5.861073" z="-0.603168" />
+   <bbMax x="26.7615013" y="5.861004" z="0.603166" />
+   <bsCentre x="-3.81469727E-06" y="-3.48091125E-05" z="-1.013279E-06" />
+   <bsRadius value="27.40244" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_01</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.288395" y="-27.2491074" z="-1.530025" />
+   <bbMax x="9.288439" y="27.24913" z="1.530028" />
+   <bsCentre x="2.193451E-05" y="1.14440918E-05" z="1.43051147E-06" />
+   <bsRadius value="28.82933" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_02</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.063754" y="-38.9845047" z="-2.95333" />
+   <bbMax x="1.063776" y="38.98452" z="2.953331" />
+   <bsCentre x="1.10864639E-05" y="7.62939453E-06" z="4.76837158E-07" />
+   <bsRadius value="39.11069" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_03</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.019579" y="-23.6764736" z="-1.37307" />
+   <bbMax x="2.019566" y="23.6764374" z="1.373069" />
+   <bsCentre x="-6.43730164E-06" y="-1.71661377E-05" z="-4.76837158E-07" />
+   <bsRadius value="23.80207" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_04</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.544453" y="-14.1723967" z="-1.121989" />
+   <bbMax x="8.544453" y="14.1724243" z="1.12199" />
+   <bsCentre x="0" y="1.43051147E-05" z="4.76837158E-07" />
+   <bsRadius value="16.58685" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_05</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.27182" y="-3.843018" z="-0.261742" />
+   <bbMax x="4.271854" y="3.843002" z="0.261743" />
+   <bsCentre x="1.71661377E-05" y="-8.106232E-06" z="5.066395E-07" />
+   <bsRadius value="5.752028" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_06</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.3639936" y="-20.3532715" z="-0.940204" />
+   <bbMax x="12.3640366" y="20.3532734" z="0.940204" />
+   <bsCentre x="2.193451E-05" y="0" z="0" />
+   <bsRadius value="23.83293" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_07</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_07</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.57017" y="-19.60779" z="-0.536872" />
+   <bbMax x="6.570145" y="19.6078758" z="0.536872" />
+   <bsCentre x="-1.23977661E-05" y="4.386902E-05" z="0" />
+   <bsRadius value="20.68629" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_08</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_08</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.80241" y="-23.106472" z="-1.489203" />
+   <bbMax x="21.8024139" y="23.10643" z="1.489205" />
+   <bsCentre x="1.90734863E-06" y="-2.0980835E-05" z="9.536743E-07" />
+   <bsRadius value="31.80363" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_09</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_09</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.4318352" y="-12.27195" z="-0.835927" />
+   <bbMax x="17.4318562" y="12.2720871" z="0.835927" />
+   <bsCentre x="1.14440918E-05" y="6.866455E-05" z="0" />
+   <bsRadius value="21.33472" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_10</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_10</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-18.5336666" y="-22.3804188" z="-1.665874" />
+   <bbMax x="18.5337563" y="22.380455" z="1.665872" />
+   <bsCentre x="4.386902E-05" y="1.71661377E-05" z="-9.536743E-07" />
+   <bsRadius value="29.10597" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_11</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_11</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-20.50565" y="-19.0880775" z="-1.186743" />
+   <bbMax x="20.5056934" y="19.0880356" z="1.186745" />
+   <bsCentre x="2.28881836E-05" y="-2.0980835E-05" z="9.536743E-07" />
+   <bsRadius value="28.04006" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_12</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_12</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.6752462" y="-18.6234646" z="-0.601662" />
+   <bbMax x="15.6753044" y="18.6235352" z="0.601664" />
+   <bsCentre x="2.95639038E-05" y="3.6239624E-05" z="1.013279E-06" />
+   <bsRadius value="24.34976" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_13</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_13</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.8211536" y="-9.135527" z="-1.363527" />
+   <bbMax x="21.821228" y="9.135535" z="1.363527" />
+   <bsCentre x="3.6239624E-05" y="3.81469727E-06" z="0" />
+   <bsRadius value="23.6956" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_14</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_14</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.4846745" y="-10.6020718" z="-0.156053" />
+   <bbMax x="12.4849148" y="10.6023932" z="0.176" />
+   <bsCentre x="0.000120162964" y="0.000160217285" z="0.009973496" />
+   <bsRadius value="16.38002" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_15</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_15</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.0367336" y="-22.5990334" z="-0.150289" />
+   <bbMax x="15.0365772" y="22.5997162" z="0.170201" />
+   <bsCentre x="-7.82012939E-05" y="0.0003414154" z="0.009956002" />
+   <bsRadius value="27.14514" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_16</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_16</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.188728" y="-20.00787" z="-0.036906" />
+   <bbMax x="9.188689" y="20.00789" z="0.036906" />
+   <bsCentre x="-1.90734863E-05" y="1.14440918E-05" z="0" />
+   <bsRadius value="22.01702" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_17</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_17</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.478885" y="-7.15428" z="-0.257663" />
+   <bbMax x="9.478874" y="7.154448" z="0.257664" />
+   <bsCentre x="-4.76837158E-06" y="8.392334E-05" z="4.76837158E-07" />
+   <bsRadius value="11.87857" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_18</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_18</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.9856949" y="-2.10545" z="-0.842383" />
+   <bbMax x="21.9857178" y="2.10554" z="0.842382" />
+   <bsCentre x="1.14440918E-05" y="4.506111E-05" z="-4.76837158E-07" />
+   <bsRadius value="22.10235" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_19</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_19</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.954638" y="-17.4295521" z="-0.941784" />
+   <bbMax x="8.954679" y="17.42961" z="0.941784" />
+   <bsCentre x="2.0980835E-05" y="2.861023E-05" z="0" />
+   <bsRadius value="19.61793" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_20</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_20</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.395219" y="-11.3891907" z="-0.500236" />
+   <bbMax x="2.39519" y="11.389225" z="0.500235" />
+   <bsCentre x="-1.45435333E-05" y="1.71661377E-05" z="-4.76837158E-07" />
+   <bsRadius value="11.64909" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_21</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_21</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.1913042" y="-7.738091" z="-0.368729" />
+   <bbMax x="13.1912355" y="7.738028" z="0.368727" />
+   <bsCentre x="-3.43322754E-05" y="-3.14712524E-05" z="-1.013279E-06" />
+   <bsRadius value="15.29781" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_22</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_22</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.0915222" y="-8.026477" z="-0.200491" />
+   <bbMax x="12.0916138" y="8.026491" z="0.200492" />
+   <bsCentre x="4.57763672E-05" y="6.67572E-06" z="4.917383E-07" />
+   <bsRadius value="14.5145" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_23</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_23</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.2132988" y="-15.98608" z="-0.70603" />
+   <bbMax x="14.2134323" y="15.9860649" z="0.706031" />
+   <bsCentre x="6.67572E-05" y="-7.62939453E-06" z="4.76837158E-07" />
+   <bsRadius value="21.40263" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_24</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_24</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.035305" y="-16.68292" z="-0.431852" />
+   <bbMax x="21.0352554" y="16.6829433" z="0.431854" />
+   <bsCentre x="-2.47955322E-05" y="1.14440918E-05" z="9.834766E-07" />
+   <bsRadius value="26.85125" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_25</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_25</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.0997238" y="-1.204856" z="-1.869309" />
+   <bbMax x="25.099781" y="1.204897" z="1.869308" />
+   <bsCentre x="2.861023E-05" y="2.05039978E-05" z="-4.76837158E-07" />
+   <bsRadius value="25.19809" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_26</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_26</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.30583" y="-1.955025" z="-0.829096" />
+   <bbMax x="17.3063564" y="1.955112" z="0.848945" />
+   <bsCentre x="0.0002632141" y="4.351139E-05" z="0.009924471" />
+   <bsRadius value="17.43637" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_27</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_27</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.1851616" y="-1.916329" z="-0.419143" />
+   <bbMax x="16.1835175" y="1.916554" z="0.439022" />
+   <bsCentre x="-0.000822067261" y="0.00011241436" z="0.009939522" />
+   <bsRadius value="16.30306" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_28</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_28</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.82212" y="-1.237894" z="-0.065983" />
+   <bbMax x="0.822146" y="1.237892" z="0.065983" />
+   <bsCentre x="1.29938126E-05" y="-9.536743E-07" z="0" />
+   <bsRadius value="1.487493" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_29</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_29</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.733448" y="-1.119568" z="-0.088991" />
+   <bbMax x="0.733415" y="1.119537" z="0.088989" />
+   <bsCentre x="-1.65104866E-05" y="-1.54972076E-05" z="-9.983778E-07" />
+   <bsRadius value="1.341357" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_30</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_30</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.220116" y="-1.607195" z="-0.097253" />
+   <bbMax x="1.220119" y="1.607162" z="0.097252" />
+   <bsCentre x="1.54972076E-06" y="-1.65700912E-05" z="-4.991889E-07" />
+   <bsRadius value="2.02019" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_31</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_31</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="45" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.0869" y="-25.4596786" z="-1.546651" />
+   <bbMax x="7.086927" y="25.4595718" z="1.54665" />
+   <bsCentre x="1.335144E-05" y="-5.340576E-05" z="-4.76837158E-07" />
+   <bsRadius value="26.4728" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_32</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_32</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="15" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.906802" y="-3.485313" z="-0.185072" />
+   <bbMax x="1.906842" y="3.48526" z="0.185071" />
+   <bsCentre x="1.99079514E-05" y="-2.64644623E-05" z="-5.066395E-07" />
+   <bsRadius value="3.977115" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_33</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_33</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.395209" y="-10.1946259" z="-0.314747" />
+   <bbMax x="2.395212" y="10.1946793" z="0.314744" />
+   <bsCentre x="1.43051147E-06" y="2.670288E-05" z="-1.51991844E-06" />
+   <bsRadius value="10.47698" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_34</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_34</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.2544231" y="-0.847841" z="-0.352658" />
+   <bbMax x="16.25439" y="0.847832" z="0.35266" />
+   <bsCentre x="-1.71661377E-05" y="-4.529953E-06" z="9.834766E-07" />
+   <bsRadius value="16.28032" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_35</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_35</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.5479126" y="-8.395782" z="-0.450575" />
+   <bbMax x="13.5479736" y="8.395828" z="0.450576" />
+   <bsCentre x="3.05175781E-05" y="2.28881836E-05" z="5.066395E-07" />
+   <bsRadius value="15.94488" />
+   <hdTextureDist value="65.15" />
+   <name>kt1_rd_grassfur_36</name>
+   <textureDictionary>kt1_rd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_grassfur_36</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-74.17163" y="-85.1972656" z="-5.382865" />
+   <bbMax x="74.61694" y="85.1972656" z="5.731564" />
+   <bsCentre x="0.22265625" y="0" z="0.174349785" />
+   <bsRadius value="113.243" />
+   <hdTextureDist value="125" />
+   <name>kt1_rd_kt1_tel_007</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_kt1_tel_007</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-55.2761841" y="-87.6948242" z="-9.51391" />
+   <bbMax x="54.46875" y="103.532166" z="9.51391" />
+   <bsCentre x="-0.403717041" y="7.91867065" z="0" />
+   <bsRadius value="110.6501" />
+   <hdTextureDist value="125" />
+   <name>kt1_rd_kt1_tel_008</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_kt1_tel_008</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-47.5358276" y="-64.66492" z="-2.740477" />
+   <bbMax x="47.5358276" y="64.66492" z="2.740475" />
+   <bsCentre x="0" y="0" z="-9.536743E-07" />
+   <bsRadius value="80.3039" />
+   <hdTextureDist value="125" />
+   <name>kt1_rd_kt1_tram_top</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_kt1_tram_top</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="10" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.655181" y="-0.796524" z="2.199764" />
+   <bbMax x="2.13249" y="0.836834" z="2.429111" />
+   <bsCentre x="0.2386545" y="0.0201550126" z="2.31443739" />
+   <bsRadius value="2.065606" />
+   <hdTextureDist value="5" />
+   <name>kt1_rd_props_busroof001</name>
+   <textureDictionary>hash_A314B322</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_props_busroof001</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="10" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.692195" y="-0.790947" z="2.171573" />
+   <bbMax x="2.092414" y="0.829644" z="2.464637" />
+   <bsCentre x="0.200109363" y="0.0193485022" z="2.318105" />
+   <bsRadius value="2.063702" />
+   <hdTextureDist value="5" />
+   <name>kt1_rd_props_busroof002</name>
+   <textureDictionary>hash_A314B322</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_props_busroof002</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="10" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.853679" y="-1.791452" z="2.104448" />
+   <bbMax x="0.769368" y="1.993748" z="2.54968" />
+   <bsCentre x="-0.0421555042" y="0.101148009" z="2.327064" />
+   <bsRadius value="2.071247" />
+   <hdTextureDist value="5" />
+   <name>kt1_rd_props_busroof003</name>
+   <textureDictionary>hash_A314B322</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_props_busroof003</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="10" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.153174" y="-0.866822" z="2.190641" />
+   <bbMax x="1.630328" y="0.756296" z="2.44118" />
+   <bsCentre x="-0.261422873" y="-0.0552630424" z="2.31591034" />
+   <bsRadius value="2.062291" />
+   <hdTextureDist value="5" />
+   <name>kt1_rd_props_busroof004</name>
+   <textureDictionary>hash_A314B322</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_props_busroof004</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="10" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.668293" y="-0.849761" z="2.091898" />
+   <bbMax x="2.215652" y="0.856761" z="2.563659" />
+   <bsCentre x="-0.2263205" y="0.00349998474" z="2.32777834" />
+   <bsRadius value="2.597484" />
+   <hdTextureDist value="5" />
+   <name>kt1_rd_props_busroof006</name>
+   <textureDictionary>hash_A314B322</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_props_busroof006</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="300" />
+   <flags value="2048" />
+   <specialAttribute value="0" />
+   <bbMin x="-59.02054" y="-26.9833984" z="-6.675488" />
+   <bbMax x="25.9284973" y="90.75387" z="0.72096" />
+   <bsCentre x="-16.54602" y="31.8852348" z="-2.977264" />
+   <bsRadius value="72.68616" />
+   <hdTextureDist value="150" />
+   <name>kt1_rd_shadowcast01</name>
+   <textureDictionary />
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_shadowcast01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.675974" y="-2.463333" z="-0.509255" />
+   <bbMax x="3.301818" y="2.824013" z="0.509257" />
+   <bsCentre x="0.312922" y="0.180340052" z="1.013279E-06" />
+   <bsRadius value="4.022666" />
+   <hdTextureDist value="48" />
+   <name>kt1_rd_stationsteps_01</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_stationsteps_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="96" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.57295" y="-31.42279" z="-3.772818" />
+   <bbMax x="2.975061" y="30.82008" z="3.794831" />
+   <bsCentre x="-0.298944473" y="-0.301355362" z="0.0110063553" />
+   <bsRadius value="31.52111" />
+   <hdTextureDist value="48" />
+   <name>kt1_rd_tram_01</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_tram_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="145" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-67.17016" y="-78.0068054" z="-4.350714" />
+   <bbMax x="68.55007" y="76.88373" z="3.270812" />
+   <bsCentre x="0.689956665" y="-0.5615387" z="-0.5399511" />
+   <bsRadius value="103.0402" />
+   <hdTextureDist value="5000" />
+   <name>kt1_rd_tram_02</name>
+   <textureDictionary>kt1_rd_tram</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_tram_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-67.7173843" y="-64.67487" z="-2.898462" />
+   <bbMax x="67.706955" y="64.65672" z="2.888445" />
+   <bsCentre x="-0.00521087646" y="-0.00907135" z="-0.005008459" />
+   <bsRadius value="93.67484" />
+   <hdTextureDist value="77.72" />
+   <name>kt1_rd_tram_02_ovly</name>
+   <textureDictionary>kt1_rd_o</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_tram_02_ovly</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="195" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-68.449646" y="-68.21526" z="-7.136925" />
+   <bbMax x="67.6381149" y="64.88487" z="7.213421" />
+   <bsCentre x="-0.405761719" y="-1.66519928" z="0.0382475853" />
+   <bsRadius value="95.44823" />
+   <hdTextureDist value="78.06" />
+   <name>kt1_rd_tram_03</name>
+   <textureDictionary>kt1_rd_tram</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_tram_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-47.53711" y="-64.6629639" z="-2.61941" />
+   <bbMax x="47.53714" y="64.6629639" z="2.619408" />
+   <bsCentre x="1.52587891E-05" y="0" z="-9.536743E-07" />
+   <bsRadius value="80.29906" />
+   <hdTextureDist value="125" />
+   <name>kt1_rd_tram_cable_bot</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_tram_cable_bot</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="104" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-21.7309322" y="-48.9345131" z="-2.714121" />
+   <bbMax x="21.7475853" y="48.89" z="2.877607" />
+   <bsCentre x="0.008325577" y="-0.0222587585" z="0.081743" />
+   <bsRadius value="53.5987" />
+   <hdTextureDist value="52" />
+   <name>kt1_rd_tram_ovly</name>
+   <textureDictionary>kt1_rd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>kt1_rd_tram_ovly</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>koreatown_metadata_001_strm</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

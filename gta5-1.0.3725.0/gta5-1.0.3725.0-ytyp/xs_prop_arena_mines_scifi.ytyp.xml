@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.296303" y="-0.296306" z="0.000245" />
+   <bbMax x="0.296312" y="0.296307" z="0.885517" />
+   <bsCentre x="4.50015068E-06" y="4.76837158E-07" z="0.442881018" />
+   <bsRadius value="0.6095263" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_barrel_01a_sf</name>
+   <textureDictionary>xs_prop_x18_mine_sf</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_mines_scifi</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_barrel_01a_sf</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_BCBCDBCD</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="-0.30070594" w="0.953716934" />
+     <fxName>sht_petrol</fxName>
+     <fxType value="2" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="6" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.560147" y="-0.560147" z="0.000212" />
+   <bbMax x="0.560147" y="0.560147" z="0.151796" />
+   <bsCentre x="0" y="0" z="0.076004" />
+   <bsRadius value="0.795785" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_landmine_01a_sf</name>
+   <textureDictionary>xs_prop_x18_mine_sf</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_mines_scifi</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_landmine_01a_sf</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.123767" y="-1.123767" z="0.000425" />
+   <bbMax x="1.123767" y="1.123767" z="0.304533" />
+   <bsCentre x="0" y="0" z="0.152479" />
+   <bsRadius value="1.596504" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_landmine_01c_sf</name>
+   <textureDictionary>xs_prop_x18_mine_sf</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_mines_scifi</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_landmine_01c_sf</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.974265" y="-1.084033" z="-0.065673" />
+   <bbMax x="0.994924" y="1.084074" z="0.901481" />
+   <bsCentre x="0.0103294849" y="2.05039978E-05" z="0.417904" />
+   <bsRadius value="1.542221" />
+   <hdTextureDist value="5" />
+   <name>xs_prop_arena_landmine_03a_sf</name>
+   <textureDictionary>xs_prop_x18_mine_sf</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_arena_mines_scifi</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>xs_prop_arena_landmine_03a_sf</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_4384FD1B</name>
+     <offsetPosition x="-0.0325050354" y="-0.001629" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_metal_canister</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="5" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>xs_prop_arena_mines_scifi</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

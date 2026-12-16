@@ -1,0 +1,2538 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.0049734" y="-13.9149284" z="-6.848666" />
+   <bbMax x="14.00518" y="13.8780689" z="6.696081" />
+   <bsCentre x="0.0001039505" y="-0.0184297562" z="-0.0762925148" />
+   <bsRadius value="20.85953" />
+   <hdTextureDist value="35" />
+   <name>sm_11_bld1</name>
+   <textureDictionary>sm_11_bld1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_bld1</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_bld1</name>
+     <offsetPosition x="-7.390381" y="3.76361084" z="-3.01493073" />
+     <offsetRotation x="-0.2591548" y="-0.657904446" z="-0.25915578" w="0.6579047" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_bld1</name>
+     <offsetPosition x="-4.789795" y="6.875305" z="-3.01493073" />
+     <offsetRotation x="-0.2591548" y="-0.657904446" z="-0.25915578" w="0.6579047" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="39" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.0014858" y="-13.8651123" z="-5.209003" />
+   <bbMax x="14.0014648" y="13.8651123" z="5.209003" />
+   <bsCentre x="-1.04904175E-05" y="0" z="0" />
+   <bsRadius value="20.38177" />
+   <hdTextureDist value="35" />
+   <name>sm_11_bld1_dtl</name>
+   <textureDictionary>sm_11_decal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_bld1_dtl</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-36.1757622" y="-34.12719" z="-8.759737" />
+   <bbMax x="36.1757851" y="34.1271973" z="8.499018" />
+   <bsCentre x="1.14440918E-05" y="3.81469727E-06" z="-0.13035965" />
+   <bsRadius value="50.47591" />
+   <hdTextureDist value="65" />
+   <name>sm_11_bld2</name>
+   <textureDictionary>sm_11_bld2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_bld2</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>sm_11_bld2</name>
+     <offsetPosition x="-14.4541016" y="6.022461" z="3.58554077" />
+     <bottom x="-14.4541016" y="6.022461" z="-1.66445923" />
+     <top x="-14.4541016" y="6.022461" z="3.58554077" />
+     <normal x="0.6427872" y="0.766044736" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+    <Item type="CExtensionDefLadder">
+     <name>sm_11_bld2</name>
+     <offsetPosition x="-21.3768311" y="2.9213562" z="3.65951538" />
+     <bottom x="-21.3768311" y="2.9213562" z="-1.59048462" />
+     <top x="-21.3768311" y="2.9213562" z="3.65951538" />
+     <normal x="-0.76604414" y="0.642788" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_bld2</name>
+     <offsetPosition x="-28.5639648" y="-14.0709839" z="5.61895752" />
+     <offsetRotation x="0.2819582" y="-0.6484593" z="0.2819582" w="0.648459435" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_bld2</name>
+     <offsetPosition x="-19.4423828" y="0.461730957" z="5.58966064" />
+     <offsetRotation x="0.6408564" y="0.298836172" z="0.6408564" w="-0.298836172" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_bld2</name>
+     <offsetPosition x="-24.23706" y="-25.338623" z="0.7180786" />
+     <offsetRotation x="0.2819582" y="-0.6484593" z="0.2819582" w="0.648459435" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_bld2</name>
+     <offsetPosition x="-34.48633" y="-11.8364868" z="0.7061157" />
+     <offsetRotation x="-0.2591548" y="-0.657904446" z="-0.25915578" w="0.6579047" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_bld2</name>
+     <offsetPosition x="-26.3388672" y="-2.27282715" z="1.69415283" />
+     <offsetRotation x="-0.2476341" y="-0.66232723" z="-0.2476341" w="0.66232723" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_bld2</name>
+     <offsetPosition x="-30.4619141" y="-7.151367" z="-3.774475" />
+     <offsetRotation x="-0.2476341" y="-0.66232723" z="-0.2476341" w="0.66232723" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.611742" y="-9.148272" z="-0.190001" />
+   <bbMax x="5.611813" y="9.148243" z="0.189999" />
+   <bsCentre x="3.528595E-05" y="-1.43051147E-05" z="-9.983778E-07" />
+   <bsRadius value="10.734" />
+   <hdTextureDist value="65" />
+   <name>sm_11_bld2_cloth1</name>
+   <textureDictionary>sm_11_bld2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>sm_11_bld2_cloth1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.1032715" y="-32.8015442" z="-7.24693" />
+   <bbMax x="24.5300751" y="32.80654" z="7.246926" />
+   <bsCentre x="-0.2865982" y="0.00249862671" z="-1.90734863E-06" />
+   <bsRadius value="41.7671" />
+   <hdTextureDist value="95" />
+   <name>sm_11_bld2_dtl</name>
+   <textureDictionary>sm_11_decal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_bld2_dtl</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.1784363" y="-29.3539867" z="-3.586421" />
+   <bbMax x="15.178484" y="29.3540154" z="3.586424" />
+   <bsCentre x="2.38418579E-05" y="1.335144E-05" z="1.43051147E-06" />
+   <bsRadius value="33.24012" />
+   <hdTextureDist value="65" />
+   <name>sm_11_bld2_rdet</name>
+   <textureDictionary>sm_11_bld2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_bld2_rdet</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="88" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-26.9116211" y="-32.211834" z="-12.0783405" />
+   <bbMax x="26.9116325" y="32.2118454" z="12.0194359" />
+   <bsCentre x="5.722046E-06" y="3.81469727E-06" z="-0.0294523239" />
+   <bsRadius value="43.66937" />
+   <hdTextureDist value="50" />
+   <name>sm_11_bld3</name>
+   <textureDictionary>sm_11_apt</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_bld3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="57" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.9428768" y="-31.9962616" z="-13.2203569" />
+   <bbMax x="25.94298" y="31.9781342" z="13.2655487" />
+   <bsCentre x="5.14984131E-05" y="-0.009063721" z="0.0225954056" />
+   <bsRadius value="43.2619" />
+   <hdTextureDist value="50" />
+   <name>sm_11_bld3_dtl</name>
+   <textureDictionary>sm_11_decal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_bld3_dtl</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-23.87919" y="-18.330761" z="-6.367137" />
+   <bbMax x="23.8792267" y="18.3224316" z="6.367139" />
+   <bsCentre x="1.71661377E-05" y="-0.00416564941" z="9.536743E-07" />
+   <bsRadius value="30.76721" />
+   <hdTextureDist value="50" />
+   <name>sm_11_bld3_dtlhed1</name>
+   <textureDictionary>sm_11_decal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_bld3_dtlhed1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.773172" y="-4.361761" z="-7.963786" />
+   <bbMax x="1.773157" y="4.36179" z="7.96379" />
+   <bsCentre x="-7.51018524E-06" y="1.43051147E-05" z="1.90734863E-06" />
+   <bsRadius value="9.251547" />
+   <hdTextureDist value="50" />
+   <name>sm_11_bld3_ladz1</name>
+   <textureDictionary>sm_11_apt</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_bld3_ladz1</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>sm_11_bld3_ladz1</name>
+     <offsetPosition x="1.48754883" y="4.14880371" z="3.82830048" />
+     <bottom x="1.48754883" y="4.14880371" z="-7.92169952" />
+     <top x="1.48754883" y="4.14880371" z="3.82830048" />
+     <normal x="0.6427872" y="0.766044736" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+    <Item type="CExtensionDefLadder">
+     <name>sm_11_bld3_ladz1</name>
+     <offsetPosition x="-1.137207" y="-3.65094" z="7.18206024" />
+     <bottom x="-1.137207" y="-3.65094" z="2.93206024" />
+     <top x="-1.137207" y="-3.65094" z="7.18206024" />
+     <normal x="0.6427872" y="0.766044736" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.7054672" y="-10.6735764" z="-1.115009" />
+   <bbMax x="12.7055511" y="10.67358" z="1.115009" />
+   <bsCentre x="4.196167E-05" y="1.90734863E-06" z="0" />
+   <bsRadius value="16.63125" />
+   <hdTextureDist value="50" />
+   <name>sm_11_bld3fizzfnce</name>
+   <textureDictionary>sm_11_apt</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_bld3fizzfnce</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="99" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.9941216" y="-37.972908" z="-12.7383623" />
+   <bbMax x="28.9941368" y="37.972908" z="13.23748" />
+   <bsCentre x="7.62939453E-06" y="0" z="0.249558449" />
+   <bsRadius value="49.51048" />
+   <hdTextureDist value="55" />
+   <name>sm_11_bld4</name>
+   <textureDictionary>sm_11_apt</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_bld4</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_bld4</name>
+     <offsetPosition x="18.3151855" y="12.6077881" z="1.32263184" />
+     <offsetRotation x="0.6408602" y="0.298828065" z="0.298828065" w="0.6408602" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_bld4</name>
+     <offsetPosition x="18.3051758" y="12.61615" z="9.335815" />
+     <offsetRotation x="0.6408602" y="0.298828065" z="0.298828065" w="0.6408602" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_bld4</name>
+     <offsetPosition x="-0.8598633" y="-10.2226563" z="1.32922363" />
+     <offsetRotation x="0.640858769" y="0.298830926" z="0.298830926" w="0.6408589" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_bld4</name>
+     <offsetPosition x="-23.4943848" y="8.738953" z="1.35290527" />
+     <offsetRotation x="-0.298834" y="0.640855" z="0.640859" w="-0.298836" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_bld4</name>
+     <offsetPosition x="-4.343506" y="31.5692139" z="5.319702" />
+     <offsetRotation x="-0.298834" y="0.640855" z="0.640859" w="-0.298836" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-26.0834846" y="-26.83191" z="-4.426373" />
+   <bbMax x="26.0836029" y="26.8318787" z="4.426374" />
+   <bsCentre x="5.91278076E-05" y="-1.52587891E-05" z="4.76837158E-07" />
+   <bsRadius value="37.68149" />
+   <hdTextureDist value="55" />
+   <name>sm_11_bld4_det2</name>
+   <textureDictionary>sm_11_apt</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_bld4_det2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="99" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-29.0103912" y="-37.9683838" z="-12.3493481" />
+   <bbMax x="28.89367" y="37.98917" z="13.1568975" />
+   <bsCentre x="-0.0583610535" y="0.0103912354" z="0.403774261" />
+   <bsRadius value="49.42924" />
+   <hdTextureDist value="55" />
+   <name>sm_11_bld4_dtl</name>
+   <textureDictionary>sm_11_decal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_bld4_dtl</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.309268" y="-8.005743" z="-3.106877" />
+   <bbMax x="8.309346" y="8.005728" z="2.183777" />
+   <bsCentre x="3.9100647E-05" y="-7.62939453E-06" z="-0.46155" />
+   <bsRadius value="11.83783" />
+   <hdTextureDist value="55" />
+   <name>sm_11_bld4shdb1</name>
+   <textureDictionary>sm_11_apt</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_bld4shdb1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.600464" y="-9.026367" z="-1.602654" />
+   <bbMax x="8.600464" y="9.026337" z="1.602654" />
+   <bsCentre x="0" y="-1.52587891E-05" z="0" />
+   <bsRadius value="12.57026" />
+   <hdTextureDist value="50" />
+   <name>sm_11_cablemesh11250_thvy</name>
+   <textureDictionary>hash_86DB8ADD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_cablemesh11250_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.0177" y="-3.15509" z="-2.849518" />
+   <bbMax x="13.0177" y="3.15506" z="2.849518" />
+   <bsCentre x="0" y="-1.50203705E-05" z="0" />
+   <bsRadius value="13.69433" />
+   <hdTextureDist value="50" />
+   <name>sm_11_cablemesh11251_thvy</name>
+   <textureDictionary>hash_86DB8ADD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_cablemesh11251_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.442261" y="-8.104218" z="-1.042076" />
+   <bbMax x="3.442261" y="8.104248" z="1.04208" />
+   <bsCentre x="0" y="1.52587891E-05" z="2.026558E-06" />
+   <bsRadius value="8.866435" />
+   <hdTextureDist value="50" />
+   <name>sm_11_cablemesh11252_thvy</name>
+   <textureDictionary>hash_86DB8ADD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_cablemesh11252_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.427368" y="-12.9638977" z="-4.049248" />
+   <bbMax x="1.427368" y="12.9638977" z="4.049244" />
+   <bsCentre x="0" y="0" z="-2.38418579E-06" />
+   <bsRadius value="13.65637" />
+   <hdTextureDist value="50" />
+   <name>sm_11_cablemesh11253_thvy</name>
+   <textureDictionary>hash_86DB8ADD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_cablemesh11253_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.4450684" y="-9.80899" z="-1.263195" />
+   <bbMax x="14.44519" y="9.80899" z="1.263195" />
+   <bsCentre x="6.10351563E-05" y="0" z="0" />
+   <bsRadius value="17.50639" />
+   <hdTextureDist value="50" />
+   <name>sm_11_cablemesh11254_thvy</name>
+   <textureDictionary>hash_86DB8ADD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_cablemesh11254_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.369751" y="-1.216553" z="-1.499271" />
+   <bbMax x="4.369751" y="1.216522" z="1.499268" />
+   <bsCentre x="0" y="-1.54972076E-05" z="-1.54972076E-06" />
+   <bsRadius value="4.777289" />
+   <hdTextureDist value="50" />
+   <name>sm_11_cablemesh11255_thvy</name>
+   <textureDictionary>hash_86DB8ADD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_cablemesh11255_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.682495" y="-2.606476" z="-0.728603" />
+   <bbMax x="5.682617" y="2.606506" z="0.7286" />
+   <bsCentre x="6.10351563E-05" y="1.50203705E-05" z="-1.49011612E-06" />
+   <bsRadius value="6.294132" />
+   <hdTextureDist value="50" />
+   <name>sm_11_cablemesh11256_thvy</name>
+   <textureDictionary>hash_86DB8ADD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_cablemesh11256_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-10.3776855" y="-0.570038" z="-1.262852" />
+   <bbMax x="10.3776855" y="0.570038" z="1.262848" />
+   <bsCentre x="0" y="0" z="-1.90734863E-06" />
+   <bsRadius value="10.46977" />
+   <hdTextureDist value="50" />
+   <name>sm_11_cablemesh11257_thvy</name>
+   <textureDictionary>hash_86DB8ADD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_cablemesh11257_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.013794" y="-2.802704" z="-0.528065" />
+   <bbMax x="1.013794" y="2.802704" z="0.528069" />
+   <bsCentre x="0" y="0" z="1.96695328E-06" />
+   <bsRadius value="3.026844" />
+   <hdTextureDist value="50" />
+   <name>sm_11_cablemesh11258_thvy</name>
+   <textureDictionary>hash_86DB8ADD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_cablemesh11258_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.065796" y="-0.852753" z="-0.882824" />
+   <bbMax x="7.065796" y="0.852753" z="0.88282" />
+   <bsCentre x="0" y="0" z="-1.96695328E-06" />
+   <bsRadius value="7.171613" />
+   <hdTextureDist value="50" />
+   <name>sm_11_cablemesh11259_thvy</name>
+   <textureDictionary>hash_86DB8ADD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_cablemesh11259_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.987549" y="-8.884796" z="-1.080261" />
+   <bbMax x="0.987549" y="8.884796" z="1.080265" />
+   <bsCentre x="0" y="0" z="2.026558E-06" />
+   <bsRadius value="9.004545" />
+   <hdTextureDist value="50" />
+   <name>sm_11_cablemesh11260_thvy</name>
+   <textureDictionary>hash_86DB8ADD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_cablemesh11260_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.240601" y="-9.466492" z="-0.846149" />
+   <bbMax x="0.240601" y="9.466461" z="0.846153" />
+   <bsCentre x="0" y="-1.52587891E-05" z="1.96695328E-06" />
+   <bsRadius value="9.507262" />
+   <hdTextureDist value="50" />
+   <name>sm_11_cablemesh11261_thvy</name>
+   <textureDictionary>hash_86DB8ADD</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_cablemesh11261_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="88" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-23.8327255" y="-30.4071579" z="-5.522403" />
+   <bbMax x="18.140831" y="25.2250748" z="7.673125" />
+   <bsCentre x="-2.84594727" y="-2.59104156" z="1.07536125" />
+   <bsRadius value="35.46423" />
+   <hdTextureDist value="50" />
+   <name>sm_11_emissive_07d</name>
+   <textureDictionary>hash_5357D1E3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_emissive_07d</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="99" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-27.1197662" y="-14.60461" z="-1.037513" />
+   <bbMax x="21.97525" y="36.0849228" z="9.251904" />
+   <bsCentre x="-2.572258" y="10.7401562" z="4.107195" />
+   <bsRadius value="35.65677" />
+   <hdTextureDist value="50" />
+   <name>sm_11_emissive_07e</name>
+   <textureDictionary>hash_5357D1E3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_emissive_07e</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="90" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.71935" y="-29.5185642" z="-8.256262" />
+   <bbMax x="4.534114" y="17.7607346" z="-0.41439" />
+   <bsCentre x="-9.092619" y="-5.878916" z="-4.335326" />
+   <bsRadius value="27.56618" />
+   <hdTextureDist value="65" />
+   <name>sm_11_emissive_bld2_em</name>
+   <textureDictionary>hash_5357D1E3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_emissive_bld2_em</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.710747" y="-1.974955" z="-3.206828" />
+   <bbMax x="3.710627" y="1.974937" z="3.206832" />
+   <bsCentre x="-5.98430634E-05" y="-8.940697E-06" z="1.90734863E-06" />
+   <bsRadius value="5.287095" />
+   <hdTextureDist value="65" />
+   <name>sm_11_fmdl1</name>
+   <textureDictionary>sm_11_bld2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_fmdl1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="110" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-59.39782" y="-53.4129333" z="-6.62528" />
+   <bbMax x="59.362236" y="59.3703766" z="5.538336" />
+   <bsCentre x="-0.017791748" y="2.97872162" z="-0.5434718" />
+   <bsRadius value="82.11574" />
+   <hdTextureDist value="95" />
+   <name>sm_11_grnd</name>
+   <textureDictionary>sm_11_grnd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_grnd</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_grnd</name>
+     <offsetPosition x="5.367676" y="-17.0657959" z="-5.1471405" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_grnd</name>
+     <offsetPosition x="16.793457" y="-3.643921" z="-5.43701172" />
+     <offsetRotation x="0" y="1.00000045E-06" z="0.937661469" w="-0.347550184" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_grnd</name>
+     <offsetPosition x="49.8313" y="-7.641968" z="-5.43701172" />
+     <offsetRotation x="0" y="0" z="-0.6782315" w="0.7348484" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_grnd</name>
+     <offsetPosition x="13.6811523" y="22.3656" z="0.955322266" />
+     <offsetRotation x="-8.00000344E-05" y="0.000181000083" z="0.9140594" w="-0.405580223" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_grnd</name>
+     <offsetPosition x="-2.94213867" y="-5.673279" z="0.9626465" />
+     <offsetRotation x="-4.69999977E-05" y="0.000762" z="0.99812" w="-0.0612859949" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_grnd</name>
+     <offsetPosition x="-6.62402344" y="-42.0213" z="-5.09277344" />
+     <offsetRotation x="0.0155509962" y="0.00727999769" z="0.4239139" w="0.905539751" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_grnd</name>
+     <offsetPosition x="-21.262207" y="-28.9918213" z="-5.057129" />
+     <offsetRotation x="6E-06" y="4E-05" z="0.990332" w="0.138718009" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_grnd</name>
+     <offsetPosition x="-55.30005" y="-24.25763" z="-2.86157227" />
+     <offsetRotation x="0.0245519932" y="0.0179289952" z="0.589471757" w="0.8072167" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_11_grnd</name>
+     <offsetPosition x="-39.98706" y="18.4736328" z="1.78540039" />
+     <offsetRotation x="0.0279249977" y="0.0168149974" z="0.515583932" w="0.8562188" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-62.85662" y="-52.87275" z="-7.057146" />
+   <bbMax x="62.8565674" y="52.872757" z="7.05715" />
+   <bsCentre x="-2.670288E-05" y="3.81469727E-06" z="1.90734863E-06" />
+   <bsRadius value="82.43957" />
+   <hdTextureDist value="95" />
+   <name>sm_11_grnd_dtl</name>
+   <textureDictionary>sm_11_decal</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_11_grnd_dtl</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="140" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-28.2165413" y="-33.8648148" z="-27.7545662" />
+   <bbMax x="28.2166233" y="33.8648" z="27.4991035" />
+   <bsCentre x="4.196167E-05" y="-7.62939453E-06" z="-0.127731323" />
+   <bsRadius value="52.02156" />
+   <hdTextureDist value="65" />
+   <name>sm_12_bld</name>
+   <textureDictionary>sm_12_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_12_bld</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>sm_12_bld</name>
+     <offsetPosition x="12.9842529" y="16.1241455" z="21.9518127" />
+     <bottom x="12.9842529" y="16.1241455" z="14.2018127" />
+     <top x="12.9842529" y="16.1241455" z="21.9518127" />
+     <normal x="-0.593331" y="-0.8049586" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+    <Item type="CExtensionDefLadder">
+     <name>sm_12_bld</name>
+     <offsetPosition x="13.45105" y="19.7948914" z="27.499054" />
+     <bottom x="13.45105" y="19.7948914" z="22.249054" />
+     <top x="13.45105" y="19.7948914" z="27.499054" />
+     <normal x="0.803016067" y="-0.5959574" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.976238" y="-2.573633" z="-6.988888" />
+   <bbMax x="0.976337" y="2.573576" z="6.988888" />
+   <bsCentre x="4.94718552E-05" y="-2.83718109E-05" z="0" />
+   <bsRadius value="7.5114" />
+   <hdTextureDist value="65" />
+   <name>sm_12_bld_ladfiz</name>
+   <textureDictionary>sm_12_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_12_bld_ladfiz</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.3581562" y="-23.886919" z="-15.8472366" />
+   <bbMax x="22.3581123" y="23.8869247" z="15.84724" />
+   <bsCentre x="-2.0980835E-05" y="1.90734863E-06" z="1.90734863E-06" />
+   <bsRadius value="36.3539" />
+   <hdTextureDist value="65" />
+   <name>sm_12_bld_railing</name>
+   <textureDictionary>sm_12_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_12_bld_railing</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="140" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-20.4619923" y="-24.6646633" z="-24.9528885" />
+   <bbMax x="28.218956" y="30.01588" z="19.8118439" />
+   <bsCentre x="3.878481" y="2.67560768" z="-2.57052231" />
+   <bsRadius value="42.90594" />
+   <hdTextureDist value="65" />
+   <name>sm_12_emissive</name>
+   <textureDictionary>sm_12_emissive</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_12_emissive</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="35" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.3494263" y="-18.2707729" z="-0.226355" />
+   <bbMax x="13.3492346" y="18.2707253" z="0.226353" />
+   <bsCentre x="-9.536743E-05" y="-2.47955322E-05" z="-9.983778E-07" />
+   <bsRadius value="22.6291" />
+   <hdTextureDist value="47.5" />
+   <name>sm_12_furgrass_00</name>
+   <textureDictionary>sm_12_grnd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_12_furgrass_00</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="35" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.8596334" y="-12.8957291" z="-0.67561" />
+   <bbMax x="12.8595924" y="12.8957891" z="0.675615" />
+   <bsCentre x="-2.002716E-05" y="3.05175781E-05" z="2.503395E-06" />
+   <bsRadius value="18.22434" />
+   <hdTextureDist value="47.5" />
+   <name>sm_12_furgrass_01</name>
+   <textureDictionary>sm_12_grnd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_12_furgrass_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="35" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-6.547062" y="-9.406639" z="-0.532047" />
+   <bbMax x="6.547165" y="9.40663" z="0.53205" />
+   <bsCentre x="5.14984131E-05" y="-4.76837158E-06" z="1.49011612E-06" />
+   <bsRadius value="11.47312" />
+   <hdTextureDist value="47.5" />
+   <name>sm_12_furgrass_02</name>
+   <textureDictionary>sm_12_grnd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_12_furgrass_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="35" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.493858" y="-3.289474" z="-1E-06" />
+   <bbMax x="4.494029" y="3.289459" z="-1E-06" />
+   <bsCentre x="8.535385E-05" y="-7.62939453E-06" z="-1E-06" />
+   <bsRadius value="5.569211" />
+   <hdTextureDist value="47.5" />
+   <name>sm_12_furgrass_03</name>
+   <textureDictionary>sm_12_grnd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_12_furgrass_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="35" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-9.135994" y="-7.026735" z="2E-06" />
+   <bbMax x="9.136162" y="7.026733" z="2E-06" />
+   <bsCentre x="8.392334E-05" y="-9.536743E-07" z="2E-06" />
+   <bsRadius value="11.52575" />
+   <hdTextureDist value="47.5" />
+   <name>sm_12_furgrass_04</name>
+   <textureDictionary>sm_12_grnd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_12_furgrass_04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="35" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.249634" y="-6.405682" z="-0.870996" />
+   <bbMax x="8.249794" y="6.405682" z="0.870993" />
+   <bsCentre x="8.010864E-05" y="0" z="-1.49011612E-06" />
+   <bsRadius value="10.4809" />
+   <hdTextureDist value="47.5" />
+   <name>sm_12_furgrass_05</name>
+   <textureDictionary>sm_12_grnd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_12_furgrass_05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="35" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.110704" y="-12.9430161" z="-0.837243" />
+   <bbMax x="7.110695" y="12.9430084" z="0.837237" />
+   <bsCentre x="-4.29153442E-06" y="-3.81469727E-06" z="-3.03983688E-06" />
+   <bsRadius value="14.79137" />
+   <hdTextureDist value="47.5" />
+   <name>sm_12_furgrass_06</name>
+   <textureDictionary>sm_12_grnd_fur</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_12_furgrass_06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-34.2458763" y="-44.5326" z="-2.052958" />
+   <bbMax x="45.4290237" y="38.4417267" z="52.628" />
+   <bsCentre x="5.591572" y="-3.04543686" z="25.2875214" />
+   <bsRadius value="63.68444" />
+   <hdTextureDist value="50" />
+   <name>sm_12_glue</name>
+   <textureDictionary>hash_96860230</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_12_glue</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="46" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.3711853" y="-19.9727173" z="-2.881849" />
+   <bbMax x="24.3711586" y="19.9726944" z="2.881846" />
+   <bsCentre x="-1.335144E-05" y="-1.14440918E-05" z="-1.66893E-06" />
+   <bsRadius value="31.64124" />
+   <hdTextureDist value="50" />
+   <name>sm_12_gluehg1</name>
+   <textureDictionary>hash_96860230</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_12_gluehg1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.7781448" y="-18.5625267" z="-2.47083" />
+   <bbMax x="14.7782288" y="18.56253" z="2.470833" />
+   <bsCentre x="4.196167E-05" y="1.90734863E-06" z="1.43051147E-06" />
+   <bsRadius value="23.85513" />
+   <hdTextureDist value="50" />
+   <name>sm_12_gluehg2</name>
+   <textureDictionary>hash_96860230</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_12_gluehg2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-42.605442" y="-44.35575" z="-3.504996" />
+   <bbMax x="42.60539" y="44.35576" z="3.505001" />
+   <bsCentre x="-2.670288E-05" y="3.81469727E-06" z="2.62260437E-06" />
+   <bsRadius value="61.60308" />
+   <hdTextureDist value="47.5" />
+   <name>sm_12_grnd</name>
+   <textureDictionary>sm_12_grnd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_12_grnd</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_12_grnd</name>
+     <offsetPosition x="-3.22094727" y="-31.190918" z="-2.98938" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LEAVES</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_12_grnd</name>
+     <offsetPosition x="-0.591064453" y="-25.6430664" z="-2.40319824" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LEAVES</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_12_grnd</name>
+     <offsetPosition x="-19.54663" y="-6.491699" z="0.05480957" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LEAVES</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_12_grnd</name>
+     <offsetPosition x="0.0954589844" y="25.71576" z="1.47351074" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LEAVES</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_12_grnd</name>
+     <offsetPosition x="31.4001465" y="12.290802" z="-0.8945923" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_12_grnd</name>
+     <offsetPosition x="18.77002" y="-3.02880859" z="-2.3012085" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_12_grnd</name>
+     <offsetPosition x="-15.442627" y="15.146759" z="0.322814941" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="73" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.8727684" y="-35.8888626" z="-25.6369858" />
+   <bbMax x="1.048187" y="-5.56547" z="13.5279617" />
+   <bsCentre x="-12.4122906" y="-20.7271652" z="-6.054512" />
+   <bsRadius value="28.18749" />
+   <hdTextureDist value="65" />
+   <name>sm_12_sm1_12_em</name>
+   <textureDictionary>sm_12_build</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_12_sm1_12_em</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-15.6223831" y="-13.17071" z="-2.615281" />
+   <bbMax x="15.6224384" y="13.1706829" z="2.615284" />
+   <bsCentre x="2.76565552E-05" y="-1.335144E-05" z="1.43051147E-06" />
+   <bsRadius value="20.60016" />
+   <hdTextureDist value="70" />
+   <name>sm_16_allefireerails</name>
+   <textureDictionary>sm_16walldetail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_allefireerails</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-53.0919647" y="-29.0453873" z="-2.810993" />
+   <bbMax x="52.98978" y="29.1535683" z="3.402737" />
+   <bsCentre x="-0.0510940552" y="0.0540905" z="0.295871973" />
+   <bsRadius value="60.57859" />
+   <hdTextureDist value="90" />
+   <name>sm_16_alleyg002</name>
+   <textureDictionary>sm_16ground</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_alleyg002</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_alleyg002</name>
+     <offsetPosition x="20.5617676" y="2.78540039" z="0.708404541" />
+     <offsetRotation x="1.00000011E-06" y="1.00000011E-06" z="0.679739058" w="0.733454049" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_alleyg002</name>
+     <offsetPosition x="5.02832031" y="16.9025879" z="0.7082825" />
+     <offsetRotation x="7.00000328E-06" y="2.00000068E-06" z="0.2858671" w="0.9582693" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_alleyg002</name>
+     <offsetPosition x="-26.8000488" y="-11.0457764" z="-1.13163757" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_alleyg002</name>
+     <offsetPosition x="-27.1828613" y="3.5234375" z="0.726837158" />
+     <offsetRotation x="0" y="1E-06" z="0.9841131" w="0.177543" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_alleyg002</name>
+     <offsetPosition x="29.442627" y="13.5380859" z="0.7204895" />
+     <offsetRotation x="5.000002E-06" y="-3.00000147E-06" z="-0.5594332" w="0.8288754" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_alleyg002</name>
+     <offsetPosition x="36.56714" y="-14.713623" z="-1.1812439" />
+     <offsetRotation x="0.07460002" y="0.0220990069" z="0.283168048" w="0.9559092" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-44.9294128" y="-37.4308624" z="-10.9186954" />
+   <bbMax x="45.8203278" y="38.5068321" z="10.9186954" />
+   <bsCentre x="0.445457458" y="0.537986755" z="0" />
+   <bsRadius value="60.1642" />
+   <hdTextureDist value="70" />
+   <name>sm_16_alleystuff1</name>
+   <textureDictionary>sm_16walldetail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_alleystuff1</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>sm_16_alleystuff1</name>
+     <offsetPosition x="-2.095459" y="17.9476929" z="7.314232" />
+     <bottom x="-2.095459" y="17.9476929" z="2.81423187" />
+     <top x="-2.095459" y="17.9476929" z="7.314232" />
+     <normal x="-0.838670969" y="-0.5446385" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+    <Item type="CExtensionDefLadder">
+     <name>sm_16_alleystuff1</name>
+     <offsetPosition x="-40.7609863" y="3.982483" z="2.78957367" />
+     <bottom x="-40.7609863" y="3.982483" z="-6.46042633" />
+     <top x="-40.7609863" y="3.982483" z="2.78957367" />
+     <normal x="-0.838670969" y="-0.5446385" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+    <Item type="CExtensionDefLadder">
+     <name>sm_16_alleystuff1</name>
+     <offsetPosition x="6.947754" y="4.31195068" z="7.421501" />
+     <bottom x="6.947754" y="4.31195068" z="-0.07849884" />
+     <top x="6.947754" y="4.31195068" z="7.421501" />
+     <normal x="-0.8377602" y="-0.5460383" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+    <Item type="CExtensionDefLadder">
+     <name>sm_16_alleystuff1</name>
+     <offsetPosition x="5.22937" y="5.94897461" z="-0.1776123" />
+     <bottom x="5.22937" y="5.94897461" z="-3.6776123" />
+     <top x="5.22937" y="5.94897461" z="-0.1776123" />
+     <normal x="-0.546039164" y="0.8377596" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+    <Item type="CExtensionDefLadder">
+     <name>sm_16_alleystuff1</name>
+     <offsetPosition x="-12.1647949" y="0.6483154" z="2.84093475" />
+     <bottom x="-12.1647949" y="0.6483154" z="-7.40906525" />
+     <top x="-12.1647949" y="0.6483154" z="2.84093475" />
+     <normal x="0.5460392" y="-0.8377596" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_alleystuff1</name>
+     <offsetPosition x="-25.4932861" y="-8.161987" z="4.015663" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_STEAM_PIPE_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_alleystuff1</name>
+     <offsetPosition x="0.685668945" y="8.639282" z="-0.8190918" />
+     <offsetRotation x="0.6779865" y="0.200834155" z="0.200834155" w="0.6779865" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_alleystuff1</name>
+     <offsetPosition x="-9.723511" y="1.88049316" z="-0.8244629" />
+     <offsetRotation x="0.6779865" y="0.200834155" z="0.200834155" w="0.6779865" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_alleystuff1</name>
+     <offsetPosition x="-38.10388" y="-0.716552734" z="-0.8244705" />
+     <offsetRotation x="0.6214203" y="-0.337397158" z="-0.337397158" w="0.6214203" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_alleystuff1</name>
+     <offsetPosition x="12.6395264" y="-5.041382" z="-3.368782" />
+     <offsetRotation x="0.6214203" y="-0.337397158" z="-0.337397158" w="0.6214203" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.5812464" y="-9.063448" z="-5.563014" />
+   <bbMax x="12.5813408" y="9.063389" z="5.563013" />
+   <bsCentre x="4.673004E-05" y="-2.95639038E-05" z="-4.76837158E-07" />
+   <bsRadius value="16.47366" />
+   <hdTextureDist value="45" />
+   <name>sm_16_bildfiz1</name>
+   <textureDictionary>sm_16walldetail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_bildfiz1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.62207" y="-4.982666" z="-1.710739" />
+   <bbMax x="3.621948" y="4.982727" z="1.710735" />
+   <bsCentre x="-6.10351563E-05" y="3.05175781E-05" z="-2.026558E-06" />
+   <bsRadius value="6.393187" />
+   <hdTextureDist value="50" />
+   <name>sm_16_cablemesh59028_thvy</name>
+   <textureDictionary>hash_714E9391</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_cablemesh59028_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.981812" y="-8.333679" z="-2.165997" />
+   <bbMax x="4.981934" y="8.333679" z="2.165993" />
+   <bsCentre x="6.10351563E-05" y="0" z="-1.90734863E-06" />
+   <bsRadius value="9.947905" />
+   <hdTextureDist value="50" />
+   <name>sm_16_cablemesh59029_thvy</name>
+   <textureDictionary>hash_714E9391</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_cablemesh59029_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.2814941" y="-8.485168" z="-1.859264" />
+   <bbMax x="12.2814941" y="8.485229" z="1.859261" />
+   <bsCentre x="0" y="3.05175781E-05" z="-1.54972076E-06" />
+   <bsRadius value="15.04296" />
+   <hdTextureDist value="50" />
+   <name>sm_16_cablemesh59030_thvy</name>
+   <textureDictionary>hash_714E9391</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_cablemesh59030_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.722412" y="-10.9412842" z="-1.818979" />
+   <bbMax x="8.72229" y="10.9412231" z="1.818977" />
+   <bsCentre x="-6.10351563E-05" y="-3.05175781E-05" z="-9.536743E-07" />
+   <bsRadius value="14.11025" />
+   <hdTextureDist value="50" />
+   <name>sm_16_cablemesh59031_thvy</name>
+   <textureDictionary>hash_714E9391</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_cablemesh59031_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.975464" y="-0.220093" z="-1.225695" />
+   <bbMax x="7.975464" y="0.220093" z="1.225695" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="8.0721" />
+   <hdTextureDist value="50" />
+   <name>sm_16_cablemesh59032_thvy</name>
+   <textureDictionary>hash_714E9391</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_cablemesh59032_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.798584" y="-7.703186" z="-2.556278" />
+   <bbMax x="2.798706" y="7.703186" z="2.556274" />
+   <bsCentre x="6.10351563E-05" y="0" z="-2.14576721E-06" />
+   <bsRadius value="8.585222" />
+   <hdTextureDist value="50" />
+   <name>sm_16_cablemesh59033_thvy</name>
+   <textureDictionary>hash_714E9391</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_cablemesh59033_thvy</assetName>
+   <extensions />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-55.1254654" y="-30.70206" z="-5.785241" />
+   <bbMax x="56.2401733" y="32.39638" z="6.093429" />
+   <bsCentre x="0.557354" y="0.847160339" z="0.154093742" />
+   <bsRadius value="64.27445" />
+   <hdTextureDist value="110" />
+   <name>sm_16_emissive</name>
+   <textureDictionary>sm_16_emissive</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_emissive</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="95" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-46.36924" y="-24.570591" z="-11.7211418" />
+   <bbMax x="43.23703" y="35.37161" z="2.164255" />
+   <bsCentre x="-1.56610489" y="5.400509" z="-4.77844334" />
+   <bsRadius value="54.34877" />
+   <hdTextureDist value="110" />
+   <name>sm_16_emissive_b</name>
+   <textureDictionary>sm_16_emissive</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_emissive_b</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="85" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-33.19516" y="-21.2675552" z="-5.848851" />
+   <bbMax x="35.4823456" y="25.0738564" z="1.514474" />
+   <bsCentre x="1.14359283" y="1.90315056" z="-2.16718864" />
+   <bsRadius value="41.58829" />
+   <hdTextureDist value="110" />
+   <name>sm_16_emissive_c</name>
+   <textureDictionary>sm_16_emissive</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_emissive_c</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="180" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.414478" y="-2.917299" z="-4.705644" />
+   <bbMax x="7.414417" y="2.917296" z="4.705647" />
+   <bsCentre x="-3.05175781E-05" y="-1.66893E-06" z="1.43051147E-06" />
+   <bsRadius value="9.253527" />
+   <hdTextureDist value="90" />
+   <name>sm_16_emissive_sign</name>
+   <textureDictionary>sm_16_emissive_sign</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_emissive_sign</assetName>
+   <extensions />
+   <timeFlags value="31457407" />
+  </Item>
+  <Item type="CTimeArchetypeDef">
+   <lodDist value="75" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-19.1309052" y="-23.0274162" z="-11.5246048" />
+   <bbMax x="19.11905" y="23.0419464" z="6.52957" />
+   <bsCentre x="-0.00592803955" y="0.007265091" z="-2.49751759" />
+   <bsRadius value="31.27059" />
+   <hdTextureDist value="110" />
+   <name>sm_16_emissive2z</name>
+   <textureDictionary>sm_16_emissive</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_emissive2z</assetName>
+   <extensions />
+   <timeFlags value="32505919" />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="61" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-47.0370941" y="-40.11589" z="-1.442776" />
+   <bbMax x="47.0371628" y="40.1158371" z="1.442778" />
+   <bsCentre x="3.43322754E-05" y="-2.670288E-05" z="9.536743E-07" />
+   <bsRadius value="61.83733" />
+   <hdTextureDist value="110" />
+   <name>sm_16_glue_weed</name>
+   <textureDictionary>hash_ECE31060</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_glue_weed</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="57" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-36.819" y="-30.93254" z="-3.503966" />
+   <bbMax x="36.8188934" y="30.9325027" z="3.503966" />
+   <bsCentre x="-5.340576E-05" y="-1.90734863E-05" z="0" />
+   <bsRadius value="48.21549" />
+   <hdTextureDist value="110" />
+   <name>sm_16_glue_weed2</name>
+   <textureDictionary>hash_ECE31060</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_glue_weed2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="57" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-44.905365" y="-30.3706436" z="-3.63903" />
+   <bbMax x="44.90547" y="30.370657" z="3.639029" />
+   <bsCentre x="5.340576E-05" y="7.62939453E-06" z="-4.76837158E-07" />
+   <bsRadius value="54.33337" />
+   <hdTextureDist value="110" />
+   <name>sm_16_glue_weed3</name>
+   <textureDictionary>hash_ECE31060</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_glue_weed3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="57" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-32.9538841" y="-34.5497131" z="-2.305784" />
+   <bbMax x="32.9539642" y="34.54976" z="2.305783" />
+   <bsCentre x="4.196167E-05" y="2.28881836E-05" z="-4.76837158E-07" />
+   <bsRadius value="47.80128" />
+   <hdTextureDist value="110" />
+   <name>sm_16_glue_weed4</name>
+   <textureDictionary>hash_ECE31060</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_glue_weed4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-57.5840073" y="-36.3835" z="-2.700128" />
+   <bbMax x="57.5794" y="36.3835068" z="2.700129" />
+   <bsCentre x="-0.00230407715" y="3.81469727E-06" z="4.76837158E-07" />
+   <bsRadius value="68.16673" />
+   <hdTextureDist value="70" />
+   <name>sm_16_ground</name>
+   <textureDictionary>sm_16ground</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_ground</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_ground</name>
+     <offsetPosition x="-39.7155762" y="3.793335" z="1.8465538" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_ground</name>
+     <offsetPosition x="-20.44458" y="29.11914" z="2.36587143" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_ground</name>
+     <offsetPosition x="-9.346436" y="34.0361328" z="2.63747787" />
+     <offsetRotation x="0.0152300065" y="-0.00302900141" z="-0.195055082" w="0.9806693" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_ground</name>
+     <offsetPosition x="-17.276123" y="-12.0009766" z="-0.6685524" />
+     <offsetRotation x="0.007923" y="0.00314000016" z="0.368411" w="0.929623961" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_ground</name>
+     <offsetPosition x="-10.2849121" y="-2.651123" z="-0.669528961" />
+     <offsetRotation x="9.999998E-07" y="9.999998E-07" z="0.809650838" w="0.586911857" />
+     <fxName>AMB_WIND_LITTER</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="65" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-17.3489838" y="-32.7629166" z="-5.766824" />
+   <bbMax x="17.4333115" y="33.9473572" z="5.743205" />
+   <bsCentre x="0.04216385" y="0.5922203" z="-0.0118093491" />
+   <bsRadius value="38.0544" />
+   <hdTextureDist value="32.5" />
+   <name>sm_16_motel_decal</name>
+   <textureDictionary>sm_16gdecals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_motel_decal</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="150" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-38.0081673" y="-30.3188267" z="-8.570421" />
+   <bbMax x="38.0082" y="32.32879" z="8.570419" />
+   <bsCentre x="1.90734863E-05" y="1.00498009" z="-9.536743E-07" />
+   <bsRadius value="49.99255" />
+   <hdTextureDist value="75" />
+   <name>sm_16_mtl</name>
+   <textureDictionary>sm_16_details</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_mtl</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_mtl</name>
+     <offsetPosition x="-13.9462891" y="9.635742" z="0.731018066" />
+     <offsetRotation x="-0.218508974" y="0.672493935" z="0.6725019" w="-0.21851097" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_mtl</name>
+     <offsetPosition x="-1.71948242" y="18.5" z="-2.42767334" />
+     <offsetRotation x="-0.218508974" y="0.672493935" z="0.6725019" w="-0.21851097" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_mtl</name>
+     <offsetPosition x="31.2460938" y="13.0385742" z="0.715362549" />
+     <offsetRotation x="0.3210161" y="0.6300342" z="0.6300412" w="0.3210201" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_mtl</name>
+     <offsetPosition x="23.6469727" y="-5.704956" z="-2.43412971" />
+     <offsetRotation x="0.6724942" y="0.218508065" z="0.21851106" w="0.672502" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_mtl</name>
+     <offsetPosition x="36.7055664" y="5.708008" z="-0.0408630371" />
+     <offsetRotation x="0.3210161" y="0.6300342" z="0.6300412" w="0.3210201" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>sm_16_mtl</name>
+     <offsetPosition x="14.949707" y="-12.0159912" z="-2.43412971" />
+     <offsetRotation x="0.6724942" y="0.218508065" z="0.21851106" w="0.672502" />
+     <fxName>AMB_STEAM_VENT_OPEN_LGT</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-20.896389" y="-16.1060066" z="-5.234535" />
+   <bbMax x="21.5773163" y="18.6641541" z="-0.553156" />
+   <bsCentre x="0.340463638" y="1.27907372" z="-2.89384556" />
+   <bsRadius value="27.54494" />
+   <hdTextureDist value="75" />
+   <name>sm_16_mtl_fzm1</name>
+   <textureDictionary>sm_16_details</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_mtl_fzm1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="250" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.576923" y="-5.159761" z="0" />
+   <bbMax x="5.576965" y="5.159727" z="0" />
+   <bsCentre x="2.0980835E-05" y="-1.66893E-05" z="0" />
+   <bsRadius value="7.597714" />
+   <hdTextureDist value="125" />
+   <name>sm_16_mtl_water</name>
+   <textureDictionary>hash_D8252AD5</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_mtl_water</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="8192" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.85471" y="-22.4156551" z="-4.955755" />
+   <bbMax x="21.4963436" y="18.5831528" z="-0.582619" />
+   <bsCentre x="-0.67918396" y="-1.91625023" z="-2.76918721" />
+   <bsRadius value="30.27806" />
+   <hdTextureDist value="25" />
+   <name>sm_16_mtlrl</name>
+   <textureDictionary>sm_16_details</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_mtlrl</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-30.1583557" y="-25.4674721" z="-3.529612" />
+   <bbMax x="30.15829" y="25.4674454" z="4.829347" />
+   <bsCentre x="-3.24249268E-05" y="-1.335144E-05" z="0.649867535" />
+   <bsRadius value="39.69363" />
+   <hdTextureDist value="45" />
+   <name>sm_16_mtlwalldet</name>
+   <textureDictionary>sm_16walldetail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_mtlwalldet</assetName>
+   <extensions>
+    <Item type="CExtensionDefLadder">
+     <name>sm_16_mtlwalldet</name>
+     <offsetPosition x="22.3458252" y="-7.595764" z="5.26240158" />
+     <bottom x="22.3458252" y="-7.595764" z="-5.23759842" />
+     <top x="22.3458252" y="-7.595764" z="5.26240158" />
+     <normal x="0.5891356" y="-0.808034241" z="0" />
+     <materialType>METAL_SOLID_LADDER</materialType>
+     <template>default</template>
+     <canGetOffAtTop value="true" />
+     <canGetOffAtBottom value="true" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="45" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.2715054" y="-10.4442177" z="-7.094501" />
+   <bbMax x="12.2715187" y="10.44426" z="7.0945" />
+   <bsCentre x="6.67572E-06" y="2.0980835E-05" z="-4.76837158E-07" />
+   <bsRadius value="17.60693" />
+   <hdTextureDist value="70" />
+   <name>sm_16_sm16_alfizzlad1</name>
+   <textureDictionary>sm_16walldetail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_sm16_alfizzlad1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.3850174" y="-10.4617558" z="-5.701399" />
+   <bbMax x="16.385025" y="10.4617243" z="5.701399" />
+   <bsCentre x="3.81469727E-06" y="-1.52587891E-05" z="0" />
+   <bsRadius value="20.2589" />
+   <hdTextureDist value="25" />
+   <name>sm_16_sm16_alfizzlad1f</name>
+   <textureDictionary>sm_16walldetail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_sm16_alfizzlad1f</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-24.3288574" y="-27.215271" z="-1.973301" />
+   <bbMax x="45.63025" y="21.0358887" z="2.718124" />
+   <bsCentre x="10.6506958" y="-3.08969116" z="0.37241137" />
+   <bsRadius value="42.5572" />
+   <hdTextureDist value="37.5" />
+   <name>sm_16_sm16_cablesnw1</name>
+   <textureDictionary>hash_714E9391</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_sm16_cablesnw1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="95" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-16.14476" y="-10.4845963" z="-0.216802" />
+   <bbMax x="16.1448269" y="10.484642" z="0.216801" />
+   <bsCentre x="3.43322754E-05" y="2.28881836E-05" z="-5.066395E-07" />
+   <bsRadius value="19.25172" />
+   <hdTextureDist value="75" />
+   <name>sm_16_sm16_cloth1</name>
+   <textureDictionary>sm_16</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>sm_16_sm16_cloth1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="95" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.776184" y="-16.56792" z="-0.665714" />
+   <bbMax x="8.776093" y="16.5678787" z="0.665714" />
+   <bsCentre x="-4.57763672E-05" y="-2.0980835E-05" z="0" />
+   <bsRadius value="18.76057" />
+   <hdTextureDist value="75" />
+   <name>sm_16_sm16_cloth2</name>
+   <textureDictionary>sm_16</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>sm_16_sm16_cloth2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="67" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-39.9903336" y="-36.0522461" z="-7.190882" />
+   <bbMax x="47.13639" y="36.0522" z="10.9560757" />
+   <bsCentre x="3.57302856" y="-2.28881836E-05" z="1.88259649" />
+   <bsRadius value="57.27004" />
+   <hdTextureDist value="33.5" />
+   <name>sm_16_sm16_smov1</name>
+   <textureDictionary>sm_16_sm16_ov</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_sm16_smov1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-41.5735474" y="-29.6364517" z="-9.20075" />
+   <bbMax x="50.12141" y="33.8892021" z="9.20075" />
+   <bsCentre x="4.27393341" y="2.1263752" z="0" />
+   <bsRadius value="56.52895" />
+   <hdTextureDist value="35" />
+   <name>sm_16_sm16_smov2</name>
+   <textureDictionary>sm_16_sm16_ov</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_sm16_smov2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="45" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-31.12828" y="-17.1120682" z="-0.629555" />
+   <bbMax x="31.12819" y="17.112011" z="0.629553" />
+   <bsCentre x="-4.57763672E-05" y="-2.861023E-05" z="-9.536743E-07" />
+   <bsRadius value="35.52724" />
+   <hdTextureDist value="22.5" />
+   <name>sm_16_sm16_smov3</name>
+   <textureDictionary>sm_16_sm16_ov</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_sm16_smov3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-12.3977127" y="-23.5325012" z="-11.84668" />
+   <bbMax x="12.4327688" y="23.4976768" z="12.5361891" />
+   <bsCentre x="0.0175285339" y="-0.0174121857" z="0.344755173" />
+   <bsRadius value="29.25284" />
+   <hdTextureDist value="45" />
+   <name>sm_16_smbuild1</name>
+   <textureDictionary>sm_16</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_smbuild1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-11.1334324" y="-9.036087" z="-0.875956" />
+   <bbMax x="11.132473" y="9.036781" z="0.827924" />
+   <bsCentre x="-0.000479698181" y="0.000347137451" z="-0.0240159631" />
+   <bsRadius value="14.36404" />
+   <hdTextureDist value="45" />
+   <name>sm_16_smbuild1rl</name>
+   <textureDictionary>sm_16</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_smbuild1rl</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="95" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-41.49446" y="-25.4074287" z="-13.27286" />
+   <bbMax x="41.00145" y="24.9681759" z="14.5585938" />
+   <bsCentre x="-0.246505737" y="-0.21962738" z="0.6428671" />
+   <bsRadius value="50.2938" />
+   <hdTextureDist value="75" />
+   <name>sm_16_smbuild2</name>
+   <textureDictionary>sm_16</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_smbuild2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.859627" y="-5.390231" z="-3.904351" />
+   <bbMax x="3.859679" y="5.390145" z="3.904352" />
+   <bsCentre x="2.59876251E-05" y="-4.29153442E-05" z="4.76837158E-07" />
+   <bsRadius value="7.69383" />
+   <hdTextureDist value="75" />
+   <name>sm_16_smbuildsign</name>
+   <textureDictionary>sm_16</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_smbuildsign</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-58.2264442" y="-34.49987" z="-7.356739" />
+   <bbMax x="58.2264328" y="34.49993" z="11.6532574" />
+   <bsCentre x="-3.81469727E-06" y="3.05175781E-05" z="2.14825916" />
+   <bsRadius value="68.34403" />
+   <hdTextureDist value="75" />
+   <name>sm_16_tmp2</name>
+   <textureDictionary>sm_16</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_tmp2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.206646" y="-1.605048" z="-0.232048" />
+   <bbMax x="2.206692" y="1.605011" z="0.232048" />
+   <bsCentre x="2.28881836E-05" y="-1.847744E-05" z="0" />
+   <bsRadius value="2.738495" />
+   <hdTextureDist value="75" />
+   <name>sm_16_tmp2_cloth1_1</name>
+   <textureDictionary>sm_16</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>sm_16_tmp2_cloth1_1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-7.903637" y="-5.744146" z="-0.232047" />
+   <bbMax x="7.903625" y="5.744099" z="0.232048" />
+   <bsCentre x="-5.722046E-06" y="-2.336502E-05" z="4.917383E-07" />
+   <bsRadius value="9.773238" />
+   <hdTextureDist value="75" />
+   <name>sm_16_tmp2_cloth1_2</name>
+   <textureDictionary>sm_16</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>sm_16_tmp2_cloth1_2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.778742" y="-6.746147" z="-0.223465" />
+   <bbMax x="8.778744" y="6.746162" z="0.223465" />
+   <bsCentre x="9.536743E-07" y="7.62939453E-06" z="0" />
+   <bsRadius value="11.0737" />
+   <hdTextureDist value="75" />
+   <name>sm_16_tmp2_cloth2</name>
+   <textureDictionary>sm_16</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>sm_16_tmp2_cloth2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-13.2066078" y="-5.102119" z="-0.546928" />
+   <bbMax x="13.2066488" y="5.102169" z="0.546928" />
+   <bsCentre x="2.0980835E-05" y="2.527237E-05" z="0" />
+   <bsRadius value="14.16849" />
+   <hdTextureDist value="75" />
+   <name>sm_16_tmp2_cloth3</name>
+   <textureDictionary>sm_16</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>sm_16_tmp2_cloth3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="33685504" />
+   <specialAttribute value="0" />
+   <bbMin x="-57.4416" y="-20.941452" z="-2.125237" />
+   <bbMax x="-43.93373" y="-9.013496" z="-0.423553" />
+   <bsCentre x="-50.6876678" y="-14.9774742" z="-1.274395" />
+   <bsRadius value="9.050337" />
+   <hdTextureDist value="75" />
+   <name>sm_16_tmp2_cloth4</name>
+   <textureDictionary>sm_16</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>sm_16_tmp2_cloth4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-31.9582748" y="-29.2640152" z="-4.97525" />
+   <bbMax x="31.9583015" y="18.0153389" z="4.125709" />
+   <bsCentre x="1.335144E-05" y="-5.624338" z="-0.424770355" />
+   <bsRadius value="40.01092" />
+   <hdTextureDist value="55" />
+   <name>sm_16_tmp2_decal</name>
+   <textureDictionary>sm_16gdecals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_tmp2_decal</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="70" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-22.9209881" y="-30.806469" z="-6.012575" />
+   <bbMax x="15.203927" y="30.806469" z="6.012575" />
+   <bsCentre x="-3.85853" y="0" z="0" />
+   <bsRadius value="36.72284" />
+   <hdTextureDist value="55" />
+   <name>sm_16_tmp2_railings</name>
+   <textureDictionary>sm_16</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_tmp2_railings</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-3.171719" y="-2.681595" z="-0.972775" />
+   <bbMax x="3.171768" y="2.681561" z="0.972775" />
+   <bsCentre x="2.43186951E-05" y="-1.692772E-05" z="0" />
+   <bsRadius value="4.265807" />
+   <hdTextureDist value="75" />
+   <name>sm_16_tmp2rl</name>
+   <textureDictionary>sm_16</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_tmp2rl</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="85" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-14.4141369" y="-10.7575569" z="-1.25023" />
+   <bbMax x="14.4142551" y="10.757618" z="1.250228" />
+   <bsCentre x="5.91278076E-05" y="3.05175781E-05" z="-9.536743E-07" />
+   <bsRadius value="18.02936" />
+   <hdTextureDist value="25" />
+   <name>sm_16_tmp2walldet</name>
+   <textureDictionary>sm_16walldetail</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_tmp2walldet</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="0" />
+   <specialAttribute value="0" />
+   <bbMin x="-25.088932" y="-32.58093" z="-7.80005" />
+   <bbMax x="25.088974" y="32.5808525" z="7.800055" />
+   <bsCentre x="2.0980835E-05" y="-3.81469727E-05" z="2.861023E-06" />
+   <bsRadius value="41.85464" />
+   <hdTextureDist value="60" />
+   <name>sm_16_tmp3_decal</name>
+   <textureDictionary>sm_16gdecals</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>sm_16_tmp3_decal</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>santamon_metadata_009_strm</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

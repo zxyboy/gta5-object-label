@@ -1,0 +1,4834 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.315163" y="-0.724804" z="-0.333903" />
+   <bbMax x="0.313985" y="0.734915" z="0.634701" />
+   <bsCentre x="-0.0005889833" y="0.005055487" z="0.150399" />
+   <bsRadius value="0.9306987" />
+   <hdTextureDist value="15" />
+   <name>bike_test</name>
+   <textureDictionary>hash_1201A3A1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>bike_test</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.362763" y="-0.396291" z="-0.434126" />
+   <bbMax x="0.365421" y="0.39499" z="0.456581" />
+   <bsCentre x="0.00132900476" y="-0.0006504953" z="0.0112275183" />
+   <bsRadius value="0.6981648" />
+   <hdTextureDist value="5" />
+   <name>p_rub_binbag_test</name>
+   <textureDictionary>p_rub_binbag_test</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>p_rub_binbag_test</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>p_rub_binbag_test</name>
+     <offsetPosition x="0" y="0" z="0.351703018" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_fly_swarm</fxName>
+     <fxType value="0" />
+     <boneTag value="42316" />
+     <scale value="1.2" />
+     <probability value="15" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>p_rub_binbag_test</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_rubbish</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1.2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>p_rub_binbag_test</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>sht_rubbish_bags</fxName>
+     <fxType value="2" />
+     <boneTag value="42316" />
+     <scale value="1.4" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.35" y="-0.291547" z="-0.177431" />
+   <bbMax x="0.35" y="0.310834" z="0.259382" />
+   <bsCentre x="0" y="0.009643495" z="0.0409754962" />
+   <bsRadius value="0.5108005" />
+   <hdTextureDist value="12" />
+   <name>prop_hobo_seat_01</name>
+   <textureDictionary>prop_hobo_seat_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_hobo_seat_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefSpawnPoint">
+     <name>prop_hobo_seat_01</name>
+     <offsetPosition x="0.03567505" y="0.05529785" z="0.32014" />
+     <offsetRotation x="0" y="0" z="0.999991238" w="-0.004185001" />
+     <spawnType>prop_human_seat_chair_any</spawnType>
+     <pedType>hash_DF3407B5</pedType>
+     <group />
+     <interior />
+     <requiredImap />
+     <availableInMpSp>kBoth</availableInMpSp>
+     <probability value="0" />
+     <timeTillPedLeaves value="0" />
+     <radius value="0" />
+     <start value="0" />
+     <end value="0" />
+     <flags />
+     <highPri value="false" />
+     <extendedRange value="false" />
+     <shortRange value="false" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_hobo_seat_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_hobo_seat_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_60D50D7A</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-5" y="-5" z="-0.232329" />
+   <bbMax x="5" y="5" z="1" />
+   <bsCentre x="0" y="0" z="0.3838355" />
+   <bsRadius value="7.097863" />
+   <hdTextureDist value="10" />
+   <name>prop_hobo_stove_01</name>
+   <textureDictionary>hash_B2EEA7DA</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_hobo_stove_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_hobo_stove_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_hobo_stove_01</name>
+     <offsetPosition x="-0.0247802734" y="-0.0113525391" z="-0.0231320113" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_barrel_fire</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.6" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.089702" y="-1.559962" z="-0.015956" />
+   <bbMax x="1.316009" y="1.604449" z="1.171724" />
+   <bsCentre x="0.113153577" y="0.0222435" z="0.577884" />
+   <bsRadius value="2.074339" />
+   <hdTextureDist value="15" />
+   <name>prop_homeles_shelter_01</name>
+   <textureDictionary>hash_E66C93E4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_homeles_shelter_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_homeles_shelter_01</name>
+     <offsetPosition x="0.6284485" y="-1.08581543" z="0.041699" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_cockroaches</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="19" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_homeles_shelter_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_hobo_trolley</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.75" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_homeles_shelter_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_DA5A52AA</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.292756" y="-1.497752" z="-0.004135" />
+   <bbMax x="1.495961" y="1.638306" z="1.530333" />
+   <bsCentre x="0.101602435" y="0.0702769756" z="0.763099" />
+   <bsRadius value="2.234189" />
+   <hdTextureDist value="15" />
+   <name>prop_homeles_shelter_02</name>
+   <textureDictionary>hash_578CF623</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_homeles_shelter_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_homeles_shelter_02</name>
+     <offsetPosition x="0.667221069" y="-0.6739502" z="0.011777" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_cockroaches</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="19" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_homeles_shelter_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_hobo_trolley</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.75" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_homeles_shelter_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_357E08F8</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.619913" y="-0.577013" z="0.00501" />
+   <bbMax x="0.634813" y="0.568885" z="0.737274" />
+   <bsCentre x="0.00744998455" y="-0.004063964" z="0.371142" />
+   <bsRadius value="0.9251527" />
+   <hdTextureDist value="12" />
+   <name>prop_homeless_matress_01</name>
+   <textureDictionary>hash_C39A3C50</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_C39A3C50</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_homeless_matress_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.586252" y="-0.57748" z="0.00501" />
+   <bbMax x="0.586252" y="0.577481" z="0.741979" />
+   <bsCentre x="0" y="4.76837158E-07" z="0.3734945" />
+   <bsRadius value="0.9016407" />
+   <hdTextureDist value="12" />
+   <name>prop_homeless_matress_02</name>
+   <textureDictionary>hash_C39A3C50</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_C39A3C50</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_homeless_matress_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.302774" y="-0.318722" z="-0.0188" />
+   <bbMax x="0.302774" y="0.303934" z="0.063436" />
+   <bsCentre x="0" y="-0.007394016" z="0.022318" />
+   <bsRadius value="0.43622" />
+   <hdTextureDist value="12" />
+   <name>prop_pizza_box_01</name>
+   <textureDictionary>hash_40B7E53B</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_40B7E53B</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_pizza_box_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_pizza_box_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_3FC6A902</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.257904" y="-0.264304" z="-0.032978" />
+   <bbMax x="0.257904" y="0.252041" z="0.053116" />
+   <bsCentre x="0" y="-0.0061315" z="0.0100690015" />
+   <bsRadius value="0.3674514" />
+   <hdTextureDist value="12" />
+   <name>prop_pizza_box_02</name>
+   <textureDictionary>hash_40B7E53B</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_40B7E53B</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_pizza_box_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_pizza_box_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_321D0DAF</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="35" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.904453" y="-0.258062" z="-0.032978" />
+   <bbMax x="-0.388645" y="0.252041" z="0.174248" />
+   <bsCentre x="-0.646549" y="-0.0030105114" z="0.070635" />
+   <bsRadius value="0.3772286" />
+   <hdTextureDist value="12" />
+   <name>prop_pizza_box_03</name>
+   <textureDictionary>hash_40B7E53B</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_pizza_box_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_pizza_box_03</name>
+     <offsetPosition x="-0.6414795" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.75" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_pizza_box_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_9B48E009</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.216954" y="-0.672643" z="0.00097" />
+   <bbMax x="0.235801" y="0.804003" z="0.966337" />
+   <bsCentre x="0.009423494" y="0.06567997" z="0.483653516" />
+   <bsRadius value="0.9106871" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_bike_01</name>
+   <textureDictionary>hash_1201A3A1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1201A3A1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_bike_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_bike_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_2D3FEA05</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.27015" y="-0.533125" z="-0.001636" />
+   <bbMax x="0.349606" y="0.802815" z="0.806867" />
+   <bsCentre x="0.0397279859" y="0.134845018" z="0.402615517" />
+   <bsRadius value="0.8400164" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_bike_02</name>
+   <textureDictionary>hash_1201A3A1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1201A3A1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_bike_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_bike_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_1F914EA8</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.416585" y="-0.90616" z="0.000961" />
+   <bbMax x="0.327671" y="0.906255" z="0.822647" />
+   <bsCentre x="-0.04445699" y="4.75049019E-05" z="0.411804" />
+   <bsRadius value="1.062301" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_bike_03</name>
+   <textureDictionary>hash_1201A3A1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1201A3A1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_bike_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_bike_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_57763E71</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.362763" y="-0.396291" z="-0.322615" />
+   <bbMax x="0.365421" y="0.394989" z="0.456581" />
+   <bsCentre x="0.00132900476" y="-0.0006509721" z="0.0669830143" />
+   <bsRadius value="0.6639884" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_binbag_01</name>
+   <textureDictionary>prop_rub_binbag_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_binbag_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_01</name>
+     <offsetPosition x="0" y="0" z="0.351703018" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_fly_swarm</fxName>
+     <fxType value="0" />
+     <boneTag value="46297" />
+     <scale value="1.2" />
+     <probability value="15" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_rubbish</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1.2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>sht_rubbish_bags</fxName>
+     <fxType value="2" />
+     <boneTag value="46297" />
+     <scale value="1.4" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_binbag_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_7679BB06</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.358912" y="-0.390593" z="-0.422164" />
+   <bbMax x="1.148505" y="0.961491" z="0.400027" />
+   <bsCentre x="0.3947965" y="0.285448968" z="-0.0110684931" />
+   <bsRadius value="1.092753" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_binbag_01b</name>
+   <textureDictionary>prop_rub_binbag_01b</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_binbag_01b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_01b</name>
+     <offsetPosition x="0" y="0" z="0.329741" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_fly_swarm</fxName>
+     <fxType value="0" />
+     <boneTag value="17883" />
+     <scale value="1.2" />
+     <probability value="15" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_01b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_rubbish</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_01b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>sht_rubbish_bags</fxName>
+     <fxType value="2" />
+     <boneTag value="-1" />
+     <scale value="1.4" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_binbag_01b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_2B429510</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.9455" y="-0.734847" z="-0.001121" />
+   <bbMax x="0.356414" y="0.421205" z="0.7228" />
+   <bsCentre x="-0.294543028" y="-0.156821012" z="0.3608395" />
+   <bsRadius value="0.9428014" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_binbag_03</name>
+   <textureDictionary>prop_rub_binbag_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_binbag_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_03</name>
+     <offsetPosition x="0" y="0" z="0.296990037" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_fly_swarm</fxName>
+     <fxType value="0" />
+     <boneTag value="37548" />
+     <scale value="1.2" />
+     <probability value="15" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_03</name>
+     <offsetPosition x="-0.284301758" y="-0.0366210938" z="0.130805" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_wind_dust_swirl</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="50" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_litter</fxName>
+     <fxType value="4" />
+     <boneTag value="39724" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF796B3B" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_litter</fxName>
+     <fxType value="4" />
+     <boneTag value="27856" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF796B3B" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_03</name>
+     <offsetPosition x="-1.52587891E-05" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_rubbish</fxName>
+     <fxType value="4" />
+     <boneTag value="37548" />
+     <scale value="1.2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>sht_rubbish_bags</fxName>
+     <fxType value="2" />
+     <boneTag value="37548" />
+     <scale value="1.4" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_binbag_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_3B6BC4EB</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.928093" y="-0.823251" z="-0.021486" />
+   <bbMax x="0.481894" y="0.61396" z="0.835983" />
+   <bsCentre x="-0.22309953" y="-0.104645491" z="0.4072485" />
+   <bsRadius value="1.094177" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_binbag_03b</name>
+   <textureDictionary>hash_B6AE6E82</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_binbag_03b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_03b</name>
+     <offsetPosition x="-0.009384155" y="0" z="0.377567" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_fly_swarm</fxName>
+     <fxType value="0" />
+     <boneTag value="14412" />
+     <scale value="1.2" />
+     <probability value="15" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_03b</name>
+     <offsetPosition x="-0.233612061" y="0.0532226563" z="0.124836996" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_wind_dust_swirl</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="50" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_03b</name>
+     <offsetPosition x="-0.0708770752" y="-0.147460938" z="0.21515" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_litter</fxName>
+     <fxType value="4" />
+     <boneTag value="17915" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF796B3B" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_03b</name>
+     <offsetPosition x="0.06291199" y="0.009643555" z="-0.03640701" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_litter</fxName>
+     <fxType value="4" />
+     <boneTag value="44462" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF796B3B" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_03b</name>
+     <offsetPosition x="-0.01713562" y="-0.08728027" z="-0.0185170025" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_litter</fxName>
+     <fxType value="4" />
+     <boneTag value="44461" />
+     <scale value="1.5" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF796B3B" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_03b</name>
+     <offsetPosition x="1.52587891E-05" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_rubbish</fxName>
+     <fxType value="4" />
+     <boneTag value="14412" />
+     <scale value="1.2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_03b</name>
+     <offsetPosition x="0.337539673" y="0.0480957031" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_rubbish</fxName>
+     <fxType value="4" />
+     <boneTag value="14413" />
+     <scale value="1.2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_03b</name>
+     <offsetPosition x="0.323379517" y="0.0480957031" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>sht_rubbish_bags</fxName>
+     <fxType value="2" />
+     <boneTag value="14413" />
+     <scale value="1.6" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_03b</name>
+     <offsetPosition x="-0.009384155" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>sht_rubbish_bags</fxName>
+     <fxType value="2" />
+     <boneTag value="14412" />
+     <scale value="1.6" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_binbag_03b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_DC4074D9</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.456027" y="-0.395165" z="-0.002401" />
+   <bbMax x="0.445639" y="0.379495" z="1.057033" />
+   <bsCentre x="-0.00519397855" y="-0.007835001" z="0.527316" />
+   <bsRadius value="0.7961627" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_binbag_04</name>
+   <textureDictionary>prop_rub_binbag_04</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_binbag_04</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_04</name>
+     <offsetPosition x="-1.52587891E-05" y="0" z="0.788438" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_fly_swarm</fxName>
+     <fxType value="0" />
+     <boneTag value="3854" />
+     <scale value="1.2" />
+     <probability value="15" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_04</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_rubbish</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1.2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_04</name>
+     <offsetPosition x="-1.52587891E-05" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>sht_rubbish_bags</fxName>
+     <fxType value="2" />
+     <boneTag value="-1" />
+     <scale value="1.4" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_binbag_04</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_2C3A2688</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.415532" y="-0.277777" z="0.004157" />
+   <bbMax x="0.377345" y="0.412107" z="0.748924" />
+   <bsCentre x="-0.0190935135" y="0.06716499" z="0.3765405" />
+   <bsRadius value="0.6440636" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_binbag_05</name>
+   <textureDictionary>prop_rub_binbag_05</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_binbag_05</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_05</name>
+     <offsetPosition x="1.52587891E-05" y="0" z="0.757396" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_fly_swarm</fxName>
+     <fxType value="0" />
+     <boneTag value="33151" />
+     <scale value="1.2" />
+     <probability value="15" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_05</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_rubbish</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1.2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_05</name>
+     <offsetPosition x="1.52587891E-05" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>sht_rubbish_bags</fxName>
+     <fxType value="2" />
+     <boneTag value="-1" />
+     <scale value="1.4" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_binbag_05</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_1F900D34</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.695454" y="-0.486863" z="-0.104739" />
+   <bbMax x="0.366711" y="0.331881" z="0.649365" />
+   <bsCentre x="-0.16437149" y="-0.0774910152" z="0.272313" />
+   <bsRadius value="0.7692869" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_binbag_06</name>
+   <textureDictionary>prop_rub_binbag_06</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_binbag_06</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_06</name>
+     <offsetPosition x="0" y="0" z="0.574488044" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_fly_swarm</fxName>
+     <fxType value="0" />
+     <boneTag value="62448" />
+     <scale value="1.2" />
+     <probability value="15" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_06</name>
+     <offsetPosition x="1.52587891E-05" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_rubbish</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1.1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_06</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>sht_rubbish_bags</fxName>
+     <fxType value="2" />
+     <boneTag value="-1" />
+     <scale value="1.4" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_binbag_06</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_1207F220</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.232894" y="-0.179196" z="-0.15312" />
+   <bbMax x="0.856084" y="0.430202" z="0.389732" />
+   <bsCentre x="0.311595023" y="0.125503" z="0.118305996" />
+   <bsRadius value="0.6804277" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_binbag_08</name>
+   <textureDictionary>prop_rub_binbag_08</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_binbag_08</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_08</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_rubbish</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_binbag_08</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>sht_rubbish_bags</fxName>
+     <fxType value="2" />
+     <boneTag value="-1" />
+     <scale value="1.4" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_binbag_08</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_F6733AF7</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.438788" y="-0.279628" z="0" />
+   <bbMax x="0.425648" y="0.834114" z="1.169504" />
+   <bsCentre x="-0.00656998158" y="0.277243" z="0.584752" />
+   <bsRadius value="0.915889" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_boxpile_01</name>
+   <textureDictionary>prop_rub_boxpile_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_boxpile_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_boxpile_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1.2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_boxpile_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_6F82A9BC</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.37158" y="-0.472837" z="-0.271777" />
+   <bbMax x="1.156698" y="0.511075" z="0.81383" />
+   <bsCentre x="0.392559" y="0.0191189945" z="0.271026522" />
+   <bsRadius value="1.058567" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_boxpile_02</name>
+   <textureDictionary>prop_rub_boxpile_02</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_boxpile_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_boxpile_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_boxpile_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_61A40DFF</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.720752" y="-0.375783" z="-0.197302" />
+   <bbMax x="0.738689" y="0.338781" z="0.653512" />
+   <bsCentre x="0.00896847248" y="-0.0185010135" z="0.228105" />
+   <bsRadius value="0.9171224" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_boxpile_03</name>
+   <textureDictionary>prop_rub_boxpile_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_boxpile_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_boxpile_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_boxpile_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_8AEA608B</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.417481" y="-0.557778" z="-0.118795" />
+   <bbMax x="0.417664" y="0.557954" z="0.953052" />
+   <bsCentre x="9.149313E-05" y="8.79764557E-05" z="0.417128474" />
+   <bsRadius value="0.8790877" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_boxpile_04</name>
+   <textureDictionary>prop_rub_boxpile_04</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_boxpile_04</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_boxpile_04</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1.25" />
+     <probability value="100" />
+     <flags value="1" />
+     <color value="0xFF3C675A" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_boxpile_04</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_88285B07</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.417474" y="-0.557775" z="-0.118795" />
+   <bbMax x="0.417672" y="0.557958" z="0.953052" />
+   <bsCentre x="9.9003315E-05" y="9.149313E-05" z="0.417128474" />
+   <bsRadius value="0.8790883" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_boxpile_04b</name>
+   <textureDictionary>prop_rub_boxpile_04b</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_boxpile_04b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_boxpile_04b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.75" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_boxpile_04b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_8EEDD080</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-1.278075" y="-0.482587" z="-0.275767" />
+   <bbMax x="0.336796" y="0.566146" z="0.288025" />
+   <bsCentre x="-0.470639467" y="0.04177949" z="0.00612899661" />
+   <bsRadius value="1.003184" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_boxpile_05</name>
+   <textureDictionary>prop_rub_boxpile_05</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_boxpile_05</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_boxpile_05</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2.2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_boxpile_05</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_5EF28894</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-1.702592" y="-0.48835" z="-0.272053" />
+   <bbMax x="0.324049" y="0.538383" z="0.822584" />
+   <bsCentre x="-0.689271569" y="0.0250165164" z="0.275265455" />
+   <bsRadius value="1.260921" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_boxpile_06</name>
+   <textureDictionary>prop_rub_boxpile_06</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_boxpile_06</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_boxpile_06</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.35758" y="-1.136282" z="-0.320422" />
+   <bbMax x="0.587848" y="0.482589" z="0.320422" />
+   <bsCentre x="0.115134" y="-0.32684648" z="0" />
+   <bsRadius value="0.9906132" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_boxpile_07</name>
+   <textureDictionary>prop_rub_boxpile_07</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_boxpile_07</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_boxpile_07</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_boxpile_07</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_7B9E41EB</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.276195" y="-0.339097" z="-0.196002" />
+   <bbMax x="0.276195" y="0.339096" z="0.196002" />
+   <bsCentre x="0" y="-5.066395E-07" z="0" />
+   <bsRadius value="0.4792566" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_boxpile_08</name>
+   <textureDictionary>hash_19C41022</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_boxpile_08</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_boxpile_08</name>
+     <offsetPosition x="-0.211776733" y="-0.268432617" z="0.125680983" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_boxpile_08</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_2D66257C</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.389384" y="-0.537385" z="-0.015583" />
+   <bbMax x="0.241692" y="0.354137" z="0.69884" />
+   <bsCentre x="-0.07384601" y="-0.09162399" z="0.3416285" />
+   <bsRadius value="0.652585" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_boxpile_09</name>
+   <textureDictionary>hash_19C41022</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_boxpile_09</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_boxpile_09</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_boxpile_09</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_1D588561</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.524415" y="-0.367683" z="-0.320422" />
+   <bbMax x="0.494515" y="0.365274" z="0.686975" />
+   <bsCentre x="-0.014950037" y="-0.00120449066" z="0.183276474" />
+   <bsRadius value="0.8047193" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_boxpile_10</name>
+   <textureDictionary>hash_19C41022</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_boxpile_10</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_boxpile_10</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2.2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_boxpile_10</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_7F41C5EA</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.043419" y="-0.661118" z="-1.239284" />
+   <bbMax x="0.043419" y="0.661118" z="1.239284" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="1.405271" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_busdoor_01</name>
+   <textureDictionary>hash_B2DD2711</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_rubbish</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_busdoor_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.043419" y="-0.661118" z="-1.239284" />
+   <bbMax x="0.043419" y="0.661118" z="1.239284" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="1.405271" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_busdoor_02</name>
+   <textureDictionary>hash_B2DD2711</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>v_rubbish</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_busdoor_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="671219744" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.737511" y="-3.816911" z="-0.150445" />
+   <bbMax x="1.848432" y="3.790836" z="3.43609" />
+   <bsCentre x="0.055460453" y="-0.0130374432" z="1.6428225" />
+   <bsRadius value="4.571653" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_buswreck_01</name>
+   <textureDictionary>hash_1A0526D2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_buswreck_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_buswreck_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_buswreck_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_9FB1C409</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.639191" y="-3.102721" z="-0.149816" />
+   <bbMax x="1.780126" y="3.022276" z="3.288617" />
+   <bsCentre x="0.07046747" y="-0.0402224064" z="1.56940043" />
+   <bsRadius value="3.90609" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_buswreck_03</name>
+   <textureDictionary>hash_12BC01A4</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_buswreck_03</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_buswreck_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_buswreck_03</name>
+     <offsetPosition x="-1.296608" y="-2.61938477" z="0.055612" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_cockroaches</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="19" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="671219744" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.658872" y="-6.768614" z="-0.100715" />
+   <bbMax x="1.685847" y="6.731481" z="3.325763" />
+   <bsCentre x="0.0134874582" y="-0.0185661316" z="1.61252391" />
+   <bsRadius value="7.162061" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_buswreck_06</name>
+   <textureDictionary>hash_1A0526D2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_buswreck_06</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_buswreck_06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.234323" y="-0.377339" z="0.000418" />
+   <bbMax x="0.258055" y="0.252878" z="1.386728" />
+   <bsCentre x="0.0118660033" y="-0.0622304976" z="0.693573058" />
+   <bsRadius value="0.8002289" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_cabinet</name>
+   <textureDictionary>prop_rub_cabinet</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_cabinet</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_cabinet</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_cabinet</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_22261781</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.737849" y="-0.45094" z="0.001929" />
+   <bbMax x="0.736681" y="0.316756" z="1.115234" />
+   <bsCentre x="-0.0005840063" y="-0.067092" z="0.5585815" />
+   <bsRadius value="1.00038" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_cabinet01</name>
+   <textureDictionary>hash_1BC8FB1E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1BC8FB1E</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_cabinet01</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_cabinet01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_FBDB53FC</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.404598" y="-0.337487" z="0.001929" />
+   <bbMax x="0.399254" y="0.316756" z="1.947196" />
+   <bsCentre x="-0.00267201662" y="-0.0103655159" z="0.974562466" />
+   <bsRadius value="1.102075" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_cabinet02</name>
+   <textureDictionary>hash_1BC8FB1E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1BC8FB1E</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_cabinet02</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_cabinet02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_2D923769</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.737849" y="-0.337487" z="0.001929" />
+   <bbMax x="0.736681" y="0.316756" z="1.69791" />
+   <bsCentre x="-0.0005840063" y="-0.0103655159" z="0.849919438" />
+   <bsRadius value="1.170323" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_cabinet03</name>
+   <textureDictionary>hash_1BC8FB1E</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1BC8FB1E</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_cabinet03</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_cabinet03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_160A0859</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.457943" y="-0.472368" z="-0.002438" />
+   <bbMax x="0.457942" y="0.463606" z="1.937322" />
+   <bsCentre x="-5.066395E-07" y="-0.004381001" z="0.967442" />
+   <bsRadius value="1.17021" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_cage01a</name>
+   <textureDictionary>hash_809B1274</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_809B1274</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_cage01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_cage01a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_DBF5DC3D</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.457943" y="-0.525513" z="-0.002438" />
+   <bbMax x="0.457942" y="0.487625" z="1.937322" />
+   <bsCentre x="-5.066395E-07" y="-0.0189439654" z="0.967442" />
+   <bsRadius value="1.186166" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_cage01b</name>
+   <textureDictionary>prop_rub_cage01b</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_cage01b</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_cage01b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_EA7A7946</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.457943" y="-0.472368" z="-0.002438" />
+   <bbMax x="0.457942" y="0.463606" z="1.937322" />
+   <bsCentre x="-5.066395E-07" y="-0.004381001" z="0.967442" />
+   <bsRadius value="1.17021" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_cage01c</name>
+   <textureDictionary>prop_rub_cage01c</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_cage01c</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_cage01c</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_C0C925E4</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.457943" y="-0.501365" z="-0.002438" />
+   <bbMax x="0.457942" y="0.471096" z="1.937322" />
+   <bsCentre x="-5.066395E-07" y="-0.0151345134" z="0.967442" />
+   <bsRadius value="1.177624" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_cage01d</name>
+   <textureDictionary>prop_rub_cage01d</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_cage01d</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_cage01d</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_11094663</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.457943" y="-0.57679" z="-0.002438" />
+   <bbMax x="0.457942" y="0.545997" z="1.937322" />
+   <bsCentre x="-5.066395E-07" y="-0.0153964758" z="0.967442" />
+   <bsRadius value="1.210595" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_cage01e</name>
+   <textureDictionary>prop_rub_cage01e</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_cage01e</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_cage01e</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_1F1EE28E</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-1.451593" y="-0.761672" z="-0.342821" />
+   <bbMax x="1.173799" y="0.405326" z="0.630219" />
+   <bsCentre x="-0.138897061" y="-0.178173" z="0.14369899" />
+   <bsRadius value="1.516688" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_cardpile_01</name>
+   <textureDictionary>hash_520B5780</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_cardpile_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_cardpile_01</name>
+     <offsetPosition x="-0.2828827" y="-0.399414063" z="-0.301835" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_cardpile_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_076EEB3A</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-1.125454" y="-0.381141" z="-0.30668" />
+   <bbMax x="1.125454" y="0.36033" z="0.30668" />
+   <bsCentre x="0" y="-0.0104055107" z="0" />
+   <bsRadius value="1.223987" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_cardpile_02</name>
+   <textureDictionary>hash_520B5780</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_cardpile_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_cardpile_02</name>
+     <offsetPosition x="0.112533569" y="-0.144897461" z="-0.27602" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_cardpile_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_F87A4D51</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-1.196845" y="-0.483049" z="-0.351904" />
+   <bbMax x="1.054063" y="0.163878" z="0.629627" />
+   <bsCentre x="-0.0713911057" y="-0.1595855" z="0.1388615" />
+   <bsRadius value="1.269695" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_cardpile_03</name>
+   <textureDictionary>hash_520B5780</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_cardpile_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_cardpile_03</name>
+     <offsetPosition x="-0.121078491" y="-0.165405273" z="-0.32032" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_cardpile_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_21E0A015</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.62075" y="-0.066232" z="-0.437078" />
+   <bbMax x="0.920096" y="0.265699" z="0.268821" />
+   <bsCentre x="0.149672985" y="0.0997334942" z="-0.0841285" />
+   <bsRadius value="0.8635216" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_cardpile_04</name>
+   <textureDictionary>hash_520B5780</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_cardpile_04</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_cardpile_04</name>
+     <offsetPosition x="0.141036987" y="-0.0211181641" z="-0.349417" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_cardpile_04</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_A2C021DE</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-1.252148" y="-0.779998" z="0.001106" />
+   <bbMax x="0.866686" y="0.918915" z="0.072596" />
+   <bsCentre x="-0.192731023" y="0.0694584846" z="0.036851" />
+   <bsRadius value="1.358388" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_cardpile_05</name>
+   <textureDictionary>hash_520B5780</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_cardpile_05</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_cardpile_05</name>
+     <offsetPosition x="-0.451004028" y="-0.07324219" z="0.032296" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1.2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_cardpile_05</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_94728543</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-1.234425" y="-0.77225" z="-0.002284" />
+   <bbMax x="1.124776" y="0.712632" z="0.035818" />
+   <bsCentre x="-0.05482447" y="-0.0298089981" z="0.016767" />
+   <bsRadius value="1.393929" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_cardpile_06</name>
+   <textureDictionary>hash_520B5780</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_cardpile_06</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_cardpile_06</name>
+     <offsetPosition x="-0.02470398" y="-0.07324219" z="0.032296" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_cardpile_06</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_C190DF7F</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="90" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.359237" y="-0.446121" z="-0.15541" />
+   <bbMax x="0.287336" y="0.446122" z="0.765029" />
+   <bsCentre x="-0.03595051" y="5.066395E-07" z="0.3048095" />
+   <bsRadius value="0.7178723" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_cardpile_07</name>
+   <textureDictionary>hash_520B5780</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_cardpile_07</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_cardpile_07</name>
+     <offsetPosition x="-0.0357208252" y="0.0166015625" z="-0.127821" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.552066" y="-0.116803" z="-0.001244" />
+   <bbMax x="0.552066" y="0.116802" z="1.004632" />
+   <bsCentre x="0" y="-4.991889E-07" z="0.501693964" />
+   <bsRadius value="0.7558878" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_carpart_02</name>
+   <textureDictionary>hash_173D26D1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_173D26D1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_carpart_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_carpart_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_F1940F72</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.552066" y="-0.116803" z="-0.001244" />
+   <bbMax x="0.552066" y="0.116802" z="1.004632" />
+   <bsCentre x="0" y="-4.991889E-07" z="0.501693964" />
+   <bsRadius value="0.7558878" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_carpart_03</name>
+   <textureDictionary>hash_173D26D1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_173D26D1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_carpart_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_carpart_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_FFD9ABFD</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="40" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.223643" y="-0.358321" z="-0.002934" />
+   <bbMax x="0.375016" y="0.287548" z="0.10329" />
+   <bsCentre x="-0.924313545" y="-0.0353865027" z="0.050178" />
+   <bsRadius value="1.339912" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_carpart_04</name>
+   <textureDictionary>hash_A418A482</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_A418A482</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_carpart_04</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_carpart_04</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_B9839F52</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="65" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.414287" y="-0.410157" z="0.005741" />
+   <bbMax x="0.404203" y="0.550092" z="1.247956" />
+   <bsCentre x="-0.0050419867" y="0.06996748" z="0.6268485" />
+   <bsRadius value="0.885311" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_carpart_05</name>
+   <textureDictionary>prop_rub_carpart_05</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_carpart_05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.045646" y="-2.161575" z="0.002093" />
+   <bbMax x="1.045646" y="1.874741" z="1.207968" />
+   <bsCentre x="0" y="-0.14341712" z="0.605030537" />
+   <bsRadius value="2.351568" />
+   <hdTextureDist value="20" />
+   <name>prop_rub_carwreck_10</name>
+   <textureDictionary>prop_rub_carwreck_10</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_carwreck_10</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.92787" y="-2.094839" z="0.001134" />
+   <bbMax x="0.92787" y="2.233487" z="1.191134" />
+   <bsCentre x="0" y="0.06932402" z="0.596133947" />
+   <bsRadius value="2.428697" />
+   <hdTextureDist value="20" />
+   <name>prop_rub_carwreck_11</name>
+   <textureDictionary>prop_rub_carwreck_11</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_carwreck_11</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_carwreck_11</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_B98AE686</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.92787" y="-2.160579" z="-0.0508" />
+   <bbMax x="3.825472" y="2.167747" z="1.1392" />
+   <bsCentre x="1.448801" y="0.0035841465" z="0.544199944" />
+   <bsRadius value="3.268974" />
+   <hdTextureDist value="20" />
+   <name>prop_rub_carwreck_12</name>
+   <textureDictionary>prop_rub_carwreck_12</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_carwreck_12</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="671219712" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.068675" y="-2.797179" z="-0.00845" />
+   <bbMax x="1.046277" y="2.630198" z="1.266021" />
+   <bsCentre x="-0.0111989975" y="-0.08349061" z="0.628785551" />
+   <bsRadius value="2.981347" />
+   <hdTextureDist value="20" />
+   <name>prop_rub_carwreck_13</name>
+   <textureDictionary>hash_1ABBFE60</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_carwreck_13</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="160" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.940437" y="-2.400762" z="-0.03589" />
+   <bbMax x="0.940437" y="2.311668" z="1.203794" />
+   <bsCentre x="0" y="-0.04454708" z="0.583952" />
+   <bsRadius value="2.611585" />
+   <hdTextureDist value="20" />
+   <name>prop_rub_carwreck_14</name>
+   <textureDictionary>prop_rub_carwreck_14</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_carwreck_14</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_carwreck_14</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_6933C569</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.965664" y="-2.410316" z="-0.010007" />
+   <bbMax x="0.918309" y="2.203788" z="0.860647" />
+   <bsCentre x="-0.0236775279" y="-0.103263855" z="0.425320029" />
+   <bsRadius value="2.529691" />
+   <hdTextureDist value="20" />
+   <name>prop_rub_carwreck_15</name>
+   <textureDictionary>hash_1ABBFE60</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_carwreck_15</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_carwreck_15</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_775861B2</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="671219712" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.848719" y="-2.12903" z="-0.103659" />
+   <bbMax x="0.826909" y="2.060254" z="0.627824" />
+   <bsCentre x="-0.0109050274" y="-0.0343878269" z="0.2620825" />
+   <bsRadius value="2.285438" />
+   <hdTextureDist value="20" />
+   <name>prop_rub_carwreck_16</name>
+   <textureDictionary>hash_1ABBFE60</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_carwreck_16</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_carwreck_16</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_8CA28C46</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="671219712" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.970533" y="-2.24896" z="-0.026052" />
+   <bbMax x="0.891079" y="2.081192" z="0.719146" />
+   <bsCentre x="-0.0397269726" y="-0.083884" z="0.346547" />
+   <bsRadius value="2.385956" />
+   <hdTextureDist value="20" />
+   <name>prop_rub_carwreck_17</name>
+   <textureDictionary>hash_1ABBFE60</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_carwreck_17</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_carwreck_17</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_9AFC28F9</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="671219712" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.9751" y="-2.435355" z="-0.0202" />
+   <bbMax x="1.066433" y="2.677638" z="0.751121" />
+   <bsCentre x="0.0456665158" y="0.121141672" z="0.365460515" />
+   <bsRadius value="2.779635" />
+   <hdTextureDist value="20" />
+   <name>prop_rub_carwreck_2</name>
+   <textureDictionary>hash_63C3B0AE</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_carwreck_2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="671219712" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.473446" y="-2.53205" z="-0.021402" />
+   <bbMax x="0.952472" y="2.59638" z="1.358872" />
+   <bsCentre x="-0.26048696" y="0.03216505" z="0.668735" />
+   <bsRadius value="2.919376" />
+   <hdTextureDist value="20" />
+   <name>prop_rub_carwreck_3</name>
+   <textureDictionary>hash_63C3B0AE</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_carwreck_3</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_carwreck_3</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_811A5BEA</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="671219712" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.293751" y="-2.447077" z="-0.047429" />
+   <bbMax x="0.918009" y="2.538404" z="1.127934" />
+   <bsCentre x="-0.687871" y="0.0456635952" z="0.540252447" />
+   <bsRadius value="3.022909" />
+   <hdTextureDist value="20" />
+   <name>prop_rub_carwreck_5</name>
+   <textureDictionary>hash_63C3B0AE</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_carwreck_5</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.009719" y="-2.622925" z="-0.036346" />
+   <bbMax x="0.928452" y="2.733134" z="1.323532" />
+   <bsCentre x="-0.0406335" y="0.0551044941" z="0.643592954" />
+   <bsRadius value="2.928017" />
+   <hdTextureDist value="20" />
+   <name>prop_rub_carwreck_7</name>
+   <textureDictionary>hash_63C3B0AE</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_carwreck_7</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-1.219074" y="-2.169904" z="-0.020825" />
+   <bbMax x="1.141756" y="2.313946" z="1.428496" />
+   <bsCentre x="-0.0386589766" y="0.07202101" z="0.7038355" />
+   <bsRadius value="2.635288" />
+   <hdTextureDist value="20" />
+   <name>prop_rub_carwreck_8</name>
+   <textureDictionary>hash_63C3B0AE</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_carwreck_8</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_carwreck_8</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_DCE59317</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="671219712" />
+   <specialAttribute value="15" />
+   <bbMin x="-1.088947" y="-2.602573" z="-0.013817" />
+   <bbMax x="1.088947" y="2.459285" z="1.912658" />
+   <bsCentre x="0" y="-0.07164383" z="0.949420452" />
+   <bsRadius value="2.918773" />
+   <hdTextureDist value="20" />
+   <name>prop_rub_carwreck_9</name>
+   <textureDictionary>hash_63C3B0AE</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_carwreck_9</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_carwreck_9</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_4EC4F6D4</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.926224" y="-0.98777" z="0" />
+   <bbMax x="1.926224" y="0.98777" z="0.465804" />
+   <bsCentre x="0" y="0" z="0.232902" />
+   <bsRadius value="2.177217" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_chassis_01</name>
+   <textureDictionary>hash_A418A482</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_A418A482</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_chassis_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.676718" y="-0.761226" z="0.001824" />
+   <bbMax x="0.764022" y="0.7824" z="0.590696" />
+   <bsCentre x="0.043651998" y="0.0105870366" z="0.296259969" />
+   <bsRadius value="1.096048" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_chassis_02</name>
+   <textureDictionary>hash_A418A482</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_A418A482</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_chassis_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.078488" y="-0.745965" z="0.000653" />
+   <bbMax x="1.078488" y="0.750195" z="0.769204" />
+   <bsCentre x="0" y="0.00211501122" z="0.3849285" />
+   <bsRadius value="1.367636" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_chassis_03</name>
+   <textureDictionary>hash_A418A482</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_A418A482</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_chassis_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.318304" y="-6.135669" z="0.001476" />
+   <bbMax x="1.318304" y="6.095793" z="2.82292" />
+   <bsCentre x="0" y="-0.0199379921" z="1.41219807" />
+   <bsRadius value="6.413285" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_cont_01a</name>
+   <textureDictionary>prop_rub_cont_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_cont_01a</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_cont_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="120" />
+   <flags value="671219744" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.881469" y="-7.327854" z="0.001476" />
+   <bbMax x="1.318326" y="6.621578" z="2.82292" />
+   <bsCentre x="-0.2815715" y="-0.35313797" z="1.41219807" />
+   <bsRadius value="7.293591" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_cont_01b</name>
+   <textureDictionary>prop_rub_cont_01b</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_cont_01b</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_cont_01b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.426141" y="-6.100167" z="0.001476" />
+   <bbMax x="1.421699" y="6.100167" z="2.914464" />
+   <bsCentre x="-0.00222098827" y="0" z="1.45797" />
+   <bsRadius value="6.431249" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_cont_01c</name>
+   <textureDictionary>prop_rub_cont_01c</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_cont_01c</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_cont_01c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.107148" y="-0.341377" z="0.000879" />
+   <bbMax x="1.107148" y="0.354474" z="1.027696" />
+   <bsCentre x="0" y="0.006548494" z="0.5142875" />
+   <bsRadius value="1.269022" />
+   <hdTextureDist value="5" />
+   <name>prop_rub_couch01</name>
+   <textureDictionary>prop_rub_couch01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_couch01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_couch01</assetName>
+   <extensions>
+    <Item type="CExtensionDefSpawnPoint">
+     <name>prop_rub_couch01</name>
+     <offsetPosition x="0.484680176" y="0.006591797" z="0.499187" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <spawnType>prop_human_seat_chair_upright</spawnType>
+     <pedType>hash_DF3407B5</pedType>
+     <group />
+     <interior />
+     <requiredImap />
+     <availableInMpSp>kBoth</availableInMpSp>
+     <probability value="0" />
+     <timeTillPedLeaves value="0" />
+     <radius value="0" />
+     <start value="0" />
+     <end value="0" />
+     <flags />
+     <highPri value="false" />
+     <extendedRange value="false" />
+     <shortRange value="false" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.40837407" y="-0.6767844" z="-0.002731" />
+   <bbMax x="1.4204936" y="0.5723179" z="1.325346" />
+   <bsCentre x="0.006059766" y="-0.05223322" z="0.661307454" />
+   <bsRadius value="1.682746" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_couch02</name>
+   <textureDictionary>hash_94274DBF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_couch02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_couch02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_upholstrey</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.5191921" y="-0.57368" z="-0.010657" />
+   <bbMax x="0.473666847" y="0.349490732" z="1.155283" />
+   <bsCentre x="-0.0227626264" y="-0.112094641" z="0.572312951" />
+   <bsRadius value="0.8940678" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_couch03</name>
+   <textureDictionary>hash_94274DBF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_couch03</assetName>
+   <extensions>
+    <Item type="CExtensionDefSpawnPoint">
+     <name>prop_rub_couch03</name>
+     <offsetPosition x="0.00598907471" y="-0.166015625" z="0.487549" />
+     <offsetRotation x="0" y="0" z="1" w="0" />
+     <spawnType>prop_human_seat_armchair</spawnType>
+     <pedType>hash_DF3407B5</pedType>
+     <group />
+     <interior />
+     <requiredImap />
+     <availableInMpSp>kBoth</availableInMpSp>
+     <probability value="0" />
+     <timeTillPedLeaves value="0" />
+     <radius value="0" />
+     <start value="0" />
+     <end value="0" />
+     <flags />
+     <highPri value="false" />
+     <extendedRange value="false" />
+     <shortRange value="false" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_couch03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_upholstrey</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.42857826" y="-0.598095" z="0.02617" />
+   <bbMax x="1.32783842" y="0.506749034" z="1.134775" />
+   <bsCentre x="-0.05036986" y="-0.0456729531" z="0.5804725" />
+   <bsRadius value="1.584891" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_couch04</name>
+   <textureDictionary>hash_94274DBF</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_couch04</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_couch04</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_upholstrey</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="45" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.252404" y="-0.18366" z="-0.002318" />
+   <bbMax x="0.31772" y="0.242914" z="0.096744" />
+   <bsCentre x="0.03265801" y="0.0296269953" z="0.047213003" />
+   <bsRadius value="0.359451" />
+   <hdTextureDist value="10" />
+   <name>prop_rub_flotsam_01</name>
+   <textureDictionary>hash_78B7A579</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_flotsam_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="45" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.41749" y="-0.564412" z="-0.271064" />
+   <bbMax x="0.802299" y="0.580297" z="0.124179" />
+   <bsCentre x="0.192404509" y="0.007942498" z="-0.0734425038" />
+   <bsRadius value="0.8594273" />
+   <hdTextureDist value="10" />
+   <name>prop_rub_flotsam_02</name>
+   <textureDictionary>hash_78B7A579</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_flotsam_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="45" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.761789" y="-0.73592" z="-0.02688" />
+   <bbMax x="0.316214" y="0.698327" z="0.261058" />
+   <bsCentre x="-0.2227875" y="-0.0187965035" z="0.117089" />
+   <bsRadius value="0.9085791" />
+   <hdTextureDist value="10" />
+   <name>prop_rub_flotsam_03</name>
+   <textureDictionary>hash_78B7A579</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_flotsam_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.605989" y="-1.168686" z="0.145598" />
+   <bbMax x="0.63199" y="1.409543" z="2.159059" />
+   <bsCentre x="0.0130004883" y="0.120428443" z="1.15232849" />
+   <bsRadius value="1.748848" />
+   <hdTextureDist value="20" />
+   <name>prop_rub_frklft</name>
+   <textureDictionary>prop_rub_frklft</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_frklft</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_frklft</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="0.230754" y="-0.371357" z="-0.004522" />
+   <bbMax x="1.916386" y="0.373212" z="1.62213" />
+   <bsCentre x="1.07357" y="0.0009275079" z="0.808804" />
+   <bsRadius value="1.228997" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_generator</name>
+   <textureDictionary>prop_rub_generator</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_generator</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_generator</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_1CB9D94A</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.53797" y="-0.649149" z="-0.002318" />
+   <bbMax x="0.542372" y="0.608722" z="0.096744" />
+   <bsCentre x="0.00220102072" y="-0.0202135444" z="0.047213003" />
+   <bsRadius value="0.8305407" />
+   <hdTextureDist value="10" />
+   <name>prop_rub_litter_01</name>
+   <textureDictionary>hash_78B7A579</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_litter_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.260477" y="-0.802374" z="-0.00999" />
+   <bbMax x="0.802299" y="0.417906" z="0.073102" />
+   <bsCentre x="-0.2290889" y="-0.192234039" z="0.031556" />
+   <bsRadius value="1.199066" />
+   <hdTextureDist value="10" />
+   <name>prop_rub_litter_02</name>
+   <textureDictionary>hash_78B7A579</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_litter_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_litter_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_wind_litter</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="50" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.571278" y="-0.872304" z="-0.006136" />
+   <bbMax x="0.896696" y="0.771511" z="0.096744" />
+   <bsCentre x="0.162709" y="-0.050396502" z="0.045304" />
+   <bsRadius value="1.103139" />
+   <hdTextureDist value="10" />
+   <name>prop_rub_litter_03</name>
+   <textureDictionary>hash_78B7A579</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_litter_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_litter_03</name>
+     <offsetPosition x="0.004638672" y="-0.14440918" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_wind_litter</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="50" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.193701" y="-1.319154" z="-0.002559" />
+   <bbMax x="2.145147" y="1.376787" z="0.09389" />
+   <bsCentre x="-0.0242769718" y="0.0288164616" z="0.0456655" />
+   <bsRadius value="2.554555" />
+   <hdTextureDist value="10" />
+   <name>prop_rub_litter_03b</name>
+   <textureDictionary>hash_78B7A579</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_litter_03b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_litter_03b</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_wind_litter_swirl</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="50" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.459183" y="-1.157901" z="0" />
+   <bbMax x="1.841433" y="1.409921" z="0.184963" />
+   <bsCentre x="0.191125035" y="0.126009941" z="0.0924815" />
+   <bsRadius value="2.092964" />
+   <hdTextureDist value="10" />
+   <name>prop_rub_litter_03c</name>
+   <textureDictionary>hash_78B7A579</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_litter_03c</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_litter_03c</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_wind_litter_swirl</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1.2" />
+     <probability value="50" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.878843" y="-0.741576" z="0.019831" />
+   <bbMax x="1.122026" y="0.557507" z="0.030771" />
+   <bsCentre x="0.121591508" y="-0.09203452" z="0.025301" />
+   <bsRadius value="1.192813" />
+   <hdTextureDist value="10" />
+   <name>prop_rub_litter_04</name>
+   <textureDictionary>hash_78B7A579</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_litter_04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="20" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.06204" y="-1.379266" z="0.019831" />
+   <bbMax x="2.06204" y="1.379266" z="0.030771" />
+   <bsCentre x="0" y="0" z="0.025301" />
+   <bsRadius value="2.480809" />
+   <hdTextureDist value="10" />
+   <name>prop_rub_litter_04b</name>
+   <textureDictionary>hash_78B7A579</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_litter_04b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.25855" y="-0.228871" z="-1E-06" />
+   <bbMax x="0.25855" y="0.229041" z="0.022665" />
+   <bsCentre x="0" y="8.499622E-05" z="0.011332" />
+   <bsRadius value="0.3455393" />
+   <hdTextureDist value="10" />
+   <name>prop_rub_litter_05</name>
+   <textureDictionary>hash_78B7A579</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_litter_05</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.534203" y="-0.318217" z="-0.023983" />
+   <bbMax x="0.509979" y="0.290733" z="0.257341" />
+   <bsCentre x="-0.0121119618" y="-0.013742" z="0.116679" />
+   <bsRadius value="0.62054" />
+   <hdTextureDist value="10" />
+   <name>prop_rub_litter_06</name>
+   <textureDictionary>hash_78B7A579</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_78B7A579</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_litter_06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.530092" y="-0.421811" z="-8.3E-05" />
+   <bbMax x="0.836517" y="0.625448" z="0.153036" />
+   <bsCentre x="0.153212488" y="0.101818472" z="0.0764765" />
+   <bsRadius value="0.8642651" />
+   <hdTextureDist value="10" />
+   <name>prop_rub_litter_07</name>
+   <textureDictionary>hash_78B7A579</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_litter_07</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.148162" y="-0.211493" z="-0.044816" />
+   <bbMax x="0.172693" y="0.214151" z="0.033702" />
+   <bsCentre x="0.0122655034" y="0.00132898986" z="-0.005556997" />
+   <bsRadius value="0.2693909" />
+   <hdTextureDist value="10" />
+   <name>prop_rub_litter_09</name>
+   <textureDictionary>hash_78B7A579</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_78B7A579</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_litter_09</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="25" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.207446" y="-0.166116" z="0.002577" />
+   <bbMax x="0.204558" y="0.168974" z="0.181837" />
+   <bsCentre x="-0.001443997" y="0.00142899156" z="0.092207" />
+   <bsRadius value="0.2802529" />
+   <hdTextureDist value="10" />
+   <name>prop_rub_litter_8</name>
+   <textureDictionary>hash_78B7A579</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_78B7A579</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_litter_8</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.110638" y="-0.780956" z="-0.111688" />
+   <bbMax x="1.110638" y="0.780955" z="0.111688" />
+   <bsCentre x="0" y="-4.76837158E-07" z="0" />
+   <bsRadius value="1.362308" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_matress_01</name>
+   <textureDictionary>hash_B2EEA7DA</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_00C2BB70</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_matress_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_matress_01</name>
+     <offsetPosition x="-0.734985352" y="0.287231445" z="-0.085229" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_cockroaches</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="19" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.034833" y="-0.493674" z="-0.050964" />
+   <bbMax x="1.06962" y="0.48569" z="0.180806" />
+   <bsCentre x="0.017393589" y="-0.00399199128" z="0.06492099" />
+   <bsRadius value="1.166361" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_matress_02</name>
+   <textureDictionary>hash_B2EEA7DA</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_00C2BB70</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_matress_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.933641" y="-0.525527" z="-0.031349" />
+   <bbMax x="0.971448" y="0.527919" z="0.208487" />
+   <bsCentre x="0.0189034939" y="0.0011960268" z="0.088569" />
+   <bsRadius value="1.095061" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_matress_03</name>
+   <textureDictionary>hash_B2EEA7DA</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_00C2BB70</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_matress_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.933641" y="-0.525527" z="-0.031349" />
+   <bbMax x="0.968764" y="0.527919" z="0.072769" />
+   <bsCentre x="0.0175614953" y="0.0011960268" z="0.0207100026" />
+   <bsRadius value="1.088547" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_matress_04</name>
+   <textureDictionary>hash_B2EEA7DA</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_00C2BB70</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_matress_04</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.224861" y="-0.232975" z="-0.240285" />
+   <bbMax x="0.224857" y="0.224552" z="0.242806" />
+   <bsCentre x="-1.9967556E-06" y="-0.00421150029" z="0.00126050413" />
+   <bsRadius value="0.4015452" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_monitor</name>
+   <textureDictionary>prop_rub_monitor</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_monitor</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_monitor</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.194569" y="-1.96778" z="-0.044" />
+   <bbMax x="2.03971" y="2.219531" z="1.177759" />
+   <bsCentre x="-0.07742953" y="0.125875592" z="0.5668795" />
+   <bsRadius value="3.039547" />
+   <hdTextureDist value="20" />
+   <name>prop_rub_pile_01</name>
+   <textureDictionary>hash_778706D0</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_778706D0</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_pile_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_pile_01</name>
+     <offsetPosition x="1.31674957" y="-1.248291" z="0.055612" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_cockroaches</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="19" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_pile_01</name>
+     <offsetPosition x="-2.00263214" y="1.0020752" z="0.055612" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_cockroaches</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="19" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_pile_01</name>
+     <offsetPosition x="-0.201107025" y="-0.184936523" z="0.259184" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_wind_dust_swirl</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="50" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.541347" y="-1.351275" z="-0.023134" />
+   <bbMax x="1.36598" y="1.56045" z="0.785589" />
+   <bsCentre x="-0.08768344" y="0.104587555" z="0.3812275" />
+   <bsRadius value="2.096707" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_pile_02</name>
+   <textureDictionary>hash_778706D0</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_778706D0</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_pile_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_pile_02</name>
+     <offsetPosition x="-0.348899841" y="1.098877" z="0.055612" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_cockroaches</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="19" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_pile_02</name>
+     <offsetPosition x="-0.0550231934" y="0.09667969" z="0.259184" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_wind_dust_swirl</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="50" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.40557" y="-0.987456" z="-0.000996" />
+   <bbMax x="0.40557" y="0.989653" z="1.017413" />
+   <bsCentre x="0" y="0.001098454" z="0.5082085" />
+   <bsRadius value="1.183645" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_pile_03</name>
+   <textureDictionary>prop_rub_pile_03</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_pile_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_pile_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_66BD77C3</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.585148" y="-0.570049" z="0.003247" />
+   <bbMax x="0.585146" y="0.570102" z="1.017107" />
+   <bsCentre x="-9.536743E-07" y="2.65240669E-05" z="0.510177" />
+   <bsRadius value="0.961437" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_pile_04</name>
+   <textureDictionary>prop_rub_pile_04</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_pile_04</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_pile_04</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_549AD37E</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="818020352" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.102107" y="-0.018031" z="-1.131771" />
+   <bbMax x="0.102107" y="0.01803" z="1.131771" />
+   <bsCentre x="0" y="-4.991889E-07" z="0" />
+   <bsRadius value="1.136511" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_planks_01</name>
+   <textureDictionary>hash_7382E4AE</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7382E4AE</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_planks_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_planks_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_20CB1089</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.148283" y="-0.013" z="-0.815985" />
+   <bbMax x="0.148283" y="0.031242" z="0.815985" />
+   <bsCentre x="0" y="0.009121001" z="0" />
+   <bsRadius value="0.8296437" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_planks_02</name>
+   <textureDictionary>hash_7382E4AE</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7382E4AE</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_planks_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_planks_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_1243F37B</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.480667" y="-0.022547" z="-1.2378" />
+   <bbMax x="0.480665" y="0.022548" z="1.2378" />
+   <bsCentre x="-1.013279E-06" y="4.991889E-07" z="0" />
+   <bsRadius value="1.328043" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_planks_03</name>
+   <textureDictionary>hash_7382E4AE</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7382E4AE</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_planks_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_planks_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_47FA5EE7</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.102106" y="-0.017949" z="-0.702754" />
+   <bbMax x="0.102107" y="0.017946" z="0.702754" />
+   <bsCentre x="4.991889E-07" y="-1.501292E-06" z="0" />
+   <bsRadius value="0.7103598" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_planks_04</name>
+   <textureDictionary>hash_7382E4AE</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_7382E4AE</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_planks_04</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_planks_04</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_35AEBA50</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.628697" y="-7.374083" z="-0.147799" />
+   <bbMax x="1.576166" y="7.333605" z="4.777134" />
+   <bsCentre x="-0.026265502" y="-0.0202393532" z="2.31466746" />
+   <bsRadius value="7.918999" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_railwreck_1</name>
+   <textureDictionary>hash_B2DD2711</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_railwreck_1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_railwreck_1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="671219744" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.543806" y="-7.752274" z="-0.138243" />
+   <bbMax x="1.543467" y="7.889557" z="3.548852" />
+   <bsCentre x="-0.0001693964" y="0.0686411858" z="1.7053045" />
+   <bsRadius value="8.182188" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_railwreck_2</name>
+   <textureDictionary>prop_rub_railwreck_2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_railwreck_2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_railwreck_2</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_railwreck_2</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_4FEF8ADA</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.521432" y="-9.695608" z="0.072259" />
+   <bbMax x="1.521556" y="9.678411" z="1.863841" />
+   <bsCentre x="6.198883E-05" y="-0.008598328" z="0.968050063" />
+   <bsRadius value="9.846601" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_railwreck_3</name>
+   <textureDictionary>prop_rub_railwreck_3</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_railwreck_3</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_railwreck_3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.529699" y="-0.170792" z="-1.11144" />
+   <bbMax x="0.529699" y="0.047046" z="1.320217" />
+   <bsCentre x="0" y="-0.0618730038" z="0.104388475" />
+   <bsRadius value="1.33067" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_scrap_02</name>
+   <textureDictionary>hash_5AC2B85A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_5AC2B85A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_scrap_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_scrap_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_9ED6042E</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.145947" y="-0.166776" z="-1.362878" />
+   <bbMax x="1.093169" y="0.11869" z="1.362878" />
+   <bsCentre x="-0.0263890028" y="-0.0240429938" z="0" />
+   <bsRadius value="1.769525" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_scrap_03</name>
+   <textureDictionary>hash_5AC2B85A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_5AC2B85A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_scrap_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_scrap_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_202B86E7</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.656164" y="-0.166776" z="-1.362878" />
+   <bbMax x="1.663665" y="0.193687" z="1.362878" />
+   <bsCentre x="0.00375044346" y="0.01345551" z="0" />
+   <bsRadius value="2.155281" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_scrap_04</name>
+   <textureDictionary>hash_5AC2B85A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_5AC2B85A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_scrap_04</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_scrap_04</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_2D76217C</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.129052" y="-0.166776" z="-1.362878" />
+   <bbMax x="1.13449" y="0.184791" z="1.362878" />
+   <bsCentre x="0.00271904469" y="0.009007499" z="0" />
+   <bsRadius value="1.780236" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_scrap_05</name>
+   <textureDictionary>hash_5AC2B85A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_5AC2B85A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_scrap_05</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_scrap_05</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_44444F18</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.405545" y="-1.048428" z="-0.019444" />
+   <bbMax x="0.405545" y="1.048428" z="0.289796" />
+   <bsCentre x="0" y="0" z="0.135175988" />
+   <bsRadius value="1.134714" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_scrap_06</name>
+   <textureDictionary>hash_5AC2B85A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_5AC2B85A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_scrap_06</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.545012" y="-1.314919" z="-0.483123" />
+   <bbMax x="0.546168" y="0.239999" z="1.472079" />
+   <bsCentre x="0.000578045845" y="-0.53745997" z="0.494478047" />
+   <bsRadius value="1.363017" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_scrap_07</name>
+   <textureDictionary>hash_5AC2B85A</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_5AC2B85A</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_scrap_07</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_scrap_07</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_672114D1</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.231107" y="-0.224151" z="-0.239833" />
+   <bbMax x="0.236143" y="0.236001" z="0.226673" />
+   <bsCentre x="0.00251799822" y="0.00592499971" z="-0.006579995" />
+   <bsRadius value="0.402396" />
+   <hdTextureDist value="10" />
+   <name>prop_rub_stool</name>
+   <textureDictionary>prop_rub_stool</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_stool</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_stool</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_stool</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_80F4B109</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.397454" y="-0.143984" z="-0.196062" />
+   <bbMax x="0.397418" y="0.133984" z="0.400092" />
+   <bsCentre x="-1.80006027E-05" y="-0.00500001" z="0.102014989" />
+   <bsRadius value="0.51587" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_sunktyre</name>
+   <textureDictionary>hash_1C3363EB</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1C3363EB</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_sunktyre</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.782552" y="-3.531356" z="-0.002757" />
+   <bbMax x="1.758847" y="5.713748" z="3.077212" />
+   <bsCentre x="-0.0118525028" y="1.09119582" z="1.53722763" />
+   <bsRadius value="5.184102" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_t34</name>
+   <textureDictionary>hash_F78904F6</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_t34</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_t34</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.540801" y="-0.51" z="-0.432334" />
+   <bbMax x="0.515141" y="0.51" z="0.382412" />
+   <bsCentre x="-0.0128299594" y="0" z="-0.0249609947" />
+   <bsRadius value="0.8395273" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_table_01</name>
+   <textureDictionary>hash_EC47C1B2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_table_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_table_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_structures</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.75" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.018954" y="-0.519348" z="-0.4197" />
+   <bbMax x="1.018954" y="0.519348" z="0.4197" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="1.218252" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_table_02</name>
+   <textureDictionary>hash_EC47C1B2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_rub_table_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_rub_table_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_structures</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.75" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_table_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_83789FC2</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.172705" y="-0.084757" z="-0.717291" />
+   <bbMax x="0.147089" y="0.150671" z="0.036892" />
+   <bsCentre x="-0.0128079951" y="0.0329570025" z="-0.3401995" />
+   <bsRadius value="0.4261709" />
+   <hdTextureDist value="5" />
+   <name>prop_rub_trainers_01</name>
+   <textureDictionary>prop_ng_sneakers</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ng_sneakers</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_trainers_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.180929" y="-0.098269" z="-0.598157" />
+   <bbMax x="0.16535" y="0.140204" z="0.036892" />
+   <bsCentre x="-0.00778949261" y="0.0209674984" z="-0.2806325" />
+   <bsRadius value="0.3808102" />
+   <hdTextureDist value="5" />
+   <name>prop_rub_trainers_01b</name>
+   <textureDictionary>prop_ng_sneakers</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ng_sneakers</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_trainers_01b</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.119732" y="-0.097368" z="-0.858761" />
+   <bbMax x="0.137633" y="0.166083" z="0.036892" />
+   <bsCentre x="0.008950494" y="0.03435749" z="-0.4109345" />
+   <bsRadius value="0.48421" />
+   <hdTextureDist value="5" />
+   <name>prop_rub_trainers_01c</name>
+   <textureDictionary>prop_ng_sneakers</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_ng_sneakers</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_trainers_01c</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.325019" y="-0.541232" z="-0.507322" />
+   <bbMax x="0.323501" y="0.570187" z="0.525316" />
+   <bsCentre x="-0.000759005547" y="0.0144774914" z="0.008997023" />
+   <bsRadius value="0.8249503" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_trolley01a</name>
+   <textureDictionary>hash_809B1274</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_trolley01a</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_trolley01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_trolley01a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_BA49CA45</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.32426" y="-0.560448" z="-0.506895" />
+   <bbMax x="0.32426" y="0.557679" z="0.525743" />
+   <bsCentre x="0" y="-0.00138449669" z="0.009424031" />
+   <bsRadius value="0.8272133" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_trolley02a</name>
+   <textureDictionary>hash_809B1274</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_trolley02a</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_trolley02a</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_trolley02a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_923708F8</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.34878" y="-0.327268" z="-0.541295" />
+   <bbMax x="0.383608" y="0.297178" z="0.665232" />
+   <bsCentre x="0.0174140036" y="-0.0150449872" z="0.0619685054" />
+   <bsRadius value="0.7716917" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_trolley03a</name>
+   <textureDictionary>hash_809B1274</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_809B1274</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_trolley03a</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_trolley03a</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_484D2062</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.442123" y="-4.424772" z="-0.859244" />
+   <bbMax x="1.776824" y="4.634408" z="2.602591" />
+   <bsCentre x="0.167350411" y="0.104817867" z="0.871673465" />
+   <bsRadius value="5.109174" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_trukwreck_1</name>
+   <textureDictionary>hash_B2DD2711</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_trukwreck_1</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_trukwreck_1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.37505" y="-6.016994" z="-0.193857" />
+   <bbMax x="1.208094" y="5.990439" z="1.640601" />
+   <bsCentre x="-0.0834779739" y="-0.0132775307" z="0.723372" />
+   <bsRadius value="6.209193" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_trukwreck_2</name>
+   <textureDictionary>hash_B2DD2711</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_trukwreck_2</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_trukwreck_2</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.40557" y="-0.143984" z="-0.40557" />
+   <bbMax x="0.40557" y="0.133984" z="0.40557" />
+   <bsCentre x="0" y="-0.00500001" z="0" />
+   <bsRadius value="0.5901615" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_tyre_01</name>
+   <textureDictionary>hash_1C3363EB</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1C3363EB</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_tyre_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_tyre_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_00409C23</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.490095" y="-0.147489" z="-0.495878" />
+   <bbMax x="0.490095" y="0.147489" z="0.495878" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="0.7126297" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_tyre_02</name>
+   <textureDictionary>hash_1C3363EB</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1C3363EB</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_tyre_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_tyre_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_2B22F1E7</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.527987" y="-0.167842" z="-0.528474" />
+   <bbMax x="0.527988" y="0.167842" z="0.528474" />
+   <bsCentre x="4.76837158E-07" y="0" z="0" />
+   <bsRadius value="0.7656543" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_tyre_03</name>
+   <textureDictionary>hash_1C3363EB</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1C3363EB</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_tyre_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_tyre_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_1CBB5518</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.409853" y="-0.409855" z="-0.102046" />
+   <bbMax x="0.350678" y="0.409855" z="0.102614" />
+   <bsCentre x="-0.0295875072" y="0" z="0.000284001231" />
+   <bsRadius value="0.5683787" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_tyre_dam1</name>
+   <textureDictionary>hash_1C3363EB</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1C3363EB</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_tyre_dam1</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_tyre_dam1</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_900C4D21</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.409832" y="-0.409855" z="-0.156682" />
+   <bbMax x="0.044882" y="0.350682" z="0.133425" />
+   <bsCentre x="-0.182475" y="-0.029586494" z="-0.0116284937" />
+   <bsRadius value="0.466193" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_tyre_dam2</name>
+   <textureDictionary>hash_1C3363EB</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1C3363EB</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_tyre_dam2</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_tyre_dam2</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_725511B3</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.393156" y="-0.389074" z="-0.105132" />
+   <bbMax x="0.3461" y="0.393091" z="0.160289" />
+   <bsCentre x="-0.02352798" y="0.00200849771" z="0.0275785029" />
+   <bsRadius value="0.5542405" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_tyre_dam3</name>
+   <textureDictionary>hash_1C3363EB</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1C3363EB</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_tyre_dam3</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_tyre_dam3</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_AE7F8A0B</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.451896" y="-0.484546" z="-0.002262" />
+   <bbMax x="0.446879" y="0.513968" z="1.102308" />
+   <bsCentre x="-0.002508521" y="0.0147109926" z="0.550023" />
+   <bsRadius value="0.8696122" />
+   <hdTextureDist value="12" />
+   <name>prop_rub_washer_01</name>
+   <textureDictionary>prop_rub_washer_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_washer_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_washer_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_washer_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_130E90A9</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.235028" y="-0.680943" z="-0.646434" />
+   <bbMax x="0.190511" y="0.680943" z="0.664912" />
+   <bsCentre x="-0.02225849" y="0" z="0.009239018" />
+   <bsRadius value="0.9689486" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_wheel_01</name>
+   <textureDictionary>hash_1C3363EB</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1C3363EB</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_wheel_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_wheel_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_C5FA2C6B</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.432858" y="-0.666727" z="-0.646627" />
+   <bbMax x="0.429284" y="0.666727" z="0.646627" />
+   <bsCentre x="-0.00178700686" y="0" z="0" />
+   <bsRadius value="1.02395" />
+   <hdTextureDist value="15" />
+   <name>prop_rub_wheel_02</name>
+   <textureDictionary>hash_1C3363EB</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_1C3363EB</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_wheel_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_rub_wheel_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_B0880187</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.729695" y="-4.894909" z="0" />
+   <bbMax x="1.829729" y="4.724071" z="3.956992" />
+   <bsCentre x="0.050017" y="-0.0854187" z="1.978496" />
+   <bsRadius value="5.496637" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_wreckage_3</name>
+   <textureDictionary>hash_5A4A9D84</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_wreckage_3</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_wreckage_3</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.487515" y="-4.522054" z="-0.016358" />
+   <bbMax x="1.332485" y="3.697016" z="2.788194" />
+   <bsCentre x="-0.0775150061" y="-0.412518978" z="1.3859179" />
+   <bsRadius value="4.565387" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_wreckage_4</name>
+   <textureDictionary>hash_5A4A9D84</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_wreckage_4</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_wreckage_4</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.614576" y="-2.223477" z="0.006591" />
+   <bbMax x="5.616991" y="2.195857" z="9.984573" />
+   <bsCentre x="0.00120782852" y="-0.0138099194" z="4.995582" />
+   <bsRadius value="7.83005" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_wreckage_5</name>
+   <textureDictionary>hash_5A4A9D84</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_wreckage_5</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_wreckage_5</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-5.065316" y="-2.223477" z="-0.010448" />
+   <bbMax x="5.684015" y="2.195858" z="9.984513" />
+   <bsCentre x="0.30934906" y="-0.0138094425" z="4.987033" />
+   <bsRadius value="7.664494" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_wreckage_6</name>
+   <textureDictionary>hash_5A4A9D84</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_wreckage_6</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_wreckage_6</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.585987" y="-1.585987" z="0.006591" />
+   <bbMax x="1.585987" y="1.585987" z="14.9143429" />
+   <bsCentre x="0" y="0" z="7.460467" />
+   <bsRadius value="7.78402" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_wreckage_7</name>
+   <textureDictionary>hash_5A4A9D84</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_wreckage_7</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_wreckage_7</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.586203" y="-1.796079" z="0.006591" />
+   <bbMax x="1.938946" y="1.983295" z="14.2557755" />
+   <bsCentre x="0.176371455" y="0.09360802" z="7.131183" />
+   <bsRadius value="7.578747" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_wreckage_8</name>
+   <textureDictionary>hash_5A4A9D84</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_wreckage_8</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_wreckage_8</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870912" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.485142" y="-4.821653" z="0.010084" />
+   <bbMax x="2.356664" y="5.480242" z="5.880498" />
+   <bsCentre x="0.435760975" y="0.329294682" z="2.9452908" />
+   <bsRadius value="6.231979" />
+   <hdTextureDist value="30" />
+   <name>prop_rub_wreckage_9</name>
+   <textureDictionary>hash_5A4A9D84</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_rub_wreckage_9</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_rub_wreckage_9</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.954137" y="-0.613394" z="-0.005" />
+   <bbMax x="0.969073" y="0.537785" z="0.65666" />
+   <bsCentre x="0.007467985" y="-0.0378044844" z="0.32583" />
+   <bsRadius value="1.168519" />
+   <hdTextureDist value="15" />
+   <name>prop_skid_box_01</name>
+   <textureDictionary>prop_skid_box</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_skid_box_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_skid_box_01</name>
+     <offsetPosition x="-0.132751465" y="-0.05126953" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_skid_box_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_B67E4B77</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-1.02951" y="-0.70746" z="-0.003798" />
+   <bbMax x="1.137622" y="0.695679" z="0.670982" />
+   <bsCentre x="0.05405593" y="-0.00589048862" z="0.333592" />
+   <bsRadius value="1.334221" />
+   <hdTextureDist value="15" />
+   <name>prop_skid_box_02</name>
+   <textureDictionary>prop_skid_box</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_skid_box_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_skid_box_02</name>
+     <offsetPosition x="0.0199584961" y="-0.237426758" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_skid_box_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_128A0379</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-1.187929" y="-0.54746" z="-0.005933" />
+   <bbMax x="0.50819" y="0.626213" z="0.647673" />
+   <bsCentre x="-0.3398695" y="0.0393764973" z="0.32087" />
+   <bsRadius value="1.081842" />
+   <hdTextureDist value="15" />
+   <name>prop_skid_box_03</name>
+   <textureDictionary>prop_skid_box</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_skid_box_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_skid_box_03</name>
+     <offsetPosition x="-0.4267578" y="-0.243286133" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.436552" y="-0.719127" z="-0.003614" />
+   <bbMax x="0.451327" y="0.689828" z="0.552844" />
+   <bsCentre x="0.007387519" y="-0.01464951" z="0.274615" />
+   <bsRadius value="0.877942" />
+   <hdTextureDist value="15" />
+   <name>prop_skid_box_04</name>
+   <textureDictionary>prop_skid_box</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_skid_box_04</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_skid_box_04</name>
+     <offsetPosition x="-0.0686035156" y="-0.101928711" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.493718" y="-0.376533" z="-0.008872" />
+   <bbMax x="0.493756" y="0.500385" z="0.89131" />
+   <bsCentre x="1.898408E-05" y="0.0619259775" z="0.441218972" />
+   <bsRadius value="0.7991272" />
+   <hdTextureDist value="15" />
+   <name>prop_skid_box_05</name>
+   <textureDictionary>prop_skid_box</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_skid_box_05</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_skid_box_05</name>
+     <offsetPosition x="0.031539917" y="0.0029296875" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_wood_chunky</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_skid_box_05</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_EB673534</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.761789" y="-0.73592" z="-0.02688" />
+   <bbMax x="0.316214" y="0.698327" z="0.261058" />
+   <bsCentre x="-0.2227875" y="-0.0187965035" z="0.117089" />
+   <bsRadius value="0.9085791" />
+   <hdTextureDist value="15" />
+   <name>prop_skid_box_06</name>
+   <textureDictionary>prop_skid_box</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_skid_box_06</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_skid_box_06</name>
+     <offsetPosition x="-0.170822144" y="-0.125366211" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549584896" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.405284" y="-1.250511" z="0" />
+   <bbMax x="0.780731" y="0.337647" z="0.879268" />
+   <bsCentre x="0.187723517" y="-0.456432045" z="0.439634" />
+   <bsRadius value="1.084204" />
+   <hdTextureDist value="15" />
+   <name>prop_skid_box_07</name>
+   <textureDictionary>prop_skid_box</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_skid_box_07</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_skid_box_07</name>
+     <offsetPosition x="0.227462769" y="-0.454467773" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_gen_cardboard</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="2" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_skid_box_07</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_58F51066</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.435646" y="-0.347683" z="-0.400485" />
+   <bbMax x="0.435646" y="0.422064" z="0.614854" />
+   <bsCentre x="0" y="0.0371904969" z="0.1071845" />
+   <bsRadius value="0.7717794" />
+   <hdTextureDist value="12" />
+   <name>prop_skid_chair_01</name>
+   <textureDictionary>hash_1B290962</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_skid_chair_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_skid_chair_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefSpawnPoint">
+     <name>prop_skid_chair_01</name>
+     <offsetPosition x="-0.00451660156" y="-0.0657959" z="0.100103974" />
+     <offsetRotation x="0" y="0" z="0.999991238" w="-0.004185001" />
+     <spawnType>prop_human_seat_chair_any</spawnType>
+     <pedType>hash_DF3407B5</pedType>
+     <group />
+     <interior />
+     <requiredImap />
+     <availableInMpSp>kBoth</availableInMpSp>
+     <probability value="0" />
+     <timeTillPedLeaves value="0" />
+     <radius value="0" />
+     <start value="0" />
+     <end value="0" />
+     <flags />
+     <highPri value="false" />
+     <extendedRange value="false" />
+     <shortRange value="false" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_skid_chair_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_A0E471F8</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.435646" y="-0.347683" z="-0.400485" />
+   <bbMax x="0.435646" y="0.422064" z="0.614854" />
+   <bsCentre x="0" y="0.0371904969" z="0.1071845" />
+   <bsRadius value="0.7717794" />
+   <hdTextureDist value="12" />
+   <name>prop_skid_chair_02</name>
+   <textureDictionary>hash_1B290962</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_skid_chair_02</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_skid_chair_02</assetName>
+   <extensions>
+    <Item type="CExtensionDefSpawnPoint">
+     <name>prop_skid_chair_02</name>
+     <offsetPosition x="0.007446289" y="0.0142822266" z="0.100103974" />
+     <offsetRotation x="0" y="0" z="0.999991238" w="-0.004185001" />
+     <spawnType>prop_human_seat_chair_and_beer</spawnType>
+     <pedType>hash_DF3407B5</pedType>
+     <group />
+     <interior />
+     <requiredImap />
+     <availableInMpSp>kBoth</availableInMpSp>
+     <probability value="0" />
+     <timeTillPedLeaves value="0" />
+     <radius value="0" />
+     <start value="0" />
+     <end value="0" />
+     <flags />
+     <highPri value="false" />
+     <extendedRange value="false" />
+     <shortRange value="false" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_skid_chair_02</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_B220146F</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.435646" y="-0.347683" z="-0.400485" />
+   <bbMax x="0.435646" y="0.422064" z="0.614854" />
+   <bsCentre x="0" y="0.0371904969" z="0.1071845" />
+   <bsRadius value="0.7717794" />
+   <hdTextureDist value="12" />
+   <name>prop_skid_chair_03</name>
+   <textureDictionary>hash_1B290962</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_skid_chair_03</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_skid_chair_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefSpawnPoint">
+     <name>prop_skid_chair_03</name>
+     <offsetPosition x="0.0176849365" y="0.0142822266" z="0.100103974" />
+     <offsetRotation x="0" y="0" z="0.999991238" w="-0.004185001" />
+     <spawnType>prop_human_seat_chair_any</spawnType>
+     <pedType>hash_DF3407B5</pedType>
+     <group />
+     <interior />
+     <requiredImap />
+     <availableInMpSp>kBoth</availableInMpSp>
+     <probability value="0" />
+     <timeTillPedLeaves value="0" />
+     <radius value="0" />
+     <start value="0" />
+     <end value="0" />
+     <flags />
+     <highPri value="false" />
+     <extendedRange value="false" />
+     <shortRange value="false" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_skid_chair_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_C45238D3</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="50" />
+   <flags value="549453824" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.933366" y="-0.39758" z="-0.080862" />
+   <bbMax x="0.933366" y="0.397579" z="0.080861" />
+   <bsCentre x="0" y="-5.066395E-07" z="-4.991889E-07" />
+   <bsRadius value="1.017733" />
+   <hdTextureDist value="12" />
+   <name>prop_skid_sleepbag_1</name>
+   <textureDictionary>hash_B2EEA7DA</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>hash_00C2BB70</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_skid_sleepbag_1</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="160" />
+   <flags value="570556416" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.114527" y="-1.103659" z="-0.613775" />
+   <bbMax x="1.114591" y="1.114538" z="0.753487" />
+   <bsCentre x="3.194809E-05" y="0.00543940067" z="0.06985599" />
+   <bsRadius value="1.714553" />
+   <hdTextureDist value="5" />
+   <name>prop_skid_tent_01</name>
+   <textureDictionary>prop_skid_tent_cloth</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_skid_tent_01</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_skid_tent_01</name>
+     <offsetPosition x="0" y="0" z="0.342040956" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_fly_swarm</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_skid_tent_01</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_51B8BF67</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="570556416" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.114527" y="-1.103659" z="-0.613775" />
+   <bbMax x="1.114591" y="1.114538" z="0.932962" />
+   <bsCentre x="3.194809E-05" y="0.00543940067" z="0.159593463" />
+   <bsRadius value="1.752267" />
+   <hdTextureDist value="5" />
+   <name>prop_skid_tent_01b</name>
+   <textureDictionary>prop_skid_tent_cloth</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_skid_tent_01b</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_skid_tent_01b</name>
+     <offsetPosition x="0.9168091" y="-0.320800781" z="-0.558801" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_cockroaches</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="19" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="160" />
+   <flags value="570556416" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.114527" y="-1.114734" z="-0.613775" />
+   <bbMax x="1.114591" y="1.103464" z="0.768805" />
+   <bsCentre x="3.194809E-05" y="-0.005635023" z="0.0775150061" />
+   <bsRadius value="1.717622" />
+   <hdTextureDist value="5" />
+   <name>prop_skid_tent_03</name>
+   <textureDictionary>prop_skid_tent_cloth</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_skid_tent_03</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_skid_tent_03</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_4900ADFB</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="570556416" />
+   <specialAttribute value="0" />
+   <bbMin x="-1.114527" y="-1.103659" z="-0.613775" />
+   <bbMax x="1.114591" y="1.114538" z="0.753487" />
+   <bsCentre x="3.194809E-05" y="0.00543940067" z="0.06985599" />
+   <bsRadius value="1.714553" />
+   <hdTextureDist value="5" />
+   <name>prop_skid_tent_cloth</name>
+   <textureDictionary>prop_skid_tent_cloth</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_skid_tent_cloth</assetName>
+   <extensions>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_skid_tent_cloth</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_83C23256</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.583175" y="-0.717069" z="-0.506895" />
+   <bbMax x="0.546612" y="0.557679" z="0.525743" />
+   <bsCentre x="-0.01828152" y="-0.07969499" z="0.009424031" />
+   <bsRadius value="0.9959596" />
+   <hdTextureDist value="15" />
+   <name>prop_skid_trolley_1</name>
+   <textureDictionary>prop_skid_trolley_1</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_skid_trolley_1</assetName>
+   <extensions>
+    <Item type="CExtensionDefSpawnPoint">
+     <name>prop_skid_trolley_1</name>
+     <offsetPosition x="0.004547119" y="1.0333252" z="0.501237035" />
+     <offsetRotation x="0" y="0" z="0.999991238" w="-0.004186001" />
+     <spawnType>prop_human_bum_shopping_cart</spawnType>
+     <pedType>hash_DF3407B5</pedType>
+     <group />
+     <interior />
+     <requiredImap />
+     <availableInMpSp>kBoth</availableInMpSp>
+     <probability value="0" />
+     <timeTillPedLeaves value="0" />
+     <radius value="0" />
+     <start value="0" />
+     <end value="0" />
+     <flags />
+     <highPri value="false" />
+     <extendedRange value="false" />
+     <shortRange value="false" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_skid_trolley_1</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_hobo_trolley</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_skid_trolley_1</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_5F265455</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="75" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.497621" y="-0.751346" z="-0.507322" />
+   <bbMax x="0.521125" y="0.570187" z="0.525316" />
+   <bsCentre x="0.0117520094" y="-0.09057951" z="0.008997023" />
+   <bsRadius value="0.9811516" />
+   <hdTextureDist value="15" />
+   <name>prop_skid_trolley_2</name>
+   <textureDictionary>prop_skid_trolley_2</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>prop_skid_trolley_2</assetName>
+   <extensions>
+    <Item type="CExtensionDefSpawnPoint">
+     <name>prop_skid_trolley_2</name>
+     <offsetPosition x="0.0026474" y="1.03271484" z="0.501237035" />
+     <offsetRotation x="0" y="0" z="0.999991238" w="-0.004186001" />
+     <spawnType>prop_human_bum_shopping_cart</spawnType>
+     <pedType>hash_DF3407B5</pedType>
+     <group />
+     <interior />
+     <requiredImap />
+     <availableInMpSp>kBoth</availableInMpSp>
+     <probability value="0" />
+     <timeTillPedLeaves value="0" />
+     <radius value="0" />
+     <start value="0" />
+     <end value="0" />
+     <flags />
+     <highPri value="false" />
+     <extendedRange value="false" />
+     <shortRange value="false" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_skid_trolley_2</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_hobo_trolley</fxName>
+     <fxType value="4" />
+     <boneTag value="-1" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_skid_trolley_2</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_6D67F0D8</settings>
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="80" />
+   <flags value="549584896" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.345817" y="-0.390804" z="-0.236997" />
+   <bbMax x="1.28182" y="0.318583" z="0.878136" />
+   <bsCentre x="0.4680015" y="-0.03611049" z="0.320569456" />
+   <bsRadius value="1.048326" />
+   <hdTextureDist value="15" />
+   <name>prop_still</name>
+   <textureDictionary>hash_B2EEA7DA</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_hobo_stove_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>prop_still</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>prop_still</name>
+     <offsetPosition x="-0.0328369141" y="-0.182617188" z="-0.239594012" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_barrel_fire</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="0.4" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefAudioCollisionSettings">
+     <name>prop_still</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <settings>hash_751501EA</settings>
+    </Item>
+   </extensions>
+  </Item>
+ </archetypes>
+ <name>v_rubbish</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

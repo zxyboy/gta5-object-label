@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.250229" y="-0.25" z="0" />
+   <bbMax x="2.250229" y="0.25" z="0" />
+   <bsCentre x="0" y="0" z="0" />
+   <bsRadius value="2.264074" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_arrowmarking</name>
+   <textureDictionary>m25_2_prop_m52_arrowmarking</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m25_2_crates_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m25_2_prop_m52_arrowmarking</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="60" />
+   <flags value="537001984" />
+   <specialAttribute value="16" />
+   <bbMin x="-0.538252" y="-0.222558" z="-0.000298" />
+   <bbMax x="0.493187" y="0.23103" z="0.480902" />
+   <bsCentre x="-0.0225324631" y="0.004235998" z="0.240302" />
+   <bsRadius value="0.6126096" />
+   <hdTextureDist value="15" />
+   <name>m25_2_prop_m52_box_ammo_01a</name>
+   <textureDictionary>m25_2_prop_m52_box_ammo_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_box_ammo_01a</assetName>
+   <extensions>
+    <Item type="CExtensionDefExplosionEffect">
+     <name>hash_D3F03988</name>
+     <offsetPosition x="0" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <explosionName>exp_tag_grenade</explosionName>
+     <boneTag value="0" />
+     <explosionTag value="0" />
+     <explosionType value="2" />
+     <flags value="0" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_D3F03988</name>
+     <offsetPosition x="0" y="0" z="0.225336" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_metal_canister</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>hash_D3F03988</name>
+     <offsetPosition x="0" y="0" z="0.268155" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>dst_metal_frag</fxName>
+     <fxType value="4" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="30" />
+   <flags value="537526784" />
+   <specialAttribute value="0" />
+   <bbMin x="-4.825084" y="-1.156306" z="0" />
+   <bbMax x="4.981607" y="0.96418" z="1.530648" />
+   <bsCentre x="0.0782613754" y="-0.09606302" z="0.765324" />
+   <bsRadius value="5.074705" />
+   <hdTextureDist value="20" />
+   <name>m25_2_prop_m52_conveyorbelt_01a</name>
+   <textureDictionary>m25_2_prop_m52_conveyorbelt_01a</textureDictionary>
+   <clipDictionary>m25_2_prop_m25_2_crates_01</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary>prop_m25_2_crates_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m25_2_prop_m52_conveyorbelt_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="0" />
+   <bbMin x="-0.731031" y="-1.242695" z="-1.073723" />
+   <bbMax x="0.385787" y="1.324647" z="1.707354" />
+   <bsCentre x="-0.172622025" y="0.04097593" z="0.3168155" />
+   <bsRadius value="1.973127" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_conveyorexit_01a</name>
+   <textureDictionary>m25_2_prop_m52_conveyorexit_01a</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>prop_m25_2_crates_01</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>m25_2_prop_m52_conveyorexit_01a</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.916405" y="-0.897048" z="0" />
+   <bbMax x="0.927482" y="0.760237" z="1.342187" />
+   <bsCentre x="0.005538523" y="-0.06840551" z="0.6710935" />
+   <bsRadius value="1.409608" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_crate_m_antiques_01</name>
+   <textureDictionary>m25_2_prop_m52_crate_m_antiques_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_crate_m_antiques_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.916405" y="-0.897048" z="0" />
+   <bbMax x="0.927482" y="0.760237" z="1.342187" />
+   <bsCentre x="0.005538523" y="-0.06840551" z="0.6710935" />
+   <bsRadius value="1.409608" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_crate_m_antiques_02</name>
+   <textureDictionary>m25_2_prop_m52_crate_m_antiques_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_crate_m_antiques_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.916405" y="-0.897048" z="0" />
+   <bbMax x="0.927482" y="0.760237" z="1.342187" />
+   <bsCentre x="0.005538523" y="-0.06840551" z="0.6710935" />
+   <bsRadius value="1.409608" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_crate_m_antiques_03</name>
+   <textureDictionary>m25_2_prop_m52_crate_m_antiques_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_crate_m_antiques_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.924952" y="-0.77455" z="0" />
+   <bbMax x="0.953699" y="0.764372" z="1.158651" />
+   <bsCentre x="0.0143734813" y="-0.005088985" z="0.5793255" />
+   <bsRadius value="1.34537" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_crate_m_fake_01</name>
+   <textureDictionary>m25_2_prop_m52_crate_m_fake_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_crate_m_fake_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.927805" y="-0.785424" z="0" />
+   <bbMax x="0.95484" y="0.799859" z="1.164498" />
+   <bsCentre x="0.013517499" y="0.00721752644" z="0.582249" />
+   <bsRadius value="1.36139" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_crate_m_fake_02</name>
+   <textureDictionary>m25_2_prop_m52_crate_m_fake_01_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_crate_m_fake_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.92106" y="-0.777418" z="0" />
+   <bbMax x="0.954762" y="0.799859" z="1.45186" />
+   <bsCentre x="0.0168510079" y="0.0112204552" z="0.72593" />
+   <bsRadius value="1.42429" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_crate_m_fake_03</name>
+   <textureDictionary>m25_2_prop_m52_crate_m_fake_01_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_crate_m_fake_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.916405" y="-0.775724" z="0" />
+   <bbMax x="0.927482" y="0.758087" z="0.994507" />
+   <bsCentre x="0.005538523" y="-0.008818507" z="0.4972535" />
+   <bsRadius value="1.298224" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_crate_m_hazard_01</name>
+   <textureDictionary>m25_2_prop_m52_crate_m_hazard_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_crate_m_hazard_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.916405" y="-0.776164" z="0" />
+   <bbMax x="0.927482" y="0.757647" z="0.992319" />
+   <bsCentre x="0.005538523" y="-0.009258509" z="0.4961595" />
+   <bsRadius value="1.297805" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_crate_m_hazard_02</name>
+   <textureDictionary>m25_2_prop_m52_crate_m_hazard_01_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_crate_m_hazard_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.916405" y="-0.77244" z="0" />
+   <bbMax x="0.927482" y="0.756572" z="0.995209" />
+   <bsCentre x="0.005538523" y="-0.007934034" z="0.4976045" />
+   <bsRadius value="1.296942" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_crate_m_hazard_03</name>
+   <textureDictionary>m25_2_prop_m52_crate_m_hazard_01_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_crate_m_hazard_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.916405" y="-0.77244" z="0" />
+   <bbMax x="0.927482" y="0.756572" z="0.749004" />
+   <bsCentre x="0.005538523" y="-0.007934034" z="0.374502" />
+   <bsRadius value="1.254871" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_crate_m_jewellery_01</name>
+   <textureDictionary>m25_2_prop_m52_crate_m_jewellery_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_crate_m_jewellery_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.916405" y="-0.77244" z="0" />
+   <bbMax x="0.927482" y="0.756572" z="1.243004" />
+   <bsCentre x="0.005538523" y="-0.007934034" z="0.621502" />
+   <bsRadius value="1.349338" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_crate_m_jewellery_02</name>
+   <textureDictionary>m25_2_prop_m52_crate_m_jewellery_01_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_crate_m_jewellery_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.916405" y="-0.77244" z="0" />
+   <bbMax x="0.927482" y="0.756572" z="1.241735" />
+   <bsCentre x="0.005538523" y="-0.007934034" z="0.6208675" />
+   <bsRadius value="1.349046" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_crate_m_jewellery_03</name>
+   <textureDictionary>m25_2_prop_m52_crate_m_jewellery_01_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_crate_m_jewellery_03</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.916405" y="-0.77524" z="0" />
+   <bbMax x="0.927482" y="0.762995" z="0.819721" />
+   <bsCentre x="0.005538523" y="-0.00612252951" z="0.4098605" />
+   <bsRadius value="1.268664" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_crate_m_tobacco_01</name>
+   <textureDictionary>m25_2_prop_m52_crate_m_tobacco_01</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_crate_m_tobacco_01</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.916405" y="-0.774426" z="0" />
+   <bbMax x="0.927482" y="0.759149" z="1.285508" />
+   <bsCentre x="0.005538523" y="-0.00763845444" z="0.642754" />
+   <bsRadius value="1.360542" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_crate_m_tobacco_02</name>
+   <textureDictionary>m25_2_prop_m52_crate_m_tobacco_01_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_crate_m_tobacco_02</assetName>
+   <extensions />
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="537001984" />
+   <specialAttribute value="15" />
+   <bbMin x="-0.919212" y="-0.77244" z="0" />
+   <bbMax x="0.927482" y="0.765481" z="0.914651" />
+   <bsCentre x="0.00413501263" y="-0.00347954035" z="0.4573255" />
+   <bsRadius value="1.285697" />
+   <hdTextureDist value="5" />
+   <name>m25_2_prop_m52_crate_m_tobacco_03</name>
+   <textureDictionary>m25_2_prop_m52_crate_m_tobacco_01_txd</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_FRAGMENT</assetType>
+   <assetName>m25_2_prop_m52_crate_m_tobacco_03</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>m25_2_prop_m25_2_crates_01</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType" />
+</CMapTypes>

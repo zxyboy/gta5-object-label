@@ -1,0 +1,1041 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CMapTypes>
+ <extensions />
+ <archetypes>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.765303" y="-6.175533" z="-0.1" />
+   <bbMax x="8.668013" y="7.583277" z="6.28152" />
+   <bsCentre x="-0.04864502" y="0.7038722" z="3.09076" />
+   <bsRadius value="11.55367" />
+   <hdTextureDist value="10" />
+   <name>des_finale_vault_end</name>
+   <textureDictionary>des_finale_vault</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_finale_vault</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_finale_vault_end</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_end</name>
+     <offsetPosition x="0.8580761" y="3.15097237" z="2.43051147" />
+     <offsetRotation x="0" y="0" z="-0.17364794" w="0.9848078" />
+     <fxName>amb_ray_finale_vault_haze</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_end</name>
+     <offsetPosition x="0.218200684" y="-2.94754028" z="3.04730225" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>amb_ray_finale_vault_sparks</fxName>
+     <fxType value="0" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.183175" y="-1.94275367" z="-0.1" />
+   <bbMax x="2.45773745" y="4.82395" z="6.41357851" />
+   <bsCentre x="0.137281179" y="1.44059813" z="3.1567893" />
+   <bsRadius value="5.238154" />
+   <hdTextureDist value="10" />
+   <name>des_finale_vault_root001</name>
+   <textureDictionary>des_finale_vault</textureDictionary>
+   <clipDictionary>des_finale_vault</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_finale_vault_root001</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root001</name>
+     <offsetPosition x="1.63443756" y="5.84335327" z="3.53027344" />
+     <offsetRotation x="0.9848078" y="-0.17364794" z="0" w="0" />
+     <fxName>ray_big_drill_cloud</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root001</name>
+     <offsetPosition x="-1.232378" y="0.3192196" z="4.620495" />
+     <offsetRotation x="0.6963642" y="-0.122788049" z="-0.122788049" w="0.6963642" />
+     <fxName>ray_big_drill_ibt</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="0.8" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root001</name>
+     <offsetPosition x="0.0538291931" y="-0.148921967" z="5.15992546" />
+     <offsetRotation x="0.6963642" y="-0.122788049" z="-0.122788049" w="0.6963642" />
+     <fxName>ray_big_drill_ibt</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="0.9" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root001</name>
+     <offsetPosition x="1.1961031" y="-0.5646744" z="4.741831" />
+     <offsetRotation x="0.6963642" y="-0.122788049" z="-0.122788049" w="0.6963642" />
+     <fxName>ray_big_drill_ibt</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="0.7" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root001</name>
+     <offsetPosition x="2.23139048" y="4.94228745" z="6.145914" />
+     <offsetRotation x="0.6963642" y="-0.122788049" z="-0.122788049" w="0.6963642" />
+     <fxName>ray_big_drill_ibt</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root001</name>
+     <offsetPosition x="-0.2727518" y="5.368332" z="6.145914" />
+     <offsetRotation x="0.6963642" y="-0.122788049" z="-0.122788049" w="0.6963642" />
+     <fxName>ray_big_drill_ibt</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root001</name>
+     <offsetPosition x="1.61840153" y="1.91690063" z="6.17472458" />
+     <offsetRotation x="2.29999932E-05" y="-3.99999863E-06" z="-0.17364794" w="0.9848078" />
+     <fxName>ray_big_drill_sparks</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root001</name>
+     <offsetPosition x="-0.6144171" y="2.73502922" z="6.17472458" />
+     <offsetRotation x="2.29999932E-05" y="-3.99999863E-06" z="-0.17364794" w="0.9848078" />
+     <fxName>ray_big_drill_sparks</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root001</name>
+     <offsetPosition x="-0.6753889" y="0.5666979" z="0.08984771" />
+     <offsetRotation x="2.6625574E-13" y="7.79100159E-14" z="2.60208521E-18" w="1" />
+     <fxName>ray_big_drill_sparks</fxName>
+     <fxType value="6" />
+     <boneTag value="65103" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root001</name>
+     <offsetPosition x="0.5510215" y="0.6568208" z="7.88065954E-05" />
+     <offsetRotation x="-3.110219E-13" y="3.1464886E-13" z="2.60208521E-17" w="1" />
+     <fxName>ray_big_drill_sparks</fxName>
+     <fxType value="6" />
+     <boneTag value="58672" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root001</name>
+     <offsetPosition x="0.548998237" y="0.654383063" z="-6.2566025E-05" />
+     <offsetRotation x="8.66607E-05" y="-1.982674E-06" z="-4.3556247E-05" w="1" />
+     <fxName>ray_big_drill_sparks</fxName>
+     <fxType value="6" />
+     <boneTag value="52262" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root001</name>
+     <offsetPosition x="0" y="-1.90734863E-06" z="3.81469727E-06" />
+     <offsetRotation x="0.6963642" y="-0.122788049" z="-0.122788049" w="0.6963642" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="36152" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root001</name>
+     <offsetPosition x="-1.90734863E-06" y="-3.81469727E-06" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="36066" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root001</name>
+     <offsetPosition x="9.536743E-07" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="36139" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root001</name>
+     <offsetPosition x="9.536743E-07" y="0" z="0" />
+     <offsetRotation x="0" y="0" z="0" w="1" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="35986" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root001</name>
+     <offsetPosition x="3.2554636" y="5.64246559" z="3.36165619" />
+     <offsetRotation x="0.6963642" y="-0.122788049" z="-0.122788049" w="0.6963642" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.13630867" y="-0.937839568" z="-0.1" />
+   <bbMax x="4.124109" y="7.15242767" z="6.02929449" />
+   <bsCentre x="0.993900061" y="3.107294" z="2.96464729" />
+   <bsRadius value="5.962665" />
+   <hdTextureDist value="10" />
+   <name>des_finale_vault_root002</name>
+   <textureDictionary>des_finale_vault</textureDictionary>
+   <clipDictionary>des_finale_vault</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_finale_vault_root002</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root002</name>
+     <offsetPosition x="-0.08247566" y="-0.07823181" z="0.279193878" />
+     <offsetRotation x="0.6963642" y="-0.122788049" z="-0.122788049" w="0.6963642" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="59501" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root002</name>
+     <offsetPosition x="-0.0447788239" y="-0.123035431" z="0" />
+     <offsetRotation x="0.6963642" y="-0.122788049" z="-0.122788049" w="0.6963642" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="59553" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root002</name>
+     <offsetPosition x="-0.0356493" y="-0.0979404449" z="0" />
+     <offsetRotation x="0.6963642" y="-0.122788049" z="-0.122788049" w="0.6963642" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="60139" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root002</name>
+     <offsetPosition x="-0.0402770042" y="-0.110656738" z="0" />
+     <offsetRotation x="0.6963642" y="-0.122788049" z="-0.122788049" w="0.6963642" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="59500" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root002</name>
+     <offsetPosition x="-0.05373764" y="-0.147642136" z="0" />
+     <offsetRotation x="0.69636476" y="-0.122787952" z="-0.122787952" w="0.6963637" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="59519" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root002</name>
+     <offsetPosition x="-0.046585083" y="-0.127988815" z="0" />
+     <offsetRotation x="0.6963642" y="-0.122788049" z="-0.122788049" w="0.6963642" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="60097" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root002</name>
+     <offsetPosition x="0" y="1.90734863E-06" z="0" />
+     <offsetRotation x="0" y="0" z="-0.17364794" w="0.9848078" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="36228" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root002</name>
+     <offsetPosition x="-0.0321369171" y="-0.108781815" z="-3.81469727E-06" />
+     <offsetRotation x="0.6963642" y="-0.122788049" z="-0.122788049" w="0.6963642" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="59569" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root002</name>
+     <offsetPosition x="-0.117246628" y="-0.06376648" z="0.384979248" />
+     <offsetRotation x="0.6963642" y="-0.122788049" z="-0.122788049" w="0.6963642" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="59521" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root002</name>
+     <offsetPosition x="-0.194858074" y="-0.101545334" z="-0.194292068" />
+     <offsetRotation x="0.6963642" y="-0.122788049" z="-0.122788049" w="0.6963642" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="59572" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.522464" y="-6.17553329" z="-0.1" />
+   <bbMax x="8.104624" y="7.49315643" z="6.28151941" />
+   <bsCentre x="-0.208920479" y="0.658811569" z="3.09075975" />
+   <bsRadius value="11.22516" />
+   <hdTextureDist value="10" />
+   <name>des_finale_vault_root003</name>
+   <textureDictionary>des_finale_vault</textureDictionary>
+   <clipDictionary>des_finale_vault</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_finale_vault_root003</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root003</name>
+     <offsetPosition x="-0.553528965" y="0.0134433163" z="0.4593811" />
+     <offsetRotation x="0" y="0" z="1" w="1.01929816E-08" />
+     <fxName>ray_big_drill_ground_dust</fxName>
+     <fxType value="6" />
+     <boneTag value="59324" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root003</name>
+     <offsetPosition x="-0.04166603" y="-0.114477158" z="0" />
+     <offsetRotation x="0.6963642" y="-0.122788049" z="-0.122788049" w="0.6963642" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="60286" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536871424" />
+   <specialAttribute value="0" />
+   <bbMin x="-2.558923" y="-1.59289455" z="-0.05" />
+   <bbMax x="1.1294359" y="0.5272947" z="6.596834" />
+   <bsCentre x="-0.7147436" y="-0.532799959" z="3.27341723" />
+   <bsRadius value="3.945871" />
+   <hdTextureDist value="10" />
+   <name>des_finale_vault_root004</name>
+   <textureDictionary>des_finale_vault</textureDictionary>
+   <clipDictionary>des_finale_vault</clipDictionary>
+   <drawableDictionary />
+   <physicsDictionary />
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_finale_vault_root004</assetName>
+   <extensions>
+    <Item type="CExtensionDefParticleEffect">
+     <name>des_finale_vault_root004</name>
+     <offsetPosition x="1.91544533" y="-0.482563019" z="3.83748627" />
+     <offsetRotation x="-0.405579925" y="0.579227865" z="0.579227865" w="-0.405579925" />
+     <fxName>ray_big_drill_trail</fxName>
+     <fxType value="6" />
+     <boneTag value="0" />
+     <scale value="1" />
+     <probability value="100" />
+     <flags value="0" />
+     <color value="0xFFFFFFFF" />
+    </Item>
+   </extensions>
+  </Item>
+  <Item type="CBaseArchetypeDef">
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.522464" y="-6.175533" z="-0.1" />
+   <bbMax x="8.104625" y="6.985573" z="6.160612" />
+   <bsCentre x="-0.208919525" y="0.405020237" z="3.030306" />
+   <bsRadius value="11.0552" />
+   <hdTextureDist value="10" />
+   <name>des_finale_vault_start</name>
+   <textureDictionary>des_finale_vault</textureDictionary>
+   <clipDictionary />
+   <drawableDictionary />
+   <physicsDictionary>des_finale_vault</physicsDictionary>
+   <assetType>ASSET_TYPE_DRAWABLE</assetType>
+   <assetName>des_finale_vault_start</assetName>
+   <extensions />
+  </Item>
+ </archetypes>
+ <name>des_finale_vault</name>
+ <dependencies />
+ <compositeEntityTypes itemType="CCompositeEntityType">
+  <Item>
+   <Name>des_finale_vault</Name>
+   <lodDist value="100" />
+   <flags value="536870944" />
+   <specialAttribute value="0" />
+   <bbMin x="-8.765303" y="-6.17553329" z="-0.1" />
+   <bbMax x="8.668013" y="7.583277" z="6.596834" />
+   <bsCentre x="-0.04864502" y="0.7038717" z="3.24841714" />
+   <bsRadius value="11.5982" />
+   <StartModel>DES_finale_vault_START</StartModel>
+   <EndModel>DES_finale_vault_END</EndModel>
+   <StartImapFile />
+   <EndImapFile />
+   <PtFxAssetName />
+   <Animations itemType="CCompEntityAnims">
+    <Item>
+     <AnimDict>des_finale_vault</AnimDict>
+     <AnimName>DES_finale_vault_ROOT001</AnimName>
+     <AnimatedModel>DES_finale_vault_ROOT001</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-9.52223E-07" y="0.8573433" z="-8.944679E-07" />
+       <fxOffsetRot x="-3.110219E-13" y="3.146489E-13" z="2.602085E-17" w="1" />
+       <boneTag value="58672" />
+       <startPhase value="0.2547368" />
+       <endPhase value="0.2547368" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_sparks</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.8816445" y="1.031606E-06" z="0.08985382" />
+       <fxOffsetRot x="2.662557E-13" y="7.791002E-14" z="2.602085E-18" w="1" />
+       <boneTag value="65103" />
+       <startPhase value="0.38" />
+       <endPhase value="0.38" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_sparks</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="7.815254E-05" y="0.854175" z="0.0001487" />
+       <fxOffsetRot x="8.66607E-05" y="-1.982674E-06" z="-4.355625E-05" w="1" />
+       <boneTag value="52262" />
+       <startPhase value="0.2473684" />
+       <endPhase value="0.2473684" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_sparks</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="9.536743E-07" y="0" z="0" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="35986" />
+       <startPhase value="0.4357895" />
+       <endPhase value="0.4357895" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-1.907349E-06" y="-3.814697E-06" z="0" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="36066" />
+       <startPhase value="0.34" />
+       <endPhase value="0.34" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="-1.907349E-06" z="3.814697E-06" />
+       <fxOffsetRot x="0.6963642" y="-0.122788" z="-0.122788" w="0.6963642" />
+       <boneTag value="36152" />
+       <startPhase value="0.3536842" />
+       <endPhase value="0.3536842" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="9.536743E-07" y="0" z="0" />
+       <fxOffsetRot x="0" y="0" z="0" w="1" />
+       <boneTag value="36139" />
+       <startPhase value="0.4263158" />
+       <endPhase value="0.4263158" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="3.255464" y="5.642466" z="3.361656" />
+       <fxOffsetRot x="0.6963642" y="-0.122788" z="-0.122788" w="0.6963642" />
+       <boneTag value="0" />
+       <startPhase value="0.0831579" />
+       <endPhase value="0.0831579" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-1.232378" y="0.3192196" z="4.620495" />
+       <fxOffsetRot x="0.6963642" y="-0.122788" z="-0.122788" w="0.6963642" />
+       <boneTag value="0" />
+       <startPhase value="0.2978947" />
+       <endPhase value="0.2978947" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_ibt</ptFxTag>
+       <ptFxScale value="0.8" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0.05382919" y="-0.148922" z="5.159925" />
+       <fxOffsetRot x="0.6963642" y="-0.122788" z="-0.122788" w="0.6963642" />
+       <boneTag value="0" />
+       <startPhase value="0.3442105" />
+       <endPhase value="0.3442105" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_ibt</ptFxTag>
+       <ptFxScale value="0.9" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.196103" y="-0.5646744" z="4.741831" />
+       <fxOffsetRot x="0.6963642" y="-0.122788" z="-0.122788" w="0.6963642" />
+       <boneTag value="0" />
+       <startPhase value="0.3673684" />
+       <endPhase value="0.3673684" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_ibt</ptFxTag>
+       <ptFxScale value="0.7" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.634438" y="5.843353" z="3.530273" />
+       <fxOffsetRot x="0.9848078" y="-0.1736479" z="0" w="0" />
+       <boneTag value="0" />
+       <startPhase value="0.08526316" />
+       <endPhase value="0.08526316" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_cloud</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.618402" y="1.916901" z="6.174725" />
+       <fxOffsetRot x="2.299999E-05" y="-3.999999E-06" z="-0.1736479" w="0.9848078" />
+       <boneTag value="0" />
+       <startPhase value="0.3052632" />
+       <endPhase value="0.3052632" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_sparks</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.6144171" y="2.735029" z="6.174725" />
+       <fxOffsetRot x="2.299999E-05" y="-3.999999E-06" z="-0.1736479" w="0.9848078" />
+       <boneTag value="0" />
+       <startPhase value="0.3168421" />
+       <endPhase value="0.3168421" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_sparks</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="2.23139" y="4.942287" z="6.145914" />
+       <fxOffsetRot x="0.6963642" y="-0.122788" z="-0.122788" w="0.6963642" />
+       <boneTag value="0" />
+       <startPhase value="0.07578947" />
+       <endPhase value="0.07578947" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_ibt</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.2727518" y="5.368332" z="6.145914" />
+       <fxOffsetRot x="0.6963642" y="-0.122788" z="-0.122788" w="0.6963642" />
+       <boneTag value="0" />
+       <startPhase value="0.08" />
+       <endPhase value="0.08" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_ibt</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_finale_vault</AnimDict>
+     <AnimName>DES_finale_vault_ROOT002</AnimName>
+     <AnimatedModel>DES_finale_vault_ROOT002</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="0" y="1.907349E-06" z="0" />
+       <fxOffsetRot x="0" y="0" z="-0.1736479" w="0.9848078" />
+       <boneTag value="36228" />
+       <startPhase value="0.4263158" />
+       <endPhase value="0.4263158" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.1948581" y="-0.1015453" z="-0.1942921" />
+       <fxOffsetRot x="0.6963642" y="-0.122788" z="-0.122788" w="0.6963642" />
+       <boneTag value="59572" />
+       <startPhase value="0.07578947" />
+       <endPhase value="0.07578947" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.03213692" y="-0.1087818" z="-3.814697E-06" />
+       <fxOffsetRot x="0.6963642" y="-0.122788" z="-0.122788" w="0.6963642" />
+       <boneTag value="59569" />
+       <startPhase value="0.07157895" />
+       <endPhase value="0.07157895" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.04477882" y="-0.1230354" z="0" />
+       <fxOffsetRot x="0.6963642" y="-0.122788" z="-0.122788" w="0.6963642" />
+       <boneTag value="59553" />
+       <startPhase value="0.08" />
+       <endPhase value="0.08" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.1172466" y="-0.06376648" z="0.3849792" />
+       <fxOffsetRot x="0.6963642" y="-0.122788" z="-0.122788" w="0.6963642" />
+       <boneTag value="59521" />
+       <startPhase value="0.06421053" />
+       <endPhase value="0.06421053" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.05373764" y="-0.1476421" z="0" />
+       <fxOffsetRot x="0.6963648" y="-0.122788" z="-0.122788" w="0.6963637" />
+       <boneTag value="59519" />
+       <startPhase value="0.08526316" />
+       <endPhase value="0.08526316" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.08247566" y="-0.07823181" z="0.2791939" />
+       <fxOffsetRot x="0.6963642" y="-0.122788" z="-0.122788" w="0.6963642" />
+       <boneTag value="59501" />
+       <startPhase value="0.07578947" />
+       <endPhase value="0.07578947" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.040277" y="-0.1106567" z="0" />
+       <fxOffsetRot x="0.6963642" y="-0.122788" z="-0.122788" w="0.6963642" />
+       <boneTag value="59500" />
+       <startPhase value="0.06736842" />
+       <endPhase value="0.06736842" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.0356493" y="-0.09794044" z="0" />
+       <fxOffsetRot x="0.6963642" y="-0.122788" z="-0.122788" w="0.6963642" />
+       <boneTag value="60139" />
+       <startPhase value="0.08" />
+       <endPhase value="0.08" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.04658508" y="-0.1279888" z="0" />
+       <fxOffsetRot x="0.6963642" y="-0.122788" z="-0.122788" w="0.6963642" />
+       <boneTag value="60097" />
+       <startPhase value="0.08" />
+       <endPhase value="0.08" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_finale_vault</AnimDict>
+     <AnimName>DES_finale_vault_ROOT003</AnimName>
+     <AnimatedModel>DES_finale_vault_ROOT003</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.04166603" y="-0.1144772" z="0" />
+       <fxOffsetRot x="0.6963642" y="-0.122788" z="-0.122788" w="0.6963642" />
+       <boneTag value="60286" />
+       <startPhase value="0.07991588" />
+       <endPhase value="0.07991588" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="-0.4326698" y="-0.3455029" z="0.4593811" />
+       <fxOffsetRot x="0" y="0" z="1" w="1.019298E-08" />
+       <boneTag value="59324" />
+       <startPhase value="0.1314406" />
+       <endPhase value="1" />
+       <ptFxIsTriggered value="false" />
+       <ptFxTag>ray_big_drill_ground_dust</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+    <Item>
+     <AnimDict>des_finale_vault</AnimDict>
+     <AnimName>DES_finale_vault_ROOT004</AnimName>
+     <AnimatedModel>DES_finale_vault_ROOT004</AnimatedModel>
+     <punchInPhase value="0" />
+     <punchOutPhase value="1" />
+     <effectsData itemType="CCompEntityEffectsData">
+      <Item>
+       <fxType value="0" />
+       <fxOffsetPos x="1.915445" y="-0.482563" z="3.837486" />
+       <fxOffsetRot x="-0.4055799" y="0.5792279" z="0.5792279" w="-0.4055799" />
+       <boneTag value="0" />
+       <startPhase value="0.5994021" />
+       <endPhase value="0.5994021" />
+       <ptFxIsTriggered value="true" />
+       <ptFxTag>ray_big_drill_trail</ptFxTag>
+       <ptFxScale value="1" />
+       <ptFxProbability value="100" />
+       <ptFxHasTint value="false" />
+       <ptFxTintR value="255" />
+       <ptFxTintG value="255" />
+       <ptFxTintB value="255" />
+       <ptFxSize x="1" y="1" z="1" />
+      </Item>
+     </effectsData>
+    </Item>
+   </Animations>
+  </Item>
+ </compositeEntityTypes>
+</CMapTypes>

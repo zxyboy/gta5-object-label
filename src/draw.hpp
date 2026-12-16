@@ -17,7 +17,7 @@ struct WorldLabel {
 namespace draw {
 
 void World(const WorldLabel& label);
-void Status(const std::string& primary, const std::string& secondary);
+void Status(const std::string& status, const std::string& help, const std::string& notice);
 void Corner(const std::string& text);
 
 }  // namespace draw
