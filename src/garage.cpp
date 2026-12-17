@@ -36,7 +36,6 @@ constexpr unsigned long long kMissionEntity = 0xAD738C3085FE7E11;
 constexpr unsigned long long kNoLonger = 0xB736A491E64A32CF;
 constexpr unsigned long long kSetCoords = 0x06843DA7060A026B;
 constexpr unsigned long long kGetHeading = 0xE83D4F9BA2A38914;
-constexpr unsigned long long kCamRot = 0x837765A25378F0BB;
 constexpr unsigned long long kSetHeading = 0x8E2530AA8ADA980E;
 constexpr unsigned long long kGetSpeed = 0xD5037BA82E12416F;
 constexpr unsigned long long kInAir = 0x886E37EC497200B6;
@@ -116,6 +115,7 @@ constexpr unsigned long long kSetSmoke = 0xB5BA80F839791C0F;
 constexpr unsigned long long kFixed = 0x115722B1B9C14C1C;
 constexpr unsigned long long kOnGround = 0x49733E92263139D1;
 constexpr unsigned long long kEngineOn = 0x2497C4717C8B881E;
+constexpr unsigned long long kForwardSpeed = 0xAB54A438726D25D5;
 constexpr unsigned long long kHandbrake = 0x684785568EF26A22;
 constexpr unsigned long long kDoors = 0xB664292EAECF7FA6;
 constexpr unsigned long long kOwned = 0x2B5F9D2AF1F1722D;
@@ -125,9 +125,9 @@ constexpr unsigned long long kBlipDisplay = 0x9029B2F3DA924928;
 constexpr unsigned long long kBlipShort = 0xBE8BE4FE60E27B72;
 
 constexpr int kModCount = 50;
-// Pass traffic, use shortcuts and change lanes. Don't wait for lights or queues.
-// Keep pedestrian and obstacle avoidance, including during the final approach.
-constexpr int kDriveStyle = 2 | 4 | 8 | 16 | 32 | 256 | 512 | 262144 | 524288;
+// Rushed city style: stay on the road network, skip lights, and do not swerve
+// off a bridge deck or a mountain hairpin.
+constexpr int kDriveStyle = 786468;
 constexpr ULONGLONG kCallDuration = 4200;
 
 constexpr int kSlotCount = 9;
@@ -643,15 +643,15 @@ void AttachBlip(int vehicle) {
     nat::BlipName(g_blip, label);
 }
 
-void ViewForward(float& fx, float& fy) {
-    const ScrVec rot = nat::Invoke<ScrVec>(kCamRot, 2);
-    const float yaw = rot.z * 3.14159265f / 180.0f;
-    fx = -std::sin(yaw);
-    fy = std::cos(yaw);
-}
-
 bool RoadNodeAt(float x, float y, float z, ScrVec& spot, float& heading) {
     return nat::Invoke<int>(kRoadNode, x, y, z, &spot, &heading, 1, 3.0f, 0) != 0;
+}
+
+// The closest node to a point above a freeway is often the street underneath.
+// Keep the deck or the mountain road the caller is actually standing on.
+bool LevelNode(float x, float y, float z, ScrVec& spot, float& heading) {
+    if (!RoadNodeAt(x, y, z, spot, heading)) return false;
+    return std::fabs(spot.z - z) <= 8.0f;
 }
 
 bool FindRoad(float px, float py, float pz, ScrVec& spot, float& heading) {
@@ -666,8 +666,8 @@ bool FindRoad(float px, float py, float pz, ScrVec& spot, float& heading) {
                                         1, 3.0f, 0);
         if (ok == 0) continue;
         const float gap = FlatDistance(px, py, node.x, node.y);
-        if (gap < 30.0f || gap > 110.0f) continue;
-        const float score = std::fabs(gap - 60.0f);
+        if (gap < 22.0f || gap > 75.0f || std::fabs(node.z - pz) > 8.0f) continue;
+        const float score = std::fabs(gap - 40.0f);
         if (!found || score < best) {
             found = true;
             best = score;
@@ -678,36 +678,44 @@ bool FindRoad(float px, float py, float pz, ScrVec& spot, float& heading) {
     return found;
 }
 
-// A road node far ahead of the camera, so the car is seen driving in.
-bool FarInView(float px, float py, float pz, ScrVec& spot, float& heading) {
-    float fx = 0.0f;
-    float fy = 1.0f;
-    ViewForward(fx, fy);
-    const float distances[4] = {170.0f, 140.0f, 210.0f, 110.0f};
+bool FaceToward(float px, float py, const ScrVec& node, float nodeHeading, float& heading) {
+    const float yaw = nodeHeading * 0.017453293f;
+    const float rx = -std::sin(yaw);
+    const float ry = std::cos(yaw);
+    const float toward = rx * (px - node.x) + ry * (py - node.y);
+    heading = toward >= 0.0f ? nodeHeading : nodeHeading + 180.0f;
+    return true;
+}
+
+// A short pull-up on the same deck, the way a mechanic brings a car around
+// the corner instead of across the city.
+bool RoadAhead(float px, float py, float pz, ScrVec& spot, float& heading) {
+    ScrVec here{};
+    float hereHeading = 0.0f;
+    if (!LevelNode(px, py, pz, here, hereHeading)) return false;
     bool found = false;
     float best = 0.0f;
-    for (float distance : distances) {
-        for (int side = -1; side <= 1; ++side) {
-            const float x = px + fx * distance + fy * static_cast<float>(side) * 16.0f;
-            const float y = py + fy * distance - fx * static_cast<float>(side) * 16.0f;
+    const float steps[3] = {28.0f, 42.0f, 58.0f};
+    for (int dir = 0; dir < 2; ++dir) {
+        const float sign = dir == 0 ? 1.0f : -1.0f;
+        const float yaw = hereHeading * 0.017453293f;
+        const float fx = -std::sin(yaw) * sign;
+        const float fy = std::cos(yaw) * sign;
+        float lastZ = here.z;
+        for (float step : steps) {
             ScrVec node{};
             float nodeHeading = 0.0f;
-            if (!RoadNodeAt(x, y, pz, node, nodeHeading)) continue;
-            const float dx = node.x - px;
-            const float dy = node.y - py;
-            const float along = dx * fx + dy * fy;
-            const float gap = std::sqrt(dx * dx + dy * dy);
-            if (along < 80.0f || gap > 250.0f) continue;
-            const float score = std::fabs(gap - 165.0f);
+            if (!RoadNodeAt(here.x + fx * step, here.y + fy * step, lastZ, node, nodeHeading)) break;
+            if (std::fabs(node.z - lastZ) > 10.0f || std::fabs(node.z - pz) > 12.0f) break;
+            lastZ = node.z;
+            const float gap = FlatDistance(px, py, node.x, node.y);
+            if (gap < 22.0f || gap > 70.0f) continue;
+            const float score = std::fabs(gap - 40.0f);
             if (found && score >= best) continue;
             found = true;
             best = score;
             spot = node;
-            const float yaw = nodeHeading * 3.14159265f / 180.0f;
-            const float rx = -std::sin(yaw);
-            const float ry = std::cos(yaw);
-            const float toward = rx * (px - node.x) + ry * (py - node.y);
-            heading = toward >= 0.0f ? nodeHeading : nodeHeading + 180.0f;
+            FaceToward(px, py, node, nodeHeading, heading);
         }
     }
     return found;
@@ -974,18 +982,19 @@ void OrderAircraft(bool land) {
     } else if (!land) {
         const ScrVec craft = nat::Coords(vehicle);
         const float gap = FlatDistance(craft.x, craft.y, g_padX, g_padY);
-        const float z = gap > 32.0f ? std::max(g_padZ + 30.0f, craft.z) : g_padZ + 18.0f;
+        const float z = gap > 32.0f ? std::max(g_padZ + 24.0f, craft.z) : g_padZ + 12.0f;
         if (!ClearPath(craft.x, craft.y, craft.z, g_padX, g_padY, z)) {
             // Climb in place before crossing an obstruction, not diagonally into it.
             nat::Call(kHeliMission, g_driver, vehicle, 0, 0, craft.x, craft.y, craft.z + 25.0f, 4,
-                      14.0f, 3.0f, heading, 55, 35, 10.0f, 0);
+                      22.0f, 3.0f, heading, 55, 35, 10.0f, 0);
         } else {
             nat::Call(kHeliMission, g_driver, vehicle, 0, 0, g_padX, g_padY, z, 4,
-                      gap > 32.0f ? 34.0f : 10.0f, 2.5f, heading, 30, 18, 42.0f, 0);
+                      gap > 32.0f ? 42.0f : 28.0f, 4.0f, heading, 20, 8, 18.0f, 0);
         }
     } else {
-        nat::Call(kHeliMission, g_driver, vehicle, 0, 0, g_padX, g_padY, g_padZ, 20, 8.0f, 5.0f, heading, 6, 0,
-                  16.0f, 32);
+        // Mission 20 lands on the pad. Slow down only in the last few metres.
+        nat::Call(kHeliMission, g_driver, vehicle, 0, 0, g_padX, g_padY, g_padZ, 20, 22.0f, 6.0f, heading, 8, 0,
+                  8.0f, 32);
     }
     g_landing = land;
     g_retaskAt = GetTickCount64();
@@ -998,9 +1007,11 @@ void OrderBoat(float speed) {
     g_retaskAt = GetTickCount64();
 }
 
-float ApproachSpeed(float gap, bool boat) {
+float ApproachSpeed(float gap, float climb, bool boat) {
     if (boat) return gap > 38.0f ? 22.0f : gap > 16.0f ? 9.0f : 3.0f;
-    return gap > 45.0f ? 31.0f : gap > 17.0f ? 13.0f : 5.0f;
+    // A hairpin or a freeway ramp, not a flat boulevard.
+    if (climb > 12.0f) return gap > 30.0f ? 12.0f : 8.0f;
+    return gap > 28.0f ? 15.0f : 8.0f;
 }
 
 void DriveToward(int player) {
@@ -1030,8 +1041,8 @@ void DriveToward(int player) {
     g_aim = pos;
     RememberPad(x, y, z);
     const ScrVec car = nat::Coords(g_live[g_active]);
-    g_routeSpeed = ApproachSpeed(FlatDistance(car.x, car.y, x, y), false);
-    nat::Invoke<int>(kDriveTo, g_driver, g_live[g_active], x, y, z, g_routeSpeed, kDriveStyle, 2.0f);
+    g_routeSpeed = ApproachSpeed(FlatDistance(car.x, car.y, x, y), std::fabs(car.z - z), false);
+    nat::Invoke<int>(kDriveTo, g_driver, g_live[g_active], x, y, z, g_routeSpeed, kDriveStyle, 4.0f);
     g_retaskAt = GetTickCount64();
 }
 
@@ -1050,9 +1061,15 @@ bool PutDriver(int vehicle, float heading) {
 }
 
 void PlaceVehicle(int vehicle, float x, float y, float z, float heading) {
-    nat::Invoke<int>(kSetCoords, vehicle, x, y, z, 0, 0, 0, 1);
+    nat::Invoke<int>(kSetCoords, vehicle, x, y, z + (g_mode == 0 ? 0.4f : 0.0f), 0, 0, 0, 1);
     nat::Invoke<int>(kSetHeading, vehicle, heading);
-    if (g_mode == 0) nat::Invoke<int>(kOnGround, vehicle, 5.0f);
+    nat::Invoke<int>(kForwardSpeed, vehicle, 0.0f);
+    if (g_mode == 0) {
+        nat::Invoke<int>(kOnGround, vehicle, 5.0f);
+        // Settling onto a sloped deck can scrape the car. Hand it over repaired.
+        nat::Invoke<int>(kFixed, vehicle);
+        nat::Invoke<int>(kEngineOn, vehicle, 1, 1, 0);
+    }
 }
 
 int SpawnVehicle(int slot, float x, float y, float z, float heading) {
@@ -1112,7 +1129,7 @@ bool BeginBoat(int player, int slot) {
     g_repaintSlot = slot;
     g_repaintLeft = 1;
     AttachBlip(g_live[slot]);
-    OrderBoat(ApproachSpeed(FlatDistance(launch.x, launch.y, spot.x, spot.y), true));
+    OrderBoat(ApproachSpeed(FlatDistance(launch.x, launch.y, spot.x, spot.y), 0.0f, true));
     g_phase = Phase::Drive;
     g_phaseAt = GetTickCount64();
     Say("Your boat is on the way");
@@ -1205,11 +1222,12 @@ bool BeginSpawn(int player, int slot) {
         const ScrVec car = nat::Coords(g_live[slot]);
         gap = FlatDistance(car.x, car.y, pos.x, pos.y);
     }
-    const bool parkClose = have && (gap < 70.0f || (gap < 250.0f && nat::OnScreen(g_live[slot])));
+    const ScrVec carNow = have ? nat::Coords(g_live[slot]) : ScrVec{};
+    const bool parkClose = have && gap < 80.0f && std::fabs(carNow.z - pos.z) < 12.0f;
     ScrVec spot{};
     float spotHeading = heading;
     if (!parkClose) {
-        if (!FarInView(pos.x, pos.y, pos.z, spot, spotHeading) &&
+        if (!RoadAhead(pos.x, pos.y, pos.z, spot, spotHeading) &&
             !FindRoad(pos.x, pos.y, pos.z, spot, spotHeading)) {
             ForgetModel(g_slots[slot].model);
             ForgetModel(driverModel);
@@ -1460,30 +1478,30 @@ void TickAir(int player, int vehicle, const ScrVec& who, const ScrVec& craft, fl
         return;
     }
 
-    const bool aligned = !g_landing && gap < 14.0f && speed < 8.0f && above > 6.0f && above < 40.0f;
-    if (now >= g_nextCheck) {
-        g_nextCheck = now + 700;
-        const float moved = FlatDistance(who.x, who.y, g_aim.x, g_aim.y);
-        const float toPlayer = FlatDistance(who.x, who.y, g_padX, g_padY);
-        const bool follow = std::fabs(who.z - g_aim.z) > 3.0f || (moved > 16.0f && toPlayer > 24.0f);
-        // A palm or a sign can fail a fresh sweep of a pad that was already clear.
-        // Leave the chosen pad unless the caller moves away or something stands on it.
-        if (!g_landing && (follow || toPlayer < g_rotor + 1.0f || PadOccupied(g_padX, g_padY, g_padZ))) {
+    // Close to a clear pad: land there. Do not pick another spot just because
+    // the caller is standing nearby, which is what the delivery is for.
+    if (gap < 30.0f && above < 35.0f) {
+        if (!g_landing) OrderAircraft(true);
+        else if (above > 12.0f && speed < 0.8f && now - g_retaskAt > 20000) {
             g_havePad = false;
+            g_search = {};
+            g_nextCheck = 0;
+            CruiseAircraft(player);
+        }
+        return;
+    }
+    if (now >= g_nextCheck) {
+        g_nextCheck = now + 800;
+        const float moved = FlatDistance(who.x, who.y, g_aim.x, g_aim.y);
+        const bool leftArea = std::fabs(who.z - g_aim.z) > 4.0f || moved > 30.0f;
+        if (leftArea || PadOccupied(g_padX, g_padY, g_padZ)) {
+            g_havePad = false;
+            g_search = {};
             g_nextCheck = 0;
             return;
         }
     }
-    if (aligned) {
-        OrderAircraft(true);
-    } else if (!g_landing && now - g_retaskAt > 3500 && (speed < 3.0f || gap < 32.0f)) {
-        OrderAircraft(false);
-    } else if (g_landing && now - g_retaskAt > 18000 && above > 6.0f && speed < 1.0f) {
-        // A pilot stalled in a hover should try another approach.
-        g_havePad = false;
-        g_nextCheck = 0;
-        CruiseAircraft(player);
-    }
+    if (!g_landing && now - g_retaskAt > 4000) OrderAircraft(false);
 }
 
 void TickBoat(int vehicle, const ScrVec& who, const ScrVec& craft, float speed, ULONGLONG now) {
@@ -1505,7 +1523,7 @@ void TickBoat(int vehicle, const ScrVec& who, const ScrVec& craft, float speed, 
         BeginExit(vehicle);
         return;
     }
-    const float target = ApproachSpeed(gap, true);
+    const float target = ApproachSpeed(gap, 0.0f, true);
     if (changed || (target != g_routeSpeed && now - g_retaskAt > 500) ||
         (gap >= 9.0f && speed < 0.8f && now - g_retaskAt > 4000)) OrderBoat(target);
 }
@@ -1545,10 +1563,42 @@ void TickDrive(int player) {
     if (g_mode == 2) return TickBoat(vehicle, who, car, speed, now);
 
     const float gap = FlatDistance(car.x, car.y, g_padX, g_padY);
+    const float playerGap = FlatDistance(car.x, car.y, who.x, who.y);
     const float moved = FlatDistance(g_aim.x, g_aim.y, who.x, who.y);
-    const bool nearPlayer = FlatDistance(car.x, car.y, who.x, who.y) < 7.0f;
-    const bool parked = (nearPlayer || (gap < 4.5f && moved < 5.0f)) && std::fabs(car.z - g_padZ) < 3.0f;
+    const bool nearPlayer = playerGap < 7.0f;
+    const bool parked = (nearPlayer || (gap < 4.5f && moved < 5.0f)) && std::fabs(car.z - who.z) < 8.0f &&
+                        std::fabs(car.z - g_padZ) < 6.0f;
+    // A car that has fallen onto the road below an overpass, or stalled on a
+    // hairpin, should not sit there for the rest of the trip.
+    if (!parked && speed < 1.2f && playerGap > 28.0f) {
+        if (!g_stillSince) g_stillSince = now;
+        if (now - g_stillSince > 7000) {
+            g_stillSince = 0;
+            ScrVec here{};
+            float hereHeading = 0.0f;
+            if (LevelNode(who.x, who.y, who.z, here, hereHeading)) {
+                const float yaw = hereHeading * 0.017453293f;
+                for (int dir = 0; dir < 2; ++dir) {
+                    const float sign = dir == 0 ? 1.0f : -1.0f;
+                    ScrVec node{};
+                    float nodeHeading = 0.0f;
+                    const float x = here.x - std::sin(yaw) * sign * 60.0f;
+                    const float y = here.y + std::cos(yaw) * sign * 60.0f;
+                    if (!LevelNode(x, y, here.z, node, nodeHeading)) continue;
+                    if (FlatDistance(who.x, who.y, node.x, node.y) < 30.0f) continue;
+                    FaceToward(who.x, who.y, node, nodeHeading, nodeHeading);
+                    PlaceVehicle(vehicle, node.x, node.y, node.z, nodeHeading);
+                    DriveToward(player);
+                    break;
+                }
+            }
+            return;
+        }
+    } else if (!parked) {
+        g_stillSince = 0;
+    }
     if (Settled(parked && speed < 0.9f, now)) {
+        nat::Invoke<int>(kFixed, vehicle);
         BeginExit(vehicle);
         return;
     }
@@ -1557,9 +1607,8 @@ void TickDrive(int player) {
         g_nextCheck = now + 950;
         return;
     }
-    if (!parked && now - g_retaskAt > 500 &&
-        (moved >= 5.0f || ApproachSpeed(gap, false) != g_routeSpeed ||
-         (speed < 1.0f && now - g_retaskAt > 3500))) {
+    if (!parked && speed >= 1.2f && now - g_retaskAt > 500 &&
+        (moved >= 5.0f || ApproachSpeed(gap, std::fabs(car.z - g_padZ), false) != g_routeSpeed)) {
         DriveToward(player);
     }
 }
