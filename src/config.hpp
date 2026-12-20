@@ -15,7 +15,7 @@ struct Settings {
     int maxPlaces = 6;
     // Public services and shops on the pause map. Off until F3 turns them on.
     bool mapBlips = false;
-    // 0 props, 1 props and vehicles, 2 everything, 3 vehicles only
+    // 0 props, 1 props and vehicles, 2 everything, 3 vehicles only, 4 pickups only
     int filter = 0;
     bool showModelId = false;
     bool showDistance = true;

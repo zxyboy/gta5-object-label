@@ -30,6 +30,7 @@ BOOL APIENTRY DllMain(HMODULE module, DWORD reason, LPVOID reserved) {
         shv::KeyboardRegister(&OnKeyboard);
         shv::ScriptRegister(module, &ScriptMain);
     } else if (reason == DLL_PROCESS_DETACH && shv::Ready()) {
+        FlushSettings();
         shv::KeyboardUnregister(&OnKeyboard);
         shv::ScriptUnregister(module);
     }

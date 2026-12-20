@@ -7,6 +7,7 @@ namespace gloss {
 void Show(const std::string& title);
 void ResetTimer();
 int Favorite();
+int Ignore();
 void Hide();
 bool Visible();
 std::string Title();

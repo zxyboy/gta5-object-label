@@ -6,6 +6,7 @@
 #include "config.hpp"
 #include "dict.hpp"
 #include "fav.hpp"
+#include "ignore.hpp"
 
 #include <windows.h>
 #include <sapi.h>
@@ -69,12 +70,11 @@ std::string Card(const std::string& title) {
         return out;
     }
     bool saved = true;
-    for (const std::string& word : words) {
-        Gloss gloss = dict::Lookup(word);
+    auto append = [&](const std::string& label, const Gloss& gloss) {
         g_shown.push_back(gloss);
         if (!fav::Has(gloss.word)) saved = false;
         out += "\n";
-        out += word;
+        out += label;
         out += "\n";
         if (!gloss.found) {
             if (!gloss.level.empty()) {
@@ -82,7 +82,7 @@ std::string Card(const std::string& title) {
                 out += "\n";
             }
             out += "not in the offline dictionary\n";
-            continue;
+            return;
         }
         if (!gloss.level.empty()) {
             out += gloss.level;
@@ -98,13 +98,25 @@ std::string Card(const std::string& title) {
             out += gloss.phonetic;
             out += "\n";
         }
+    };
+    if (words.size() > 1) {
+        std::string phrase;
+        for (const std::string& word : words) {
+            if (!phrase.empty()) phrase += " ";
+            phrase += word;
+        }
+        const Gloss whole = dict::Lookup(phrase);
+        if (whole.found) append(phrase, whole);
     }
-    if (saved) {
+    for (const std::string& word : words) append(word, dict::Lookup(word));
+    if (ignore::Hides(title)) {
+        out += "\n已忽略\n已写入 ObjectLabel.ignore.txt\n这些名字不再显示\n";
+    } else if (saved) {
         out += "\n已收藏 ";
         out += std::to_string(fav::Count());
         out += " 个词\n已写入 ObjectLabel.favorites.csv\n";
     } else {
-        out += "\nF6 或方向键右收藏\nF5 或方向键左关闭\n";
+        out += "\nF6 或方向键右收藏\nDelete 或方向键下忽略这些词，不再显示\nF5 或方向键左关闭\n";
     }
     return out;
 }
@@ -348,6 +360,25 @@ int Favorite() {
         item.chinese = gloss.chinese;
         item.object = title;
         const int result = fav::Add(item);
+        if (result < 0) failed = true;
+        else added += result;
+    }
+    Publish(title, false);
+    if (added == 0 && failed) return -1;
+    return added;
+}
+
+int Ignore() {
+    if (!g_visible || g_title.empty()) return -1;
+    const std::vector<Gloss> shown = g_shown;
+    const std::string title = g_title;
+    int added = 0;
+    bool failed = false;
+    const int titleResult = ignore::Add(title);
+    if (titleResult < 0) failed = true;
+    else added += titleResult;
+    for (const Gloss& gloss : shown) {
+        const int result = ignore::Add(gloss.word);
         if (result < 0) failed = true;
         else added += result;
     }

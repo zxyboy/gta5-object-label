@@ -30,6 +30,7 @@ constexpr unsigned long long kGetEntityType = 0x8ACD366038D14505;
 constexpr unsigned long long kIsEntityOnScreen = 0xE659E47AF827484B;
 constexpr unsigned long long kIsEntityVisible = 0x47D6F43D77935C75;
 constexpr unsigned long long kIsEntityAttachedToEntity = 0xEFBE71898A993728;
+constexpr unsigned long long kGetEntityAttachedTo = 0x48C2BED9180FE123;
 constexpr unsigned long long kIsPedAPlayer = 0x12534C348C6CB68B;
 constexpr unsigned long long kIsPedInAnyVehicle = 0x997ABD671D25CA0B;
 constexpr unsigned long long kGetVehiclePedIsIn = 0x9A9112A0FE9A4713;
@@ -219,6 +220,8 @@ inline bool Visible(int entity) { return Invoke<int>(kIsEntityVisible, entity) !
 inline bool AttachedTo(int from, int to) {
     return Invoke<int>(kIsEntityAttachedToEntity, from, to) != 0;
 }
+
+inline int AttachedParent(int entity) { return Invoke<int>(kGetEntityAttachedTo, entity); }
 
 inline bool PedIsPlayer(int ped) { return Invoke<int>(kIsPedAPlayer, ped) != 0; }
 

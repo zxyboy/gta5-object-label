@@ -3,6 +3,7 @@
 #include "config.hpp"
 #include "draw.hpp"
 #include "fav.hpp"
+#include "ignore.hpp"
 #include "garage.hpp"
 #include "gap.hpp"
 #include "gloss.hpp"
@@ -64,6 +65,7 @@ HoldKey g_keyCountUp{VK_OEM_6};
 HoldKey g_keyLookup{'E'};
 HoldKey g_keyLookupMouse{VK_XBUTTON1};
 HoldKey g_keyFavorite{VK_F6};
+HoldKey g_keyIgnore{VK_DELETE};
 HoldKey g_keyClose{VK_F5};
 
 std::string g_focusTitle;
@@ -74,9 +76,6 @@ bool Pressed(HoldKey& key) {
     key.down = down;
     return edge;
 }
-
-ULONGLONG g_savedAt = 0;
-bool g_dirty = false;
 
 int g_lastPed = 0;
 
@@ -169,12 +168,33 @@ void FillVehicle(unsigned int model, ObjectName& name) {
     name.known = !name.title.empty();
 }
 
+bool Collectible(unsigned int modelHash, const std::string& model) {
+    std::string name = model;
+    for (char& c : name) {
+        if (c >= 'A' && c <= 'Z') c = static_cast<char>(c + 32);
+    }
+    if (name.size() >= 2 && name[0] == 'w' && name[1] == '_') return true;
+    const char* known[] = {
+        "prop_ld_health_pack", "prop_ld_armour",       "prop_bodyarmour_02",    "prop_bodyarmour_03",
+        "prop_bodyarmour_04",  "prop_bodyarmour_05",   "prop_bodyarmour_06",    "prop_rad_waste_barrel_01",
+        "prop_space_pistol",   "prop_space_rifle",     "prop_sub_chunk_01",     "prop_cs_pamphlet_01",
+        "p_cs_pamphlet_01_s",  "prop_cs_documents_01", "prop_cs_rolled_paper",  "p_cs_papers_01",
+        "p_cs_papers_02",      "p_cs_papers_03",       "hei_prop_heist_docs_01", "hei_prison_heist_docs",
+        "p_secret_weapon_02",
+    };
+    for (const char* id : known) {
+        if (name == id || names::Hash(id) == modelHash) return true;
+    }
+    return false;
+}
+
 bool Want(int filter, int kind) {
     switch (filter) {
-        case 1: return kind == 3 || kind == 2 || kind == 4;
-        case 2: return kind == 1 || kind == 2 || kind == 3 || kind == 4;
+        case 1: return kind == 3 || kind == 2 || kind == 4 || kind == 5;
+        case 2: return kind == 1 || kind == 2 || kind == 3 || kind == 4 || kind == 5;
         case 3: return kind == 2;
-        default: return kind == 3 || kind == 4;
+        case 4: return kind == 5;
+        default: return kind == 3 || kind == 4 || kind == 5;
     }
 }
 
@@ -183,6 +203,7 @@ const char* FilterName(int filter) {
         case 1: return "Props + Vehicles";
         case 2: return "Everything";
         case 3: return "Vehicles";
+        case 4: return "Items";
         default: return "Props";
     }
 }
@@ -214,7 +235,7 @@ void ApplyInput() {
         changed = true;
     }
     if (g_filter.exchange(0)) {
-        cfg.filter = (cfg.filter + 1) % 4;
+        cfg.filter = (cfg.filter + 1) % 5;
         changed = true;
     }
     if (g_model.exchange(0)) {
@@ -233,7 +254,7 @@ void ApplyInput() {
     const int distanceDelta = HeldStep(g_keyPlus) + HeldStep(g_keyNumPlus) - HeldStep(g_keyMinus) -
                               HeldStep(g_keyNumMinus);
     if (distanceDelta != 0) {
-        cfg.distance += static_cast<float>(distanceDelta);
+        cfg.distance += static_cast<float>(distanceDelta * 5);
         if (cfg.distance < 1.0f) cfg.distance = 1.0f;
         if (cfg.maxDistance >= 1.0f && cfg.distance > cfg.maxDistance) cfg.distance = cfg.maxDistance;
         changed = true;
@@ -252,20 +273,18 @@ void ApplyInput() {
     const bool padFavorite = gloss::Visible() && !nat::UsingKeyboard(0) &&
                              (nat::ControlJustPressed(0, 190) || nat::DisabledControlJustPressed(0, 190));
     if (gloss::Visible() && (Pressed(g_keyFavorite) || padFavorite)) gloss::Favorite();
+    // D-pad down is control 187. Same as the other pad shortcuts, read it only while a pad is active.
+    const bool padIgnore = gloss::Visible() && !nat::UsingKeyboard(0) &&
+                           (nat::ControlJustPressed(0, 187) || nat::DisabledControlJustPressed(0, 187));
+    if (gloss::Visible() && (Pressed(g_keyIgnore) || padIgnore)) gloss::Ignore();
     const int countDelta = HeldStep(g_keyCountUp) - HeldStep(g_keyCountDown);
     if (countDelta != 0) {
-        cfg.maxLabels += countDelta;
+        cfg.maxLabels += countDelta * 5;
         if (cfg.maxLabels < 1) cfg.maxLabels = 1;
         if (cfg.maxLabelsLimit >= 1 && cfg.maxLabels > cfg.maxLabelsLimit) cfg.maxLabels = cfg.maxLabelsLimit;
         changed = true;
     }
-    if (changed) g_dirty = true;
-    const ULONGLONG now = GetTickCount64();
-    if (g_dirty && now - g_savedAt > 200) {
-        config::Save();
-        g_dirty = false;
-        g_savedAt = now;
-    }
+    if (changed) config::Save();
 }
 
 std::string DetailOf(const Cand& cand, const Settings& cfg) {
@@ -374,6 +393,9 @@ void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg
     ObjectName name = names::Resolve(model);
     if (name.skip) return;
     if (!name.known && kind == 2) FillVehicle(model, name);
+    // Pickup entities are already kind 5. Loose guns, armour, documents, spaceship
+    // parts and waste barrels are ordinary objects until someone picks them up.
+    if (kind == 3 && nat::AttachedParent(entity) == 0 && Collectible(model, name.model)) kind = 5;
     if (!name.known) {
         const ObjectName placed = names::Nearby(pos.x, pos.y, pos.z);
         if (placed.known && !placed.skip) name = placed;
@@ -429,8 +451,10 @@ void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg
     if (!name.known) {
         if (kind == 2) name.title = "Unknown vehicle";
         else if (kind == 1) name.title = "Unknown person";
+        else if (kind == 5) name.title = "Unknown item";
         else name.title = "Unknown object";
     }
+    if (ignore::Hides(name.title)) return;
     if (name.model.empty()) {
         char hex[16];
         std::snprintf(hex, sizeof(hex), "0x%08X", model);
@@ -464,7 +488,7 @@ void AddPlaces(const Settings& cfg, float px, float py, float pz, std::vector<Ca
     const int count = names::CollectPlaces(px, py, pz, cfg.placeDistance, marks, 48);
     for (int i = 0; i < count; ++i) {
         const PlaceMark& mark = marks[i];
-        if (!mark.title || !mark.title[0]) continue;
+        if (!mark.title || !mark.title[0] || ignore::Hides(mark.title)) continue;
         const float dx = mark.x - px;
         const float dy = mark.y - py;
         const float dz = mark.z - pz;
@@ -536,13 +560,14 @@ void DrawStatus(bool enabled) {
         "F2 only what you can see, or through walls\n"
         "F3 icons on the pause map\n"
         "F7 show or hide names\n"
-        "F8 objects, vehicles, everything, or vehicles only\n"
+        "F8 objects, vehicles, everything, vehicles only, or items only\n"
         "F9 show or hide the model name\n"
         "F10 show or hide unknown objects\n"
         "F11 reload names and settings\n"
         "F12 save the car, aircraft, or boat you are driving\n"
-        "- = distance    [ ] how many\n"
+        "- = distance, 5 m    [ ] how many, 5\n"
         "E look up the yellow name\n"
+        "Delete or D-pad down ignore the looked-up words\n"
         "Page Up car    Page Down aircraft    Home boat";
     const Settings& cfg = config::Get();
     std::string primary = "Labels   ";
@@ -567,6 +592,7 @@ int CurrentPlayerPed() {
 
 std::vector<int> g_blips;
 const names::Table* g_blipsTable = nullptr;
+int g_blipsIgnore = -1;
 std::unordered_map<int, int> g_heliBlips;
 
 void RefreshHelicopters(int ignore, int* vehicles, int count) {
@@ -666,9 +692,10 @@ void RefreshMapBlips() {
         g_blipsTable = nullptr;
         return;
     }
-    if (g_blipsTable == table) return;
+    if (g_blipsTable == table && g_blipsIgnore == ignore::Revision()) return;
     ClearMapBlips();
     g_blipsTable = table;
+    g_blipsIgnore = ignore::Revision();
 
     PlaceMark marks[512];
     const int count = names::CollectMapPlaces(marks, 512);
@@ -682,7 +709,7 @@ void RefreshMapBlips() {
                 break;
             }
         }
-        if (already || keptCount >= 400) continue;
+        if (already || keptCount >= 400 || ignore::Hides(marks[i].title ? marks[i].title : "")) continue;
         kept[keptCount] = marks[i];
         ++keptCount;
     }
@@ -705,8 +732,6 @@ void ApplyHelpToggle() {
     if (!g_helpToggle.exchange(0)) return;
     config::Get().showHelp = !config::Get().showHelp;
     config::Save();
-    g_dirty = false;
-    g_savedAt = GetTickCount64();
 }
 
 void ApplyMapToggle() {
@@ -718,8 +743,6 @@ void ApplyMapToggle() {
         g_heliBlips.clear();
     }
     config::Save();
-    g_dirty = false;
-    g_savedAt = GetTickCount64();
 }
 
 void Tick() {
@@ -783,12 +806,16 @@ void Tick() {
     if (vehicles > 512) vehicles = 512;
     if (peds > 512) peds = 512;
     ScanPool(g_objects, objects, 3, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
-    ScanPool(g_pickups, pickups, 3, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
+    ScanPool(g_pickups, pickups, 5, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
     ScanPool(g_vehicles, vehicles, 2, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
     RefreshHelicopters(vehicle, g_vehicles, vehicles);
     ScanPool(g_peds, peds, 1, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
 
-    std::sort(found.begin(), found.end(), [](const Cand& a, const Cand& b) { return a.dist < b.dist; });
+    std::sort(found.begin(), found.end(), [&](const Cand& a, const Cand& b) {
+        // Everything still lists people and vehicles, but pickups take the limited slots first.
+        if (cfg.filter == 2 && (a.kind == 5) != (b.kind == 5)) return a.kind == 5;
+        return a.dist < b.dist;
+    });
 
     std::vector<Cand> shown;
     shown.reserve(std::min(found.size(), static_cast<size_t>(cfg.maxLabels)));
@@ -866,6 +893,8 @@ void Tick() {
 
 }  // namespace
 
+void FlushSettings() { config::Save(); }
+
 void OnKeyboard(DWORD key, WORD repeats, BYTE scanCode, BOOL isExtended, BOOL isWithAlt,
                 BOOL wasDownBefore, BOOL isUpNow) {
     (void)repeats;
@@ -899,6 +928,7 @@ void ScriptMain() {
     config::Load(directory);
     dict::Load(directory);
     fav::Load(directory);
+    ignore::Load(directory);
     garage::Load(directory);
     const int count = names::Load(directory);
     modlog::Write("ready, " + std::to_string(count) + " english names");

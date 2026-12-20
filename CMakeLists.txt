@@ -12,6 +12,7 @@ add_library(objectlabel_core STATIC
     src/names.cpp
     src/dict.cpp
     src/fav.cpp
+    src/ignore.cpp
 )
 target_include_directories(objectlabel_core PUBLIC src)
 set_target_properties(objectlabel_core PROPERTIES POSITION_INDEPENDENT_CODE ON)
@@ -60,6 +61,9 @@ if(WIN32)
             "${CMAKE_SOURCE_DIR}/ObjectLabel.dict.txt"
             "$<TARGET_FILE_DIR:ObjectLabel>/ObjectLabel.dict.txt"
         COMMAND ${CMAKE_COMMAND} -E copy_if_different
+            "${CMAKE_SOURCE_DIR}/ObjectLabel.items.txt"
+            "$<TARGET_FILE_DIR:ObjectLabel>/ObjectLabel.items.txt"
+        COMMAND ${CMAKE_COMMAND} -E copy_if_different
             "${CMAKE_SOURCE_DIR}/ObjectLabel.levels.txt"
             "$<TARGET_FILE_DIR:ObjectLabel>/ObjectLabel.levels.txt"
         COMMAND ${CMAKE_COMMAND} -E copy_if_different
@@ -68,6 +72,9 @@ if(WIN32)
         COMMAND ${CMAKE_COMMAND} -E copy_if_different
             "${CMAKE_SOURCE_DIR}/ObjectLabel.places.txt"
             "$<TARGET_FILE_DIR:ObjectLabel>/ObjectLabel.places.txt"
+        COMMAND ${CMAKE_COMMAND} -E copy_if_different
+            "${CMAKE_SOURCE_DIR}/ObjectLabel.ignore.txt"
+            "$<TARGET_FILE_DIR:ObjectLabel>/ObjectLabel.ignore.txt"
     )
 endif()
 

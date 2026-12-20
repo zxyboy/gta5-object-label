@@ -3,6 +3,7 @@
 #include "config.hpp"
 #include "dict.hpp"
 #include "fav.hpp"
+#include "ignore.hpp"
 #include "log.hpp"
 #include "names.hpp"
 
@@ -24,6 +25,7 @@ std::wstring g_dir;
 std::atomic<bool> g_requested{false};
 Stamp g_levelsLoaded{};
 Stamp g_dictLoaded{};
+Stamp g_itemsLoaded{};
 
 struct Job {
     std::wstring dir;
@@ -116,16 +118,19 @@ void StartReload() {
     }
     config::Load(g_dir);
     fav::Load(g_dir);
+    ignore::Load(g_dir);
 
     const Stamp levels = StampOf(L"ObjectLabel.levels.txt");
     const Stamp words = StampOf(L"ObjectLabel.dict.txt");
+    const Stamp items = StampOf(L"ObjectLabel.items.txt");
     auto job = std::make_unique<Job>();
     job->dir = g_dir;
     // The dictionary is the slow part, so it is only reread when one of its files changed.
-    job->rebuildDict = levels != g_levelsLoaded || words != g_dictLoaded;
+    job->rebuildDict = levels != g_levelsLoaded || words != g_dictLoaded || items != g_itemsLoaded;
     job->words = dict::Current();
     g_levelsLoaded = levels;
     g_dictLoaded = words;
+    g_itemsLoaded = items;
     modlog::Write(job->rebuildDict ? "reloading models and dictionary" : "reloading models");
 
     {
@@ -152,6 +157,7 @@ void Start(const std::wstring& directory) {
     g_dir = directory;
     g_levelsLoaded = StampOf(L"ObjectLabel.levels.txt");
     g_dictLoaded = StampOf(L"ObjectLabel.dict.txt");
+    g_itemsLoaded = StampOf(L"ObjectLabel.items.txt");
 }
 
 void Request() { g_requested.store(true); }

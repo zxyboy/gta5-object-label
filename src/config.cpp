@@ -2,10 +2,12 @@
 
 #include <algorithm>
 #include <cctype>
+#include <charconv>
 #include <cstdlib>
 #include <filesystem>
 #include <fstream>
 #include <string>
+#include <system_error>
 
 namespace config {
 namespace {
@@ -35,6 +37,13 @@ bool ParseBool(const std::string& value, bool fallback) {
     return fallback;
 }
 
+std::string FormatFloat(float value) {
+    char buf[32];
+    const auto result = std::to_chars(buf, buf + sizeof(buf), value, std::chars_format::general, 6);
+    if (result.ec != std::errc()) return "0";
+    return std::string(buf, result.ptr);
+}
+
 void Clamp(Settings& settings) {
     if (settings.maxDistance < 0.0f) settings.maxDistance = 0.0f;
     if (settings.maxLabelsLimit < 0) settings.maxLabelsLimit = 0;
@@ -50,7 +59,7 @@ void Clamp(Settings& settings) {
     if (settings.placeDistance > 150.0f) settings.placeDistance = 150.0f;
     if (settings.maxPlaces < 1) settings.maxPlaces = 1;
     if (settings.maxPlaces > 12) settings.maxPlaces = 12;
-    if (settings.filter < 0 || settings.filter > 3) settings.filter = 0;
+    if (settings.filter < 0 || settings.filter > 4) settings.filter = 0;
     if (settings.wordSeconds < 0) settings.wordSeconds = 0;
 }
 
@@ -107,24 +116,26 @@ void Save() {
     Clamp(g_settings);
     std::filesystem::path path(g_directory);
     path /= L"ObjectLabel.ini";
-    std::ofstream out(path, std::ios::out | std::ios::trunc);
+    const std::filesystem::path temp(path.wstring() + L".tmp");
+    std::ofstream out(temp, std::ios::out | std::ios::trunc);
     if (!out) return;
     out << "# ObjectLabel\n";
     out << "# 一行一个设置。# 后面是注释，程序不读取。改完后在游戏里按 F11 重新读取。\n";
     out << "# F1 留给游戏录像，F4 留给 Native Trainer。\n";
     out << "#\n";
     out << "# F7  显示或隐藏名字\n";
-    out << "# F8  物体 / 物体+载具 / 全部 / 仅载具\n";
+    out << "# F8  物体 / 物体+载具 / 全部 / 仅载具 / 仅道具\n";
     out << "# F9  显示或隐藏模型名\n";
     out << "# F10 显示或隐藏不认识的物体\n";
     out << "# F2  只显示看得见的，或穿墙显示\n";
     out << "# F3  暂停地图上的自定义图标。左下角小地图不显示\n";
-    out << "# F11 重新读取名字、词典和这份配置\n";
+    out << "# F11 重新读取名字、词典、忽略单词和这份配置\n";
     out << "# Insert  在状态栏左侧展开或收起按键帮助。状态栏固定在单词卡上方\n";
     out << "# F12  把当前驾驶的车、飞机或船存成这个主角的默认载具\n";
     out << "# Page Up 叫车    Page Down 叫飞机    Home 叫船\n";
-    out << "# - 和 = 改距离，小键盘加减也可以    [ 和 ] 改同时显示的数量\n";
-    out << "# E 查黄字对准的单词    F5 关掉单词卡    F6 收藏这个词\n";
+    out << "# - 和 = 改距离，每次 5 米，小键盘加减也可以    [ 和 ] 改同时显示的数量，每次 5 个\n";
+    out << "# E 查黄字对准的单词    F5 关掉单词卡    F6 收藏这个词    Delete 或手柄方向键下忽略这个词\n";
+    out << "# ObjectLabel.ignore.txt：一行一个单词或名字，这些词不画在画面上\n";
     out << "#\n";
     out << "# ObjectLabel.hash.txt：一行一个，0x哈希 = 英文名，用在 Unknown object 之前\n";
     out << "# ObjectLabel.places.txt：一行一个，x, y, z = 英文名，补目录里没有的建筑\n";
@@ -134,10 +145,10 @@ void Save() {
     out << "enabled=" << (g_settings.enabled ? 1 : 0) << "\n";
     out << "\n";
     out << "# 当前感应距离，单位是米。量的是人物到物体表面的空隙。\n";
-    out << "distance=" << g_settings.distance << "\n";
+    out << "distance=" << FormatFloat(g_settings.distance) << "\n";
     out << "\n";
     out << "# 距离上限。0 表示不封顶。键盘加减和上面的 distance 都不能超过这个数。\n";
-    out << "max_distance=" << g_settings.maxDistance << "\n";
+    out << "max_distance=" << FormatFloat(g_settings.maxDistance) << "\n";
     out << "\n";
     out << "# 同时显示多少个名字。物体、载具、武器共用这一个数量。\n";
     out << "max_labels=" << g_settings.maxLabels << "\n";
@@ -146,12 +157,12 @@ void Save() {
     out << "max_labels_limit=" << g_settings.maxLabelsLimit << "\n";
     out << "\n";
     out << "# 商店、工厂、建筑名的显示距离，单位是米。和上面的物体距离分开，范围 10 到 150。\n";
-    out << "place_distance=" << g_settings.placeDistance << "\n";
+    out << "place_distance=" << FormatFloat(g_settings.placeDistance) << "\n";
     out << "\n";
     out << "# 同时显示多少个地点名。范围 1 到 12。\n";
     out << "max_places=" << g_settings.maxPlaces << "\n";
     out << "\n";
-    out << "# 0 只标物体，1 物体和载具，2 全部，3 只标载具。F8 按这个顺序切换。\n";
+    out << "# 0 只标物体，1 物体和载具，2 全部，3 只标载具，4 只标可捡起的道具。F8 按这个顺序切换。\n";
     out << "filter=" << g_settings.filter << "\n";
     out << "\n";
     out << "# 1 在英文名下面再显示模型名，例如 prop_bench_01a。默认关闭。F9 切换。\n";
@@ -174,6 +185,12 @@ void Save() {
     out << "\n";
     out << "# 单词详情停留的秒数。默认 30。0 表示一直显示，直到按 F5 关掉。\n";
     out << "word_seconds=" << g_settings.wordSeconds << "\n";
+    out.flush();
+    if (!out) return;
+    out.close();
+    std::error_code error;
+    std::filesystem::copy_file(temp, path, std::filesystem::copy_options::overwrite_existing, error);
+    std::filesystem::remove(temp, error);
 }
 
 }  // namespace config

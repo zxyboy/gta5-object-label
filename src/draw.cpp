@@ -114,6 +114,13 @@ void Colour(const WorldLabel& label, int& r, int& g, int& b) {
         b = 96;
         return;
     }
+    // Pickups stay recognizable even when the catalog has no English name yet.
+    if (label.kind == 5) {
+        r = 255;
+        g = 72;
+        b = 196;
+        return;
+    }
     if (!label.known) {
         r = 196;
         g = 196;

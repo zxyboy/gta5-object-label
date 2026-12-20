@@ -115,19 +115,13 @@ void LoadLevels(const std::wstring& directory, Table& table) {
     modlog::Write("word levels " + std::to_string(table.levels.size()));
 }
 
-}  // namespace
-
-std::shared_ptr<const Table> Build(const std::wstring& directory) {
-    auto table = std::make_shared<Table>();
-    LoadLevels(directory, *table);
-    table->hasLevels = !table->levels.empty();
-    std::filesystem::path path(directory);
-    path /= L"ObjectLabel.dict.txt";
+int LoadRows(const std::filesystem::path& path, Table& table) {
     std::ifstream in(path);
     if (!in) {
-        modlog::Write("no ObjectLabel.dict.txt");
-        return table;
+        modlog::Write("no " + path.filename().string());
+        return 0;
     }
+    int added = 0;
     std::string line;
     bool first = true;
     while (std::getline(in, line)) {
@@ -144,9 +138,26 @@ std::shared_ptr<const Table> Build(const std::wstring& directory) {
         row.phonetic = Field(line, at);
         row.chinese = Field(line, at);
         if (word.empty() || (row.chinese.empty() && row.phonetic.empty())) continue;
-        table->rows.emplace(std::move(word), std::move(row));
+        if (!table.rows.emplace(std::move(word), std::move(row)).second) continue;
+        ++added;
     }
-    modlog::Write("dictionary entries " + std::to_string(table->rows.size()));
+    return added;
+}
+
+}  // namespace
+
+std::shared_ptr<const Table> Build(const std::wstring& directory) {
+    auto table = std::make_shared<Table>();
+    LoadLevels(directory, *table);
+    table->hasLevels = !table->levels.empty();
+    std::filesystem::path path(directory);
+    path /= L"ObjectLabel.dict.txt";
+    const int base = LoadRows(path, *table);
+    std::filesystem::path items(directory);
+    items /= L"ObjectLabel.items.txt";
+    const int extra = LoadRows(items, *table);
+    modlog::Write("dictionary entries " + std::to_string(base) + " + " + std::to_string(extra) +
+                  " item names");
     return table;
 }
 
