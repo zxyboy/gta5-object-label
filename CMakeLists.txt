@@ -13,6 +13,7 @@ add_library(objectlabel_core STATIC
     src/dict.cpp
     src/fav.cpp
     src/ignore.cpp
+    src/review.cpp
 )
 target_include_directories(objectlabel_core PUBLIC src)
 set_target_properties(objectlabel_core PROPERTIES POSITION_INDEPENDENT_CODE ON)
@@ -35,8 +36,10 @@ if(WIN32)
         src/gloss.cpp
         src/garage.cpp
         src/reload.cpp
+        src/practice.cpp
+        src/listen.cpp
     )
-    target_link_libraries(ObjectLabel PRIVATE objectlabel_core ole32 uuid user32 gdi32)
+    target_link_libraries(ObjectLabel PRIVATE objectlabel_core ole32 uuid user32 gdi32 sapi)
     if(MSVC)
         target_compile_options(ObjectLabel PRIVATE /W4 /EHsc /utf-8)
         target_compile_definitions(ObjectLabel PRIVATE _CRT_SECURE_NO_WARNINGS UNICODE _UNICODE)

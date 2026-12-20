@@ -5,6 +5,8 @@
 namespace gloss {
 
 void Show(const std::string& title);
+void ShowNote(const std::string& title, const std::string& body, bool speak);
+void Hold(bool hold);
 void ResetTimer();
 int Favorite();
 int Ignore();

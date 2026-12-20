@@ -4,6 +4,7 @@
 #include "natives.hpp"
 
 #include <algorithm>
+#include <cmath>
 #include <string>
 #include <vector>
 
@@ -150,7 +151,85 @@ void Colour(const WorldLabel& label, int& r, int& g, int& b) {
     b = 214;
 }
 
+float g_screenW = 1920.0f;
+float g_screenH = 1080.0f;
+int g_depth = 6;
+int g_rows = 6;
+int g_smoothRows = 6;
+
+// The card and its tail share pixel-aligned edges, never overlapping translucent fills.
+void LabelBackground(const WorldLabel& label, float x, float top, float width, float height, int fill) {
+    auto paint = [](float cx, float cy, float w, float h, int opacity) {
+        if (opacity > 0 && w > 0 && h > 0)
+            nat::Rect(cx / g_screenW, cy / g_screenH, w / g_screenW, h / g_screenH, 8, 10, 14, opacity);
+    };
+    const float left = std::round((x - width * 0.5f) * g_screenW);
+    const float right = std::round((x + width * 0.5f) * g_screenW);
+    const float upper = std::round(top * g_screenH);
+    const float bottom = std::round((top + height) * g_screenH);
+    paint((left + right) * 0.5f, (upper + bottom) * 0.5f, right - left, bottom - upper, fill);
+    // Use the largest gap outside the card, including when a panel pushes it sideways.
+    const float tx = label.x * g_screenW;
+    const float ty = label.y * g_screenH;
+    const float gapX = std::max(left - tx, tx - right);
+    const float gapY = std::max(upper - ty, ty - bottom);
+    const bool vertical = gapY >= gapX;
+    const float target = vertical ? tx : ty;
+    const float start = vertical ? left : upper;
+    const float end = vertical ? right : bottom;
+    const bool positive = vertical ? ty >= bottom : tx >= right;
+    const float edge = vertical ? (positive ? bottom : upper) : (positive ? right : left);
+    const float depth = static_cast<float>(g_depth);
+    const float inset = std::min((end - start) * 0.5f, std::ceil(depth * 1.5f));
+    const float base = std::clamp(target, start + inset, end - inset);
+    const float lean = std::clamp((target - base) / std::max(depth, std::max(gapX, gapY)), -0.8f, 0.8f);
+
+    const int rows = label.focused ? g_depth : g_rows;
+    const int smoothRows = label.focused ? rows : g_smoothRows;
+    const float pitch = depth / static_cast<float>(rows);
+    for (int i = 0; i < rows; ++i) {
+        const float a = std::round(pitch * static_cast<float>(i));
+        const float b = std::round(pitch * static_cast<float>(i + 1));
+        const float mid = (a + b) * 0.5f;
+        const float along = std::round(base + mid * lean);
+        const float across = edge + (positive ? mid : -mid);
+        auto span = [&](float radius, int opacity) {
+            if (vertical) paint(along, across, radius * 2, b - a, opacity);
+            else paint(across, along, b - a, radius * 2, opacity);
+        };
+
+        // Flare the shoulders slightly. The outermost pixels get fractional coverage;
+        // compensate the inner span for source-over blending so it matches the card.
+        const float t = 1.0f - mid / depth;
+        const float radius = depth * t * (1.0f + 0.2f * t * t);
+        if (i < rows - smoothRows) {
+            // At high density, spend the extra antialiasing passes on the tip first.
+            span(std::max(1.0f, std::round(radius)), fill);
+            continue;
+        }
+        const float core = std::floor(radius);
+        const int fringe = static_cast<int>(std::round((radius - core) * fill));
+        span(core + 1.0f, fringe);
+        span(core, ((fill - fringe) * 255 + (255 - fringe) / 2) / (255 - fringe));
+    }
+}
+
 }  // namespace
+
+void BeginWorld(int labelCount) {
+    if (labelCount <= 0) return;
+    int w = 0, h = 0;
+    nat::Call(nat::kGetActualScreenResolution, &w, &h);
+    if (w > 0 && h > 0) {
+        g_screenW = static_cast<float>(w);
+        g_screenH = static_cast<float>(h);
+    }
+    g_depth = std::clamp(static_cast<int>(std::round(g_screenH / 180.0f)), 4, 14);
+    // Distribute the available strips evenly instead of dropping the last labels' tails.
+    const int perTail = (360 - labelCount - 2 * g_depth) / labelCount;
+    g_rows = std::clamp(perTail, 2, g_depth);
+    g_smoothRows = std::clamp(perTail - g_rows, 0, g_rows);
+}
 
 void World(const WorldLabel& label) {
     if (label.title.empty()) return;
@@ -172,7 +251,10 @@ void World(const WorldLabel& label) {
 
     const float half = width * 0.5f;
     float x = std::clamp(label.x, half + 0.004f, 1.0f - half - 0.004f);
-    float top = std::clamp(label.y - height - 0.006f, 0.008f, 0.90f);
+    const float gap = (static_cast<float>(g_depth) + 1.0f) / g_screenH;
+    float top = label.y - height - gap;
+    if (top < 0.008f) top = label.y + gap;
+    top = std::clamp(top, 0.008f, 0.90f);
     Avoid(x, top, width, height, g_status, true);
     float gx0 = 0.0f, gy0 = 0.0f, gx1 = 0.0f, gy1 = 0.0f;
     if (gloss::Occupies(gx0, gy0, gx1, gy1)) {
@@ -194,7 +276,7 @@ void World(const WorldLabel& label) {
     int r = 255, g = 255, b = 255;
     Colour(label, r, g, b);
 
-    nat::Rect(x, top + height * 0.5f, width, height, 8, 10, 14, static_cast<int>(alpha * 0.62f));
+    LabelBackground(label, x, top, width, height, static_cast<int>(alpha * 0.62f));
     DrawLine(title, x, top + 0.003f, 4, titleScale, r, g, b, alpha, true);
     if (!detail.empty()) {
         DrawLine(detail, x, top + 0.003f + titleHeight, 0, detailScale, 210, 210, 210,

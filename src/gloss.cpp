@@ -7,6 +7,7 @@
 #include "dict.hpp"
 #include "fav.hpp"
 #include "ignore.hpp"
+#include "review.hpp"
 
 #include <windows.h>
 #include <sapi.h>
@@ -28,6 +29,7 @@ std::wstring g_speak;
 std::string g_title;
 std::vector<Gloss> g_shown;
 bool g_visible = false;
+bool g_hold = false;
 ULONGLONG g_hideAt = 0;
 HWND g_hwnd = nullptr;
 HANDLE g_ready = nullptr;
@@ -340,17 +342,39 @@ void Show(const std::string& title) {
     Publish(title, true);
 }
 
+void ShowNote(const std::string& title, const std::string& body, bool speak) {
+    Ensure();
+    const std::wstring card = Widen(body);
+    {
+        std::lock_guard<std::mutex> lock(g_mu);
+        g_title = title;
+        g_text = card;
+        g_speak = speak ? Widen(title) : std::wstring();
+        g_visible = true;
+        g_hideAt = g_hold ? 0 : WordHideAt();
+        g_shown.clear();
+    }
+    if (g_hwnd) PostMessageW(g_hwnd, kShow, 0, 0);
+}
+
+void Hold(bool hold) {
+    std::lock_guard<std::mutex> lock(g_mu);
+    g_hold = hold;
+    if (hold) g_hideAt = 0;
+}
+
 void ResetTimer() {
     std::lock_guard<std::mutex> lock(g_mu);
     if (g_visible) g_hideAt = WordHideAt();
 }
 
 int Favorite() {
-    if (!g_visible || g_shown.empty()) return -1;
+    if (!Visible() || g_shown.empty()) return -1;
     const std::vector<Gloss> shown = g_shown;
     const std::string title = g_title;
     int added = 0;
     bool failed = false;
+    bool progressFailed = false;
     for (const Gloss& gloss : shown) {
         ::Favorite item;
         item.word = gloss.word;
@@ -361,15 +385,22 @@ int Favorite() {
         item.object = title;
         const int result = fav::Add(item);
         if (result < 0) failed = true;
-        else added += result;
+        else {
+            added += result;
+            if (result == 1 && !review::RememberNew(item.word)) progressFailed = true;
+        }
+    }
+    if (failed || progressFailed) {
+        ShowNote(title, failed ? "收藏保存失败，请检查文件是否被占用。\nF5 关闭"
+                               : "已收藏，但复习进度保存失败。\n请检查文件后按 F11。\nF5 关闭", false);
+        return -1;
     }
     Publish(title, false);
-    if (added == 0 && failed) return -1;
     return added;
 }
 
 int Ignore() {
-    if (!g_visible || g_title.empty()) return -1;
+    if (!Visible() || g_title.empty() || g_shown.empty()) return -1;
     const std::vector<Gloss> shown = g_shown;
     const std::string title = g_title;
     int added = 0;

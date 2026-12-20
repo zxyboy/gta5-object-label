@@ -4,6 +4,7 @@
 #include "dict.hpp"
 #include "fav.hpp"
 #include "ignore.hpp"
+#include "practice.hpp"
 #include "log.hpp"
 #include "names.hpp"
 
@@ -117,8 +118,16 @@ void StartReload() {
         if (g_busy || g_ready) return;
     }
     config::Load(g_dir);
-    fav::Load(g_dir);
+    if (fav::Load(g_dir) < 0) {
+        practice::Stop();
+        Say("Cannot read favorites. Check the CSV and press F11.");
+        return;
+    }
     ignore::Load(g_dir);
+    if (!practice::Reload()) {
+        Say("Cannot reload review progress. Check the CSV and press F11.");
+        return;
+    }
 
     const Stamp levels = StampOf(L"ObjectLabel.levels.txt");
     const Stamp words = StampOf(L"ObjectLabel.dict.txt");

@@ -39,6 +39,7 @@ constexpr unsigned long long kGetLabelText = 0x7B5280EBA9840C72;
 constexpr unsigned long long kGetModelDimensions = 0x03E8D3D5F549087A;
 constexpr unsigned long long kOffsetFromWorld = 0x2274BC1C4885E333;
 constexpr unsigned long long kGetScreenCoord = 0x34E82F05DF2974F5;
+constexpr unsigned long long kGetActualScreenResolution = 0x873C9F3104101DD3;
 constexpr unsigned long long kDrawRect = 0x3A618A217E5154F0;
 constexpr unsigned long long kBeginText = 0x25FBB336DF1804CB;
 // PLAYER_NAME inserts the bytes as written. KEYBOARD_DISPLAY treats a leading
@@ -56,6 +57,11 @@ constexpr unsigned long long kSetTextDropshadow = 0x465C84BC39F1C351;
 constexpr unsigned long long kSetTextWrap = 0x63145D9C883A1A70;
 constexpr unsigned long long kIsPauseMenuActive = 0xB0034A223497FFCB;
 constexpr unsigned long long kIsCutsceneActive = 0x991251AFC3981F84;
+constexpr unsigned long long kGetMissionFlag = 0xA33CDCCDA663159E;
+constexpr unsigned long long kGetPlayerWantedLevel = 0xE28E54788CE8F12D;
+constexpr unsigned long long kDisableControlAction = 0xFE99B66D079CF6BC;
+constexpr unsigned long long kIsControlPressed = 0xF3A21BCD95725A4A;
+constexpr unsigned long long kIsDisabledControlPressed = 0xE2587F8CBBD87B1D;
 constexpr unsigned long long kIsControlJustPressed = 0x580417101DDB492F;
 constexpr unsigned long long kIsDisabledControlJustPressed = 0x91AEF906BCA88877;
 constexpr unsigned long long kUsingKeyboard = 0xA571D46727E2B718;
@@ -291,6 +297,16 @@ inline bool ControlJustPressed(int pad, int control) {
 inline bool DisabledControlJustPressed(int pad, int control) {
     return Invoke<int>(kIsDisabledControlJustPressed, pad, control) != 0;
 }
+
+inline bool Held(int control) {
+    return Invoke<int>(kIsControlPressed, 0, control) || Invoke<int>(kIsDisabledControlPressed, 0, control);
+}
+
+inline void Disable(int control) { Call(kDisableControlAction, 0, control, 1); }
+
+inline bool OnMission() { return Invoke<int>(kGetMissionFlag) != 0; }
+
+inline bool Wanted() { return Invoke<int>(kGetPlayerWantedLevel, PlayerId()) > 0; }
 
 inline bool UsingKeyboard(int pad) { return Invoke<int>(kUsingKeyboard, pad) != 0; }
 

@@ -11,6 +11,7 @@
 #include "module.hpp"
 #include "dict.hpp"
 #include "names.hpp"
+#include "practice.hpp"
 #include "natives.hpp"
 #include "reload.hpp"
 #include "shv.hpp"
@@ -67,6 +68,11 @@ HoldKey g_keyLookupMouse{VK_XBUTTON1};
 HoldKey g_keyFavorite{VK_F6};
 HoldKey g_keyIgnore{VK_DELETE};
 HoldKey g_keyClose{VK_F5};
+HoldKey g_keyRecall{VK_END};
+HoldKey g_keyReview{VK_OEM_5};
+HoldKey g_keySeek{VK_OEM_1};
+bool g_backPending = false;
+bool g_talkHeld = false;
 
 std::string g_focusTitle;
 
@@ -224,10 +230,79 @@ void ClearInput() {
     g_model.store(0);
     g_unknown.store(0);
     g_sightToggle.store(0);
+    g_backPending = false;
+    g_talkHeld = false;
     garage::Clear();
 }
 
-void ApplyInput() {
+void PracticeInput(int player, bool control) {
+    const bool pad = !nat::UsingKeyboard(0);
+    auto tapped = [pad](int id) {
+        return pad && (nat::ControlJustPressed(0, id) || nat::DisabledControlJustPressed(0, id));
+    };
+    const bool back = pad && nat::Held(20);
+    const bool right = tapped(190), down = tapped(187), up = tapped(188);
+    const bool review = Pressed(g_keyReview) || (back && right);
+    const bool seek = Pressed(g_keySeek) || (back && down);
+    const bool recall = Pressed(g_keyRecall) || up;
+    // Back is also the modifier for starting a session. A chord must not submit an answer.
+    if (tapped(20)) g_backPending = true;
+    if (!pad || review || seek || recall) g_backPending = false;
+    const bool padLookup = g_backPending && !back;
+    if (!back) g_backPending = false;
+    const bool keyboardLookup = Pressed(g_keyLookup);
+    const bool lookup = Pressed(g_keyLookupMouse) || keyboardLookup || padLookup;
+    const bool close = Pressed(g_keyClose) || tapped(189);
+    const bool yes = Pressed(g_keyFavorite) || (right && !back);
+    const bool no = Pressed(g_keyIgnore) || (down && !back);
+    const bool talk = (GetAsyncKeyState(VK_SPACE) & 0x8000) != 0 || (pad && nat::Held(44));
+    const bool talkStart = talk && !g_talkHeld;
+    const bool talkEnd = !talk && g_talkHeld;
+    g_talkHeld = talk;
+
+    const bool toggle = review || seek || recall;
+    const bool active = practice::Busy();
+    if (active || toggle) {
+        if (!config::Get().enabled || !player || !control || nat::PedInVehicle(player) ||
+            nat::Wanted() || nat::OnMission()) {
+            if (active) practice::Stop();
+            g_backPending = false;
+            return;
+        }
+        if (pad) {
+            nat::Disable(27);  // phone
+            nat::Disable(19);  // character wheel
+            nat::Disable(52);  // context secondary
+            nat::Disable(20);  // expand radar
+            if (!practice::Seeking()) nat::Disable(44);  // RB / cover
+        } else {
+            if (!practice::Seeking()) nat::Disable(22);  // Space / jump
+            nat::Disable(38);  // pickup
+            nat::Disable(46);  // talk
+        }
+        nat::Disable(51);  // E / D-pad right: context
+        if (close) {
+            practice::Stop();
+            g_backPending = false;
+        } else if (toggle) {
+            practice::Toggle(review ? practice::Mode::Review : seek ? practice::Mode::Seek : practice::Mode::Recall);
+        } else if (lookup) practice::Handle(practice::Action::Confirm, g_focusTitle);
+        else if (talkEnd) practice::Handle(practice::Action::Release, g_focusTitle);
+        else if (talkStart) practice::Handle(practice::Action::Talk, g_focusTitle);
+        else if (yes) practice::Handle(practice::Action::Correct, g_focusTitle);
+        else if (no) practice::Handle(practice::Action::Wrong, g_focusTitle);
+        return;
+    }
+    if (lookup && !g_focusTitle.empty()) {
+        if (!gloss::Visible() || gloss::Title() != g_focusTitle) gloss::Show(g_focusTitle);
+        else gloss::ResetTimer();
+    }
+    if (close) gloss::Hide();
+    else if (yes && gloss::Visible()) gloss::Favorite();
+    else if (no && gloss::Visible()) gloss::Ignore();
+}
+
+void ApplyInput(int player, bool control) {
     Settings& cfg = config::Get();
     bool changed = false;
     if (g_toggle.exchange(0)) {
@@ -259,24 +334,7 @@ void ApplyInput() {
         if (cfg.maxDistance >= 1.0f && cfg.distance > cfg.maxDistance) cfg.distance = cfg.maxDistance;
         changed = true;
     }
-    // Control 20 is INPUT_MULTIPLAYER_INFO: Xbox View/Back, PlayStation Share or the touchpad.
-    // The same control is Z on a keyboard, so only honor it while a pad is the active input.
-    const bool padLookup = !nat::UsingKeyboard(0) && nat::ControlJustPressed(0, 20);
-    if ((Pressed(g_keyLookup) || Pressed(g_keyLookupMouse) || padLookup) && !g_focusTitle.empty()) {
-        if (!gloss::Visible() || gloss::Title() != g_focusTitle) gloss::Show(g_focusTitle);
-        else gloss::ResetTimer();
-    }
-    const bool padClose = gloss::Visible() && !nat::UsingKeyboard(0) &&
-                          (nat::ControlJustPressed(0, 189) || nat::DisabledControlJustPressed(0, 189));
-    if (Pressed(g_keyClose) || padClose) gloss::Hide();
-    // D-pad right is control 190. It is usually disabled during play, so read both states.
-    const bool padFavorite = gloss::Visible() && !nat::UsingKeyboard(0) &&
-                             (nat::ControlJustPressed(0, 190) || nat::DisabledControlJustPressed(0, 190));
-    if (gloss::Visible() && (Pressed(g_keyFavorite) || padFavorite)) gloss::Favorite();
-    // D-pad down is control 187. Same as the other pad shortcuts, read it only while a pad is active.
-    const bool padIgnore = gloss::Visible() && !nat::UsingKeyboard(0) &&
-                           (nat::ControlJustPressed(0, 187) || nat::DisabledControlJustPressed(0, 187));
-    if (gloss::Visible() && (Pressed(g_keyIgnore) || padIgnore)) gloss::Ignore();
+    PracticeInput(player, control);
     const int countDelta = HeldStep(g_keyCountUp) - HeldStep(g_keyCountDown);
     if (countDelta != 0) {
         cfg.maxLabels += countDelta * 5;
@@ -402,11 +460,12 @@ void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg
     }
     if (Storefront(name.title)) {
         if (const char* place = names::PlaceNear(pos.x, pos.y, pos.z, 15.0f)) {
+            if (practice::Seeking()) return;
             name.title = place;
             name.known = true;
         }
     }
-    if (!name.known && !cfg.showUnknown) return;
+    if (!name.known && (!cfg.showUnknown || practice::Seeking())) return;
 
     ScrVec minimum{};
     ScrVec maximum{};
@@ -434,7 +493,7 @@ void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg
     if (!nat::WorldToScreen(pos.x, pos.y, top, &sx, &sy)) return;
     if (sx < -0.02f || sx > 1.02f || sy < -0.02f || sy > 1.02f) return;
 
-    if (cfg.lineOfSight) {
+    if (cfg.lineOfSight || practice::Seeking()) {
         ScrVec centre = pos;
         centre.z += 0.3f;
         float slack = 0.6f;
@@ -546,7 +605,10 @@ void AddPlaces(const Settings& cfg, float px, float py, float pz, std::vector<Ca
 
 void ScanPool(int* handles, int count, int kind, int player, int vehicle, const Settings& cfg, float px,
               float py, float pz, std::unordered_set<int>& seen, std::vector<Cand>& out) {
-    if (!Want(cfg.filter, kind)) return;
+    if (practice::Seeking()) {
+        // Only physical props and pickups can be selected or submitted in Seek.
+        if (kind != 3 && kind != 5) return;
+    } else if (!Want(cfg.filter, kind)) return;
     for (int i = 0; i < count; ++i) {
         Consider(handles[i], kind, player, vehicle, cfg, px, py, pz, seen, out);
     }
@@ -568,17 +630,24 @@ void DrawStatus(bool enabled) {
         "- = distance, 5 m    [ ] how many, 5\n"
         "E look up the yellow name\n"
         "Delete or D-pad down ignore the looked-up words\n"
+        "End / D-pad up recall    \\ / Back + right review\n"
+        "; / Back + down seek    Delete / down skip\n"
+        "Hold Space / RB to speak    F5 / left exit\n"
         "Page Up car    Page Down aircraft    Home boat";
     const Settings& cfg = config::Get();
     std::string primary = "Labels   ";
     if (!enabled) primary += "off";
-    else primary += FilterName(cfg.filter);
+    else primary += practice::Seeking() ? "Props + Items" : FilterName(cfg.filter);
+    if (!practice::Status().empty()) {
+        primary += "   ";
+        primary += practice::Status();
+    }
     primary += "   ";
     primary += Meters(cfg.distance);
     primary += "   show ";
     primary += std::to_string(cfg.maxLabels);
     if (!cfg.showUnknown) primary += "   named only";
-    if (!cfg.lineOfSight) primary += "   through walls";
+    if (!cfg.lineOfSight && !practice::Seeking()) primary += "   through walls";
     if (!cfg.mapBlips) primary += "   map off";
     primary += "   Insert help";
     draw::Status(primary, cfg.showHelp ? keys : "", notice);
@@ -750,18 +819,22 @@ void Tick() {
     ApplyHelpToggle();
     RefreshMapBlips();
     if (nat::PlayerSwitchInProgress()) {
+        if (practice::Busy()) practice::Stop();
         ClearInput();
         g_focusTitle.clear();
         return;
     }
     const int player = CurrentPlayerPed();
     const bool control = player != 0 && nat::PlayerControlOn(nat::PlayerId());
-    if ((nat::PauseMenu() || nat::Cutscene()) && !control) {
+    if (nat::PauseMenu() || nat::Cutscene()) {
+        if (practice::Busy()) practice::Stop();
         ClearInput();
         g_focusTitle.clear();
         return;
     }
-    ApplyInput();
+    if (player != g_lastPed && practice::Busy()) practice::Stop();
+    ApplyInput(player, control);
+    practice::Tick();
     if (player != 0) garage::Tick(player);
     const Settings& cfg = config::Get();
     if (!cfg.enabled) {
@@ -787,7 +860,7 @@ void Tick() {
         DrawStatus(true);
         return;
     }
-    if (cfg.lineOfSight) BeginSight();
+    if (cfg.lineOfSight || practice::Seeking()) BeginSight();
     std::vector<Cand> found;
     found.reserve(64);
     std::unordered_set<int> seen;
@@ -847,7 +920,10 @@ void Tick() {
     }
 
     std::vector<Cand> places;
-    AddPlaces(cfg, origin.x, origin.y, origin.z, places);
+    if (!practice::Seeking()) AddPlaces(cfg, origin.x, origin.y, origin.z, places);
+    // Reserve room for place labels before picking a focus or a Seek target.
+    const size_t capacity = static_cast<size_t>(draw::kWorldCapacity) - places.size();
+    if (shown.size() > capacity) shown.resize(capacity);
 
     const Cand* focus = nullptr;
     float best = 0.05f;
@@ -864,6 +940,7 @@ void Tick() {
 
     // World labels need the current frame's panel bounds when Insert is pressed.
     DrawStatus(true);
+    draw::BeginWorld(static_cast<int>(shown.size() + places.size()));
     auto paint = [&](const Cand& cand, bool focused, float range) {
         WorldLabel label;
         label.x = cand.x;
@@ -873,8 +950,15 @@ void Tick() {
         label.kind = cand.kind;
         label.focused = focused;
         label.known = cand.known;
-        label.title = cand.title;
-        label.detail = DetailOf(cand, cfg);
+        if (practice::Busy()) {
+            char meters[32];
+            std::snprintf(meters, sizeof(meters), "%.1f m", cand.dist);
+            label.title = meters;
+            label.detail.clear();
+        } else {
+            label.title = cand.title;
+            label.detail = DetailOf(cand, cfg);
+        }
         draw::World(label);
     };
     for (const Cand& cand : shown) {
@@ -887,8 +971,15 @@ void Tick() {
     }
     if (focus) paint(*focus, true, focusRange);
     g_focusTitle = focus ? focus->title : std::string();
+    if (practice::Recall()) practice::Focus(g_focusTitle);
+    if (practice::Seeking()) {
+        std::vector<std::string> titles;
+        titles.reserve(shown.size());
+        for (const Cand& cand : shown) titles.push_back(cand.title);
+        practice::Nearby(titles);
+    }
     const char* zone = names::Zone(origin.x, origin.y, origin.z);
-    if (zone && zone[0]) draw::Corner(zone);
+    if (!practice::Busy() && zone && zone[0]) draw::Corner(zone);
 }
 
 }  // namespace
@@ -927,8 +1018,11 @@ void ScriptMain() {
     }
     config::Load(directory);
     dict::Load(directory);
-    fav::Load(directory);
+    const bool favoritesLoaded = fav::Load(directory) >= 0;
     ignore::Load(directory);
+    if (!practice::Load(directory) || !favoritesLoaded) {
+        gloss::ShowNote("", "收藏或复习文件读取失败，请检查后按 F11。", false);
+    }
     garage::Load(directory);
     const int count = names::Load(directory);
     modlog::Write("ready, " + std::to_string(count) + " english names");

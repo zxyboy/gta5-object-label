@@ -16,6 +16,11 @@ struct WorldLabel {
 
 namespace draw {
 
+// Within 360 rectangles: one background and at least two strips per label,
+// plus up to 28 strips for the highlighted pointer.
+constexpr int kWorldCapacity = (360 - 28) / 3;
+
+void BeginWorld(int labelCount);
 void World(const WorldLabel& label);
 void Status(const std::string& status, const std::string& help, const std::string& notice);
 void Corner(const std::string& text);
