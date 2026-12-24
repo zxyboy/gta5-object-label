@@ -6,6 +6,7 @@
 #include "config.hpp"
 #include "dict.hpp"
 #include "fav.hpp"
+#include "highlight.hpp"
 #include "ignore.hpp"
 #include "listen.hpp"
 #include "review.hpp"
@@ -113,20 +114,28 @@ std::string Card(const std::string& title) {
             out += "\n";
         }
     };
-    if (words.size() > 1) {
-        const Gloss whole = dict::Lookup(phrase);
-        if (whole.found) append(phrase, whole);
-    }
+    const Gloss item = dict::LookupItem(title);
+    if (item.found) append(title, item);
     for (const std::string& word : words) append(word, dict::Lookup(word));
+    out += "\n";
     if (ignore::Hides(title)) {
-        out += "\n已忽略\n已写入 ObjectLabel.ignore.txt\n这些名字不再显示\n";
-    } else if (saved) {
-        out += "\n已收藏 ";
-        out += std::to_string(fav::Count());
-        out += " 条\n已写入 ObjectLabel.favorites.csv\n";
+        out += "已忽略，名字不再显示\nDelete 或方向键下从忽略名单移除\n";
     } else {
-        out += "\nF6 或方向键右收藏整句\nDelete 或方向键下忽略这句，不再显示\nF5 或方向键左关闭\n";
+        out += "Delete 或方向键下忽略这句，不再显示\n";
     }
+    if (saved) {
+        out += "已收藏 ";
+        out += std::to_string(fav::Count());
+        out += " 条\nF6 或方向键右取消收藏\n";
+    } else {
+        out += "F6 或方向键右收藏整句\n";
+    }
+    if (highlight::Has(title)) {
+        out += "已重点显示\nH 或方向键上从重点名单移除\n";
+    } else {
+        out += "H 或方向键上加入重点显示\n";
+    }
+    out += "F5 或方向键左关闭\n";
     out += "按住空格或 RB 检查发音  ";
     out += speech::Engine();
     out += "\n";
@@ -242,7 +251,11 @@ void Paint(HWND hwnd) {
     FillRect(dc, &rect, bg);
     DeleteObject(bg);
     SetBkMode(dc, TRANSPARENT);
-    SetTextColor(dc, RGB(255, 214, 96));
+    const Settings& paintCfg = config::Get();
+    const COLORREF normal = RGB(255, 214, 96);
+    const COLORREF marked = RGB(paintCfg.highlightR, paintCfg.highlightG, paintCfg.highlightB);
+    bool titleLine = true;
+    SetTextColor(dc, normal);
     HFONT font = CreateFontW(-28, 0, 0, 0, FW_NORMAL, FALSE, FALSE, FALSE, DEFAULT_CHARSET,
                               OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS, CLEARTYPE_QUALITY,
                               DEFAULT_PITCH | FF_DONTCARE, L"Microsoft YaHei UI");
@@ -255,6 +268,8 @@ void Paint(HWND hwnd) {
         size_t end = text.find(L'\n', start);
         if (end == std::wstring::npos) end = text.size();
         std::wstring line = text.substr(start, end - start);
+        SetTextColor(dc, titleLine && highlight::Has(Title()) ? marked : normal);
+        titleLine = false;
         const bool ok = !line.empty() && line[0] == L'✓';
         const bool bad = !line.empty() && line[0] == L'✗';
         int textLeft = left;
@@ -484,8 +499,19 @@ void ResetTimer() {
 int Favorite() {
     if (!Visible() || g_shown.empty()) return -1;
     const std::string title = g_title;
-    const std::string phrase = Phrase(Words(title));
+    std::string phrase = Phrase(Words(title));
     if (phrase.empty()) return -1;
+    for (char& c : phrase) {
+        if (c >= 'A' && c <= 'Z') c = static_cast<char>(c + 32);
+    }
+    if (fav::Has(phrase)) {
+        if (!fav::Change({}, {phrase})) {
+            ShowNote(title, "取消收藏失败，请检查文件是否被占用。\nF5 关闭", false);
+            return -1;
+        }
+        Publish(title, false);
+        return 1;
+    }
     const Gloss gloss = dict::Lookup(phrase);
     ::Favorite item;
     item.word = phrase;
@@ -506,14 +532,30 @@ int Favorite() {
     return added;
 }
 
+int Highlight() {
+    if (!Visible() || g_title.empty() || g_shown.empty()) return -1;
+    const std::string title = g_title;
+    const int changed = highlight::Has(title) ? highlight::Remove(title) : highlight::Add(title);
+    if (changed < 0) {
+        ShowNote(title, "重点名单保存失败，请检查文件是否被占用。\nF5 关闭", false);
+        return -1;
+    }
+    Publish(title, false);
+    return changed;
+}
+
 int Ignore() {
     if (!Visible() || g_title.empty() || g_shown.empty()) return -1;
     const std::string title = g_title;
     const std::string phrase = Phrase(Words(title));
     if (phrase.empty()) return -1;
-    const int added = ignore::Add(phrase);
+    const int changed = ignore::Hides(title) ? ignore::Remove(title) : ignore::Add(phrase);
+    if (changed < 0) {
+        ShowNote(title, "忽略名单保存失败，请检查文件是否被占用。\nF5 关闭", false);
+        return -1;
+    }
     Publish(title, false);
-    return added;
+    return changed;
 }
 
 void Hide() {

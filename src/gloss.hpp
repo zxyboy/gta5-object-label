@@ -15,6 +15,7 @@ void Hold(bool hold);
 void ResetTimer();
 int Favorite();
 int Ignore();
+int Highlight();
 void Hide();
 bool Visible();
 std::string Title();

@@ -3,6 +3,7 @@
 #include "config.hpp"
 #include "draw.hpp"
 #include "fav.hpp"
+#include "highlight.hpp"
 #include "ignore.hpp"
 #include "garage.hpp"
 #include "gap.hpp"
@@ -70,6 +71,7 @@ HoldKey g_keyLookup{'E'};
 HoldKey g_keyLookupMouse{VK_XBUTTON1};
 HoldKey g_keyFavorite{VK_F6};
 HoldKey g_keyIgnore{VK_DELETE};
+HoldKey g_keyHighlight{'H'};
 HoldKey g_keyClose{VK_F5};
 HoldKey g_keyRecall{VK_END};
 HoldKey g_keyReview{VK_OEM_5};
@@ -382,7 +384,9 @@ void PracticeInput(int player, bool control) {
     const bool left = padTap(234, 189, 174, g_leftDown);
     const bool review = Pressed(g_keyReview) || (back && right);
     const bool seek = Pressed(g_keySeek) || (back && down);
-    const bool recall = Pressed(g_keyRecall) || up;
+    const bool cardOpen = gloss::Visible() && !practice::Busy();
+    const bool recall = Pressed(g_keyRecall) || (up && !cardOpen);
+    const bool mark = Pressed(g_keyHighlight) || (up && cardOpen);
     // Back is also the modifier for starting a session. A chord must not submit an answer.
     if (backTap) g_backPending = true;
     if (!pad || review || seek || recall) g_backPending = false;
@@ -444,6 +448,9 @@ void PracticeInput(int player, bool control) {
     } else if (no && gloss::Visible()) {
         StopPronounce();
         gloss::Ignore();
+    } else if (mark && gloss::Visible()) {
+        StopPronounce();
+        gloss::Highlight();
     } else if (talkEnd) FinishPronounce();
     else if (talkStart && gloss::Visible()) BeginPronounce();
 }
@@ -893,8 +900,9 @@ void DrawStatus(bool enabled) {
         "F12 save the car, aircraft, or boat you are driving\n"
         "- = distance, 5 m    [ ] how many, 5\n"
         "E / Back / D-pad right look up the yellow name\n"
-        "Delete or D-pad down ignore the looked-up words\n"
-        "End / D-pad up recall    \\ / Back + right review\n"
+        "F6 / D-pad right favorite or unfavorite    Delete / down ignore or restore\n"
+        "H / D-pad up highlight or unhighlight while the card is open\n"
+        "End recall    \\ / Back + right review\n"
         "; / Back + down seek    Delete / down skip\n"
         "Hold Space / RB to speak    F5 / left exit\n"
         "Look up a word, then hold Space / RB to check pronunciation\n"
@@ -1228,13 +1236,14 @@ void Tick() {
         label.kind = cand.kind;
         label.focused = focused;
         label.known = cand.known;
+        label.highlight = !practice::Busy() && !cand.hideWord && highlight::Has(cand.title);
         if (practice::Busy() || cand.hideWord) {
             char meters[32];
             std::snprintf(meters, sizeof(meters), "%.1f m", cand.dist);
             label.title = meters;
             label.detail.clear();
         } else {
-            label.title = cand.title;
+            label.title = label.highlight ? "* " + cand.title : cand.title;
             label.detail = DetailOf(cand, cfg);
         }
         draw::World(label);
@@ -1305,6 +1314,7 @@ void ScriptMain() {
     dict::Load(directory);
     const bool favoritesLoaded = fav::Load(directory) >= 0;
     ignore::Load(directory);
+    highlight::Load(directory);
     if (!practice::Load(directory) || !favoritesLoaded) {
         gloss::ShowNote("", "收藏或复习文件读取失败，请检查后按 F11。", false);
     }

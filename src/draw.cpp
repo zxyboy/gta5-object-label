@@ -1,5 +1,6 @@
 #include "draw.hpp"
 
+#include "config.hpp"
 #include "gloss.hpp"
 #include "natives.hpp"
 
@@ -109,6 +110,13 @@ void Avoid(float& x, float& top, float width, float height, const Band& band, bo
 }
 
 void Colour(const WorldLabel& label, int& r, int& g, int& b) {
+    if (label.highlight) {
+        const Settings& cfg = config::Get();
+        r = cfg.highlightR;
+        g = cfg.highlightG;
+        b = cfg.highlightB;
+        return;
+    }
     if (label.focused) {
         r = 255;
         g = 214;
@@ -235,7 +243,7 @@ void World(const WorldLabel& label) {
     if (label.title.empty()) return;
     const std::string title = Clean(label.title);
     const std::string detail = Clean(label.detail);
-    const float titleScale = label.focused ? 0.42f : 0.34f;
+    const float titleScale = label.focused || label.highlight ? 0.42f : 0.34f;
     const float detailScale = 0.26f;
     float width = nat::TextWidth(title.c_str(), 4, titleScale);
     if (!detail.empty()) {

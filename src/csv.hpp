@@ -21,6 +21,21 @@ bool Replace(const std::filesystem::path& path, Write write) {
     if (out) {
         std::filesystem::rename(temp, path, ec);
         if (!ec) return true;
+        // Windows rename will not overwrite an existing file.
+        auto backup = path;
+        backup += ".bak";
+        std::filesystem::remove(backup, ec);
+        ec.clear();
+        std::filesystem::rename(path, backup, ec);
+        if (!ec) {
+            std::filesystem::rename(temp, path, ec);
+            if (!ec) {
+                std::filesystem::remove(backup, ec);
+                return true;
+            }
+            std::error_code restore;
+            std::filesystem::rename(backup, path, restore);
+        }
     }
     std::filesystem::remove(temp, ec);
     return false;

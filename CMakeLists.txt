@@ -13,6 +13,7 @@ add_library(objectlabel_core STATIC
     src/dict.cpp
     src/fav.cpp
     src/ignore.cpp
+    src/highlight.cpp
     src/review.cpp
     src/speechmatch.cpp
 )
@@ -80,6 +81,9 @@ if(WIN32)
         COMMAND ${CMAKE_COMMAND} -E copy_if_different
             "${CMAKE_SOURCE_DIR}/ObjectLabel.ignore.txt"
             "$<TARGET_FILE_DIR:ObjectLabel>/ObjectLabel.ignore.txt"
+        COMMAND ${CMAKE_COMMAND} -E copy_if_different
+            "${CMAKE_SOURCE_DIR}/ObjectLabel.highlight.txt"
+            "$<TARGET_FILE_DIR:ObjectLabel>/ObjectLabel.highlight.txt"
     )
     if(EXISTS "${CMAKE_SOURCE_DIR}/ObjectLabel.asr.txt")
         add_custom_command(TARGET ObjectLabel POST_BUILD

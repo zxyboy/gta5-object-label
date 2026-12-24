@@ -10,6 +10,7 @@ struct WorldLabel {
     int kind = 3;
     bool focused = false;
     bool known = false;
+    bool highlight = false;
     std::string title;
     std::string detail;
 };

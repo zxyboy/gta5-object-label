@@ -3,6 +3,7 @@
 #include "config.hpp"
 #include "dict.hpp"
 #include "fav.hpp"
+#include "highlight.hpp"
 #include "ignore.hpp"
 #include "listen.hpp"
 #include "practice.hpp"
@@ -126,6 +127,7 @@ void StartReload() {
         return;
     }
     ignore::Load(g_dir);
+    highlight::Load(g_dir);
     if (!practice::Reload()) {
         Say("Cannot reload review progress. Check the CSV and press F11.");
         return;

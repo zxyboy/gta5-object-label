@@ -24,6 +24,7 @@ struct Level {
 
 struct Table {
     std::unordered_map<std::string, Row> rows;
+    std::unordered_map<std::string, Row> items;
     std::unordered_map<std::string, std::vector<Level>> levels;
     bool hasLevels = false;
 };
@@ -32,11 +33,24 @@ namespace {
 
 std::shared_ptr<const Table> g_table = std::make_shared<Table>();
 
-std::string Lower(std::string text) {
-    for (char& c : text) {
-        if (c >= 'A' && c <= 'Z') c = static_cast<char>(c + 32);
+// Hyphen and space are the same in names such as Chain-Link Gate / chain link fence.
+std::string Key(const std::string& text) {
+    std::string out;
+    out.reserve(text.size());
+    bool space = false;
+    for (unsigned char c : text) {
+        if (c >= 'A' && c <= 'Z') c = static_cast<unsigned char>(c + 32);
+        if (c == '-' || c == ' ' || c == '\t') {
+            if (!out.empty()) space = true;
+            continue;
+        }
+        if (space) {
+            out.push_back(' ');
+            space = false;
+        }
+        out.push_back(static_cast<char>(c));
     }
-    return text;
+    return out;
 }
 
 std::string Field(const std::string& line, size_t& pos) {
@@ -105,7 +119,7 @@ void LoadLevels(const std::wstring& directory, Table& table) {
         if (!line.empty() && line.back() == '\r') line.pop_back();
         if (line.empty() || line[0] == '#') continue;
         size_t at = 0;
-        const std::string word = Lower(Field(line, at));
+        const std::string word = Key(Field(line, at));
         Level row;
         row.pos = Field(line, at);
         row.level = Field(line, at);
@@ -115,7 +129,8 @@ void LoadLevels(const std::wstring& directory, Table& table) {
     modlog::Write("word levels " + std::to_string(table.levels.size()));
 }
 
-int LoadRows(const std::filesystem::path& path, Table& table) {
+int LoadRows(const std::filesystem::path& path, std::unordered_map<std::string, Row>& rows,
+             std::unordered_map<std::string, Row>* items) {
     std::ifstream in(path);
     if (!in) {
         modlog::Write("no " + path.filename().string());
@@ -132,13 +147,14 @@ int LoadRows(const std::filesystem::path& path, Table& table) {
         if (!line.empty() && line.back() == '\r') line.pop_back();
         if (line.empty() || line[0] == '#') continue;
         size_t at = 0;
-        std::string word = Lower(Field(line, at));
+        std::string word = Key(Field(line, at));
         Row row;
         row.pos = Field(line, at);
         row.phonetic = Field(line, at);
         row.chinese = Field(line, at);
         if (word.empty() || (row.chinese.empty() && row.phonetic.empty())) continue;
-        if (!table.rows.emplace(std::move(word), std::move(row)).second) continue;
+        if (items) items->emplace(word, row);
+        if (!rows.emplace(std::move(word), std::move(row)).second) continue;
         ++added;
     }
     return added;
@@ -152,10 +168,10 @@ std::shared_ptr<const Table> Build(const std::wstring& directory) {
     table->hasLevels = !table->levels.empty();
     std::filesystem::path path(directory);
     path /= L"ObjectLabel.dict.txt";
-    const int base = LoadRows(path, *table);
+    const int base = LoadRows(path, table->rows, nullptr);
     std::filesystem::path items(directory);
     items /= L"ObjectLabel.items.txt";
-    const int extra = LoadRows(items, *table);
+    const int extra = LoadRows(items, table->rows, &table->items);
     modlog::Write("dictionary entries " + std::to_string(base) + " + " + std::to_string(extra) +
                   " item names");
     return table;
@@ -180,11 +196,11 @@ bool HasLevels(const Table& table) { return table.hasLevels; }
 
 bool HasLevels() { return HasLevels(*g_table); }
 
-Gloss Lookup(const Table& table, const std::string& word) {
+Gloss Find(const Table& table, const std::unordered_map<std::string, Row>& rows, const std::string& word) {
     Gloss gloss;
-    gloss.word = Lower(word);
-    const auto it = table.rows.find(gloss.word);
-    if (it != table.rows.end()) {
+    gloss.word = Key(word);
+    const auto it = rows.find(gloss.word);
+    if (it != rows.end()) {
         gloss.found = true;
         gloss.pos = it->second.pos;
         gloss.phonetic = it->second.phonetic;
@@ -194,6 +210,12 @@ Gloss Lookup(const Table& table, const std::string& word) {
     return gloss;
 }
 
+Gloss Lookup(const Table& table, const std::string& word) { return Find(table, table.rows, word); }
+
 Gloss Lookup(const std::string& word) { return Lookup(*g_table, word); }
+
+Gloss LookupItem(const Table& table, const std::string& word) { return Find(table, table.items, word); }
+
+Gloss LookupItem(const std::string& word) { return LookupItem(*g_table, word); }
 
 }  // namespace dict

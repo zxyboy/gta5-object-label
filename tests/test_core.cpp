@@ -2,6 +2,8 @@
 #include "dict.hpp"
 #include "fav.hpp"
 #include "gap.hpp"
+#include "highlight.hpp"
+#include "ignore.hpp"
 #include "log.hpp"
 #include "names.hpp"
 #include "speechmatch.hpp"
@@ -194,6 +196,23 @@ void TestDict(const std::filesystem::path& dir) {
     Expect(dog.level == "B2", "dog falls back to another part of speech, got " + dog.level);
     const Gloss missing = dict::Lookup("zzzznotaword");
     Expect(!missing.found && missing.level.empty(), "unknown word stays missing");
+    WriteFile(dir / "ObjectLabel.items.txt",
+              "chain-link gate\tn\t/tʃeɪn lɪŋk ɡeɪt/\t铁丝网大门\n"
+              "chain-link fence\tn\t/tʃeɪn lɪŋk fens/\t铁丝网围栏\n");
+    Expect(dict::Load(Wide(dir)) == 5, "item names load beside the dictionary");
+    const Gloss gate = dict::LookupItem("Chain-Link Gate");
+    Expect(gate.found && gate.chinese == "铁丝网大门", "hyphenated gate matches the item name");
+    const Gloss fence = dict::LookupItem("Chain Link Fence");
+    Expect(fence.found && fence.chinese == "铁丝网围栏", "spaced fence matches the hyphenated item name");
+    Expect(!dict::LookupItem("Bench").found, "dictionary words stay out of the item table");
+    WriteFile(dir / "ObjectLabel.items.txt",
+              "bench\tn\t/bentʃ/\t物品长凳\n"
+              "chain-link gate\tn\t/tʃeɪn lɪŋk ɡeɪt/\t铁丝网大门\n");
+    Expect(dict::Load(Wide(dir)) == 4, "item names reload");
+    const Gloss itemBench = dict::LookupItem("Bench");
+    const Gloss dictBench = dict::Lookup("Bench");
+    Expect(itemBench.found && itemBench.chinese == "物品长凳", "original name reads ObjectLabel.items.txt");
+    Expect(dictBench.found && dictBench.chinese == "长凳", "word lookup still uses the dictionary");
 }
 
 void TestFavorites(const std::filesystem::path& dir) {
@@ -208,12 +227,52 @@ void TestFavorites(const std::filesystem::path& dir) {
     Expect(fav::Add(bench) == 1, "first favorite is stored");
     Expect(fav::Add(bench) == 0, "the same word is not stored twice");
     Expect(fav::Has("bench") && fav::Count() == 1, "favorite can be found");
-    std::ifstream saved(dir / "ObjectLabel.favorites.csv");
-    std::string body((std::istreambuf_iterator<char>(saved)), std::istreambuf_iterator<char>());
+    std::string body;
+    {
+        std::ifstream saved(dir / "ObjectLabel.favorites.csv");
+        body.assign(std::istreambuf_iterator<char>(saved), std::istreambuf_iterator<char>());
+    }
     Expect(body.find("bench") != std::string::npos && body.find("A1") != std::string::npos &&
                body.find("长凳") != std::string::npos,
            "export file contains the word");
     Expect(fav::Load(Wide(dir)) == 1 && fav::Has("Bench"), "export file loads again");
+    Expect(fav::Change({}, {"bench"}), "favorite can be removed");
+    Expect(!fav::Has("bench") && fav::Count() == 0, "removed favorite is gone");
+    Expect(fav::Load(Wide(dir)) == 0, "removed favorite stays gone after reload");
+}
+
+void TestIgnore(const std::filesystem::path& dir) {
+    WriteFile(dir / "ObjectLabel.ignore.txt",
+              "# keep this comment\n"
+              "bench\n"
+              "chain link gate\n");
+    Expect(ignore::Load(Wide(dir)) == 2, "ignore list loads two names");
+    Expect(ignore::Hides("Bench") && ignore::Hides("Chain-Link Gate"), "ignored names stay hidden");
+    Expect(!ignore::Hides("Park Bench") && !ignore::Hides("Patio Lounger Table"),
+           "a single ignored word does not hide a longer name");
+    Expect(ignore::Remove("Chain-Link Gate") == 1, "ignored phrase can be restored");
+    Expect(!ignore::Hides("Chain-Link Gate") && ignore::Hides("Bench"), "restore only lifts that name");
+    Expect(ignore::Load(Wide(dir)) == 1 && ignore::Hides("Bench"), "restored ignore list reloads");
+    std::ifstream in(dir / "ObjectLabel.ignore.txt");
+    std::string body((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
+    Expect(body.find("# keep this comment") != std::string::npos && body.find("chain link gate") == std::string::npos,
+           "ignore file keeps comments and drops the restored name");
+}
+
+void TestHighlight(const std::filesystem::path& dir) {
+    WriteFile(dir / "ObjectLabel.highlight.txt",
+              "# keep\n"
+              "bench\n"
+              "chain link gate\n");
+    Expect(highlight::Load(Wide(dir)) == 2, "highlight list loads two names");
+    Expect(highlight::Has("Bench") && highlight::Has("Chain-Link Gate"), "listed names are highlighted");
+    Expect(!highlight::Has("Park Bench") && !highlight::Has("Patio Lounger Table"),
+           "a single listed word does not highlight a longer name");
+    Expect(highlight::Remove("Chain-Link Gate") == 1 && !highlight::Has("Chain-Link Gate"),
+           "highlight name can be removed");
+    Expect(highlight::Add("Patio Lounger Table") == 1 && highlight::Has("Patio Lounger Table"),
+           "whole name can be added");
+    Expect(highlight::Load(Wide(dir)) == 2 && highlight::Has("Bench"), "highlight list reloads");
 }
 
 void TestGap() {
@@ -291,6 +350,8 @@ int main() {
     TestNames(dir);
     TestDict(dir);
     TestFavorites(dir);
+    TestIgnore(dir);
+    TestHighlight(dir);
     TestGap();
     TestConfig(dir);
     Expect(speechmatch::Accept("a bench", "Bench", {}), "article does not fail bench");

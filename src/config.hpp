@@ -28,6 +28,10 @@ struct Settings {
     int wordSeconds = 30;
     // Ignored names still draw the box and distance, without the word.
     bool ignoreShowBox = true;
+    // RGB for names listed in ObjectLabel.highlight.txt.
+    int highlightR = 80;
+    int highlightG = 220;
+    int highlightB = 255;
     // auto, parakeet, sensevoice, qwen3, whisper, deepgram, or windows. Empty and unknown values mean auto.
     std::string asr = "auto";
 };

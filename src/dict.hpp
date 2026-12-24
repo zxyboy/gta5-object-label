@@ -26,8 +26,11 @@ int Size(const Table& table);
 int Load(const std::wstring& directory);
 bool HasLevels();
 Gloss Lookup(const std::string& word);
+// Whole object name from ObjectLabel.items.txt. Hyphen and space match.
+Gloss LookupItem(const std::string& word);
 
 bool HasLevels(const Table& table);
 Gloss Lookup(const Table& table, const std::string& word);
+Gloss LookupItem(const Table& table, const std::string& word);
 
 }  // namespace dict
