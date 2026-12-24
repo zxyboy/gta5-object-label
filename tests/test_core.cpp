@@ -4,6 +4,7 @@
 #include "gap.hpp"
 #include "log.hpp"
 #include "names.hpp"
+#include "speechmatch.hpp"
 
 #include <cctype>
 #include <filesystem>
@@ -69,11 +70,11 @@ void TestNames(const std::filesystem::path& dir) {
 
     const ObjectName bench = names::Resolve(names::Hash("prop_bench_01a"));
     Expect(bench.known, "bench is known");
-    Expect(bench.title == "Park Bench", "bench title is Park Bench, got " + bench.title);
+    Expect(bench.title == "Bench", "bench title is Bench, got " + bench.title);
     Expect(bench.model == "prop_bench_01a", "bench model id");
 
     const ObjectName bin = names::Resolve(names::Hash("PROP_BIN_01A"));
-    Expect(bin.known && bin.title == "Trash Bin", "bin title is Trash Bin, got " + bin.title);
+    Expect(bin.known && bin.title == "Bin", "bin title is Bin, got " + bin.title);
 
     const ObjectName adder = names::Resolve(names::Hash("adder"));
     Expect(adder.known && adder.title == "Adder", "adder title, got " + adder.title);
@@ -120,7 +121,7 @@ void TestNames(const std::filesystem::path& dir) {
     const ObjectName block = names::Resolve(names::Hash("ar_prop_ar_bblock_huge_01"));
     Expect(block.known && block.title == "Huge Barrier Block", "barrier block title, got " + block.title);
     const ObjectName yacht = names::Resolve(names::Hash("sum_mpapyacht_bar1_shell"));
-    Expect(yacht.known && yacht.title == "Yacht Bar Shell", "yacht title, got " + yacht.title);
+    Expect(yacht.known && yacht.title == "Bar Room", "yacht title, got " + yacht.title);
     const ObjectName code = names::Resolve(names::Hash("apa_mp_apa_y1_l1a"));
     Expect(!code.known, "map code stays unlabeled");
 
@@ -259,6 +260,27 @@ void TestConfig(const std::filesystem::path& dir) {
     config::Load(Wide(dir));
     Expect(config::Get().enabled, "saved enabled flag reloads");
     Expect(config::Get().distance > 12.0f && config::Get().distance < 13.0f, "saved distance reloads");
+    Expect(config::Get().asr == "auto", "missing asr stays auto");
+
+    WriteFile(dir / "ObjectLabel.ini", "asr=whisper\n");
+    config::Load(Wide(dir));
+    Expect(config::Get().asr == "whisper", "asr=whisper is kept");
+    WriteFile(dir / "ObjectLabel.ini", "asr=sensevoice\n");
+    config::Load(Wide(dir));
+    Expect(config::Get().asr == "sensevoice", "asr=sensevoice is kept");
+    WriteFile(dir / "ObjectLabel.ini", "asr=nova-3\n");
+    config::Load(Wide(dir));
+    Expect(config::Get().asr == "deepgram", "asr=nova-3 maps to deepgram");
+    WriteFile(dir / "ObjectLabel.ini", "asr=qwen3-asr\n");
+    config::Load(Wide(dir));
+    Expect(config::Get().asr == "qwen3", "asr=qwen3-asr maps to qwen3");
+    WriteFile(dir / "ObjectLabel.ini", "asr=sapi\n");
+    config::Load(Wide(dir));
+    Expect(config::Get().asr == "windows", "asr=sapi maps to windows");
+    config::Get().asr = "parakeet";
+    config::Save();
+    config::Load(Wide(dir));
+    Expect(config::Get().asr == "parakeet", "saved asr reloads");
 }
 
 }  // namespace
@@ -271,6 +293,13 @@ int main() {
     TestFavorites(dir);
     TestGap();
     TestConfig(dir);
+    Expect(speechmatch::Accept("a bench", "Bench", {}), "article does not fail bench");
+    Expect(speechmatch::Accept("A T M", "ATM", {}), "spelled letters match ATM");
+    Expect(speechmatch::Accept("benches", "Bench", {}), "plural matches bench");
+    Expect(speechmatch::Accept("it's a park bench", "Park Bench", {}), "phrase can contain the name");
+    Expect(!speechmatch::Accept("beach", "Bench", {"Bench", "Beach"}), "near word stays wrong");
+    Expect(speechmatch::Snap("a trash bin", {"Trash Bin", "Bench"}) == "Trash Bin",
+           "catalog snap picks trash bin");
     if (g_failed != 0) {
         std::cerr << g_failed << " check(s) failed\n";
         return 1;

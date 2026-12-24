@@ -6,6 +6,11 @@ namespace gloss {
 
 void Show(const std::string& title);
 void ShowNote(const std::string& title, const std::string& body, bool speak);
+// Rebuild the open lookup card and append a pronunciation status line.
+void SetFooter(const std::string& footer);
+// Spoken result for practice. Uses the same English voice as word lookup.
+void Cue(bool correct, const std::string& answer);
+void CuePronounce(bool correct, const std::string& answer);
 void Hold(bool hold);
 void ResetTimer();
 int Favorite();

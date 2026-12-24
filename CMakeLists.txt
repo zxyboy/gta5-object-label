@@ -14,6 +14,7 @@ add_library(objectlabel_core STATIC
     src/fav.cpp
     src/ignore.cpp
     src/review.cpp
+    src/speechmatch.cpp
 )
 target_include_directories(objectlabel_core PUBLIC src)
 set_target_properties(objectlabel_core PROPERTIES POSITION_INDEPENDENT_CODE ON)
@@ -38,8 +39,9 @@ if(WIN32)
         src/reload.cpp
         src/practice.cpp
         src/listen.cpp
+        src/asr.cpp
     )
-    target_link_libraries(ObjectLabel PRIVATE objectlabel_core ole32 uuid user32 gdi32 sapi)
+    target_link_libraries(ObjectLabel PRIVATE objectlabel_core ole32 uuid user32 gdi32 sapi ws2_32)
     if(MSVC)
         target_compile_options(ObjectLabel PRIVATE /W4 /EHsc /utf-8)
         target_compile_definitions(ObjectLabel PRIVATE _CRT_SECURE_NO_WARNINGS UNICODE _UNICODE)
@@ -79,6 +81,13 @@ if(WIN32)
             "${CMAKE_SOURCE_DIR}/ObjectLabel.ignore.txt"
             "$<TARGET_FILE_DIR:ObjectLabel>/ObjectLabel.ignore.txt"
     )
+    if(EXISTS "${CMAKE_SOURCE_DIR}/ObjectLabel.asr.txt")
+        add_custom_command(TARGET ObjectLabel POST_BUILD
+            COMMAND ${CMAKE_COMMAND} -E copy_if_different
+                "${CMAKE_SOURCE_DIR}/ObjectLabel.asr.txt"
+                "$<TARGET_FILE_DIR:ObjectLabel>/ObjectLabel.asr.txt"
+        )
+    endif()
 endif()
 
 if(NOT CMAKE_CROSSCOMPILING)

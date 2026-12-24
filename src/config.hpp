@@ -26,6 +26,10 @@ struct Settings {
     bool showHelp = false;
     // How long the word card stays open. 0 stays until F5.
     int wordSeconds = 30;
+    // Ignored names still draw the box and distance, without the word.
+    bool ignoreShowBox = true;
+    // auto, parakeet, sensevoice, qwen3, whisper, deepgram, or windows. Empty and unknown values mean auto.
+    std::string asr = "auto";
 };
 
 namespace config {

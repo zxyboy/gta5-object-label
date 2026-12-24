@@ -67,8 +67,10 @@ constexpr unsigned long long kIsDisabledControlJustPressed = 0x91AEF906BCA88877;
 constexpr unsigned long long kUsingKeyboard = 0xA571D46727E2B718;
 constexpr unsigned long long kGetFinalRenderedCamCoord = 0xA200EB1EE790F448;
 constexpr unsigned long long kGetOffsetInWorld = 0x1899F328B0E12848;
+constexpr unsigned long long kStartLosProbe = 0x7EE9F5D83DD4F90E;
 constexpr unsigned long long kStartExpensiveLosProbe = 0x377906D8A31E5586;
 constexpr unsigned long long kGetShapeTestResult = 0x3D87450E15D98694;
+constexpr unsigned long long kReleaseScriptGuid = 0x2B3334BCA57CD799;
 constexpr unsigned long long kGetVehicleClass = 0x29439776AAA00A62;
 constexpr unsigned long long kAddBlipForCoord = 0x5A039BB0BCA604B6;
 constexpr unsigned long long kAddBlipForEntity = 0x5CDE92C702A8FCE7;
@@ -329,20 +331,83 @@ struct ProbeHit {
     int entity = 0;
 };
 
-inline ProbeHit Probe(float x1, float y1, float z1, float x2, float y2, float z2, int ignore, int flags,
-                      int options = kProbeOptions) {
-    const int handle = Invoke<int>(kStartExpensiveLosProbe, x1, y1, z1, x2, y2, z2, flags, ignore, options);
+inline void ReleaseGuid(int entity) {
+    if (entity != 0) Call(kReleaseScriptGuid, entity);
+}
+
+// 0 invalid, 1 pending, 2 complete. The handle stays live until this returns 0 or 2.
+inline int PollShape(int handle, ProbeHit& out) {
+    out = {};
+    if (handle == 0) return 0;
     int hit = 0;
     ScrVec end{};
     ScrVec normal{};
     int entity = 0;
-    ProbeHit out;
-    out.complete = Invoke<int>(kGetShapeTestResult, handle, &hit, &end, &normal, &entity) == 2;
+    const int status = Invoke<int>(kGetShapeTestResult, handle, &hit, &end, &normal, &entity);
+    if (status != 2) return status;
+    out.complete = true;
     out.hit = hit != 0;
     out.x = end.x;
     out.y = end.y;
     out.z = end.z;
     out.entity = entity;
+    return 2;
+}
+
+inline int StartLos(float x1, float y1, float z1, float x2, float y2, float z2, int ignore, int flags,
+                    int options = kProbeOptions) {
+    return Invoke<int>(kStartLosProbe, x1, y1, z1, x2, y2, z2, flags, ignore, options);
+}
+
+struct OrphanProbe {
+    int handle = 0;
+    int keep = 0;
+};
+
+inline OrphanProbe* OrphanProbes() {
+    static OrphanProbe slots[16];
+    return slots;
+}
+
+inline void PollOrphanProbes() {
+    OrphanProbe* slots = OrphanProbes();
+    for (int i = 0; i < 16; ++i) {
+        if (slots[i].handle == 0) continue;
+        ProbeHit hit;
+        const int status = PollShape(slots[i].handle, hit);
+        if (status == 1) continue;
+        slots[i] = {};
+    }
+}
+
+inline void KeepOrphanProbe(int handle, int keep) {
+    if (handle == 0) return;
+    PollOrphanProbes();
+    OrphanProbe* slots = OrphanProbes();
+    for (int i = 0; i < 16; ++i) {
+        if (slots[i].handle != 0) continue;
+        slots[i].handle = handle;
+        slots[i].keep = keep;
+        return;
+    }
+    // Every slot is busy. Finish this handle here so the shape-test pool cannot fill up.
+    ProbeHit hit;
+    int status = 1;
+    while (status == 1) status = PollShape(handle, hit);
+    if (hit.entity != 0 && hit.entity != keep) ReleaseGuid(hit.entity);
+}
+
+inline ProbeHit Probe(float x1, float y1, float z1, float x2, float y2, float z2, int ignore, int flags,
+                      int options = kProbeOptions) {
+    ProbeHit out;
+    const int handle = Invoke<int>(kStartExpensiveLosProbe, x1, y1, z1, x2, y2, z2, flags, ignore, options);
+    if (handle == 0) return out;
+    int status = 1;
+    for (int i = 0; i < 8 && status == 1; ++i) status = PollShape(handle, out);
+    if (status == 1) {
+        KeepOrphanProbe(handle, ignore);
+        return {};
+    }
     return out;
 }
 

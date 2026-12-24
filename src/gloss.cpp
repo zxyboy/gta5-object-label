@@ -7,6 +7,7 @@
 #include "dict.hpp"
 #include "fav.hpp"
 #include "ignore.hpp"
+#include "listen.hpp"
 #include "review.hpp"
 
 #include <windows.h>
@@ -22,10 +23,12 @@ namespace {
 
 constexpr UINT kShow = WM_APP + 1;
 constexpr UINT kHide = WM_APP + 2;
+constexpr UINT kCue = WM_APP + 3;
 
 std::mutex g_mu;
 std::wstring g_text;
 std::wstring g_speak;
+std::wstring g_cue;
 std::string g_title;
 std::vector<Gloss> g_shown;
 bool g_visible = false;
@@ -62,6 +65,15 @@ std::vector<std::string> Words(const std::string& title) {
     return words;
 }
 
+std::string Phrase(const std::vector<std::string>& words) {
+    std::string phrase;
+    for (const std::string& word : words) {
+        if (!phrase.empty()) phrase += " ";
+        phrase += word;
+    }
+    return phrase;
+}
+
 std::string Card(const std::string& title) {
     std::string out = title;
     out += "\n";
@@ -71,10 +83,10 @@ std::string Card(const std::string& title) {
         out += "\nNo word to look up.";
         return out;
     }
-    bool saved = true;
+    const std::string phrase = Phrase(words);
+    const bool saved = fav::Has(phrase);
     auto append = [&](const std::string& label, const Gloss& gloss) {
         g_shown.push_back(gloss);
-        if (!fav::Has(gloss.word)) saved = false;
         out += "\n";
         out += label;
         out += "\n";
@@ -102,11 +114,6 @@ std::string Card(const std::string& title) {
         }
     };
     if (words.size() > 1) {
-        std::string phrase;
-        for (const std::string& word : words) {
-            if (!phrase.empty()) phrase += " ";
-            phrase += word;
-        }
         const Gloss whole = dict::Lookup(phrase);
         if (whole.found) append(phrase, whole);
     }
@@ -116,10 +123,13 @@ std::string Card(const std::string& title) {
     } else if (saved) {
         out += "\n已收藏 ";
         out += std::to_string(fav::Count());
-        out += " 个词\n已写入 ObjectLabel.favorites.csv\n";
+        out += " 条\n已写入 ObjectLabel.favorites.csv\n";
     } else {
-        out += "\nF6 或方向键右收藏\nDelete 或方向键下忽略这些词，不再显示\nF5 或方向键左关闭\n";
+        out += "\nF6 或方向键右收藏整句\nDelete 或方向键下忽略这句，不再显示\nF5 或方向键左关闭\n";
     }
+    out += "按住空格或 RB 检查发音  ";
+    out += speech::Engine();
+    out += "\n";
     return out;
 }
 
@@ -237,8 +247,49 @@ void Paint(HWND hwnd) {
                               OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS, CLEARTYPE_QUALITY,
                               DEFAULT_PITCH | FF_DONTCARE, L"Microsoft YaHei UI");
     HGDIOBJ old = SelectObject(dc, font);
-    RECT textRect{22, 18, client.right - 22, client.bottom - 18};
-    DrawTextW(dc, text.c_str(), -1, &textRect, DT_LEFT | DT_TOP | DT_WORDBREAK | DT_NOPREFIX);
+    const int left = 22;
+    const int right = client.right - 22;
+    int y = 18;
+    size_t start = 0;
+    while (start <= text.size() && y < client.bottom - 18) {
+        size_t end = text.find(L'\n', start);
+        if (end == std::wstring::npos) end = text.size();
+        std::wstring line = text.substr(start, end - start);
+        const bool ok = !line.empty() && line[0] == L'✓';
+        const bool bad = !line.empty() && line[0] == L'✗';
+        int textLeft = left;
+        if (ok || bad) {
+            HPEN pen = CreatePen(PS_SOLID, 3, ok ? RGB(72, 199, 116) : RGB(232, 84, 84));
+            HGDIOBJ oldPen = SelectObject(dc, pen);
+            if (ok) {
+                MoveToEx(dc, left, y + 16, nullptr);
+                LineTo(dc, left + 8, y + 24);
+                LineTo(dc, left + 22, y + 6);
+            } else {
+                MoveToEx(dc, left + 2, y + 7, nullptr);
+                LineTo(dc, left + 20, y + 25);
+                MoveToEx(dc, left + 20, y + 7, nullptr);
+                LineTo(dc, left + 2, y + 25);
+            }
+            SelectObject(dc, oldPen);
+            DeleteObject(pen);
+            textLeft = left + 30;
+            line.erase(0, 1);
+            if (!line.empty() && line[0] == L' ') line.erase(0, 1);
+        }
+        RECT lineRect{textLeft, y, right, client.bottom - 18};
+        if (line.empty()) {
+            y += 36;
+        } else {
+            DrawTextW(dc, line.c_str(), -1, &lineRect, DT_LEFT | DT_TOP | DT_WORDBREAK | DT_NOPREFIX | DT_CALCRECT);
+            const int height = lineRect.bottom - lineRect.top;
+            lineRect.bottom = lineRect.top + height;
+            DrawTextW(dc, line.c_str(), -1, &lineRect, DT_LEFT | DT_TOP | DT_WORDBREAK | DT_NOPREFIX);
+            y += height > 36 ? height : 36;
+        }
+        if (end == text.size()) break;
+        start = end + 1;
+    }
     SelectObject(dc, old);
     DeleteObject(font);
     EndPaint(hwnd, &paint);
@@ -264,6 +315,16 @@ LRESULT CALLBACK Proc(HWND hwnd, UINT msg, WPARAM wparam, LPARAM lparam) {
     }
     if (msg == kHide) {
         ShowWindow(hwnd, SW_HIDE);
+        return 0;
+    }
+    if (msg == kCue) {
+        std::wstring cue;
+        {
+            std::lock_guard<std::mutex> lock(g_mu);
+            cue = g_cue;
+            g_cue.clear();
+        }
+        Speak(cue);
         return 0;
     }
     if (msg == WM_TIMER) {
@@ -357,6 +418,58 @@ void ShowNote(const std::string& title, const std::string& body, bool speak) {
     if (g_hwnd) PostMessageW(g_hwnd, kShow, 0, 0);
 }
 
+void SetFooter(const std::string& footer) {
+    std::string title;
+    {
+        std::lock_guard<std::mutex> lock(g_mu);
+        if (!g_visible || g_title.empty()) return;
+        title = g_title;
+    }
+    Ensure();
+    std::string body = Card(title);
+    if (!footer.empty()) {
+        body += "\n";
+        body += footer;
+    }
+    const std::wstring card = Widen(body);
+    {
+        std::lock_guard<std::mutex> lock(g_mu);
+        if (!g_visible || g_title != title) return;
+        g_text = card;
+        g_speak.clear();
+    }
+    if (g_hwnd) PostMessageW(g_hwnd, kShow, 0, 0);
+}
+
+void SpeakCue(const std::wstring& line, bool correct) {
+    Ensure();
+    {
+        std::lock_guard<std::mutex> lock(g_mu);
+        g_cue = line;
+        g_speak.clear();
+    }
+    MessageBeep(correct ? MB_OK : MB_ICONHAND);
+    if (g_hwnd) PostMessageW(g_hwnd, kCue, 0, 0);
+}
+
+void Cue(bool correct, const std::string& answer) {
+    std::wstring line = correct ? L"Correct" : L"Wrong";
+    if (!answer.empty()) {
+        line += L". ";
+        line += Widen(answer);
+    }
+    SpeakCue(line, correct);
+}
+
+void CuePronounce(bool correct, const std::string& answer) {
+    std::wstring line = correct ? L"Correct pronunciation" : L"Wrong pronunciation";
+    if (!answer.empty()) {
+        line += L". ";
+        line += Widen(answer);
+    }
+    SpeakCue(line, correct);
+}
+
 void Hold(bool hold) {
     std::lock_guard<std::mutex> lock(g_mu);
     g_hold = hold;
@@ -370,26 +483,20 @@ void ResetTimer() {
 
 int Favorite() {
     if (!Visible() || g_shown.empty()) return -1;
-    const std::vector<Gloss> shown = g_shown;
     const std::string title = g_title;
-    int added = 0;
-    bool failed = false;
-    bool progressFailed = false;
-    for (const Gloss& gloss : shown) {
-        ::Favorite item;
-        item.word = gloss.word;
-        item.level = gloss.level;
-        item.pos = gloss.pos;
-        item.phonetic = gloss.phonetic;
-        item.chinese = gloss.chinese;
-        item.object = title;
-        const int result = fav::Add(item);
-        if (result < 0) failed = true;
-        else {
-            added += result;
-            if (result == 1 && !review::RememberNew(item.word)) progressFailed = true;
-        }
-    }
+    const std::string phrase = Phrase(Words(title));
+    if (phrase.empty()) return -1;
+    const Gloss gloss = dict::Lookup(phrase);
+    ::Favorite item;
+    item.word = phrase;
+    item.level = gloss.level;
+    item.pos = gloss.pos;
+    item.phonetic = gloss.phonetic;
+    item.chinese = gloss.chinese;
+    item.object = title;
+    const int added = fav::Add(item);
+    const bool failed = added < 0;
+    const bool progressFailed = added == 1 && !review::RememberNew(item.word);
     if (failed || progressFailed) {
         ShowNote(title, failed ? "收藏保存失败，请检查文件是否被占用。\nF5 关闭"
                                : "已收藏，但复习进度保存失败。\n请检查文件后按 F11。\nF5 关闭", false);
@@ -401,20 +508,11 @@ int Favorite() {
 
 int Ignore() {
     if (!Visible() || g_title.empty() || g_shown.empty()) return -1;
-    const std::vector<Gloss> shown = g_shown;
     const std::string title = g_title;
-    int added = 0;
-    bool failed = false;
-    const int titleResult = ignore::Add(title);
-    if (titleResult < 0) failed = true;
-    else added += titleResult;
-    for (const Gloss& gloss : shown) {
-        const int result = ignore::Add(gloss.word);
-        if (result < 0) failed = true;
-        else added += result;
-    }
+    const std::string phrase = Phrase(Words(title));
+    if (phrase.empty()) return -1;
+    const int added = ignore::Add(phrase);
     Publish(title, false);
-    if (added == 0 && failed) return -1;
     return added;
 }
 

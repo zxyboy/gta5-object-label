@@ -4,6 +4,7 @@
 #include "dict.hpp"
 #include "fav.hpp"
 #include "ignore.hpp"
+#include "listen.hpp"
 #include "practice.hpp"
 #include "log.hpp"
 #include "names.hpp"
@@ -118,6 +119,7 @@ void StartReload() {
         if (g_busy || g_ready) return;
     }
     config::Load(g_dir);
+    speech::Reload();
     if (fav::Load(g_dir) < 0) {
         practice::Stop();
         Say("Cannot read favorites. Check the CSV and press F11.");

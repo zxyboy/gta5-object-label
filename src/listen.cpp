@@ -1,11 +1,18 @@
 #include "listen.hpp"
 
+#include "asr.hpp"
+#include "config.hpp"
+#include "log.hpp"
+
 #include <windows.h>
 #include <sapi.h>
+#include <sperror.h>
 
 #include <atomic>
 #include <cwchar>
 #include <memory>
+#include <fstream>
+#include <mutex>
 #include <string>
 #include <system_error>
 #include <thread>
@@ -24,6 +31,15 @@ struct Pass {
 
 // Only the script thread accesses g_pass. Workers publish to their own pass.
 std::shared_ptr<Pass> g_pass;
+std::mutex g_engineMu;
+std::string g_engine = "ASR ...";
+
+void SetEngine(const char* name) {
+    std::lock_guard<std::mutex> lock(g_engineMu);
+    if (g_engine == name) return;
+    g_engine = name;
+    modlog::Write(std::string("speech: ") + name);
+}
 
 struct Release {
     void operator()(IUnknown* p) const { p->Release(); }
@@ -93,9 +109,16 @@ Result Recognize(Pass& pass) {
         return {{}, "无法创建英语听写规则"};
     Com<ISpRecoGrammar> grammar(gram);
     // An answer-only grammar can turn an unrelated utterance into a correct answer.
-    if (FAILED(grammar->LoadDictation(nullptr, SPLO_STATIC)) ||
-        FAILED(grammar->SetDictationState(SPRS_ACTIVE)) ||
-        FAILED(recognizer->SetRecoState(SPRST_ACTIVE))) return {{}, "英语听写不可用"};
+    if (FAILED(grammar->LoadDictation(nullptr, SPLO_STATIC))) return {{}, "英语听写不可用"};
+    // Dictation opens the recording device here. SetInput can succeed even when
+    // Windows has no active microphone, and activation then fails with "not found".
+    const HRESULT dictation = grammar->SetDictationState(SPRS_ACTIVE);
+    if (FAILED(dictation)) {
+        if (dictation == HRESULT_FROM_WIN32(ERROR_NOT_FOUND) || dictation == SPERR_NOT_FOUND)
+            return {{}, "没有检测到麦克风。请插入耳机或麦克风，并在 Windows 声音设置里选为输入设备"};
+        return {{}, "无法打开麦克风，请检查录音设备是否被占用"};
+    }
+    if (FAILED(recognizer->SetRecoState(SPRST_ACTIVE))) return {{}, "英语听写不可用"};
     if (pass.released.load()) return {{}, "请等到显示“正在听”再说话"};
     pass.ready.store(true);
     const auto deadline = GetTickCount64() + 10000;
@@ -123,7 +146,53 @@ Result Recognize(Pass& pass) {
     return {{}, "没有听清"};
 }
 
+std::wstring g_speechDir;
+
+bool PreferWindows() { return config::Get().asr == "windows"; }
+
+std::string ReadKeyFile(const std::wstring& path) {
+    std::ifstream in(path);
+    if (!in) return {};
+    std::string line;
+    while (std::getline(in, line)) {
+        if (!line.empty() && static_cast<unsigned char>(line[0]) == 0xEF && line.size() >= 3)
+            line.erase(0, 3);
+        while (!line.empty() && (line.back() == '\r' || line.back() == ' ')) line.pop_back();
+        size_t start = 0;
+        while (start < line.size() && line[start] == ' ') ++start;
+        line = line.substr(start);
+        if (!line.empty() && line[0] != '#') return line;
+    }
+    return {};
+}
+
+void RefreshDeepgramKey() {
+    char env[512]{};
+    const DWORD n = GetEnvironmentVariableA("DEEPGRAM_API_KEY", env, sizeof(env));
+    if (n > 0 && n < sizeof(env)) {
+        asr::SetDeepgramKey(env);
+        return;
+    }
+    std::string key = ReadKeyFile(g_speechDir + L"ObjectLabel.deepgram.txt");
+    if (key.empty()) key = ReadKeyFile(g_speechDir + L"asr\\deepgram.key");
+    asr::SetDeepgramKey(key);
+}
+
+void ApplyPreference() {
+    RefreshDeepgramKey();
+    asr::SetPreference(PreferWindows() ? "auto" : config::Get().asr);
+}
+
 void Run(std::shared_ptr<Pass> pass) {
+    asr::Control control{pass->cancelled, pass->ready, pass->released};
+    asr::Result whisper;
+    if (!PreferWindows() && asr::TryListen(control, whisper)) {
+        SetEngine(asr::WorkerEngine().c_str());
+        pass->result = {std::move(whisper.text), std::move(whisper.error)};
+        pass->done.store(true);
+        return;
+    }
+    SetEngine("Windows");
     const HRESULT com = CoInitializeEx(nullptr, COINIT_MULTITHREADED);
     if (SUCCEEDED(com)) {
         pass->result = Recognize(*pass);
@@ -135,6 +204,36 @@ void Run(std::shared_ptr<Pass> pass) {
 }
 
 }  // namespace
+
+void Load(const std::wstring& directory) {
+    g_speechDir = directory;
+    asr::SetDirectory(directory);
+    ApplyPreference();
+    Warmup();
+}
+
+void Reload() {
+    ApplyPreference();
+    Warmup();
+}
+
+void Warmup() {
+    if (PreferWindows()) {
+        SetEngine("Windows");
+        return;
+    }
+    try {
+        std::thread([] {
+            SetEngine(asr::Ensure() ? asr::WorkerEngine().c_str() : "Windows");
+        }).detach();
+    } catch (const std::system_error&) {
+    }
+}
+
+std::string Engine() {
+    std::lock_guard<std::mutex> lock(g_engineMu);
+    return g_engine;
+}
 
 bool Begin() {
     if (g_pass) return false;

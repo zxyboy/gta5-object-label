@@ -16,7 +16,10 @@ void Tick();
 bool Recall();
 bool Seeking();
 void Nearby(const std::vector<std::string>& titles);
+void SetLexicon(const std::vector<std::string>& titles);
 bool Busy();
+// D-pad right matches E while a question still needs confirm, reveal, or next.
+bool RightConfirms();
 std::string Status();
 void Stop();
 void Focus(const std::string& title);

@@ -79,6 +79,25 @@ void Apply(Settings& settings, const std::string& key, const std::string& value)
     else if (key == "map_blips") settings.mapBlips = ParseBool(value, settings.mapBlips);
     else if (key == "show_help") settings.showHelp = ParseBool(value, settings.showHelp);
     else if (key == "word_seconds") settings.wordSeconds = std::atoi(value.c_str());
+    else if (key == "ignore_show_box") settings.ignoreShowBox = ParseBool(value, settings.ignoreShowBox);
+    else if (key == "asr") settings.asr = Lower(Trim(value));
+}
+
+void NormalizeAsr(Settings& settings) {
+    if (settings.asr == "sense-voice" || settings.asr == "sensevoicesmall" ||
+        settings.asr == "sensevoice-small")
+        settings.asr = "sensevoice";
+    if (settings.asr == "nova-3" || settings.asr == "nova3" || settings.asr == "deepgram-nova-3")
+        settings.asr = "deepgram";
+    if (settings.asr == "qwen" || settings.asr == "qwen3-asr" || settings.asr == "qwen3asr")
+        settings.asr = "qwen3";
+    if (settings.asr == "parakeet" || settings.asr == "sensevoice" || settings.asr == "qwen3" ||
+        settings.asr == "whisper" || settings.asr == "deepgram" || settings.asr == "windows" ||
+        settings.asr == "sapi") {
+        if (settings.asr == "sapi") settings.asr = "windows";
+        return;
+    }
+    settings.asr = "auto";
 }
 
 }  // namespace
@@ -109,11 +128,13 @@ void Load(const std::wstring& directory) {
         Apply(g_settings, Lower(Trim(line.substr(0, eq))), Trim(line.substr(eq + 1)));
     }
     Clamp(g_settings);
+    NormalizeAsr(g_settings);
 }
 
 void Save() {
     if (g_directory.empty()) return;
     Clamp(g_settings);
+    NormalizeAsr(g_settings);
     std::filesystem::path path(g_directory);
     path /= L"ObjectLabel.ini";
     const std::filesystem::path temp(path.wstring() + L".tmp");
@@ -134,11 +155,14 @@ void Save() {
     out << "# F12  把当前驾驶的车、飞机或船存成这个主角的默认载具\n";
     out << "# Page Up 叫车    Page Down 叫飞机    Home 叫船\n";
     out << "# - 和 = 改距离，每次 5 米，小键盘加减也可以    [ 和 ] 改同时显示的数量，每次 5 个\n";
-    out << "# E 查黄字对准的单词    F5 关掉单词卡    F6 收藏这个词    Delete 或手柄方向键下忽略这个词\n";
+    out << "# E / Back / 方向键右 查黄字对准的单词    F5 / 方向键左关掉单词卡    F6 收藏这个词    Delete 或手柄方向键下忽略这个词\n";
+    out << "# 方向键右：窗口关上时查词，窗口开着且仍是当前名字时收藏\n";
     out << "# End / 手柄上：联想    \\ / Back+右：到期复习    ; / Back+下：找物品\n";
-    out << "# 练习中 E / Back 确认或下一题，F5 / 左退出。按住空格 / RB 说话。\n";
+    out << "# 练习中 E / Back 确认或下一题。题目未揭晓或找物品时，方向键右也等于 E。F5 / 左退出。按住空格 / RB 说话。\n";
+    out << "# 查词窗口开着时，按住空格或 RB 说出当前单词，松开后显示发音正确或发音错误。\n";
+    out << "# 语音优先使用本机 Parakeet，其次 faster-whisper。asr\\setup.bat 会写出 ObjectLabel.asr.txt。找不到该进程时退回 Windows 英语听写。\n";
     out << "# F6 / 右判对，Delete / 下判错（找物品时跳过，不扣分）。\n";
-    out << "# ObjectLabel.ignore.txt：一行一个单词或名字，这些词不画在画面上\n";
+    out << "# ObjectLabel.ignore.txt：一行一个单词或名字。ignore_show_box=0 时这些词不画在画面上，默认 1 只留框和距离。对准后仍可按 E 查词\n";
     out << "#\n";
     out << "# ObjectLabel.hash.txt：一行一个，0x哈希 = 英文名，用在 Unknown object 之前\n";
     out << "# ObjectLabel.places.txt：一行一个，x, y, z = 英文名，补目录里没有的建筑\n";
@@ -188,6 +212,13 @@ void Save() {
     out << "\n";
     out << "# 单词详情停留的秒数。默认 30。0 表示一直显示，直到按 F5 关掉。\n";
     out << "word_seconds=" << g_settings.wordSeconds << "\n";
+    out << "\n";
+    out << "# 忽略的名字：0 完全不画。1 仍画框和距离，不写单词。默认 1。\n";
+    out << "ignore_show_box=" << (g_settings.ignoreShowBox ? 1 : 0) << "\n";
+    out << "\n";
+    out << "# 语音识别：auto 先 Parakeet，再 SenseVoice，再 whisper，再 Windows。也可写成 parakeet、sensevoice、qwen3、whisper、deepgram 或 windows。改完按 F11。\n";
+    out << "# deepgram 使用 Nova-3，API key 写在 ObjectLabel.deepgram.txt，不要写进这份配置。\n";
+    out << "asr=" << g_settings.asr << "\n";
     out.flush();
     if (!out) return;
     out.close();

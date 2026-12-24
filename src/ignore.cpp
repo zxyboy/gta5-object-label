@@ -122,7 +122,7 @@ int Add(const std::string& word) {
     }
     if (fresh) {
         out << "# One word or name per line. These are not drawn on screen.\n";
-        out << "# While looking up a word, Delete adds the current words here.\n";
+        out << "# While looking up a name, Delete adds that whole name here.\n";
         out << "# Edit this file by hand, then press F11.\n";
     }
     out << stored << "\n";

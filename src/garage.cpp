@@ -822,9 +822,26 @@ bool RoadAhead(float px, float py, float pz, ScrVec& spot, float& heading) {
     return found;
 }
 
+bool KeptGuid(int entity) {
+    if (entity == 0) return true;
+    if (entity == g_driver || entity == nat::PlayerPedId()) return true;
+    for (int slot : g_live) {
+        if (entity == slot) return true;
+    }
+    return false;
+}
+
+nat::ProbeHit SightProbe(float x1, float y1, float z1, float x2, float y2, float z2, int ignore, int flags,
+                         int options) {
+    nat::ProbeHit hit = nat::Probe(x1, y1, z1, x2, y2, z2, ignore, flags, options);
+    if (!KeptGuid(hit.entity) && hit.entity != ignore) nat::ReleaseGuid(hit.entity);
+    hit.entity = 0;
+    return hit;
+}
+
 // Unlike the label sight test, solid glass and see-through fences block delivery.
 bool ClearPath(float x, float y, float z, float tx, float ty, float tz) {
-    const auto ray = nat::Probe(x, y, z, tx, ty, tz, g_live[g_active], kLandingProbe, 4);
+    const auto ray = SightProbe(x, y, z, tx, ty, tz, g_live[g_active], kLandingProbe, 4);
     return ray.complete && !ray.hit;
 }
 
@@ -945,8 +962,8 @@ float g_searchAngle = 0.0f;
 // Use the surface under the caller's feet, not the highest surface at their XY.
 // On a roof this is the roof itself; under a bridge it is still the street.
 bool FloorBelow(const ScrVec& who, int player, float& floor) {
-    const auto hit = nat::Probe(who.x, who.y, who.z + 0.3f, who.x, who.y, who.z - 5.0f,
-                                player, nat::kProbeMapAndObjects, 4);
+    const auto hit = SightProbe(who.x, who.y, who.z + 0.3f, who.x, who.y, who.z - 5.0f, player,
+                                nat::kProbeMapAndObjects, 4);
     if (!hit.complete || !hit.hit) return false;
     floor = hit.z;
     return true;
@@ -957,7 +974,8 @@ bool SurfaceNear(float x, float y, float floor, float maxDelta, float& z) {
     // Stay near the caller's own slope. A ray from high above hits a palm crown
     // or the next ridge before the ground the helicopter can actually use.
     // Start just above this floor. A higher start hits the villa roof first.
-    const auto hit = nat::Probe(x, y, floor + 2.0f, x, y, floor - maxDelta - 4.0f, g_live[g_active], kLandingProbe, 4);
+    const auto hit =
+        SightProbe(x, y, floor + 2.0f, x, y, floor - maxDelta - 4.0f, g_live[g_active], kLandingProbe, 4);
     if (!hit.complete || !hit.hit || std::fabs(hit.z - floor) > maxDelta) return false;
     z = hit.z;
     return true;
@@ -1083,14 +1101,14 @@ void RememberPad(float x, float y, float z) {
 bool GroundFromSky(float x, float y, float hintZ, float& surface) {
     const float top = hintZ + 420.0f;
     nat::Invoke<int>(kRequestCollision, x, y, hintZ);
-    const auto hit = nat::Probe(x, y, top, x, y, hintZ - 80.0f, g_live[g_active], kLandingProbe, 4);
+    const auto hit = SightProbe(x, y, top, x, y, hintZ - 80.0f, g_live[g_active], kLandingProbe, 4);
     if (!hit.complete || !hit.hit || hit.z > top - 25.0f) return false;
     surface = hit.z;
     return true;
 }
 
 bool SeenFrom(const ScrVec& who, float x, float y, float z) {
-    const auto ray = nat::Probe(who.x, who.y, who.z + 1.7f, x, y, z, g_live[g_active], kLandingProbe, 4);
+    const auto ray = SightProbe(who.x, who.y, who.z + 1.7f, x, y, z, g_live[g_active], kLandingProbe, 4);
     if (!ray.complete) return false;
     if (!ray.hit) return true;
     // The ray ends on the helicopter itself. That still counts as seeing it.
@@ -1396,7 +1414,7 @@ bool BeginAir(int player, int slot) {
             y = pos.y - std::cos(yaw) * 55.0f;
             nat::Invoke<int>(kRequestCollision, x, y, pos.z);
             z = pos.z + 70.0f;
-            const auto below = nat::Probe(x, y, z, x, y, pos.z - 40.0f, 0, kLandingProbe, 4);
+            const auto below = SightProbe(x, y, z, x, y, pos.z - 40.0f, 0, kLandingProbe, 4);
             if (!below.complete || !below.hit || below.z > z - 30.0f) continue;
             if (!ClearPath(x, y, below.z + 6.0f, x, y, z)) continue;
             if (!ClearPath(pos.x, pos.y, pos.z + 1.7f, x, y, z)) continue;
@@ -1689,7 +1707,7 @@ bool GroundUnder(int vehicle, float x, float y, float z, float& ground) {
     for (const auto& offset : offsets) {
         const float px = x + offset[0];
         const float py = y + offset[1];
-        const auto hit = nat::Probe(px, py, z, px, py, z - 120.0f, vehicle, kSolid, 4);
+        const auto hit = SightProbe(px, py, z, px, py, z - 120.0f, vehicle, kSolid, 4);
         if (!hit.complete || !hit.hit) continue;
         if (!any || hit.z > ground) ground = hit.z;
         any = true;
@@ -1844,8 +1862,8 @@ void FlyHeli(int vehicle, const ScrVec& who, ULONGLONG now) {
             } else {
                 // A probe that starts inside the body can report the skids as the ground.
                 // Check again from above before letting the helicopter go.
-                const auto hit = nat::Probe(g_hoverX, g_hoverY, g_hoverZ + 40.0f, g_hoverX, g_hoverY, g_hoverZ - 25.0f,
-                                            vehicle, 1 | 2 | 16, 4);
+                const auto hit = SightProbe(g_hoverX, g_hoverY, g_hoverZ + 40.0f, g_hoverX, g_hoverY,
+                                            g_hoverZ - 25.0f, vehicle, 1 | 2 | 16, 4);
                 const float skyClear = (hit.complete && hit.hit) ? g_hoverZ - g_skid - hit.z : clearance;
                 if (skyClear > 0.35f) {
                     g_touchAt = 0;

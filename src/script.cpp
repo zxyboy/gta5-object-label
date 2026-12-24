@@ -7,6 +7,7 @@
 #include "garage.hpp"
 #include "gap.hpp"
 #include "gloss.hpp"
+#include "listen.hpp"
 #include "log.hpp"
 #include "module.hpp"
 #include "dict.hpp"
@@ -15,9 +16,11 @@
 #include "natives.hpp"
 #include "reload.hpp"
 #include "shv.hpp"
+#include "speechmatch.hpp"
 
 #include <algorithm>
 #include <atomic>
+#include <cctype>
 #include <cmath>
 #include <cstdio>
 #include <cstring>
@@ -72,7 +75,102 @@ HoldKey g_keyRecall{VK_END};
 HoldKey g_keyReview{VK_OEM_5};
 HoldKey g_keySeek{VK_OEM_1};
 bool g_backPending = false;
+bool g_backDown = false;
+bool g_rightDown = false;
+bool g_downDown = false;
+bool g_leftDown = false;
+bool g_upDown = false;
 bool g_talkHeld = false;
+
+enum class Pronounce { Idle, Starting, Listening, Finishing };
+Pronounce g_pronounce = Pronounce::Idle;
+std::string g_pronounceTitle;
+std::vector<std::string> g_lexicon;
+
+std::string NormalizeSpeech(const std::string& text) {
+    std::string out;
+    bool space = false;
+    for (unsigned char c : text) {
+        if (std::isalnum(c) || c == '\'') {
+            out.push_back(static_cast<char>(std::tolower(c)));
+            space = false;
+        } else if (!out.empty() && !space) {
+            out.push_back(' ');
+            space = true;
+        }
+    }
+    if (!out.empty() && out.back() == ' ') out.pop_back();
+    return out;
+}
+
+void StopPronounce() {
+    if (g_pronounce == Pronounce::Idle) return;
+    speech::Cancel();
+    g_pronounce = Pronounce::Idle;
+    g_pronounceTitle.clear();
+    if (!practice::Busy()) gloss::Hold(false);
+}
+
+void ShowPronounce(const std::string& footer) {
+    gloss::Hold(true);
+    gloss::SetFooter(footer);
+}
+
+void BeginPronounce() {
+    if (!gloss::Visible() || gloss::Title().empty()) return;
+    speech::Warmup();
+    if (!speech::Begin()) {
+        ShowPronounce("无法启动语音识别。");
+        gloss::Hold(false);
+        gloss::ResetTimer();
+        return;
+    }
+    g_pronounce = Pronounce::Starting;
+    g_pronounceTitle = gloss::Title();
+    ShowPronounce("正在准备麦克风，请保持按住…\n" + speech::Engine());
+}
+
+void FinishPronounce() {
+    if (g_pronounce != Pronounce::Starting && g_pronounce != Pronounce::Listening) return;
+    speech::Finish();
+    g_pronounce = Pronounce::Finishing;
+    ShowPronounce("正在识别…\n" + speech::Engine());
+}
+
+void TickPronounce() {
+    if (g_pronounce == Pronounce::Idle) return;
+    if (!gloss::Visible() || gloss::Title() != g_pronounceTitle) {
+        StopPronounce();
+        return;
+    }
+    if (g_pronounce == Pronounce::Starting && speech::Ready()) {
+        g_pronounce = Pronounce::Listening;
+        ShowPronounce("正在听… 说完松开\n" + speech::Engine());
+    }
+    if (g_pronounce != Pronounce::Finishing && g_pronounce != Pronounce::Starting &&
+        g_pronounce != Pronounce::Listening)
+        return;
+    speech::Result result;
+    if (!speech::Take(result)) return;
+    const std::string heard = NormalizeSpeech(result.text);
+    std::string footer;
+    if (heard.empty()) {
+        footer = result.error.empty() ? "没有听清，请重试。" : result.error;
+    } else if (speechmatch::Accept(result.text, g_pronounceTitle, g_lexicon)) {
+        footer = "听到：" + result.text + "\n✓ 发音正确";
+    } else {
+        footer = "听到：" + result.text + "\n✗ 发音错误";
+    }
+    const bool graded = !heard.empty();
+    const bool correct = graded && speechmatch::Accept(result.text, g_pronounceTitle, g_lexicon);
+    const std::string answer = g_pronounceTitle;
+    g_pronounce = Pronounce::Idle;
+    g_pronounceTitle.clear();
+    gloss::SetFooter(footer);
+    gloss::Hold(false);
+    gloss::ResetTimer();
+    if (graded) gloss::CuePronounce(correct, answer);
+}
 
 std::string g_focusTitle;
 
@@ -97,11 +195,24 @@ struct Sight {
 
 // Probe results are reused for a few frames so a crowded room costs a handful of rays per frame.
 std::unordered_map<int, Sight> g_sight;
+std::unordered_set<int> g_guidKeep;
 ScrVec g_cam{};
 int g_probesLeft = 0;
 ULONGLONG g_sightPrunedAt = 0;
-constexpr int kProbesPerFrame = 20;
+constexpr int kProbesPerFrame = 8;
+constexpr int kSightInFlight = 16;
 constexpr ULONGLONG kSightFresh = 250;
+
+struct PendingSight {
+    int handle = 0;
+    int stage = 0;
+    int ignore = 0;
+    ScrVec centre{};
+    ScrVec top{};
+    float slack = 0.6f;
+};
+
+std::unordered_map<int, PendingSight> g_pendingSight;
 
 struct Cand {
     float x;
@@ -111,12 +222,17 @@ struct Cand {
     int kind;
     bool known;
     bool place = false;
+    bool hideWord = false;
     std::string title;
     std::string model;
     std::string note;
     float wx = 0.0f;
     float wy = 0.0f;
     float wz = 0.0f;
+    int entity = 0;
+    ScrVec sightCentre{};
+    ScrVec sightTop{};
+    float sightSlack = 0.6f;
 };
 
 bool SameText(const char* a, const char* b) {
@@ -224,6 +340,8 @@ std::string Meters(float meters) {
     return buf;
 }
 
+void DrainSight();
+
 void ClearInput() {
     g_toggle.store(0);
     g_filter.store(0);
@@ -231,29 +349,52 @@ void ClearInput() {
     g_unknown.store(0);
     g_sightToggle.store(0);
     g_backPending = false;
+    g_backDown = false;
+    g_rightDown = false;
+    g_downDown = false;
+    g_leftDown = false;
+    g_upDown = false;
     g_talkHeld = false;
+    StopPronounce();
     garage::Clear();
 }
 
 void PracticeInput(int player, bool control) {
     const bool pad = !nat::UsingKeyboard(0);
-    auto tapped = [pad](int id) {
-        return pad && (nat::ControlJustPressed(0, id) || nat::DisabledControlJustPressed(0, id));
+    auto padHeld = [pad](int a, int b, int c) {
+        return pad && (nat::Held(a) || nat::Held(b) || nat::Held(c));
     };
-    const bool back = pad && nat::Held(20);
-    const bool right = tapped(190), down = tapped(187), up = tapped(188);
+    auto padTap = [pad](int a, int b, int c, bool& held) {
+        const bool downNow = pad && (nat::Held(a) || nat::Held(b) || nat::Held(c));
+        const bool edge = downNow && !held;
+        held = downNow;
+        auto pressed = [pad](int id) {
+            return pad && (nat::ControlJustPressed(0, id) || nat::DisabledControlJustPressed(0, id));
+        };
+        return edge || pressed(a) || pressed(b) || pressed(c);
+    };
+    // Control 20 is D-pad down on a controller, not the View/Back button.
+    const bool back = padHeld(244, 217, 236);
+    const bool backTap = padTap(244, 217, 236, g_backDown);
+    const bool right = padTap(235, 190, 175, g_rightDown);
+    const bool down = padTap(233, 187, 173, g_downDown);
+    const bool up = padTap(232, 188, 172, g_upDown);
+    const bool left = padTap(234, 189, 174, g_leftDown);
     const bool review = Pressed(g_keyReview) || (back && right);
     const bool seek = Pressed(g_keySeek) || (back && down);
     const bool recall = Pressed(g_keyRecall) || up;
     // Back is also the modifier for starting a session. A chord must not submit an answer.
-    if (tapped(20)) g_backPending = true;
+    if (backTap) g_backPending = true;
     if (!pad || review || seek || recall) g_backPending = false;
-    const bool padLookup = g_backPending && !back;
+    const bool padBackLookup = g_backPending && !back;
     if (!back) g_backPending = false;
+    const bool padRightLookup = right && !back &&
+        (!practice::Busy() ? (!gloss::Visible() || gloss::Title() != g_focusTitle)
+                           : practice::RightConfirms());
     const bool keyboardLookup = Pressed(g_keyLookup);
-    const bool lookup = Pressed(g_keyLookupMouse) || keyboardLookup || padLookup;
-    const bool close = Pressed(g_keyClose) || tapped(189);
-    const bool yes = Pressed(g_keyFavorite) || (right && !back);
+    const bool lookup = Pressed(g_keyLookupMouse) || keyboardLookup || padBackLookup || padRightLookup;
+    const bool close = Pressed(g_keyClose) || left;
+    const bool yes = Pressed(g_keyFavorite) || (right && !back && !padRightLookup);
     const bool no = Pressed(g_keyIgnore) || (down && !back);
     const bool talk = (GetAsyncKeyState(VK_SPACE) & 0x8000) != 0 || (pad && nat::Held(44));
     const bool talkStart = talk && !g_talkHeld;
@@ -269,18 +410,13 @@ void PracticeInput(int player, bool control) {
             g_backPending = false;
             return;
         }
-        if (pad) {
-            nat::Disable(27);  // phone
-            nat::Disable(19);  // character wheel
-            nat::Disable(52);  // context secondary
-            nat::Disable(20);  // expand radar
-            if (!practice::Seeking()) nat::Disable(44);  // RB / cover
-        } else {
+        // Controller shortcuts stay readable, and the same buttons still do their game actions.
+        if (!pad) {
             if (!practice::Seeking()) nat::Disable(22);  // Space / jump
             nat::Disable(38);  // pickup
             nat::Disable(46);  // talk
+            nat::Disable(51);  // E / context
         }
-        nat::Disable(51);  // E / D-pad right: context
         if (close) {
             practice::Stop();
             g_backPending = false;
@@ -293,13 +429,23 @@ void PracticeInput(int player, bool control) {
         else if (no) practice::Handle(practice::Action::Wrong, g_focusTitle);
         return;
     }
+    if (gloss::Visible() && !pad) nat::Disable(22);  // Space checks pronunciation, not jump.
     if (lookup && !g_focusTitle.empty()) {
+        StopPronounce();
         if (!gloss::Visible() || gloss::Title() != g_focusTitle) gloss::Show(g_focusTitle);
         else gloss::ResetTimer();
     }
-    if (close) gloss::Hide();
-    else if (yes && gloss::Visible()) gloss::Favorite();
-    else if (no && gloss::Visible()) gloss::Ignore();
+    if (close) {
+        StopPronounce();
+        gloss::Hide();
+    } else if (yes && gloss::Visible()) {
+        StopPronounce();
+        gloss::Favorite();
+    } else if (no && gloss::Visible()) {
+        StopPronounce();
+        gloss::Ignore();
+    } else if (talkEnd) FinishPronounce();
+    else if (talkStart && gloss::Visible()) BeginPronounce();
 }
 
 void ApplyInput(int player, bool control) {
@@ -324,6 +470,7 @@ void ApplyInput(int player, bool control) {
     if (g_sightToggle.exchange(0)) {
         cfg.lineOfSight = !cfg.lineOfSight;
         g_sight.clear();
+        DrainSight();
         changed = true;
     }
     const int distanceDelta = HeldStep(g_keyPlus) + HeldStep(g_keyNumPlus) - HeldStep(g_keyMinus) -
@@ -396,6 +543,7 @@ std::string NoteFor(unsigned int model, const ObjectName& name, float x, float y
 // A ray that stops close to the point it aimed at has reached the object: props sit on the
 // floor, so the ground right under them is often what the ray touches first.
 bool Reaches(const nat::ProbeHit& hit, int entity, float x, float y, float z, float slack) {
+    if (!hit.complete) return false;
     if (!hit.hit || hit.entity == entity) return true;
     const float dx = hit.x - x;
     const float dy = hit.y - y;
@@ -403,31 +551,138 @@ bool Reaches(const nat::ProbeHit& hit, int entity, float x, float y, float z, fl
     return dx * dx + dy * dy + dz * dz < slack * slack;
 }
 
+void DropProbeGuid(int entity, int keep) {
+    if (entity == 0 || entity == keep) return;
+    if (g_guidKeep.find(entity) != g_guidKeep.end()) return;
+    nat::ReleaseGuid(entity);
+}
+
+void RememberSight(int entity, bool clear) {
+    g_sight[entity] = Sight{clear, GetTickCount64()};
+}
+
+bool StartSightProbe(int entity, PendingSight pending, const ScrVec& target) {
+    const bool queued = g_pendingSight.find(entity) != g_pendingSight.end();
+    if (g_probesLeft <= 0) return false;
+    if (!queued && static_cast<int>(g_pendingSight.size()) >= kSightInFlight) return false;
+    const int handle = nat::StartLos(g_cam.x, g_cam.y, g_cam.z, target.x, target.y, target.z, pending.ignore,
+                                     nat::kProbeMapAndObjects);
+    if (handle == 0) return false;
+    --g_probesLeft;
+    pending.handle = handle;
+    g_pendingSight[entity] = pending;
+    return true;
+}
+
+void PollSight(bool keepResults) {
+    // Restart deferred probes after the scan. Erasing and reinserting during
+    // unordered_map iteration can revisit the same handle-less entry forever.
+    struct Retry {
+        int entity = 0;
+        PendingSight pending;
+    };
+    std::vector<Retry> retries;
+    for (auto it = g_pendingSight.begin(); it != g_pendingSight.end();) {
+        PendingSight pending = it->second;
+        const int entity = it->first;
+        if (pending.handle == 0) {
+            if (keepResults) retries.push_back({entity, pending});
+            it = g_pendingSight.erase(it);
+            continue;
+        }
+        nat::ProbeHit hit;
+        const int status = nat::PollShape(pending.handle, hit);
+        if (status == 1) {
+            ++it;
+            continue;
+        }
+        DropProbeGuid(hit.entity, entity);
+        if (!keepResults || status != 2 || !nat::Exists(entity)) {
+            it = g_pendingSight.erase(it);
+            continue;
+        }
+        const bool clear = pending.stage == 0
+                               ? Reaches(hit, entity, pending.centre.x, pending.centre.y, pending.centre.z,
+                                         pending.slack)
+                               : Reaches(hit, entity, pending.top.x, pending.top.y, pending.top.z, pending.slack);
+        if (pending.stage == 0 && !clear) {
+            pending.stage = 1;
+            pending.handle = 0;
+            retries.push_back({entity, pending});
+            it = g_pendingSight.erase(it);
+            continue;
+        }
+        RememberSight(entity, clear);
+        it = g_pendingSight.erase(it);
+    }
+    for (Retry& item : retries) {
+        const ScrVec target = item.pending.stage == 0 ? item.pending.centre : item.pending.top;
+        if (!StartSightProbe(item.entity, item.pending, target)) {
+            item.pending.handle = 0;
+            g_pendingSight[item.entity] = item.pending;
+        }
+    }
+}
+
 bool InSight(int entity, int player, const ScrVec& centre, const ScrVec& top, float slack) {
     const ULONGLONG now = GetTickCount64();
-    const auto it = g_sight.find(entity);
-    if (it != g_sight.end() && now - it->second.at < kSightFresh) return it->second.clear;
-    if (g_probesLeft <= 0) return it != g_sight.end() && it->second.clear;
-    --g_probesLeft;
-    bool clear = Reaches(nat::Probe(g_cam.x, g_cam.y, g_cam.z, centre.x, centre.y, centre.z, player), entity,
-                         centre.x, centre.y, centre.z, slack);
-    if (!clear) {
-        clear = Reaches(nat::Probe(g_cam.x, g_cam.y, g_cam.z, top.x, top.y, top.z, player), entity, top.x,
-                        top.y, top.z, slack);
+    const auto cached = g_sight.find(entity);
+    if (cached != g_sight.end() && now - cached->second.at < kSightFresh) return cached->second.clear;
+    if (g_pendingSight.find(entity) == g_pendingSight.end()) {
+        PendingSight pending;
+        pending.ignore = player;
+        pending.centre = centre;
+        pending.top = top;
+        pending.slack = slack;
+        StartSightProbe(entity, pending, centre);
     }
-    g_sight[entity] = Sight{clear, now};
-    return clear;
+    // Keep the last finished result while a refresh is in flight. No result yet stays hidden.
+    return cached != g_sight.end() && cached->second.clear;
+}
+
+void FilterSight(std::vector<Cand>& found, int player) {
+    std::sort(found.begin(), found.end(), [](const Cand& a, const Cand& b) { return a.dist < b.dist; });
+    std::vector<Cand> kept;
+    kept.reserve(found.size());
+    for (Cand& cand : found) {
+        if (cand.entity == 0 || InSight(cand.entity, player, cand.sightCentre, cand.sightTop, cand.sightSlack))
+            kept.push_back(std::move(cand));
+    }
+    found.swap(kept);
 }
 
 void BeginSight() {
     g_cam = nat::CamCoord();
     g_probesLeft = kProbesPerFrame;
+    PollSight(true);
     const ULONGLONG now = GetTickCount64();
     if (now - g_sightPrunedAt < 2000) return;
     g_sightPrunedAt = now;
     for (auto it = g_sight.begin(); it != g_sight.end();) {
         if (now - it->second.at > 2000) it = g_sight.erase(it);
         else ++it;
+    }
+}
+
+void DrainSight() {
+    PollSight(false);
+}
+
+void RememberGuids(int player, int vehicle, int objects, int pickups, int vehicles, int peds) {
+    g_guidKeep.clear();
+    if (player != 0) g_guidKeep.insert(player);
+    if (vehicle != 0) g_guidKeep.insert(vehicle);
+    for (int i = 0; i < objects; ++i) {
+        if (g_objects[i] != 0) g_guidKeep.insert(g_objects[i]);
+    }
+    for (int i = 0; i < pickups; ++i) {
+        if (g_pickups[i] != 0) g_guidKeep.insert(g_pickups[i]);
+    }
+    for (int i = 0; i < vehicles; ++i) {
+        if (g_vehicles[i] != 0) g_guidKeep.insert(g_vehicles[i]);
+    }
+    for (int i = 0; i < peds; ++i) {
+        if (g_peds[i] != 0) g_guidKeep.insert(g_peds[i]);
     }
 }
 
@@ -493,18 +748,18 @@ void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg
     if (!nat::WorldToScreen(pos.x, pos.y, top, &sx, &sy)) return;
     if (sx < -0.02f || sx > 1.02f || sy < -0.02f || sy > 1.02f) return;
 
-    if (cfg.lineOfSight || practice::Seeking()) {
-        ScrVec centre = pos;
-        centre.z += 0.3f;
-        float slack = 0.6f;
+    ScrVec sightCentre = pos;
+    ScrVec sightTop = pos;
+    float sightSlack = 0.6f;
+    const bool checkSight = cfg.lineOfSight || practice::Seeking();
+    if (checkSight) {
+        sightCentre.z += 0.3f;
         if (sized) {
-            centre = nat::OffsetInWorld(entity, (minimum.x + maximum.x) * 0.5f, (minimum.y + maximum.y) * 0.5f,
-                                        (minimum.z + maximum.z) * 0.5f);
-            slack = std::min(2.5f, std::max(0.6f, width * 0.5f));
+            sightCentre = nat::OffsetInWorld(entity, (minimum.x + maximum.x) * 0.5f,
+                                             (minimum.y + maximum.y) * 0.5f, (minimum.z + maximum.z) * 0.5f);
+            sightSlack = std::min(2.5f, std::max(0.6f, width * 0.5f));
         }
-        ScrVec peak = pos;
-        peak.z = top - 0.12f;
-        if (!InSight(entity, player, centre, peak, slack)) return;
+        sightTop.z = top - 0.12f;
     }
 
     if (!name.known) {
@@ -513,7 +768,8 @@ void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg
         else if (kind == 5) name.title = "Unknown item";
         else name.title = "Unknown object";
     }
-    if (ignore::Hides(name.title)) return;
+    const bool hideWord = ignore::Hides(name.title);
+    if (hideWord && !cfg.ignoreShowBox) return;
     if (name.model.empty()) {
         char hex[16];
         std::snprintf(hex, sizeof(hex), "0x%08X", model);
@@ -530,9 +786,14 @@ void Consider(int entity, int kind, int player, int vehicle, const Settings& cfg
     cand.kind = kind;
     cand.known = name.known;
     cand.place = false;
+    cand.hideWord = hideWord;
     cand.wx = pos.x;
     cand.wy = pos.y;
     cand.wz = pos.z;
+    cand.entity = checkSight ? entity : 0;
+    cand.sightCentre = sightCentre;
+    cand.sightTop = sightTop;
+    cand.sightSlack = sightSlack;
     cand.note = NoteFor(model, name, pos.x, pos.y, pos.z);
     cand.title = std::move(name.title);
     cand.model = std::move(name.model);
@@ -547,7 +808,9 @@ void AddPlaces(const Settings& cfg, float px, float py, float pz, std::vector<Ca
     const int count = names::CollectPlaces(px, py, pz, cfg.placeDistance, marks, 48);
     for (int i = 0; i < count; ++i) {
         const PlaceMark& mark = marks[i];
-        if (!mark.title || !mark.title[0] || ignore::Hides(mark.title)) continue;
+        if (!mark.title || !mark.title[0]) continue;
+        const bool hideWord = ignore::Hides(mark.title);
+        if (hideWord && !cfg.ignoreShowBox) continue;
         const float dx = mark.x - px;
         const float dy = mark.y - py;
         const float dz = mark.z - pz;
@@ -590,6 +853,7 @@ void AddPlaces(const Settings& cfg, float px, float py, float pz, std::vector<Ca
         cand.kind = 4;
         cand.known = true;
         cand.place = true;
+        cand.hideWord = hideWord;
         cand.title = mark.title;
         cand.wx = mark.x;
         cand.wy = mark.y;
@@ -628,11 +892,12 @@ void DrawStatus(bool enabled) {
         "F11 reload names and settings\n"
         "F12 save the car, aircraft, or boat you are driving\n"
         "- = distance, 5 m    [ ] how many, 5\n"
-        "E look up the yellow name\n"
+        "E / Back / D-pad right look up the yellow name\n"
         "Delete or D-pad down ignore the looked-up words\n"
         "End / D-pad up recall    \\ / Back + right review\n"
         "; / Back + down seek    Delete / down skip\n"
         "Hold Space / RB to speak    F5 / left exit\n"
+        "Look up a word, then hold Space / RB to check pronunciation\n"
         "Page Up car    Page Down aircraft    Home boat";
     const Settings& cfg = config::Get();
     std::string primary = "Labels   ";
@@ -649,6 +914,8 @@ void DrawStatus(bool enabled) {
     if (!cfg.showUnknown) primary += "   named only";
     if (!cfg.lineOfSight && !practice::Seeking()) primary += "   through walls";
     if (!cfg.mapBlips) primary += "   map off";
+    primary += "   ";
+    primary += speech::Engine();
     primary += "   Insert help";
     draw::Status(primary, cfg.showHelp ? keys : "", notice);
 }
@@ -815,12 +1082,14 @@ void ApplyMapToggle() {
 }
 
 void Tick() {
+    nat::PollOrphanProbes();
     ApplyMapToggle();
     ApplyHelpToggle();
     RefreshMapBlips();
     if (nat::PlayerSwitchInProgress()) {
         if (practice::Busy()) practice::Stop();
         ClearInput();
+        DrainSight();
         g_focusTitle.clear();
         return;
     }
@@ -829,21 +1098,26 @@ void Tick() {
     if (nat::PauseMenu() || nat::Cutscene()) {
         if (practice::Busy()) practice::Stop();
         ClearInput();
+        DrainSight();
         g_focusTitle.clear();
         return;
     }
     if (player != g_lastPed && practice::Busy()) practice::Stop();
     ApplyInput(player, control);
     practice::Tick();
+    if (practice::Busy() || !config::Get().enabled) StopPronounce();
+    else TickPronounce();
     if (player != 0) garage::Tick(player);
     const Settings& cfg = config::Get();
     if (!cfg.enabled) {
+        DrainSight();
         g_focusTitle.clear();
         DrawStatus(false);
         return;
     }
 
     if (player == 0) {
+        DrainSight();
         g_focusTitle.clear();
         DrawStatus(true);
         return;
@@ -856,11 +1130,11 @@ void Tick() {
     const int vehicle = nat::VehiclePedIsIn(player);
     const ScrVec origin = nat::Coords(player);
     if (!std::isfinite(origin.x) || !std::isfinite(origin.y) || !std::isfinite(origin.z)) {
+        DrainSight();
         g_focusTitle.clear();
         DrawStatus(true);
         return;
     }
-    if (cfg.lineOfSight || practice::Seeking()) BeginSight();
     std::vector<Cand> found;
     found.reserve(64);
     std::unordered_set<int> seen;
@@ -878,11 +1152,15 @@ void Tick() {
     if (pickups > 256) pickups = 256;
     if (vehicles > 512) vehicles = 512;
     if (peds > 512) peds = 512;
+    RememberGuids(player, vehicle, objects, pickups, vehicles, peds);
+    if (cfg.lineOfSight || practice::Seeking()) BeginSight();
+    else DrainSight();
     ScanPool(g_objects, objects, 3, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
     ScanPool(g_pickups, pickups, 5, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
     ScanPool(g_vehicles, vehicles, 2, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
     RefreshHelicopters(vehicle, g_vehicles, vehicles);
     ScanPool(g_peds, peds, 1, player, vehicle, cfg, origin.x, origin.y, origin.z, seen, found);
+    if (cfg.lineOfSight || practice::Seeking()) FilterSight(found, player);
 
     std::sort(found.begin(), found.end(), [&](const Cand& a, const Cand& b) {
         // Everything still lists people and vehicles, but pickups take the limited slots first.
@@ -950,7 +1228,7 @@ void Tick() {
         label.kind = cand.kind;
         label.focused = focused;
         label.known = cand.known;
-        if (practice::Busy()) {
+        if (practice::Busy() || cand.hideWord) {
             char meters[32];
             std::snprintf(meters, sizeof(meters), "%.1f m", cand.dist);
             label.title = meters;
@@ -970,12 +1248,19 @@ void Tick() {
         paint(cand, false, cfg.placeDistance);
     }
     if (focus) paint(*focus, true, focusRange);
-    g_focusTitle = focus ? focus->title : std::string();
+    g_focusTitle = focus && !focus->title.empty() ? focus->title : std::string();
+    g_lexicon.clear();
+    for (const Cand& cand : shown) {
+        if (!cand.title.empty()) g_lexicon.push_back(cand.title);
+    }
+    practice::SetLexicon(g_lexicon);
     if (practice::Recall()) practice::Focus(g_focusTitle);
     if (practice::Seeking()) {
         std::vector<std::string> titles;
         titles.reserve(shown.size());
-        for (const Cand& cand : shown) titles.push_back(cand.title);
+        for (const Cand& cand : shown) {
+            if (!cand.hideWord) titles.push_back(cand.title);
+        }
         practice::Nearby(titles);
     }
     const char* zone = names::Zone(origin.x, origin.y, origin.z);

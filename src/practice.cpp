@@ -5,6 +5,7 @@
 #include "gloss.hpp"
 #include "listen.hpp"
 #include "review.hpp"
+#include "speechmatch.hpp"
 
 #include <algorithm>
 #include <chrono>
@@ -34,6 +35,7 @@ size_t g_index = 0;
 size_t g_hintTurn = 0;
 size_t g_seekTurn = 0;
 Clock::time_point g_lastSeen;
+std::vector<std::string> g_lexicon;
 
 std::string Lower(std::string text) {
     for (char& c : text) {
@@ -86,14 +88,14 @@ void ResetQuestion() {
 std::vector<Favorite> Targets() {
     std::vector<std::string> keys;
     if (g_mode == Mode::Recall) {
-        keys = Words(Lower(g_answer));
+        const auto parts = Words(Lower(g_answer));
         std::string phrase;
-        for (const auto& part : keys) {
+        for (const auto& part : parts) {
             if (!phrase.empty()) phrase += ' ';
             phrase += part;
         }
-        if (keys.size() > 1 && (fav::Has(phrase) || dict::Lookup(phrase).found)) keys.push_back(phrase);
-        if (keys.empty() || fav::Has(g_answer)) keys.push_back(Lower(g_answer));
+        if (phrase.empty()) phrase = Lower(g_answer);
+        keys.push_back(phrase);
     } else {
         keys.push_back(Lower(g_answer));
     }
@@ -147,17 +149,20 @@ void ShowCard(bool speak = false, const std::string& notice = {}) {
     if (!notice.empty()) body += "\n" + notice;
     if (g_mode == Mode::Seek) {
         if (g_stage == Stage::Graded) {
-            body += g_lastCorrect ? "\n\n找对了！" : "\n\n不是这个，已收藏。";
-            body += "\nE / Back 下一题";
-        } else body += "\n\nE / Back 确认　Delete / ↓ 跳过";
+            body += g_lastCorrect ? "\n\n✓ 找对了！" : "\n\n✗ 不是这个，已收藏。";
+            body += "\nE / Back / → 下一题";
+        } else body += "\n\nE / Back / → 确认　Delete / ↓ 跳过";
     } else if (g_stage == Stage::Question) {
-        body += "\n\n按住空格 / RB 说话\nE / Back 看答案";
+        body += "\n\n按住空格 / RB 说话\nE / Back / → 看答案";
     } else if (g_stage == Stage::Starting) {
-        body += "\n\n正在准备麦克风，请保持按住…";
+        body += "\n\n正在准备麦克风，请保持按住…\n";
+        body += speech::Engine();
     } else if (g_stage == Stage::Listening) {
-        body += "\n\n正在听… 说完松开";
+        body += "\n\n正在听… 说完松开\n";
+        body += speech::Engine();
     } else if (g_stage == Stage::Finishing) {
-        body += "\n\n正在识别…";
+        body += "\n\n正在识别…\n";
+        body += speech::Engine();
     } else {
         body += "\n\n" + g_answer;
         const auto entry = dict::Lookup(g_answer);
@@ -165,7 +170,7 @@ void ShowCard(bool speak = false, const std::string& notice = {}) {
         if (!entry.chinese.empty() && entry.chinese != g_prompt) body += "\n" + entry.chinese;
         if (!g_heard.empty()) body += "\n听到：" + g_heard;
         if (g_stage == Stage::Graded) {
-            body += g_lastCorrect ? "\n正确" : "\n不正确，明天再练";
+            body += g_lastCorrect ? "\n✓ 正确" : "\n✗ 不正确，明天再练";
             if (!g_attempt.counted) body += "（未到期或无需计分）";
             body += "\nE / Back 下一题";
         }
@@ -195,10 +200,12 @@ void Grade(bool correct) {
         ShowCard(false, "未保存，请检查收藏和复习文件后重试。");
         return;
     }
-    const bool speak = g_stage == Stage::Finishing;
+    const bool cue = g_mode == Mode::Seek || g_mode == Mode::Recall;
+    const bool speak = !cue && g_stage == Stage::Finishing;
     g_stage = Stage::Graded;
     g_lastCorrect = correct;
     ShowCard(speak);
+    if (cue) gloss::Cue(correct, g_answer);
 }
 
 bool TitleHasWord(const std::string& title, const std::string& word) {
@@ -214,13 +221,14 @@ bool TitleHasWord(const std::string& title, const std::string& word) {
 void NextObject() {
     g_previous = g_answer;
     ResetQuestion();
-    if (Recall()) gloss::ShowNote("", "请对准下一个物品。\nE / Back 重练当前物品\nF5 / ← 退出", false);
+    if (Recall()) gloss::ShowNote("", "请对准下一个物品。\nE / Back / → 重练当前物品\nF5 / ← 退出", false);
 }
 
 }  // namespace
 
 bool Load(const std::wstring& directory) {
     g_directory = directory;
+    speech::Load(directory);
     return review::Load(directory);
 }
 
@@ -239,6 +247,7 @@ void Toggle(Mode mode) {
     gloss::Hide();
     gloss::Hold(true);
     g_mode = mode;
+    if (mode == Mode::Recall || mode == Mode::Review) speech::Warmup();
     if (mode == Mode::Review) {
         g_queue = review::DueWords(review::Today());
         if (g_queue.empty()) {
@@ -314,14 +323,19 @@ void Tick() {
         ShowCard(false, result.error.empty() ? "没有听清，请重试。" : result.error);
         return;
     }
-    g_heard = std::move(result.text);
+    g_heard = result.text;
+    const std::string snapped = speechmatch::Snap(g_heard, g_lexicon);
+    if (!snapped.empty() && speechmatch::Relax(snapped) != speechmatch::Relax(g_heard))
+        g_heard += " → " + snapped;
     g_stage = Stage::Finishing;
-    Grade(Normalize(g_heard) == Normalize(g_answer));
+    Grade(speechmatch::Accept(result.text, g_answer, g_lexicon));
 }
 
 bool Recall() { return g_mode == Mode::Recall; }
 
 bool Seeking() { return g_mode == Mode::Seek; }
+
+void SetLexicon(const std::vector<std::string>& titles) { g_lexicon = titles; }
 
 void Nearby(const std::vector<std::string>& titles) {
     if (!Seeking() || g_stage == Stage::Graded) return;
@@ -362,6 +376,13 @@ void Nearby(const std::vector<std::string>& titles) {
 }
 
 bool Busy() { return g_mode != Mode::Off; }
+
+bool RightConfirms() {
+    if (g_mode == Mode::Off) return false;
+    if (g_mode == Mode::Seek) return true;
+    return g_stage == Stage::Question || g_stage == Stage::Starting || g_stage == Stage::Listening ||
+           g_stage == Stage::Finishing;
+}
 
 std::string Status() {
     if (g_mode == Mode::Recall) return "recall";
